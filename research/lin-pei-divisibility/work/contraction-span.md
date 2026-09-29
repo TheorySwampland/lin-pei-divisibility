@@ -1,6 +1,6 @@
 # Primary contraction span
 
-Status: the simple weight-seven normalization is impossible whenever \(V_1=0\). More generally, a vacuum-descendant gap gives an exact lower bound on the cusp pole of a fixed-weight multiplier construction. For the actual Moonshine VOA, weight-seven contractions nevertheless span the full permitted two-dimensional complex trace space, and multipliers of cusp pole order two give a complex normalization attaining this bound. Integral normalization remains unproved.
+Status: the simple weight-seven normalization is impossible whenever \(V_1=0\). More generally, a vacuum-descendant gap gives an exact lower bound on the cusp pole of a fixed-weight multiplier construction. For the actual Moonshine VOA, weight-seven contractions nevertheless span the full permitted two-dimensional complex trace space, and multipliers of cusp pole order two give a complex normalization attaining this bound. The subsequent [arithmetic analysis](contraction-arithmetic.md) proves that integral normalization under the required characteristic-polynomial hypothesis is impossible at both 2 and 3, at every cusp pole order.
 
 This note continues [the reviewed second-moment criterion](intrinsic-second-moment.md) under [the fixed problem](../input/problem.md). Write \(c=24n\), \(f=Z_V\), and
 
@@ -224,7 +224,7 @@ Equation (8) supplies no integrality theorem. Its denominators involve \(t_1\) a
 
 ## Remaining arithmetic question
 
-The fixed-weight gap obstruction rules out the simplest normalization in precisely the cases that motivated it. The Moonshine calculation shows that allowing a larger cusp pole can restore the complex normalization, with a sharp bound in that example. The remaining task is arithmetic control of the normalized contraction span, together with the finite-grade zero-mode characteristic polynomials. Vacuum Casimir or complex span arguments alone do not supply those inputs.
+The fixed-weight gap obstruction rules out the simplest normalization in precisely the cases that motivated it. The Moonshine calculation shows that allowing a larger cusp pole can restore the complex normalization, with a sharp bound in that example. The later [denominator theorem](contraction-arithmetic.md) shows that increasing the pole cannot restore the all-weight-seven arithmetic criterion: integral characteristic polynomials on \(V_2\) force a common multiplier denominator divisible by 12. Higher or mixed primary weights, or cancellation that proves evenness without individually integral multipliers, remain outside that obstruction. Vacuum Casimir or complex span arguments alone do not supply the missing arithmetic.
 
 ## Verification
 

@@ -236,7 +236,7 @@ A_i\equiv A_j\pmod{24}.
 \tag{15}
 \]
 
-For the remaining congruence, set \(f=(\theta_3/\eta)^{12}\) and \(X=(\theta_2/\eta)^{12}\). The integral unimodular theta expansion gives a finite Laurent polynomial
+For the remaining congruence, set \(f=(\theta_3/\eta)^{12}\) and \(X=(\theta_2/\eta)^{12}\). The integral unimodular theta expansion, recorded in [Harada, equations (1)–(2), printed page 3](https://www.math.is.tohoku.ac.jp/~mharada/Paper/long-shadow.pdf), gives a finite Laurent polynomial
 
 \[
 Z_{J'}=\sum_r a_r f^{n-r},\qquad
@@ -245,7 +245,7 @@ Z_{S_{J'}}=\sum_r(-1)^r a_r X^{n-r},
 \tag{16}
 \]
 
-Equivalently, \(f\) is the genus-zero coordinate for the theta group, whose two cusps are the only possible poles; the integral coefficients follow successively from its leading term. With \(t=q^{1/2}\),
+Indeed \(\theta_{J'}=\sum_r a_r\theta_3^{12n-8r}\Delta_8^r\), with integral coefficients obtained successively from the leading term \(\Delta_8=q^{1/2}+\cdots\), and \(\Delta_8/\theta_3^8=1/f\). With \(t=q^{1/2}\),
 
 \[
 f=t^{-1}\prod_{m\text{ odd}}(1+t^m)^{24},
@@ -314,4 +314,12 @@ d_W=\frac{d_U+a_1+t_{21}}2+2E.
 
 Here \(a_1,t_{21}\) are divisible by eight and \(E\) by sixteen, so the same unresolved requirement is \(8\mid d_U\). None of the established constant-coefficient congruences supplies it automatically.
 
-The Gauss calculation, its eta phases, and (5) passed a focused independent review. Formula (5) reproduces the recorded rank-120 example's constant coefficient \(-12160\). A separate fresh review passed the gluing argument, characteristic-vector transfer, standard-lift square, and square-shadow formulas. No universal order-four or unrestricted Lin–Pei conclusion is claimed.
+The Gauss calculation, its eta phases, and (5) passed a focused independent review. Formula (5) reproduces the recorded rank-120 example's constant coefficient \(-12160\). A separate fresh review passed the gluing argument, characteristic-vector transfer, standard-lift square, and square-shadow formulas. The supervising arithmetic reviewer independently read back the assembled proof and the zero-fixed-rank boundary. No universal order-four or unrestricted Lin–Pei conclusion is claimed.
+
+## Gaussian shell obstruction
+
+At \(d=0\), the complementary lattice is also \(\sqrt2J''\), where \(J''\) is integral unimodular of rank \(12n\) and carries a complex structure. That extra symmetry does not force its odd-norm shell counts to be divisible by eight.
+
+For an explicit rank-36 counterexample to that auxiliary assertion, let \(B_{17}\) be the odd unimodular lattice with root system \(A_{11}E_6\) in [Elkies, Lattices and codes with long shadows, the table on printed page 3](https://arxiv.org/pdf/math/9906086). It also has this direct construction. Extend \(A_{11}\perp E_6\) by the class \((\lambda_2,\mu)\), where \(\lambda_2^2=5/3\), \(\mu^2=4/3\), and their orders in the discriminant groups are six and three. The extension has index six, determinant \(36/6^2=1\), and integral generator norm three. Its five nontrivial glue cosets have minima \(3,4,3,4,3\), so it has no norm-one vector.
+
+Now set \(A=\mathbb Z\perp B_{17}\) and \(J''=A\perp A\). The isometry \(I(x,y)=(-y,x)\) satisfies \(I^2=-1\), yet \(J''\) has exactly four norm-one vectors. Thus Gaussian symmetry alone gives no factor eight for odd-norm shells. This example does not establish that this \(J''\) admits all the additional gluing needed in the order-four problem; it identifies a failure of the proposed standalone shell-count implication.

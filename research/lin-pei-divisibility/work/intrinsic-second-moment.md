@@ -2,6 +2,8 @@
 
 Status: a finite-insertion obstruction, an arithmetic criterion weaker than integral charge spectrum, and a conditional construction from higher-weight primary fields. These results do not prove the universal conjecture. They refine the missing mechanism in [the signed-refinement analysis](signed-refinement.md), without assuming TMF or a perfect integral invariant form.
 
+The later [contraction-span analysis](contraction-span.md) proves that the simple weight-seven normalization below is impossible whenever \(V_1=0\). More strongly, the [arithmetic obstruction](contraction-arithmetic.md) excludes every all-weight-seven realization of this criterion at central charge 24 with \(V_1=0\), regardless of multiplier pole order. The general conditional criterion remains valid; that specialization cannot provide a universal construction.
+
 Throughout, \(V\) satisfies [the fixed problem](../input/problem.md), \(c=24n\), \(f=Z_V\), and \(E_2=1-24\sum_{r\geq1}\sigma_1(r)q^r\). Modular forms have trivial character for \(\mathrm{SL}_2(\mathbb Z)\) and may have poles only at the cusp. The sufficient target is
 
 \[
