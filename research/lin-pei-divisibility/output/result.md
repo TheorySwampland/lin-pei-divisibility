@@ -75,6 +75,8 @@ Quasiprimary means \(L(1)e=0\); this holds automatically when \(V_1=0\). The [co
 
 Such an embedding cannot be forced universally. The [embedding audit](../work/conformal-embedding.md) constructs an actual charge-48 lattice-inversion orbifold with \(V_1=0\) whose weight-two Virasoro vectors all have integer central charge. It also constructs an actual charge-192 framed VOA with no \(U_{3A}\) subVOA. Both satisfy the target. The first example has an integer-charge projection with integral spectrum at the required grade, so the broader spectral criterion remains useful even where all the displayed small noninteger-charge factors are absent.
 
+The [higher-trace analysis](../work/higher-trace.md) gives a related structural restriction: a grading-preserving unital homomorphism from a standard Jordan VOA \(V_{\mathcal J,r}\), with \(\mathcal J=\operatorname{Sym}_k(\mathbb C)\) and \(k\ge2\), into a strongly rational VOA forces \(r\in\mathbb Z\). Otherwise simplicity and its PBW growth contradict the ambient modular-character growth. The actual VOA homomorphism is essential; a Jordan algebra inside the weight-two product does not suffice. The same analysis computes a nonzero weight-four primary trace in the actual charge-48 example, excluding universal vanishing of that higher trace as a replacement argument.
+
 ## Framed VOA theorem
 
 Every strongly rational holomorphic framed VOA of central charge \(24n\) satisfies
@@ -115,6 +117,21 @@ A second proof of \(3\mid d_n\) uses a primary-source reconstruction of a revers
 
 The [extended-doubling recognition theorem](../work/extended-doubling.md) proves \(12\mid d_n\) whenever the actual support code embeds in an extended doubling of a doubly even code. At every central charge divisible by eight, the given VOA is then a lattice VOA or its inversion orbifold. The proof reconstructs the unrestricted recognition theorem from primary extension and lattice results, resolving the earlier source-scope gap. Changing the frame cannot put every framed VOA into this family: 17 of the 56 actual classes at charge 24 admit no such frame.
 
+A different infinite family is now covered in full. Every holomorphic simple-current extension of
+
+\[
+U^{\otimes3n},\qquad U=V_{\sqrt2E_8}^{+},
+\]
+
+satisfies Lin–Pei. More precisely, its polynomial character obeys
+
+\[
+\boxed{v_2(P_V(0))\ge\lceil n/2\rceil,\qquad
+3\cdot2^{\min(3,\lceil n/2\rceil)}\mid d_n.}
+\]
+
+This proves the target directly for \(n\ge2\); the established charge-24 theorem supplies \(n=1\). In particular \(24\mid d_n\) for \(n\ge5\). The [block-extension proof](../work/reed-muller-extension.md) uses the three irreducible character types of \(U\) and a divisibility filtration for Boolean polynomials that survives arbitrary binary linear substitutions. It applies to every maximal singular extension, including every relative twist with support code \(\operatorname{RM}(1,4)^{\oplus3n}\) and the extensions with smaller support. No such block decomposition is asserted for every framed VOA.
+
 There is also a stronger transfer bound for a fixed support code. The [sign-compatibility theorem](../work/framed-sign.md) identifies every extension with a realizable relative bilinear twist and expresses its polynomial constant as a finite Walsh transform over those twists. If \(V\) and \(V'\) have the same support code of dimension \(s\), then
 
 \[
@@ -123,6 +140,8 @@ There is also a stronger transfer bound for a fixed support code. The [sign-comp
 \]
 
 Thus knowing the target for one extension transfers it to every extension with that code when \(s\le8n-a(n)+1\), one dimension beyond the direct elliptic bound. The reference signs are not arbitrary, and an actual \(E_8\) frame shows that their absolute phase cannot be represented by one Boolean polynomial of degree at most three in the original code-pair variables.
+
+The [incidence theorem](../work/isotropic-incidence.md) compares all actual maximal isotropic extensions of the code VOA, including those with smaller support codes. An exact identity among six extension characters implies the following: if every proper-support extension has constant divisible by \(m\), then for \(s\ge4\) every full-support constant satisfies \(2d_n\equiv0\pmod m\), and all full-support extensions have the same residue modulo \(m\). One satisfying full-support seed then transfers divisibility without a dimension bound. This leaves one possible bit: for odd \(n\), a minimal framed counterexample would have constant two modulo four for every extension with its support code. The [cutoff audit](../work/isotropic-cutoff.md) constructs nonnegative coefficient data showing that incidence, coordinate traces, ineffective fusion, and complementary-support vanishing alone cannot remove that residue. Exact Ising multiplicities exclude these data; none is a VOA counterexample.
 
 The general framed \(2\)-primary requirement remains unresolved. No sufficiently small frame is asserted to exist for every framed VOA. In the reduction chain, the reverse orbifold's negative eigenspace has dimension congruent to \(d_n\) modulo four for every permitted reduction involution. Thus choosing that involution cannot improve the missing parity condition; a proof needs further sector compatibility or another structural input. See [the reverse-orbifold analysis](../work/reverse-orbifold.md).
 
@@ -142,13 +161,15 @@ For \(p=2\), when the seed satisfies Lin–Pei, the orbifold satisfies it if and
 
 These results use integral expansions at both cusps of \(\Gamma_0(p)\). Successive removal of cusp poles expresses the relevant twining function in integral powers of an eta parameter and its Fricke transform. A logarithmic derivative makes their constant coefficients divisible by \(24/(p-1)\). For odd \(p\), self-contragredience supplies a further factor of two by pairing inverse eigenvalues and inverse twisted modules. The [internal-orbifold note](../work/involution-route.md) proves the exact modular phases, integrality, and projections onto the actual extension. The argument does not assume that every formal orbifold exists.
 
-For lattice input, the broader [prime-order theorem and order-doubling corollary](../work/lattice-defect.md), with their [independent review](../work/lattice-defect-review.md), now prove the full target as follows. Let \(L\) be an even positive-definite unimodular lattice of rank \(24n\), and let \(\nu\) have prime order \(p\). If its standard lift \(g\) has type zero, the actual standard orbifold \(W\) satisfies
+For lattice input, the full target now holds for **every type-zero prime-order automorphism** \(g\in\operatorname{Aut}(V_L)\), where \(L\) is an even positive-definite unimodular lattice of rank \(24n\). Its canonical cyclic orbifold \(W\) is an actual strongly rational holomorphic VOA, and
 
 \[
 \boxed{12\mid n\dim W_n.}
 \]
 
-The proven divisor is 12 for \(p=2\), 24 for \(p\ge5\), and 24 for \(p=3\) when \(3\nmid n\). For \(p=3\), it is always at least eight. The fixed lattice \(K=L^\nu\) supplies surviving integral-charge currents; its pairing content divides \(p\). This proves all cases except a three-primary branch at order three. In that branch, an invariant rank-four projection has trace \(\dim W_n/6\); a modular insertion calculation shows that sufficiently large twisted multiplicity makes this trace integral at three. The only remaining numerical branch forces \(3\mid n\), when the factor three is unnecessary. All extension and positivity hypotheses are checked, including involutions whose standard lift has order four. Inner-shifted lifts and composite-order lattice isometries are outside this statement.
+The proven divisor is 12 for \(p=2\), 24 for \(p\ge5\), and 24 for \(p=3\) when \(3\nmid n\). For \(p=3\), it is always at least eight. Pure inner prime-order automorphisms give 24. The audited [normal-form theorem](../work/lattice-normal-form.md) includes lattices with roots and reduces every finite-order automorphism to a rationally shifted lattice lift. Integral fixed currents then handle most cases. For order three, an invariant rank-four projection and the shifted twisted character handle large defect; both small-defect branches force \(3\mid n\), when the extra three is unnecessary. The [odd-prime proof](../work/lattice-shift.md) and [independent review](../work/lattice-shift-review.md) include an actual shifted charge-48 example with nonzero twisted contributions.
+
+For order two, [the involution proof](../work/lattice-involution.md) includes shifts cancelling the doubling of an order-four standard lift. If the fixed currents do not already give 12, the fixed rank is at most two; all twisted states then lie above grade \(n\), and an invariant rank-two projection supplies the missing factor four. Positivity and every extension hypothesis are checked. The earlier [standard-lift order-doubling corollary](../work/lattice-defect.md), with its [review](../work/lattice-defect-review.md), additionally covers certain automorphisms of order four whose underlying lattice isometry is an involution. General composite order and arbitrary iteration remain outside these theorems.
 
 For the fixed-point-free subfamily, the stronger divisor 24 holds for every odd prime, including order three when \(3\mid n\). Its twisted modules start above grade \(n\), and the earlier [eta-product proof](../work/lattice-prime-orbifold.md) and [projection proof](../work/lattice-projection.md) apply directly. The broader theorem allows twisted states at the distinguished grade and therefore needs the new multiplicity calculation.
 
@@ -191,6 +212,7 @@ Further checks also leave a realization gap:
 * A degree-48 invariant polynomial in Ising characters has nonnegative integral symmetrized multiplicities, vacuum multiplicity one, and specialization \(j+1\). The exact module multiplicities of an actual framed VOA exclude this polynomial, pinpointing information lost by symmetrization; see [the framed route](../work/framed-route.md).
 * Published complex modular amplitudes through genus four allow arbitrary central-charge-24 current dimension. The newer all-genus Teichmüller construction covers the target class, but supplies no required integral sewing or index statement. See [the geometry route](../work/geometry-route.md), including the checked scope of its sources.
 * The actual Moonshine character has no nonnegative integral Jacobi lift at index one: the unique vacuum coefficient would force two charged states at energy zero, where its character constant is zero. Thus an intrinsic refinement at index \(n\) must allow cancellations. The [integral-refinement audit](../work/geometric-integrality.md) also proves that local integral coevaluation requires unimodular invariant pairings; ordinary integral vertex products are insufficient. A hypothetical VOA with \(\dim V_2=1\) at charge \(24n\) cannot have a self-dual degree-two integral form over \(\mathbb Z_{(3)}\) containing its conformal vector. This is a restriction on an extra integral structure, not a VOA nonexistence result.
+* A universal auxiliary multiplier cannot provide the missing signed refinement: if \(Z_VA_n(\tau,z)\) is an integral weight-zero Jacobi lift at index \(m\) for every actual charge-\(24n\) VOA and specializes to \(Z_V\), then \(12\mid m\). Two actual seeds with no common character zero prove this, even if the multiplier is initially allowed to be meromorphic. Charge-preserving Euler characteristics of complexes with that same auxiliary factor have the same obstruction. The [signed-refinement analysis](../work/signed-refinement.md) also rules out the normalized balanced nonzero-mode product \(R^{2m}\) at the second-order anomaly identity.
 * Admissible changes of conformal vector on a fixed underlying vertex algebra preserve the VOA isomorphism class and character; see [the conformal-shift obstruction](../work/conformal-shift.md).
 
 None of these statements proves the universal claim false. They identify conditions too weak to prove it, and preserve the distinction between formal partition data and an actual VOA.
@@ -206,10 +228,20 @@ uv run research/lin-pei-divisibility/work/permutation_general_check.py
 uv run research/lin-pei-divisibility/work/permutation_congruence_check.py
 uv run research/lin-pei-divisibility/work/cusp_check.py
 uv run research/lin-pei-divisibility/work/lattice_defect_check.py
+uv run research/lin-pei-divisibility/work/lattice_shift_check.py
+uv run research/lin-pei-divisibility/work/isotropic_incidence_check.py 4 --barrier
+uv run research/lin-pei-divisibility/work/isotropic_cutoff_check.py 4 --closed
+uv run research/lin-pei-divisibility/work/isotropic_cutoff_check.py 4 --parity-witness
 ```
 
 The first checks powers of \(j\) and the formal primary multiplicities through exponent/grade 120; the second checks symmetric and cyclic formulas for 21 seeds through tensor multiplicity 8. The third passes 690 seed/group closure checks and the original 576 finite comparison checks. The fourth disproves the extrapolated mod-12 comparison: \(H=S_9,P=j+1\) gives residue 6 modulo 12, verified by two exact methods. The fifth compares two exact methods for 120 eta-parameter constant coefficients and checks the Leech and Leech-square inversion examples. The sixth checks 4,920 order-three numerical branches and an actual \(E_8^{12}\) orbifold whose two twisted sectors contribute 1,458 states at grade four; its total dimension is \(680708005704\), a multiple of 24. All six scripts passed their stated checks. The [comparison failure](../work/permutation-congruence.md) does not contradict satisfying-seed closure, since \(j+1\) fails the seed divisibility. The all-order conclusions above rest on written derivations and independent mathematical review, not finite extrapolation.
 
-The central unresolved task is a realizability constraint covering VOAs outside the proved families, including unframed cases with \(V_1=0\) and no suitable small conformal factor. Within the framed subclass, the remaining issue is the \(2\)-primary divisor beyond the code-dimension, transfer, recognition, and local criteria; the explicit Walsh transform now retains the full realized relative-sign family. Broader grade-specific projection traces and shifted or composite-order lattice orbifolds offer another concrete extension of coverage. An integral or representation-theoretic refinement of the all-genus partition function remains possible, but must address the new cancellation and pairing obstructions. Arbitrary permutation closure is established; no universal generation theorem or intrinsic Jacobi-lift construction is available here. The evolving [research status](../work/status.md) records concrete next questions and the completion audit.
+The shifted-lattice check computes an actual \(E_8^6\) example: each twisted sector contributes 183,951 states at grade two, and the orbifold has \(d_2=947304\), divisible by 24. The two incidence scripts verify the stated arithmetic witnesses against all 270 maximal singular extensions at support-code dimension four; the parity witness was also checked against all 30 at dimension three. These three additional scripts passed. The block-extension theorem has separate exact Boolean-substitution and charge-24 extension checks recorded in its proof audit.
+
+The central unresolved task is a realizability constraint covering VOAs outside the proved families, including unframed cases with \(V_1=0\) and no suitable small conformal factor. Within the framed subclass, the remaining issue is the \(2\)-primary divisor beyond the code, transfer, recognition, block-extension, and local criteria. The incidence barriers show that exact multiplicity or branching-character information must be retained. Composite-order lattice orbifolds and broader grade-specific projections offer further concrete coverage.
+
+A weaker sufficient refinement than a full Jacobi lift is now isolated: construct a signed second moment \(B\) with even integral constant term such that \(B-(m/6)E_2Z_V\) is a weight-two weakly holomorphic modular form, for \(m\equiv n\pmod{12}\). Its vanishing constant term gives the target. No intrinsic construction is yet available, and setting \(B=(m/6)E_2Z_V\) would assume the missing integrality. Arbitrary permutation closure is established; no universal generation theorem is assumed. The evolving [research status](../work/status.md) records concrete next questions and the completion audit.
+
+The [intrinsic second-moment note](../work/intrinsic-second-moment.md) proves that no finite, parameter-independent sum of ordinary one-point insertions has the required anomaly. Products of odd-primary zero modes offer a conditional alternative: skew-adjointness and integral characteristic polynomials give even quadratic traces. In particular, weight-seven primaries would suffice if an integral combination of their bracket-one contraction traces equals \(2n\Delta Z_V\), with integral characteristic polynomials on grades through \(n+1\). Neither the normalization nor this finite-grade arithmetic is established universally. Primaries of weights three or five modulo six alone cannot supply the normalization for Moonshine tensor powers, by elliptic-point evaluation.
 
 Completion has not been established: there is neither a proof covering every VOA in the fixed class nor a constructed counterexample with all premises verified. The research goal remains active.

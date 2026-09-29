@@ -160,6 +160,33 @@ is a length-\(48n\) triply even code containing \(t\). Every positive nonzero su
 
 Nevertheless, for such a support the actual Ising-sector multiplicity is \(2^{8n-u_I}\), where \(u_I\le s-1=3\). Every actual coefficient in that support is therefore divisible by \(2^{8n-3}\), at least 32. The assigned coefficients \(3\cdot2\) and \(3\cdot6\) fail this requirement. No actual VOA realization is claimed. The smaller parity examples are likewise excluded by the already proved exact low-dimensional multiplicity theorem.
 
+### Uniform exclusion
+
+Both scaled coefficient witnesses are excluded in every stated dimension, without a bound on \(s\). Put \(N=48n\), and suppose first that the modulus-four witness has actual binary support weights satisfying the necessary cutoff. Its positive support \(a=t+b\) has weight at most \(N/3\), so \(|b|\ge2N/3\). For any \(I\in H\setminus\{0,b\}\), both \(I\) and \(I+b\) are positive supports. Therefore
+
+\[
+\frac{2N}{3}\le |b|
+\le |I|+|I+b|
+\le\frac{2N}{3}.
+\tag{10}
+\]
+
+Equality forces \(|b|=2N/3\) and \(|I|=|I+b|=N/3\). The equality in the binary-weight triangle inequality also says that \(I\) and \(I+b\) have disjoint supports, so both are supported inside \(b\). This applies to every \(I\in H\setminus\{0,b\}\); consequently every word of \(H\) is supported inside \(b\), and every positive nonzero support of the witness, including \(a\), has weight exactly \(N/3=16n\).
+
+For the parity witness, the actual-column hypothesis already says that \(a,b,c\) partition the frame coordinates. Their weights sum to \(N\), and each positive support must have weight at most \(N/3\). Hence all three weights are exactly \(16n\).
+
+At this threshold the \(1/16\) factors alone have total ground weight \(n\). A constituent can contribute at grade \(n\) only if every outside Ising factor has vacuum label and all factors are in their highest-weight spaces. There are no descendants at that grade and only one possible complete Ising label. The exact multiplicity formula in [framed-arithmetic.md](framed-arithmetic.md) therefore gives, for each actual support sector of weight \(16n\),
+
+\[
+\boxed{\dim(V^I)_n\in\{0,\;2^{8n-u_I}\},}
+\qquad u_I=\operatorname{rank}(D\longrightarrow\mathbb F_2^I).
+\tag{11}
+\]
+
+The nonzero alternative is a power of two, including one; its exponent is nonnegative because it is the actual constituent multiplicity. No low-dimensional estimate on that exponent is needed. Code-coset twists have the same multiplicity and only change the outside-label coset, so the same zero-or-power-of-two conclusion holds for their grade-\(n\) dimensions. Already the untwisted sectors \(W_{I,0}=V^I\) suffice for the exclusion.
+
+The scaled modulus-four data assign six or 18 to every positive nonzero support, while the scaled parity data assign three or 21. None is a power of two. In particular, their \(\lambda=0\) coefficients contradict (11). Thus neither scaled all-dimensional witness can be the grade-\(n\) coefficient table of an actual holomorphic framed VOA, even if its support sizes satisfy the full numerical cutoff. This exclusion concerns the displayed coefficient tables; it does not exclude different tables satisfying the same incidence congruences.
+
 The conclusion is limited but precise: full incidence, coordinate traces, ineffective fusion, complementary-support vanishing, and even feasible support sizes do not by themselves remove the final residue. A successful argument must retain additional Ising multiplicity or branching-character information.
 
 ## Verification and review
@@ -169,3 +196,5 @@ The new [cutoff check](isotropic_cutoff_check.py) solves the congruence systems 
 The `--closed` and `--parity-witness` modes directly verify the displayed data against every maximal singular subgroup, independently of solving the congruence system. They passed at \(s=4\), and the parity mode also passed at \(s=3\). Equations (3)–(8) prove the stated all-dimensional witnesses without a dimension-limited enumeration.
 
 The focused reviewer independently derived both all-dimensional witnesses, checked the distinction between actual columns and arbitrary functionals, verified the triply even support-code example and the multiplicity exclusion, and reran all three direct checks successfully on 2026-09-29. No actual VOA counterexample or universal divisibility theorem is asserted.
+
+The subsequent integration review and its focused reviewer independently checked the uniform exclusion (10)–(11): the cutoff forces every positive support to have weight \(16n\), and the exact-threshold coefficient must be zero or a power of two. This extends the explicit realization exclusion from the low-dimensional examples to both complete witness families.

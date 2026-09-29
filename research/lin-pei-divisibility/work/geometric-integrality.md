@@ -164,6 +164,8 @@ The reviewed closure theorem makes an integral Jacobi lift at index \(n\) equiva
 
 No cited modular-functor, characteristic-class, or integral-form theorem supplies that complete chain for the specified VOA class. The degree-two proposition and the positive-Jacobi obstruction are new verified constraints on proposed mechanisms, not substitutions for the universal divisibility theorem.
 
+The subsequent [signed-refinement audit](signed-refinement.md) excludes a universal auxiliary tensor factor at an index not divisible by 12, even with signed coefficients and an initially meromorphic factor. It also isolates a weaker sufficient condition: an intrinsic signed second moment with even integral constant term and the precise \(E_2\) anomaly. The normalized balanced nonzero-mode product \(R^{2m}\) fails that identity. This narrows the construction required without assuming a full Jacobi lift.
+
 ## Review
 
 An independent review on 2026-09-29 checked the Jacobi coefficient orbit, separately enumerated the 240 roots used in (2), verified the coevaluation and degree-two arguments, and checked the cited theorem and lemma numbers in the primary sources. It requested explicit generic nondegeneracy, a narrower coordinate statement for formal sewing, and identification of the Chern-character bundle as coinvariants; all three qualifications are included above. No unresolved mathematical error was reported.
