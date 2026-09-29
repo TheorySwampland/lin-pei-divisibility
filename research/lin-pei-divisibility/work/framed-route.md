@@ -117,17 +117,19 @@ A framed-VOA proof must use additional structure, such as the individual Ising t
 
 ### Internal involution route
 
-A concrete next source check is the claim that every holomorphic framed VOA can be reached from a holomorphic lattice VOA by a sequence of internal $\mathbb Z_2$ orbifold constructions. Lam–Shimakura state this in Remark 5.13 of [*71 holomorphic vertex operator algebras of central charge 24*](https://www.math.sinica.edu.tw/bulletins/20191/2019105.pdf), in their discussion of the general length-$16k$ construction. The directly inspected primary source [Lam–Yamauchi, arXiv:math/0605176, §5](https://arxiv.org/abs/math/0605176) proves the simple-current extension framework and the admissible-code existence theorem (Theorem 5.17 in the downloaded version). The remaining source task is to extract the exact reduction for an arbitrary given framed VOA, with each intermediate holomorphic extension and its involution specified. Existence of one VOA with a prescribed code alone is insufficient for this purpose. A chain of internal involutions must also not be silently replaced by a single elementary abelian group action; the involutions on different intermediate VOAs need not define such an action on the initial lattice VOA.
+The primary-source reconstruction is now complete in [the framed involution reduction](framed-orbifold.md). For an arbitrary given holomorphic framed VOA with support code $D$, Lam–Yamauchi's extension theorems give a reversible chain of $\dim D-1$ actual type-zero internal involution orbifolds to the lattice VOA $V_{D_{24n}^{+}}$. Each intermediate VOA satisfies the problem's hypotheses, and the construction retains the given fixed algebra and its products. This is a chain of involutions on successive VOAs, not a claim about a single elementary abelian group action on the initial lattice VOA.
 
-Even with that reduction established, the missing arithmetic statement is genuinely about **internal** orbifolds. At fixed central charge $24n$ with $3\nmid n$, prove that $3\mid\operatorname{CT}\chi_V$ implies $3\mid\operatorname{CT}\chi_{V^{\mathrm{orb}(g)}}$ for the particular type-zero involutions occurring in the reduction. For a normalized ordinary involution orbifold, writing $Z_{a,b}$ for its four twisted and twining traces, the required new congruence is
+The separate [internal-involution calculation](involution-route.md) proves
 
 \[
-\operatorname{CT}(Z_{0,1}+Z_{1,0}+Z_{1,1})\equiv0\pmod3
+\dim W_n\equiv2\dim V_n-3\dim(V_n)^{g=-1}\pmod{24}.
 \]
 
-whenever $\operatorname{CT}Z_{0,0}\equiv0\pmod3$. Division by the group order two is harmless modulo three, but it does not establish this numerator congruence. The permutation-orbifold closure theorem does not control these internal twisted traces. Neither this internal closure statement nor an arbitrary elementary abelian $2$-group version has been proved in this exploration.
+It preserves divisibility by three in both directions. The chain therefore proves $3\mid\dim V_n$ for every framed VOA in the target class. The [Ising trace argument](framed-arithmetic.md), independently checked in [the framed trace review](framed-trace-review.md), gives another proof directly from the individual frame factors.
 
-For the $2$-primary part, the exact multiplicity $m_I=2^{\dim C_I-|I|/2}$ derived in the next section gives a more direct starting point: separate the support sectors whose multiplicity already supplies the required factor $2^{\max(0,2-v_2(n))}$, and analyze the remaining small-multiplicity sectors using the actual code-module characters and their extension compatibility. This is a precise next calculation, not a claimed divisibility theorem for all framed VOAs.
+The exact multiplicity $m_I=2^{\dim C_I-|I|/2}$ derived in the next section now also yields $24\mid\dim V_n$ when $\dim D\le6$, $12\mid\dim V_n$ when $\dim D\le7$, and $6\mid\dim V_n$ when $\dim D\le8$. The arithmetic note proves these bounds by combining support multiplicity with a count of odd outside-label cosets, and gives a local criterion applicable to some larger codes.
+
+The general framed $2$-primary part remains open. In a proof transferring from the lattice endpoint, the relevant negative eigenspace is that of the reverse orbifold, not the original involution on the VOA being reduced. Its required divisibility has not been proved in full generality. Multiplication by two in the displayed congruence cannot be canceled modulo a power of two.
 
 ## Unsymmetrized obstruction
 
