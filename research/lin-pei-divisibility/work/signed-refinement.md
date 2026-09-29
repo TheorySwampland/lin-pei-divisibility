@@ -194,6 +194,8 @@ the constant coefficient is automatically even: every nonzero charge pairs with 
 
 This weaker criterion is extracted from the established specialization proof, not a new universal input. The unresolved work is the VOA-dependent operator or complex and its Ward identity. No cited string embedding, chiral de Rham theorem, or free-field cancellation currently supplies that datum for every VOA in the problem.
 
+The subsequent [intrinsic second-moment analysis](intrinsic-second-moment.md) excludes finite parameter-independent sums of ordinary one-point insertions, and gives a conditional alternative using quadratic traces of odd-primary zero modes. It separates the finite-grade characteristic-polynomial arithmetic from the required bracket-one modular normalization. Neither additional input is asserted to follow universally from strong rationality.
+
 ## Review
 
 One independent focused review checked the two-seed multiplier proposition, the BRST grading and finiteness hypotheses, the zero-mode product and its second derivative, the anomaly signs, and the four primary-source claims. The review found no substantive mathematical error. Its requested clarifications about the Calabi–Yau target and the integral, parity-preserving charge reversal have been incorporated.

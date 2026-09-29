@@ -211,7 +211,7 @@ For completeness, a pure inner involution is covered by an easier version of the
 
 The theorem concerns actual order-two automorphisms. The independently audited [normal-form theorem](lattice-normal-form.md) puts every order-two automorphism of a lattice VOA into either this shifted-involution form or the pure inner form. Thus the result covers every type-zero involution of the stated lattice VOAs, including lattices with roots. Together with [the odd-prime theorem](lattice-shift.md), it proves the target for every type-zero prime-order lattice-VOA automorphism.
 
-A shifted automorphism of order four with underlying involution would have additional twisted summands and a different integer-weight projection problem; it is not covered by this argument. The earlier [standard-lift order-doubling corollary](lattice-defect.md) covers that particular order-four subfamily. No general composite-order or arbitrary-iteration assertion is intended.
+A shifted automorphism of order four with underlying involution has additional twisted summands and a different integer-weight projection problem. The subsequent [order-four theorem](lattice-order-four.md) handles it by identifying the intermediate pure-inner involution orbifold with a lattice neighbor, and proves divisibility by twelve for all such shifts. It also proves divisibility by six for every type-zero order-four lattice-VOA automorphism. These results subsume the earlier [standard-lift order-doubling corollary](lattice-defect.md); no general composite-order or arbitrary-iteration assertion is intended.
 
 ## Independent review
 

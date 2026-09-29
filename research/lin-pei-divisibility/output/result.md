@@ -132,6 +132,14 @@ satisfies Lin–Pei. More precisely, its polynomial character obeys
 
 This proves the target directly for \(n\ge2\); the established charge-24 theorem supplies \(n=1\). In particular \(24\mid d_n\) for \(n\ge5\). The [block-extension proof](../work/reed-muller-extension.md) uses the three irreducible character types of \(U\) and a divisibility filtration for Boolean polynomials that survives arbitrary binary linear substitutions. It applies to every maximal singular extension, including every relative twist with support code \(\operatorname{RM}(1,4)^{\oplus3n}\) and the extensions with smaller support. No such block decomposition is asserted for every framed VOA.
 
+The [mixed-block theorem](../work/mixed-block-filtration.md) adds \(U_{16}=V_{\sqrt2D_{16}^{+}}^{+}\). For every holomorphic simple-current extension of \(U^{\otimes M}\otimes U_{16}^{\otimes N}\), with \(M+2N=3n\),
+
+\[
+v_2(P_V(0))\ge\max\{0,\lceil(n-N)/2\rceil\}.
+\]
+
+Together with framed divisibility by three, this proves the full target for odd \(n\) when \(N\le n-3\), for \(n\equiv2\pmod4\) when \(N\le n-1\), and for every \(4\mid n\); \(n=1\) again uses the established theorem. It gives \(24\mid d_n\) when \(N\le n-5\). The proof retains all eight actual \(U_{16}\) character types. An explicit totally singular subspace shows that simply extracting their extra factor two does not preserve the stronger Boolean filtration, even inside an actual extension.
+
 There is also a stronger transfer bound for a fixed support code. The [sign-compatibility theorem](../work/framed-sign.md) identifies every extension with a realizable relative bilinear twist and expresses its polynomial constant as a finite Walsh transform over those twists. If \(V\) and \(V'\) have the same support code of dimension \(s\), then
 
 \[
@@ -143,7 +151,9 @@ Thus knowing the target for one extension transfers it to every extension with t
 
 The [incidence theorem](../work/isotropic-incidence.md) compares all actual maximal isotropic extensions of the code VOA, including those with smaller support codes. An exact identity among six extension characters implies the following: if every proper-support extension has constant divisible by \(m\), then for \(s\ge4\) every full-support constant satisfies \(2d_n\equiv0\pmod m\), and all full-support extensions have the same residue modulo \(m\). One satisfying full-support seed then transfers divisibility without a dimension bound. This leaves one possible bit: for odd \(n\), a minimal framed counterexample would have constant two modulo four for every extension with its support code. The [cutoff audit](../work/isotropic-cutoff.md) constructs nonnegative coefficient data showing that incidence, coordinate traces, ineffective fusion, and complementary-support vanishing alone cannot remove that residue. Exact Ising multiplicities exclude these data; none is a VOA counterexample.
 
-The general framed \(2\)-primary requirement remains unresolved. No sufficiently small frame is asserted to exist for every framed VOA. In the reduction chain, the reverse orbifold's negative eigenspace has dimension congruent to \(d_n\) modulo four for every permitted reduction involution. Thus choosing that involution cannot improve the missing parity condition; a proof needs further sector compatibility or another structural input. See [the reverse-orbifold analysis](../work/reverse-orbifold.md).
+There is now an actual frame reduction on the same VOA: if a weight-eight support \(I\) has restriction rank \(u_I=4\), exactly one of the two alternative local Hamming frames decreases \(\dim D\) by one. Hence a frame minimizing \(\dim D\) has even Ising multiplicity on every weight-eight support. The [local-frame theorem](../work/frame-minimality.md) also proves a limit: if \(I=I_1\sqcup I_2\) has weight sixteen, \(C_I=H_8\oplus H_8\) on those two blocks, and neither \(I_1\) nor \(I_2\) belongs to \(D\), all nine local frame choices preserve or increase \(\dim D\). This occurs in an actual charge-24 VOA, although that frame is not asserted to be globally minimal.
+
+The general framed \(2\)-primary requirement remains unresolved. No sufficiently small frame is asserted to exist for every framed VOA. In the orbifold reduction chain, the reverse orbifold's negative eigenspace has dimension congruent to \(d_n\) modulo four for every permitted reduction involution. Thus choosing that involution cannot improve the missing parity condition; see [the reverse-orbifold analysis](../work/reverse-orbifold.md).
 
 ## Internal orbifold theorem
 
@@ -169,9 +179,21 @@ For lattice input, the full target now holds for **every type-zero prime-order a
 
 The proven divisor is 12 for \(p=2\), 24 for \(p\ge5\), and 24 for \(p=3\) when \(3\nmid n\). For \(p=3\), it is always at least eight. Pure inner prime-order automorphisms give 24. The audited [normal-form theorem](../work/lattice-normal-form.md) includes lattices with roots and reduces every finite-order automorphism to a rationally shifted lattice lift. Integral fixed currents then handle most cases. For order three, an invariant rank-four projection and the shifted twisted character handle large defect; both small-defect branches force \(3\mid n\), when the extra three is unnecessary. The [odd-prime proof](../work/lattice-shift.md) and [independent review](../work/lattice-shift-review.md) include an actual shifted charge-48 example with nonzero twisted contributions.
 
-For order two, [the involution proof](../work/lattice-involution.md) includes shifts cancelling the doubling of an order-four standard lift. If the fixed currents do not already give 12, the fixed rank is at most two; all twisted states then lie above grade \(n\), and an invariant rank-two projection supplies the missing factor four. Positivity and every extension hypothesis are checked. The earlier [standard-lift order-doubling corollary](../work/lattice-defect.md), with its [review](../work/lattice-defect-review.md), additionally covers certain automorphisms of order four whose underlying lattice isometry is an involution. General composite order and arbitrary iteration remain outside these theorems.
+For order two, [the involution proof](../work/lattice-involution.md) includes shifts cancelling the doubling of an order-four standard lift. If the fixed currents do not already give 12, the fixed rank is at most two; all twisted states then lie above grade \(n\), and an invariant rank-two projection supplies the missing factor four. Positivity and every extension hypothesis are checked.
 
 For the fixed-point-free subfamily, the stronger divisor 24 holds for every odd prime, including order three when \(3\mid n\). Its twisted modules start above grade \(n\), and the earlier [eta-product proof](../work/lattice-prime-orbifold.md) and [projection proof](../work/lattice-projection.md) apply directly. The broader theorem allows twisted states at the distinguished grade and therefore needs the new multiplicity calculation.
+
+Composite-order coverage now includes every type-zero automorphism of order four:
+
+\[
+\boxed{6\mid\dim W_n.}
+\]
+
+This proves the full target for every even \(n\). The [order-four theorem](../work/lattice-order-four.md) identifies the canonical extension with two specific involution orbifolds; choosing the other lift gives the wrong anomaly. A cyclic-kernel lattice lemma and a twisted-energy bound supply the extra factor two. If the underlying normal-form lattice isometry has order at most two, the intermediate orbifold is again a lattice VOA, giving \(12\mid\dim W_n\) for every \(n\), including arbitrary shifts. This subsumes the earlier standard-lift order-doubling corollary. The same cyclic-kernel lemma proves \(24\mid\dim W_n\) for every finite-order inner automorphism with a type-zero canonical orbifold: the audited inner conjugacy theorem reduces every such automorphism to a rational torus shift.
+
+For genuine order-four lattice isometries and odd \(n\), the remaining condition is divisibility by four of the specific negative eigenspace in the intermediate involution step. An invariant rank-two projection proves it under the note's odd-pairing and multiplicity conditions. The [characteristic-shift refinement](../work/lattice-order-four-shift.md) proves that a full fixed lattice with pairing content four has twisted multiplicity divisible by sixteen when \(n\) is odd, including shifts cancelling order-eight standard lifts. The projection then applies whenever the minus-one eigenlattice has an odd pairing. This hypothesis concerns the full fixed lattice, not merely the surviving shift kernel. The general case remains open; no arbitrary composite-order or iteration theorem is asserted.
+
+The odd-pairing condition cannot be forced in that branch. The same note constructs an actual rank-120 example with \(n=5\), fixed-lattice content four, and only even pairings on the minus-one eigenlattice. Its canonical orbifold still has \(\dim W_5=424753365709248\), divisible by 24. The example also tests the essential square-sector projection: its two integer-weight eigenspaces have unequal dimensions, so simply taking half of the full twisted dimension is incorrect.
 
 ## Arithmetic reduction and closure
 
@@ -232,13 +254,19 @@ uv run research/lin-pei-divisibility/work/lattice_shift_check.py
 uv run research/lin-pei-divisibility/work/isotropic_incidence_check.py 4 --barrier
 uv run research/lin-pei-divisibility/work/isotropic_cutoff_check.py 4 --closed
 uv run research/lin-pei-divisibility/work/isotropic_cutoff_check.py 4 --parity-witness
+uv run research/lin-pei-divisibility/work/mixed_block_check.py
+uv run research/lin-pei-divisibility/work/lattice_order_four_check.py
 ```
 
 The first checks powers of \(j\) and the formal primary multiplicities through exponent/grade 120; the second checks symmetric and cyclic formulas for 21 seeds through tensor multiplicity 8. The third passes 690 seed/group closure checks and the original 576 finite comparison checks. The fourth disproves the extrapolated mod-12 comparison: \(H=S_9,P=j+1\) gives residue 6 modulo 12, verified by two exact methods. The fifth compares two exact methods for 120 eta-parameter constant coefficients and checks the Leech and Leech-square inversion examples. The sixth checks 4,920 order-three numerical branches and an actual \(E_8^{12}\) orbifold whose two twisted sectors contribute 1,458 states at grade four; its total dimension is \(680708005704\), a multiple of 24. All six scripts passed their stated checks. The [comparison failure](../work/permutation-congruence.md) does not contradict satisfying-seed closure, since \(j+1\) fails the seed divisibility. The all-order conclusions above rest on written derivations and independent mathematical review, not finite extrapolation.
 
 The shifted-lattice check computes an actual \(E_8^6\) example: each twisted sector contributes 183,951 states at grade two, and the orbifold has \(d_2=947304\), divisible by 24. The two incidence scripts verify the stated arithmetic witnesses against all 270 maximal singular extensions at support-code dimension four; the parity witness was also checked against all 30 at dimension three. These three additional scripts passed. The block-extension theorem has separate exact Boolean-substitution and charge-24 extension checks recorded in its proof audit.
 
-The central unresolved task is a realizability constraint covering VOAs outside the proved families, including unframed cases with \(V_1=0\) and no suitable small conformal factor. Within the framed subclass, the remaining issue is the \(2\)-primary divisor beyond the code, transfer, recognition, block-extension, and local criteria. The incidence barriers show that exact multiplicity or branching-character information must be retained. Composite-order lattice orbifolds and broader grade-specific projections offer further concrete coverage.
+The tenth script verifies all 262,144 Boolean coefficients of the new local \(U_{16}\) character function and both precise filtration obstructions. An independent eighty-digit theta and oscillator evaluation also checks the character phases. The family-wide bounds use the written filtration proof, not extrapolation from these finite checks.
+
+The eleventh script verifies the rank-120 order-four example, including the exact modular phase and the canonical square-sector dimension 10,668,928. All three nonidentity canonical sectors contribute, with a combined dimension 10,669,440. The gluing construction and extension hypotheses have separate primary-source and independent proof audits; the computation verifies their character coefficients and sector projection.
+
+The central unresolved task is a realizability constraint covering VOAs outside the proved families, including unframed cases with \(V_1=0\) and no suitable small conformal factor. Within the framed subclass, the remaining issue is the \(2\)-primary divisor beyond the code, transfer, recognition, block-extension, and local criteria. The incidence barriers show that exact multiplicity or branching-character information must be retained. The odd-\(n\) genuine order-four case, higher composite orders, and broader grade-specific projections remain concrete targets.
 
 A weaker sufficient refinement than a full Jacobi lift is now isolated: construct a signed second moment \(B\) with even integral constant term such that \(B-(m/6)E_2Z_V\) is a weight-two weakly holomorphic modular form, for \(m\equiv n\pmod{12}\). Its vanishing constant term gives the target. No intrinsic construction is yet available, and setting \(B=(m/6)E_2Z_V\) would assume the missing integrality. Arbitrary permutation closure is established; no universal generation theorem is assumed. The evolving [research status](../work/status.md) records concrete next questions and the completion audit.
 

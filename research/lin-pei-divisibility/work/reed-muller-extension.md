@@ -198,6 +198,8 @@ For $n\ge5$, (2) gives the stronger divisor $24$. At $n=3,4$, it gives $12$, and
 
 This does not prove the target for arbitrary triply even support codes: the ten-dimensional local pointed module space, its three-character collapse, and its local Boolean polynomial are specific structural inputs. It proves all twists simultaneously within the stated Reed–Muller extension family and its subcode extension family.
 
+The subsequent [mixed-block theorem](mixed-block-filtration.md) allows \(V_{\sqrt2D_{16}^{+}}^{+}\) factors as well, with the bound \(v_2(P_V(0))\ge\max(0,\lceil(n-N)/2\rceil)\) when there are \(N\) such factors. Its exact totally singular example shows why the apparent additional local factor two cannot simply be extracted within the same Boolean filtration.
+
 ## Independent review
 
 The `reed_muller_review` agent independently audited the elliptic normalization and phase, the collapsed modular matrices, the arbitrary-$k$ scope of the primary extension theorem, the dimension of a maximal singular subspace, all three Boolean-filtration properties, the integer intersection, and the final transfer to the exact divisor. It found no substantive objection. In particular, it checked the parity-substitution inequality with overlapping variables and zero forms; neither changes the proof.

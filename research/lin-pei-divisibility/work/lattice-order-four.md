@@ -228,7 +228,7 @@ has cyclic quotient in the unimodular lattice \(L\). Since \(\operatorname{rank}
 \tag{18}
 \]
 
-This corollary does not require an identification of that extension with a lattice VOA. It concerns pure inner torus automorphisms, or their conjugates, and does not cover arbitrary composite-order lattice isometries.
+This corollary does not require an identification of that extension with a lattice VOA. It covers every finite-order inner automorphism: [Höhn–Möller, Proposition 2.12, equivalence of (1) and (4)](https://arxiv.org/html/2010.00849v3#S2.Thmthm12) states that an automorphism of finite order belongs to the full inner group if and only if it is inner-conjugate to \(e^{2\pi i h_0}\) with \(h\in L\otimes\mathbb Q\). The source applies to every positive-definite even lattice, without a root-rank hypothesis. The integration review checked this equivalence directly. Arbitrary composite-order outer automorphisms are not covered by this corollary.
 
 ## Projection in the minus-one eigenspace
 
