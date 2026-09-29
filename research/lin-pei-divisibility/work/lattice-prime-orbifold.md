@@ -7,7 +7,7 @@ Let \(L\) be a positive-definite even unimodular lattice of rank \(24n\), \(n\ge
 \tag{1}
 \]
 
-This proves the full Lin–Pei assertion for this family when \(p=2\), when \(p\ge5\), and when \(p=3\) with \(3\mid n\). For \(p=3\), (1) gives divisibility by eight; when \(3\nmid n\), divisibility by three remains unproved by this argument. The case \(n=1\) is already covered by the independently established central-charge-24 result recorded elsewhere in the unit.
+This eta-product argument proves the full Lin–Pei assertion for this family when \(p=2\), when \(p\ge5\), and when \(p=3\) with \(3\mid n\). For \(p=3\), (1) gives divisibility by eight. The subsequent [lattice projection argument](lattice-projection.md), with its [independent review](lattice-projection-review.md), supplies divisibility by three for every \(n\). Thus the combined result is \(12\mid\dim W_n\) for \(p=2\) and \(24\mid\dim W_n\) for every odd prime, proving full Lin–Pei for this entire family.
 
 ## Lift and trace
 
@@ -97,7 +97,7 @@ For \(p=2\), the resulting divisor is 12, which is a multiple of \(12/\gcd(12,n)
 
 ## Boundary
 
-Fixed-point-freeness is essential to this proof: with nonzero fixed lattice, the theta numerator changes (2), and the twisted weight can fall to or below \(n\). The argument also uses prime order, so that every nonidentity power has the same eigenvalue profile. It proves neither arbitrary lattice-orbifold divisibility nor the missing 3-primary assertion for order-three orbifolds at \(3\nmid n\).
+Fixed-point-freeness is essential to this proof: with nonzero fixed lattice, the theta numerator changes (2), and the twisted weight can fall to or below \(n\). The argument also uses prime order, so that every nonidentity power has the same eigenvalue profile. It does not prove arbitrary lattice-orbifold divisibility. Its order-three 3-primary gap is resolved by the separate projection argument linked above, using additional structure of the actual lattice orbifold.
 
 As a consistency check, (3) makes the twisted top dimension \(p^{k/2}\). For an existing odd-prime example this is an integer, forcing \(k\) even. This is a restriction on the possible lattice isometry, not an additional unproved existence assumption used to construct examples.
 
