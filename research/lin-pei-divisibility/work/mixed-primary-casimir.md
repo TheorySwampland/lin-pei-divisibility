@@ -1,0 +1,309 @@
+# The primary Casimir controlling the mixed contraction
+
+Status: at charge 48 with vanishing weight one, the mixed weight-seven contraction has an exact expression in a weight-four primary trace and in the primary Griess Casimir. The same Casimir gives an exact formula for the commutator family's quadratic-trace parameter. A stated nonvanishing condition supplies complex normalization with three actual states; it is not proved universally, and characteristic-polynomial arithmetic remains separate. Independent review passed.
+
+Let \(V\) satisfy [the fixed VOA hypotheses](../input/problem.md), with \(c=48\), \(V_1=0\), \(d=\dim V_2\), and
+
+\[
+f=Z_V=J^2+d-393768.
+\]
+
+Write \(P_h\) for the ordinary Virasoro-primary space of weight \(h\), and use the normalized invariant complex bilinear form \(\langle\ ,\ \rangle\). The reviewed [algebraic Virasoro decomposition](virasoro-arithmetic.md#a-global-virasoro-lattice) makes these primary spaces nondegenerate and defines their orthogonal projections. No positive-definite form is assumed.
+
+Set
+
+\[
+K=\ker\bigl(P_7\longrightarrow
+\mathfrak{so}(V_2)\oplus\mathfrak{so}(V_3)\bigr),
+\qquad a\in K,\quad u\in P_2,
+\qquad b_7=u[0]L[-3]^2\mathbf1.
+\tag{1}
+\]
+
+The notation \(a_r\) denotes an ordinary mode, whereas \(a[r]\) denotes a square-bracket mode. Put
+
+\[
+A(a,u)=Z_V(a[1]b_7),\qquad
+T(a,u)=\operatorname{Tr}_V o(a)o(b_7)q^{L(0)-2}.
+\]
+
+The [charge-48 modular reduction](mixed-charge48.md#the-remaining-realized-contraction-direction) gives
+
+\[
+A(a,u)=\eta(a,u)\Delta(j-720).
+\tag{2}
+\]
+
+The purpose of this note is to determine the actual scalar \(\eta\), rather than infer its nonvanishing from a dimension count.
+
+## A primary product of weight four
+
+The kernel assumptions imply
+
+\[
+a_r u=0\quad(r\ge5),\qquad
+p:=a[4]u=a_4u\in P_4.
+\tag{3}
+\]
+
+Indeed, \(a_6=o(a)\) vanishes on \(V_2\) and \(V_3\). Since \([L(1),a_6]=6a_7\), it follows that \(a_7V_3=0\). The primary adjoint formula \((a_5)^*=-a_7\) and nondegeneracy on \(V_3\) give \(a_5u=0\). The cases \(r=6,7\) follow from the kernel and \(V_1=0\); for \(r=8\), pairing with the vacuum gives \(\langle a_8u,\mathbf1\rangle=-\langle u,a_4\mathbf1\rangle=0\). Higher modes have negative output weight. Finally,
+
+\[
+L(r)a_4u=(6r+2)a_{r+4}u=0\quad(r>0),
+\]
+
+which proves primarity and the bracket equality in (3).
+
+Define \(F_s=Z_V(a[s]u)\) for \(s\ge0\). The vacuum two-point function of the distinct primary weights seven and two vanishes, so these traces have no coefficient of \(q^{-2}\); \(V_1=0\) removes \(q^{-1}\). Thus every \(F_s\) is holomorphic at the cusp. Bracket-zero products have zero trace, odd modular weights have no scalar forms, and (3) kills the higher products. The only potentially nonzero traces are therefore
+
+\[
+F_4=\kappa_4E_4,\qquad
+F_2=\kappa_6E_6,
+\qquad
+\kappa_4=\operatorname{Tr}_{V_2}o(a_4u).
+\tag{4}
+\]
+
+## The Ward calculation
+
+We use normalized \(E_2,E_4,E_6\), all with constant coefficient one, and write
+
+\[
+G_{2r}=-\frac{B_{2r}}{(2r)!}E_{2r}.
+\]
+
+In particular \(G_2=-E_2/12\), \(G_6=-E_6/30240\), and \(G_8=E_4^2/1209600\). These are the Eisenstein normalization and signs of [Mason–Mertens, Theorem 8 and its proof](https://arxiv.org/html/2204.08318). Substituting the square-bracket conformal vector into that recursion gives, for \(r\ge3\),
+
+\[
+Z_V(L[-r]v)
+=(-1)^r\sum_{\ell\ge0}
+\binom{r+\ell-1}{\ell+1}G_{r+\ell}
+Z_V(L[\ell]v).
+\tag{5}
+\]
+
+The odd-index Eisenstein series vanish. Formula (5), including its sign, follows by putting \(n=r-1\) and \(m=\ell+1\) in the source's recursion.
+
+Let \(c_8=a[0]u\) and \(v_6=L[-3]^2\mathbf1\). The bracket commutator and the vanishing of bracket-zero-product traces give
+
+\[
+\begin{aligned}
+A(a,u)
+&=Z_V\bigl([a[1],u[0]]v_6\bigr)\\
+&=Z_V(c_8[1]v_6)
+=Z_V(v_6[1]c_8).
+\end{aligned}
+\tag{6}
+\]
+
+The last equality follows from bracket skew symmetry because derivative terms have zero one-point trace. If \(\chi=L[-3]\mathbf1=L[-1]\widetilde\omega\), then \(v_6=\chi[-1]\chi\) and \(\chi[r]=-rL[r-2]\). Normal ordering therefore gives the locally finite operator identity
+
+\[
+v_6[1]=-2\sum_{m\ge-1}(m+2)^2L[-m-4]L[m].
+\tag{7}
+\]
+
+Since \(L[0]c_8=8c_8\), the terms \(m=-1,0\), after taking traces, combine to \(-60Z_V(L[-4]c_8)\). Here
+
+\[
+Z_V(L[-3]L[-1]c_8)=-2Z_V(L[-4]c_8).
+\]
+
+For \(m\ge1\), primary commutation gives
+
+\[
+L[m]c_8=6(m+1)a[m]u.
+\]
+
+Apply (5) to (7). The coefficient of \(G_{s+4}F_s\) is the finite integer
+
+\[
+\begin{aligned}
+C_s={}&-60\binom{s+3}{s+1}
+\begin{cases}8,&s=0,\\6(s+1),&s>0,\end{cases}\\
+&-12\sum_{m=1}^s(-1)^m(m+2)^2(m+1)
+\binom{s+3}{s-m+1}
+\begin{cases}8-m,&s=m,\\6(s-m+1)-m,&s>m.\end{cases}
+\end{aligned}
+\tag{8}
+\]
+
+For \(s=0,2,4\), these are \(-1440,-4320,-20160\). Since \(F_0=0\), (4) reduces the result to
+
+\[
+\boxed{A(a,u)=\frac17E_6F_2-\frac1{60}E_4^2F_4.}
+\tag{9}
+\]
+
+To recover (2) directly, the vacuum contraction vanishes because \(a\) is orthogonal to the Virasoro module generated by \(u\); hence \(A\in M_{12}\). Also \(T=O(q^2)\), because \(o(a)\) kills both \(V_2\) and \(V_3\). The mixed Zhu anomaly \(T-E_2A/12\) has weight fourteen. Multiplication by \(\Delta^{-1}\) and the weight-two residue identity imply
+
+\[
+\operatorname{CT}\frac{E_2A}{\Delta}=0.
+\]
+
+Writing \(A/\Delta\) as a linear polynomial in \(j\), and using \(\operatorname{CT}(E_2j)=720\), gives (2). Finally,
+
+\[
+\Delta(j-720)=\frac7{12}E_4^3+\frac5{12}E_6^2.
+\]
+
+Comparison with (9) proves
+
+\[
+\boxed{
+\eta(a,u)=-\frac1{35}\operatorname{Tr}_{V_2}o(a_4u),
+\qquad
+Z_V(a[2]u)=-\frac1{12}\operatorname{Tr}_{V_2}o(a_4u)E_6.}
+\tag{10}
+\]
+
+As a consistency check, the full mixed trace is fixed by the same scalar:
+
+\[
+T(a,u)=\frac{\eta(a,u)}{12}
+\bigl(E_2(E_4^3-720\Delta)-E_4^2E_6\bigr)
+=\frac{\eta(a,u)}{12}D_q(E_4^3-720\Delta).
+\tag{11}
+\]
+
+Indeed, its modular correction lies in the one-dimensional space \(M_{14}\), and its constant coefficient is zero. Its coefficients at \(q^0,q^1\) vanish, while its coefficient at \(q^2\) is \(32760\eta\). This does not imply that \(\eta\) vanishes.
+
+## The Casimir pairing
+
+Choose dual bases \(e_i,e^i\) of the full space \(V_2\), and define
+
+\[
+\Lambda_4=\sum_i(e_i)_{-1}e^i,
+\qquad \mathcal C_4=\Pi_{P_4}\Lambda_4.
+\tag{12}
+\]
+
+Both are basis-independent. For every ordinary primary \(p\in P_4\), invariance and ordinary skew symmetry give
+
+\[
+\langle p,\Lambda_4\rangle
+=\sum_i\langle(e_i)_3p,e^i\rangle
+=\sum_i\langle p_3e_i,e^i\rangle
+=\operatorname{Tr}_{V_2}o(p).
+\tag{13}
+\]
+
+Each \(e_i\) is quasiprimary because \(V_1=0\), so its mode adjoint is \(((e_i)_{-1})^*=(e_i)_3\). The derivative terms in skew symmetry have zero pairing with \(e^i\), since \(L(1)e^i=0\). Thus (13) uses the invariant bilinear form, not a Hermitian adjoint or positivity.
+
+Apply (13) to \(p=a_4u\). Moving \(u\) across the pairing yields
+
+\[
+\boxed{
+\eta(a,u)
+=-\frac1{35}\langle a_4u,\mathcal C_4\rangle
+=\frac1{35}\langle a,u_{-2}\mathcal C_4\rangle
+=\frac1{35}\langle a,\Pi_{P_7}(u_{-2}\mathcal C_4)\rangle.}
+\tag{14}
+\]
+
+For the middle equality, ordinary skew symmetry gives \(a_4u=-u_4a\) modulo \(L(-1)\)-derivatives. Those derivatives pair to zero with the primary \(\mathcal C_4\), and \((u_4)^*=u_{-2}\). No equality of those states before projection is required.
+
+Consequently, for a fixed \(u\),
+
+\[
+\boxed{\eta(\,\cdot\,,u)|_K\ne0
+\quad\Longleftrightarrow\quad
+\Pi_{P_7}(u_{-2}\mathcal C_4)\notin K^\perp,}
+\tag{15}
+\]
+
+where the orthogonal annihilator is taken inside \(P_7\). In particular, \(\mathcal C_4=0\) forces every such mixed contraction to vanish. Equivalently, \(\mathcal C_4=0\) says that every weight-four primary has zero trace on \(V_2\). The converse implication from \(\mathcal C_4\ne0\) to a nonzero mixed contraction is not established: the projected vector in (15) can still belong to \(K^\perp\).
+
+## The same Casimir controls the quadratic moment
+
+For \(u\in P_2\), put \(N=\langle u,u\rangle\) and \(S(u)=\operatorname{Tr}_{V_2}o(u)^2\). Then, without assuming \(N\ne0\),
+
+\[
+\boxed{S(u)=-\frac{d+1440}{786}N
++\langle\mathcal C_4,u_{-1}u\rangle.}
+\tag{16}
+\]
+
+Here is a direct derivation. The vacuum Virasoro component of \(u[-1]u\) has coefficient
+
+\[
+B=\frac{44N}{c(5c+22)}
+\]
+
+on \(L[-2]^2\mathbf1\). At ordinary level four, the Gram matrix for \((L(-4)\mathbf1,L(-2)^2\mathbf1)\) and its pairing with \(u_{-1}u\) are
+
+\[
+\begin{pmatrix}5c&3c\\3c&c(c+8)/2\end{pmatrix},
+\qquad \begin{pmatrix}6N\\8N\end{pmatrix},
+\]
+
+which give the stated coefficient. Equivalently, square-bracket positive-mode equations give the same matrix and right side: their Virasoro commutation relations are identical, \(u\) is bracket-primary of weight two, and \(u[3]u=N\mathbf1\). This does not identify the ordinary invariant pairing on inhomogeneous bracket states with a bracket Gram pairing. The other vacuum basis vector \(L[-4]\mathbf1\) has zero trace. Every primary of weight two or three has zero one-point trace: its trace is holomorphic and belongs to \(M_2=0\) or \(M_3=0\). Zhu recursion then kills their descendant traces as well. The remaining primary-four component contributes
+
+\[
+\langle\mathcal C_4,u_{-1}u\rangle E_4
+\]
+
+by (13); its ordinary primary projection agrees with the leading primary component of \(u[-1]u\).
+
+In the same normalization as (5), Zhu recursion gives
+
+\[
+\begin{aligned}
+\operatorname{Tr}_V o(u)^2q^{L(0)-c/24}
+={}&B\left(D_q^2f-\frac16E_2D_qf+\frac{c}{1440}E_4f\right)\\
+&+\frac{N}{3c}E_2D_qf-\frac{N}{720}E_4f
++\langle\mathcal C_4,u_{-1}u\rangle E_4.
+\end{aligned}
+\tag{17}
+\]
+
+Specifically, \(Z(u[1]u)=(4N/c)D_qf\) and \(u[3]u=N\mathbf1\); the first identity discards a primary-two trace. At \(c=48\),
+
+\[
+\operatorname{CT}(E_2D_qf)=144,
+\qquad \operatorname{CT}(E_4f)=d+2160,
+\]
+
+so taking the constant coefficient of (17) proves (16).
+
+For \(N\ne0\), the [commutator parameter](commutator-grade-three.md) therefore has the exact form
+
+\[
+\boxed{m(u)=-\frac{S(u)}{24N}+\frac d{144}
+=\frac{11d+120}{1572}
+-\frac{\langle\mathcal C_4,u_{-1}u\rangle}{24N}.}
+\tag{18}
+\]
+
+Thus \(\mathcal C_4=0\) forces both \(\eta=0\) and the single value \(m=(11d+120)/1572\). This value cannot be \(-3300\) for an actual positive integer \(d\). Vanishing of these mixed contractions does not force the full contraction image of \(\operatorname{Sym}^2K\) to have rank one. Its separate partial-trace criterion, and the stronger rank-one result when \(P_2=0\), are in [the kernel-primary note](kernel-primary-trace.md). Characteristic-polynomial arithmetic is also not settled by this Casimir vanishing condition.
+
+## Conditional normalization with three states
+
+Suppose \(u\in P_2\) has \(N\ne0\), \(m(u)\ne-3300\), and satisfies the nonvanishing condition in (15). The [primary-dimension and Witt argument](mixed-charge48.md#a-primary-annihilating-both-grades) proves that the norm polynomial on \(K\) is not identically zero. The two nonempty Zariski-open subsets
+
+\[
+\{a\in K:\eta(a,u)\ne0\},\qquad
+\{a\in K:\langle a,a\rangle\ne0\}
+\]
+
+therefore intersect. Choose \(a\) in their intersection. Its diagonal contraction has nonzero leading coefficient \(-\langle a,a\rangle/12012\), whereas (2) has leading coefficient zero and is nonzero. The two sections span the full two-dimensional residue-zero weight-twelve space relevant to pole one.
+
+It follows from the [exact charge-48 normalization equations](mixed-charge48.md#the-remaining-realized-contraction-direction) that the three states
+
+\[
+b_5=u[0]L[-2]^2\mathbf1,\qquad b_7,\qquad a
+\]
+
+admit a complex symmetric pole-one multiplier matrix normalizing the anomaly to \(4f\). The off-diagonal \((a,b_7)\) entry supplies the second contraction direction. This is a conditional actual-state normalization theorem, not a claim that arbitrary modular sections are realized. All terms involving \(a\) have zero quadratic traces on the two active grades, so the scalar profiles remain those in the charge-48 note. Neither their even integrality nor a finite characteristic-polynomial decomposition follows from (15).
+
+The separate [kernel-primary trace formula](kernel-primary-trace.md) controls the diagonal image of \(\operatorname{Sym}^2K\). Formula (14) identifies the additional mixed direction with an explicit primary Casimir pairing; it leaves its actual nonvanishing condition visible.
+
+## Verification
+
+Run `uv run research/lin-pei-divisibility/work/mixed_primary_casimir_check.py` from the repository root. It checks the finite Ward coefficients, Eisenstein normalization, the two scalar relations in (10), the residue and full-trace coefficients, the level-four Gram solution, and the quadratic-moment constant in exact arithmetic. The mode identities, primary projection, and conditional normalization argument are proved above; they are not consequences of finite Fourier checks.
+
+## Review
+
+An independent focused review passed the primary-product annihilation, bracket normal ordering and Ward sign, Theorem 8 normalization, and both signs in the Casimir pairing. It checked the level-four Gram calculation and its square-bracket positive-mode justification, the vanishing of lower-primary descendant traces, the unconditional moment formula including isotropic \(u\), and the conditional three-state normalization argument. The exact script passed. Its requested explicit restriction \(s\ge0\) in the definition of \(F_s\) has been incorporated.
+
+The source audit uses ordinary Zhu recursion in Mason–Mertens Theorem 8, before that paper specializes to Heisenberg or lattice VOAs. The new claims use the fixed holomorphic VOA assumptions and the previously reviewed Virasoro and mixed-trace results. The review preserves the unresolved nonvanishing condition in (15), the distinction between mixed vanishing and full kernel contraction rank, and the separate characteristic-polynomial requirement.
