@@ -54,6 +54,25 @@ for every even positive-definite unimodular lattice of rank \(24n\), including r
 
 The level condition is sufficient, not necessary: the existing central-charge-24 example with \(V_1=A_{1,4}^{12}\) has \(d_1=36\), although \(g=4\nmid2\). The argument gives no information from simple factors when \(V_1=0\).
 
+## Conformal factor criterion
+
+Suppose \(\omega=e+f\) is a decomposition into commuting Virasoro conformal vectors, with \(e\) of central charge \(c_e\). If the spectrum of \(L_e(0)\) on \(V_n\) lies in \((1/M)\mathbb Z\), then
+
+\[
+\operatorname{Tr}_{V_n}L_e(0)=\frac{c_e}{24}d_n,
+\qquad \frac{M c_e}{24}d_n\in\mathbb Z.
+\]
+
+This criterion needs a spectral denominator only at the distinguished grade, and does not require the conformal factor itself to be rational. Its [independent derivation](../work/framed-trace-review.md#conformal-factor-generalization) uses a weight-two primary insertion.
+
+One useful rational example is the standard \(3A\) VOA \(U_{3A}\). Its central charge is \(58/35\), and all six irreducible module weights have denominator dividing 35. Thus a grading-preserving embedded copy whose conformal vector is quasiprimary for the ambient VOA gives
+
+\[
+\boxed{12\mid d_n\quad\text{for every }n.}
+\]
+
+Quasiprimary means \(L(1)e=0\); this holds automatically when \(V_1=0\). The [conformal-factor note](../work/conformal-factor.md) verifies the primary module classification, the commuting complement, and admissibility of the restricted module. A full Ising frame is unnecessary, but no such \(3A\) embedding is assumed to exist in every target VOA.
+
 ## Framed VOA theorem
 
 Every strongly rational holomorphic framed VOA of central charge \(24n\) satisfies
@@ -80,9 +99,19 @@ d_n\equiv3a_i\pmod{24}.
 
 The exact multiplicity of each Ising constituent within a support sector \(I\) is \(2^{|I|/2-u_I}\), where \(u_I\) is the rank of the restriction of \(D\) to \(I\). Only \(|I|\le16n\) contributes at grade \(n\). These multiplicities, together with divisibility of the outside-label coset enumerator for weight-eight supports, give the table. The proof and a more flexible local criterion are in [the framed arithmetic note](../work/framed-arithmetic.md), with an [independent review](../work/framed-trace-review.md). The review also states the precise spectral-denominator criterion for a general commuting conformal factor.
 
+There is a stronger bound depending on the central charge. For \(Z_V=P_V(j)\), Fourier inversion on the actual code sectors and evaluation at \(j=0\) give
+
+\[
+v_2(P_V(0))\ge\max(0,8n-s),
+\qquad
+\boxed{3\cdot2^{\min(3,\max(0,8n-s))}\mid d_n.}
+\]
+
+Consequently, with \(a(n)=\max(0,2-v_2(n))\), the full target holds whenever \(s\le8n-a(n)\). For example, this covers \(s\le15\) at \(n=2\) and \(s\le22\) at \(n=3\). The proof expresses \(2^sZ_V\) as an integral homogeneous polynomial in eighth powers of three Ising theta combinations. At the elliptic point every monomial contains a common factor \(2^{8n}\), leaving an Eisenstein integer that is rational and hence integral. The [elliptic-point note](../work/framed-parity.md) also gives an exact signed-code-count congruence for the remaining cases. The polynomial-constant bound is sharp in an actual lattice family.
+
 A second proof of \(3\mid d_n\) uses a primary-source reconstruction of a reversible chain of \(s-1\) actual internal involution orbifolds from the given framed VOA to \(V_{D_{24n}^{+}}\), followed by the involution congruence below. Every intermediate VOA satisfies the problem's hypotheses. The chain acts on successive VOAs; it is not a single group action on the initial lattice VOA. See [the framed reduction](../work/framed-orbifold.md).
 
-The general framed \(2\)-primary requirement remains unresolved. No bound \(s\le8\) is asserted for every frame, and the reverse orbifold's negative eigenspace needs separate control when propagating divisibility from the lattice endpoint.
+The general framed \(2\)-primary requirement remains unresolved. No sufficiently small frame is asserted to exist for every framed VOA. In the reduction chain, the reverse orbifold's negative eigenspace has dimension congruent to \(d_n\) modulo four for every permitted reduction involution. Thus choosing that involution cannot improve the missing parity condition; a proof needs further sector compatibility or another structural input. See [the reverse-orbifold analysis](../work/reverse-orbifold.md).
 
 ## Internal orbifold theorem
 
@@ -106,7 +135,7 @@ There is also an unconditional family of actual orbifolds: if an even positive-d
 \boxed{\frac{24}{\gcd(24,p)}\mid\dim W_n.}
 \]
 
-All nontrivial twisted modules have lowest conformal weight \(n+n/p>n\), so they contribute nothing at the distinguished grade. The untwisted projection and an eta-product logarithmic derivative prove the divisor. This establishes the full target for \(p=2\), for every \(p\ge5\), and for \(p=3\) when \(3\mid n\). For \(p=3\) with \(3\nmid n\), this proof supplies only the \(2\)-primary part; the \(n=1\) case is independently known. The [lattice-orbifold note](../work/lattice-prime-orbifold.md) checks the lift order, positivity, and every VOA existence hypothesis from primary sources.
+All nontrivial twisted modules have lowest conformal weight \(n+n/p>n\), so they contribute nothing at the distinguished grade. The untwisted projection and an eta-product logarithmic derivative prove the displayed divisor. For \(p=3\), an additional [invariant projection trace](../work/lattice-projection.md), independently checked in [the projection review](../work/lattice-projection-review.md), upgrades the divisor from eight to 24: unimodularity supplies an invariant rational rank-four subspace with Gram determinant prime to three, whose partial Heisenberg conformal vector provides the missing factor of three. Its currents need not survive in the orbifold. Therefore the full target holds for this entire prime-order family: the proven divisor is 12 for \(p=2\) and 24 for every odd prime. The [lattice-orbifold note](../work/lattice-prime-orbifold.md) checks the lift order, positivity, and every VOA existence hypothesis from primary sources.
 
 ## Arithmetic reduction and closure
 
@@ -126,6 +155,14 @@ The following closure statements are proved in [the construction route](../work/
 * The same divisibility holds for an integral regular cyclic-permutation orbifold character with the ordinary orbifold sum without discrete torsion. Its constant term is \(N^{-1}\sum_{d\mid N}J_2(N/d)\operatorname{CT}(f^d)\), where \(J_2\) is the Jordan totient of order two.
 
 The last two identities prove Lin–Pei preservation for an actual holomorphic orbifold with the stated character formula, once the seed satisfies the conjecture. They do not establish the existence of every formal orbifold or identify its fixed-point algebra with a holomorphic extension.
+
+Preservation is now proved for **every finite permutation group** \(H\le S_N\) with the ordinary character formula without discrete torsion. For every \(f\in\mathbb Z[j]\),
+
+\[
+\boxed{\gcd(12,\operatorname{CT}f)\mid N\operatorname{CT}F_H(f).}
+\]
+
+In particular \(12\mid m\operatorname{CT}f\) implies \(12\mid mN\operatorname{CT}F_H(f)\). The [permutation-closure proof](../work/permutation-closure.md) first establishes that an integral polynomial \(f(j)\) is the specialization of an integral weakly holomorphic Jacobi form of weight zero and index \(m\) exactly when \(12\mid m\operatorname{CT}f\). The refined permutation sum preserves integrality and multiplies the index by \(N\); its weight-two Taylor identity then gives the divisor. The Jacobi lift is an auxiliary arithmetic object, and is not claimed to be a physical refined character. The stronger base-24 statements above remain specific to their proven cases.
 
 The full \(n=1\) case follows from the rigorous Schellekens-list theorem, independently of Moonshine uniqueness; all possible dimensions are multiples of 12. The residue class \(12\mid n\) is tautological. The [literature audit](../work/literature-audit.md) verifies these scopes and separates established arithmetic from conditional TMF input.
 
@@ -156,6 +193,6 @@ uv run research/lin-pei-divisibility/work/cusp_check.py
 
 The first checks powers of \(j\) and the formal primary multiplicities through exponent/grade 120; the second checks symmetric and cyclic formulas for 21 seeds through tensor multiplicity 8. The third passes 690 seed/group closure checks and the original 576 finite comparison checks. The fourth disproves the extrapolated mod-12 comparison: \(H=S_9,P=j+1\) gives residue 6 modulo 12, verified by two exact methods. The fifth compares two exact methods for 120 eta-parameter constant coefficients and checks the Leech and Leech-square inversion examples. All five scripts passed their stated checks. The [comparison failure](../work/permutation-congruence.md) does not contradict satisfying-seed closure, since \(j+1\) fails the seed divisibility. The all-order conclusions above rest on written derivations and independent mathematical review, not finite extrapolation.
 
-The central unresolved task is a realizability constraint covering VOAs outside the proved families, including unframed cases with \(V_1=0\). Within the framed subclass, the precise remaining issue is the \(2\)-primary divisor for codes beyond the local criterion. Further work can examine compatibility among their actual support sectors or the reverse involution's eigenspace. An integral or representation-theoretic refinement of the all-genus partition function remains another route. General permutation closure for satisfying seeds remains a [separate open subproblem](../work/permutation-general.md#closure-question); the stronger comparison strategy has failed, and even a closure theorem would need a generation theorem to cover all VOAs. The evolving [research status](../work/status.md) records concrete next questions and the completion audit.
+The central unresolved task is a realizability constraint covering VOAs outside the proved families, including unframed cases with \(V_1=0\) and no known suitable conformal factor. Within the framed subclass, the remaining issue is the \(2\)-primary divisor beyond the code-dimension and local criteria; the signed-code-count formulation retains the actual extension data needed for that question. An integral or representation-theoretic refinement of the all-genus partition function remains another route. Arbitrary permutation closure is established, but no universal generation theorem is available here. Its Jacobi specialization lemma reformulates the desired arithmetic exactly and does not independently force a lift for every VOA. The evolving [research status](../work/status.md) records concrete next questions and the completion audit.
 
 Completion has not been established: there is neither a proof covering every VOA in the fixed class nor a constructed counterexample with all premises verified. The research goal remains active.

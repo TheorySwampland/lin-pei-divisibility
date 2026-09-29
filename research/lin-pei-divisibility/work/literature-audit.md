@@ -85,6 +85,10 @@ The supplied [2026 paper](../input/arxiv/2609.17359v1/source/draft_arxiv1.tex) c
 
 Scope caveat: Proposition 10.4 is stated for all nonlattice holomorphic VOAs, but its proof invokes Example 13.8, which assumes simple unitarity; Theorem 13.9 and Proposition 10.3 also explicitly require unitarity. This audit verifies the obstruction for the unitary subclass and leaves the broader proof dependency unresolved. No integral mod-12 conclusion is obtained here.
 
+## Large-gap construction check
+
+A further source check on 2026-09-29 inspected the abstract of [Keller–Roberts–Roberts, *CFTs with large gap from Barnes-Wall lattice orbifolds*, JHEP 04 (2026) 009](https://doi.org/10.1007/JHEP04%282026%29009), corresponding to [arXiv:2411.13646](https://arxiv.org/abs/2411.13646). Its proposed holomorphic central-charge-128 theory with gap four is conditional on vanishing of an anomaly 3-cocycle, which the authors conjecture. It is not an unconditional VOA counterexample, and 128 is not of the form \(24n\). This check concerns the stated construction and does not infer anything about all higher-central-charge orbifolds from it.
+
 ## Search boundary
 
 A separate primary-source audit checked two possible TMF bridges:

@@ -17,7 +17,7 @@ Together with the previous prime-order calculation, this proves the full Lin–P
 
 ## Projection criterion
 
-Suppose a holomorphic extension \(W\) of \(V_L^g\) has central charge \(24n\), retains the lattice conformal vector, and satisfies
+Suppose a strongly rational holomorphic extension \(W\) of \(V_L^g\) belongs to the target class, has central charge \(24n\), retains the lattice conformal vector, and satisfies
 
 \[
 W_n=(V_L^g)_n.
