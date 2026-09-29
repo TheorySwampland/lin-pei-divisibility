@@ -12,3 +12,8 @@
 * `Human alignment`: 人类审核或对齐状态。
 
 ## Research Unit
+
+### lin-pei-divisibility
+
+* `Program`: Atlas Batch 3.1: Lin–Pei Divisibility.
+* `Status`: 待启动；见[研究入口](research/lin-pei-divisibility/ENTRY.md)。
