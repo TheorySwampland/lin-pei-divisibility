@@ -2,6 +2,8 @@
 
 ## Result and scope
 
+The [current-orbit theorem](gaussian-current-orbit.md) now proves that the parity in (1) vanishes for every actual complement and glue in this note. The elementary coset calculation below remains an independent description of that cancellation.
+
 Specialize the [Gaussian glue model](gaussian-glue-model.md) to rank \(72\), \(t=s=24\), and \(J=\Lambda\), the Leech lattice. Thus \(M\) is the actual rank-\(48\) Gaussian complement, \(\pi=1-\iota\), and
 
 \[

@@ -215,7 +215,7 @@ Indeed \(w^2\) is odd and \(2(w,\ell)\) is odd, so \((w+\ell)^2\) is even. Addin
 
 The action \((-1,\iota)\) preserves \(H\) and all three neighbor cosets: its action on the discriminant labels is trivial, and it sends \(w\) to \(-w\equiv w\pmod H\). Thus (15) is an actual equivariant two-neighbor operation. The odd neighbor is auxiliary; no even-lattice VOA is assigned to it.
 
-Equations (12) and (14) isolate two different restrictions. Modular covariance and harmonic theta force parity invariance under changes invisible in the first three Gaussian coset shells. A general transvection may alter these shells, and (14) leaves that variation as an explicit unresolved finite parity.
+Equations (12) and (14) isolate two different restrictions. Modular covariance and harmonic theta force parity invariance under changes invisible in the first three Gaussian coset shells. A general transvection may alter these shells, and (14) gives its explicit finite variation. Its vanishing modulo two now also follows from the separate current-orbit theorem for every actual glue.
 
 ## Odd-shell cancellation
 

@@ -4,6 +4,8 @@ The full entry, fixed problem, current status, [odd-neighbor construction](odd-n
 
 ## Result
 
+The [current-orbit theorem](gaussian-current-orbit.md) now proves good seed parity for every Gaussian graph gluing considered here, including every compatible odd neighbor with the unchanged nonzero minus-one lattice. The explicit enumeration and the 360-coset criterion below remain useful independent checks; the latter's total parity is no longer an open condition.
+
 An explicit equivariant 13-neighbor of \(\Lambda^3\) is even unimodular, indecomposable, and has a genuine fixed-point-free order-four action with type-zero standard lift and minus-one lattice \(\sqrt2E_8^3\). Its theta series and polynomial constant are
 
 \[
@@ -220,4 +222,4 @@ The framed_chain_review agent independently approved the new prime-13 line, the 
 
 The supervising root agent independently read the complete note and ran the combined marked and 360-coset diagnostic. It reproduced (1), (10), all 360 residues zero modulo eight, and their sum 742016. Final review status for the recorded construction, count and reduction: **PASS**.
 
-No theorem for arbitrary equivariant odd neighbors or arbitrary rank-48 Gaussian complements is asserted. The remaining specific alternatives are a compatible seed with bad parity, or a proof that the two terms in (2), and their analogues for other minus-one lattices, always cancel.
+The finite enumeration alone supplies no universal theorem. The separate current-orbit proof now establishes the cancellation in (2) for every actual complement in this model, while leaving individual coset divisibility unasserted.

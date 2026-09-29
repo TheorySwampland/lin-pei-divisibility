@@ -269,6 +269,8 @@ S_3(f)\equiv\sum_{a\in V}
 
 The first coefficient is the root-class indicator; the second is given by the norm-four table when a representative exists; and the third, on anisotropic classes, is the finite root-incidence expression (5) or (8). The other parities vanish by (4). This is an exact simplification of actual lattice data, not an assertion that the sum vanishes.
 
+These exact identities remain valid, and the [Gaussian current-orbit theorem](gaussian-current-orbit.md) now proves \(48\mid P_L(0)\) for the actual Gaussian model, resolving the absolute seed-parity question to which (16) contributed.
+
 The [Leech specialization](leech-glue-parity.md) has no roots, so \(R_a=0\) and every anisotropic class has \(j_a(3)=2\), \(j_a(5)=552\). The present identities apply uniformly to rooted Niemeier lattices as well.
 
 ## Independent review

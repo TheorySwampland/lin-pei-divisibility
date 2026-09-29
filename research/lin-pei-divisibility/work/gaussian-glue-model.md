@@ -2,6 +2,8 @@
 
 ## Result and scope
 
+The missing parity identified in this model is now resolved by the [current-orbit theorem](gaussian-current-orbit.md): every displayed graph seed with nonzero \(J\) satisfies \(48\mid P_L(0)\), for all \(s\ge t\). The structural and exact shell formulas below remain useful; their original parity question is no longer open in this family.
+
 Let \(L\) be positive definite even unimodular of rank \(24n\), and let \(\nu\) be a fixed-point-free isometry of order four. Suppose its minus-one lattice is
 
 \[
