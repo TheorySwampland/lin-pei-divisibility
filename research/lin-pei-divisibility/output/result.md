@@ -148,7 +148,11 @@ The [singular-plane theorem](../work/transverse-plane.md) now removes every bloc
 
 This proves Lin–Pei for all even \(n\) in the mixed family, including every \(U_{16}^{\otimes9}\) extension at charge 144. In a local \(A_{16}\) module space, let \(P\) be the distinguished singular plane whose three nonzero labels have lowest-space dimension sixteen. A local orthogonal shear fixes \(P^\perp\) pointwise and preserves every full module character. An exact six-extension identity then expresses twice the original character as a signed sum of four actual extension characters with integral-charge lattice currents, each giving twelve-divisibility. The shear need not lift to a VOA automorphism.
 
-The same theorem proves \(12\mid d_n\) for every \(n\) if the maximal singular extension space contains either a nonzero local \(P\) vector or a local totally singular plane \(X\) satisfying \(X\cap P^\perp=0\). In the latter case the four neighboring extensions contain level-one affine \(\mathfrak{sl}_2\), so each gives twenty-four-divisibility. Mere disjointness \(X\cap P=0\) does not meet the theorem's transverse-plane hypothesis. The remaining mixed-family question concerns odd \(n\) outside these conditions and the preceding filtration bound.
+The stronger [local-support theorem](../work/local-support-reduction.md) proves \(12\mid d_n\) for every \(n\) whenever the maximal singular extension space contains **any nonzero vector supported on a single block**, of either type. A local \(U_{16}\) label in \(P^\perp\setminus P\) supplies neighboring full lattice extensions with current pairing one. For a singular label outside \(P^\perp\), an explicit character-preserving involution pairs two of the three opposite neighbors; the remaining neighbor has a level-one affine \(\mathfrak{sl}_2\). Both arguments make the entire right side divisible by 24. A nonzero local label in \(P\) gives twelve directly by the earlier pairing-two criterion. A local \(U_8\) label supplies \(V_{\sqrt2E_8}\) and current pairing two directly. This includes and strengthens the preceding local-plane conditions.
+
+Consequently, any remaining mixed-family counterexample has odd \(n\), lies outside the established filtration range, and has zero intersection with every individual local module space. By maximal singularity this is equivalent to surjectivity of every coordinate projection. These necessary conditions do occur in actual extensions, so the reduction does not settle the remaining case.
+
+The [character-stabilizer classification](../work/character-stabilizer.md) determines every orthogonal map preserving all individual product characters: it acts within blocks and permutes equal blocks, with local groups \(O_{10}^+(2)\) and \(2_+^{1+28}\rtimes(\mathrm{GL}_2(2)\times S_{16})\). It therefore preserves the local intersection dimensions and cannot transport these remaining spaces into the covered class. An exact average over all 527 singular-line neighbors of a \(U_8\) block has coefficient 510 on the original elliptic value, recovering only the known factor two. These limitations concern the specified symmetry and averaging mechanisms, not all possible character or frame arguments.
 
 The earlier [maximal-singular counting theorem](../work/maximal-singular-parity.md) and [global leading-term cancellation](../work/ground-count-cancellation.md) remain useful for the exact modulo-four reduction. For all block counts, \(d_n\) modulo four equals the number of vectors in the actual maximal singular extension space whose module coordinates have odd-dimensional tops and whose total ground weight is \(n\). Higher oscillator contributions cancel at this grade within each surviving tuple. Their Boolean degree and divided-exterior-power arguments give six-divisibility for \(N\le n+2\), now subsumed by the unrestricted singular-plane theorem.
 
@@ -255,6 +259,24 @@ For every odd \(k\ge3\), the [explicit signed-coordinate action](../work/griess-
 
 For the remaining odd-parameter seeds, the [finite shell formula](../work/lattice-shell-parity.md) computes \(P_L(0)/2\pmod8\) from actual odd-indexed shell counts and explicit finite weights. It does not assume that an order-four action makes every relevant shell divisible by eight. At rank 72 a rootless seed has \(P_L(0)\equiv N_3\pmod{48}\); at rank 120 the rootless formula is \(P_L(0)\equiv N_5+12N_3+16N_2\pmod{48}\). Here \(N_m\) counts vectors of norm \(2m\).
 
+The [quaternion root-glue theorem](../work/d4-glue-family.md) covers every discriminant gluing of \(N=\sqrt2J\) and \(M=D_4^{4n}\), where \(J\) is any positive definite even unimodular lattice of rank \(8n\). These gluings exist and satisfy
+
+\[
+\boxed{\Theta_L(\tau)\equiv\Theta_J(2\tau)\pmod{16}.}
+\]
+
+For odd \(n\), this proves \(48\mid P_L(0)\), hence twelve-divisibility for every type-zero order-four orbifold of the seed. For even \(n\), the universal factor six already gives Lin–Pei. At \(n=3\), taking \(J\) to be Leech makes every such gluing indecomposable, with exactly the root system \(D_4^{12}\). The proof uses a quaternion action free on nonzero vectors within each \(D_4\) discriminant coset and opposite-vector pairing on the other cosets. Its displayed action has an outer class of order at most two, but the seed-parity conclusion applies to every type-zero order-four automorphism.
+
+The [Gaussian gluing model](../work/gaussian-glue-model.md) describes the remaining fixed-point-free family with minus-one lattice \(\sqrt2J\). For Gaussian complement \((M,\iota)\), \(\iota^2=-1\), write \(t=\operatorname{rank}J\) and \(2s=\operatorname{rank}M\). The model identifies the precise quotient for gluing, including the defect \([M:(1-\iota)M^*]=2^{s-t}\), and gives the exact positive odd-shell identity \(a_m(L)=a_m(M)+8S_m(f)\). At rank 72 with \(t=s=24\), \(8\mid a_3(M)\), and the remaining condition is exactly
+
+\[
+48\mid P_L(0)\quad\Longleftrightarrow\quad a_3(M)/8+S_3(f)\equiv0\pmod2.
+\]
+
+Here \(S_3(f)\) is an explicit finite count from the actual discriminant gluing. No universal cancellation is established.
+
+The [equivariant odd-neighbor construction](../work/odd-neighbor-search.md) retains all action hypotheses and gives a search beyond the original signed-coordinate presentation. Eighty specified 5-neighbor presentations of a Leech-cubed seed produce indecomposable rank-72 lattices with four initial theta series, all passing the seed criterion. The default example has \(\Theta_L=1+125584q^2+11747328q^3+O(q^4)\) and \(P_L(0)=-99947520\). Its Gaussian complement has a nonzero discriminant coset with exactly four norm-two vectors, so uniform eight-divisibility of all such coset shells is false. The corresponding minus-one shell has sixteen vectors and the full seed still has good parity. The finite search neither proves parity preservation under all odd neighbors nor constructs a counterexample.
+
 The [square-current theorem](../work/lattice-square-current.md) closes further odd-\(n\) cases without an odd-pairing assumption on the minus-one lattice. It applies when the fixed lattice has even pairings and a vector of norm two modulo four, while the surviving kernel has pairings divisible by four. The square \(g^2\) then fixes \(V_F\) pointwise, where \(F=L^{\nu^2}\), and its currents give \(24\mid\dim U_n\), hence \(12\mid\dim W_n\). For fixed-lattice content one or two, the kernel multiplicity theorem extends to all surviving-kernel contents divisible by four, adding the rank-one case with contents two and eight. In every odd-\(n\) case not already settled by currents in \(W\), it gives the exact equivalence \(12\mid\dim W_n\) if and only if \(24\mid\dim U_n\).
 
 The type-zero condition on the original order-four action is essential to that remaining target. The [anomaly diagnostic](../work/lattice-order-four-anomaly.md) constructs an actual \(A_2^{12}\) Niemeier fourvolution of type two whose square is type zero and has \(\dim U_1=36\). This violates the stronger intermediate divisor 24, while satisfying Lin–Pei. Its ternary glue, lift order, anomaly, and weight-one dimension are checked explicitly.
@@ -335,6 +357,13 @@ uv run --with sympy python research/lin-pei-divisibility/work/virasoro_arithmeti
 uv run research/lin-pei-divisibility/work/mixed_redistribution_check.py
 uv run research/lin-pei-divisibility/work/transverse_plane_check.py
 uv run research/lin-pei-divisibility/work/structured_ground_count.py
+uv run research/lin-pei-divisibility/work/local_support_check.py
+uv run research/lin-pei-divisibility/work/character_stabilizer_check.py
+uv run research/lin-pei-divisibility/work/commutator_grade_three_check.py
+uv run research/lin-pei-divisibility/work/lattice_orbifold_character_check.py
+uv run research/lin-pei-divisibility/work/mixed_charge48_check.py
+uv run research/lin-pei-divisibility/work/odd_neighbor_check.py --samples 4
+uv run research/lin-pei-divisibility/work/odd_neighbor_check.py --complement
 ```
 
 The first checks powers of \(j\) and the formal primary multiplicities through exponent/grade 120; the second checks symmetric and cyclic formulas for 21 seeds through tensor multiplicity 8. The third passes 690 seed/group closure checks and the original 576 finite comparison checks. The fourth disproves the extrapolated mod-12 comparison: \(H=S_9,P=j+1\) gives residue 6 modulo 12, verified by two exact methods. The fifth compares two exact methods for 120 eta-parameter constant coefficients and checks the Leech and Leech-square inversion examples. The sixth checks 4,920 order-three numerical branches and an actual \(E_8^{12}\) orbifold whose two twisted sectors contribute 1,458 states at grade four; its total dimension is \(680708005704\), a multiple of 24. All six scripts passed their stated checks. The [comparison failure](../work/permutation-congruence.md) does not contradict satisfying-seed closure, since \(j+1\) fails the seed divisibility. The all-order conclusions above rest on written derivations and independent mathematical review, not finite extrapolation.
@@ -358,6 +387,12 @@ The finite-shell check passes 3,060 Euler-weight comparisons and 72 exact Lagran
 The mixed redistribution check passes the weight-nine anomaly polynomial, its exact cancellation with the weight-seven pair, and its nonzero grade profile. The universal Virasoro positivity theorem has a separate independent proof and source review.
 
 The singular-plane check passes the pointwise six-plane incidence identity and verifies the shear on all 262,144 local module labels. The structured ground-count check reproduces all six pattern families and their total \(1302944\) for the balanced example. Both programs and the complete proof of unrestricted six-divisibility and conditional twelve-divisibility passed independent review.
+
+The local-support check passes the second involution and its neighbor permutation on all 262,144 module labels, and verifies the even lattice extensions and current pairing one for 29,380 representatives. The stronger theorem for any nonzero local label passed independent proof review.
+
+The character-stabilizer check passes both minimal-weight graphs, all 1,024 coefficient identities for the \(U_8\) neighbor average, the local transformations on all 262,144 labels, and the six-dimensional quotient incidence audit. The grade-three commutator check passes all block matrices, traces, characteristic factors and the actual Heisenberg normalization. The cyclic-character check reproduces the baseline coefficient \(23205888\) and its formal perturbation \(23205894\); preservation of all ordinary coefficients follows from adding six at one grade in four components. Each claim has an independent proof review.
+
+The charge-48 check passes the complete formal normalization equations, the primary-kernel dimension bound, the actual leading contraction coefficient, and the chosen family's trace compatibility formulas. The odd-neighbor check reproduces all 80 presentations and the complete Gaussian-coset series \(4q+776q^2+94640q^3+O(q^4)\); a separate enumeration independently confirms the default neighbor and coset counts. The Gaussian model, quaternion seed family, indecomposability proof and finite differential-normalization bound each passed independent whole-proof review.
 
 The central unresolved task is a realizability constraint covering VOAs outside the proved families, including unframed cases with \(V_1=0\) and no suitable small conformal factor. Within the framed subclass, the remaining issue is the \(2\)-primary divisor beyond the code, transfer, recognition, block-extension, and local criteria. The incidence barriers show that exact multiplicity or branching-character information must be retained. The odd-\(n\) genuine order-four case, higher composite orders, and broader grade-specific projections remain concrete targets.
 
@@ -392,5 +427,20 @@ B=\frac{E_2J+D_qj}{6},\qquad \beta_2=-4.
 \]
 
 Four explicit rank-one terms complete its finite arithmetic decomposition. No additional states, integral form, unitarity, or Moonshine uniqueness are assumed. Pole zero is impossible in this class, so pole one is minimal. The charge-24 divisor is already immediate when \(V_1=0\); the new result is the concrete intrinsic realization and its optimal pole, while larger-charge normalization remains unresolved. Its polynomial identities, rank-two operators, and four-square decomposition passed exact checks and independent review.
+
+With \(V_1=0\), the [grade-three calculation](../work/commutator-grade-three.md) shows exactly why the same argument does not transfer directly to higher charge. On \(V_3\), the commutators split as \(Q_5=K+M\), \(Q_7=-9K-M\), where \(K\) has rank two and \(M\) is governed by the primary part of \(u_0v\). The latter is nonzero in an actual Moonshine-square example. Its trace introduces the additional Griess-algebra quadratic moment at charge 48. A normalized combination has integral characteristic polynomials on both grades, but a direct cross multiplier between weights five and seven vanishes at pole one. Other states or decompositions remain possible.
+
+For \(c=48\) and \(V_1=0\), the [modular system](../work/mixed-charge48.md) gives the exact next compatibility problem. A nonisotropic weight-seven primary annihilating both active grades exists unconditionally. For the specified commutator family with \(d=\dim V_2>1\), the leading weight-five coefficient is \(t/2520\). Any pole-one normalization forces
+
+\[
+\beta_2=-5040+\frac{128(d+377928)}{m+3300},\qquad
+\beta_2+\beta_3=\frac{d-72}{3},
+\]
+
+where \(m\) is an actual quadratic Griess-trace ratio; \(m=-3300\) forbids this family's normalization. The remaining modular contraction direction and grade-three arithmetic are specified exactly but are not established universally. In particular, a formal solution of the modular equations does not realize arbitrary contractions in a VOA.
+
+There is also a finite algebraic reduction of the common-zero problem. The [differential-normalization theorem](../work/contraction-differential.md) proves that the actual weight-thirteen Virasoro contraction and its Serre derivatives through order \(3(n+2)\) admit a rational weakly holomorphic modular Bezout identity equal to one. Realizing these derivatives in the module of actual odd-state contractions remains an additional, unproved requirement. The exact Ward formula retains the extra quadratic trace and descendant terms; derivative closure and the separate arithmetic compatibility are not inferred.
+
+The [cyclic character obstruction](../work/lattice-orbifold-character.md) also shows that full scalar order-four modular data cannot supply the missing lattice-seed parity. Starting from an actual rank-72 action, adding 24 to the seed identity trace alone preserves every other trace and all sixteen formal ordinary characters' positivity, integrality, modular transformations, minima and quantum-dimension limits. It adds six to the formal orbifold's critical dimension, violating the required divisor four. This is a formal obstruction to the listed constraints; no modified lattice or VOA is constructed.
 
 Completion has not been established: there is neither a proof covering every VOA in the fixed class nor a constructed counterexample with all premises verified. The research goal remains active.
