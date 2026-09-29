@@ -34,7 +34,7 @@ This result is compatible with arbitrary actual shift and lift phases. Its proof
 
 Combined with the [order-eight tower criterion](lattice-order-eight-defect.md#exact-intermediate-obstruction), equation (2) proves twelve-divisibility of the final orbifold dimension whenever its total odd grade has dimension divisible by eight. In particular, for full nonzero fixed-lattice content eight, it proves Lin–Pei under the additional assumptions above, with the stronger divisor twelve whenever \(4\nmid n\).
 
-The boundary \(D_4=1\) occurs in an actual full-content-eight, content-two-minus, odd-\(n\) example. The exact remaining current-trace parity is recorded below. No general conclusion for that boundary or for higher pairing content of \(N\) is claimed here.
+The boundary \(D_4=1\) occurs in an actual full-content-eight, content-two-minus, odd-\(n\) example. The exact remaining current-trace parity is recorded below. The [later content-two theorem](order-eight-even-minus.md) resolves that boundary when the full fixed lattice has content eight, using the [fixed-lattice projection](order-eight-fixed-lattice.md). This note retains the general even-defect statement; higher minus-one content and the defect-one case without that full-fixed-lattice hypothesis remain outside it.
 
 ## Canonical sector
 

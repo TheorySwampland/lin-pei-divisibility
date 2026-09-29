@@ -2,6 +2,8 @@
 
 The full [entry](../ENTRY.md) and [fixed problem](../input/problem.md) were read, and the Markdown skill is applied. This note proves further actual cyclic lattice-orbifold cases by using two different canonical subgroup towers. Each application of a lattice theorem has lattice input; subsequent steps use congruences valid for internal automorphisms of general holomorphic VOAs.
 
+The [later elliptic congruence theorem](cyclic-elliptic-congruence.md) extends the order coverage to arbitrary powers of primes other than two and three, with explicit conditions on those two valuations. The canonical factor lemma here remains its actual tower input; the earlier order list below is a retained special case.
+
 ## Result
 
 Let \(L\) be positive definite, even, and unimodular of rank \(24n\), with \(n\ge1\). Let \(g\in\operatorname{Aut}(V_L)\) have actual finite order \(N\) and type zero, and let \(W=V_L^{\operatorname{orb}(g)}\) be its canonical orbifold. Then

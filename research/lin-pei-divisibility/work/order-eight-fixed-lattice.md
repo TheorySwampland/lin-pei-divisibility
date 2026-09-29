@@ -1,6 +1,6 @@
 # Fixed lattice in the order-eight branch
 
-The full [entry](../ENTRY.md) and [fixed problem](../input/problem.md) were read, and the Markdown skill is applied. This note gives structural input for the genuine order-eight branch of the [canonical tower](lattice-order-eight.md). It does not assert the missing square-orbifold divisibility.
+The full [entry](../ENTRY.md) and [fixed problem](../input/problem.md) were read, and the Markdown skill is applied. This note gives structural input for the genuine order-eight branch of the [canonical tower](lattice-order-eight.md). Its projection and phase calculation supplies the structural input for the [content-two minus-lattice theorem](order-eight-even-minus.md).
 
 ## Setup and result
 
