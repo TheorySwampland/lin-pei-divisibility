@@ -114,3 +114,70 @@ The independent `verify_polynomial` agent rederived the modular transformations 
 ## Remaining route
 
 A framed-VOA proof must use additional structure, such as the individual Ising tensor factors, compatible binary structure codes, actual irreducible code-VOA modules and their multiplicities, and extension data. The formal polynomial $Q$ is a useful check: any proposed criterion that accepts $Q$ cannot alone prove the desired divisibility. Determining the image of actual framed VOA extensions in the character ring remains open in this route record.
+
+## Unsymmetrized obstruction
+
+The specified code $C=\operatorname{Even}_{16}^{\oplus3}$ imposes a concrete extra condition that excludes $Q$. This statement specifies the code itself; it does not assume that its weight enumerator determines its equivalence class.
+
+For a holomorphic framed VOA with $r$ Ising factors, let $m_h$ be its complete multiplicity vector, $C$ its binary code of constituents without $1/16$ entries, and $D=C^\perp$ its code of $1/16$ supports. For $I\in D$ set
+
+\[
+C_I=\{u\in C:\operatorname{supp}(u)\subseteq I\}.
+\]
+
+The proof in Dong–Griess–Höhn, Section 2, of the theorem $D=C^\perp$ establishes more than equality of supports. In their notation, the maps
+
+\[
+\pi(a)=e_0,\quad\pi(b)=e_0,\quad\pi(c)=\sqrt2e_1,
+\qquad
+\theta(a)=e_0,\quad\theta(b)=e_1,\quad\theta(c)=0
+\]
+
+satisfy $\pi S=H\theta$, where $H$ is the binary Hadamard matrix. Holomorphicity gives $S^{\otimes r}m=m$, while $\theta^{\otimes r}m=\chi_C$. Consequently,
+
+\[
+\pi^{\otimes r}m=H^{\otimes r}\chi_C=|C|\chi_{C^\perp},
+\qquad
+\sum_{\operatorname{supp}_{1/16}(h)=I}m_h
+=\frac{|C|}{2^{|I|/2}}.
+\]
+
+Their earlier proposition on $V^I$ says that this sector is irreducible over the code VOA $V_C$. Ising simple-current fusion toggles the $0,1/2$ labels outside $I$ by the projection of $C$ to $I^c$ and fixes the $1/16$ labels. The constituents therefore form one orbit of cardinality $|C|/|C_I|$: the span generated from any constituent by all fields of $V_C$ is a nonzero submodule and must equal $V^I$. The same proposition gives equal multiplicities on this orbit. Its common multiplicity is thus
+
+\[
+\boxed{m_I=\frac{|C_I|}{2^{|I|/2}}
+=2^{\dim C_I-|I|/2}.}
+\]
+
+For $C=\operatorname{Even}_{16}^{\oplus3}$, $D$ is spanned by the three disjoint full-block words. There are exactly three possible supports $I$ of size 16. Each has $\dim C_I=15$, hence $m_I=128$. A support contributes either 0 or 128 to the coefficient of $a^{32}c^{16}$, according to whether its orbit includes the all-zero labels outside $I$. Therefore any actual holomorphic framed extension with this particular code has
+
+\[
+[a^{32}c^{16}]P_V\in\{0,128,256,384\},
+\]
+
+whereas $[a^{32}c^{16}]Q=385$. This is an explicit code-module obstruction, using information that symmetrization discards.
+
+In fact, the same formula excludes $Q$ for **every** code with weight enumerator $A^3$. That enumerator gives $\dim C=45$. For any 16-element support $I$, restricting the three parity checks defining $C$ to $I$ gives
+
+\[
+13\le\dim C_I\le15,
+\]
+
+where the upper bound uses that $C$ is even. Hence every nonzero multiplicity contributing to $a^{32}c^{16}$ is one of $32,64,128$, so the total coefficient is divisible by 32. Moreover MacWilliams duality gives
+
+\[
+W_{C^\perp}(s,t)=(s^{16}+t^{16})^3,
+\]
+
+so there are exactly three possible 16-element supports; the total coefficient is at most 384. Both constraints contradict 385.
+
+Code uniqueness would have been an invalid shortcut. For example, partition the coordinates into blocks of sizes $8,8,8,24$, denoting the first three by $B_1,B_2,B_3$. The code
+
+\[
+D'=\langle\mathbf1,\mathbf1_{B_1\cup B_2},
+\mathbf1_{B_1\cup B_3}\rangle
+\]
+
+has the same weight enumerator as the direct sum of three repetition codes of length 16. Its dual has enumerator $A^3$, but its weight-two graph has component sizes $8,8,8,24$, unlike $\operatorname{Even}_{16}^{\oplus3}$. The argument using dimensions of $C_I$ applies to both.
+
+The independent verification agent checked the multiplicity formula directly against the DGH source, including the implication from irreducibility to a single code-fusion orbit, and independently supplied the divisibility-by-32 argument. This additional audit passed on 2026-09-29. Thus $Q$ is rigorously excluded as an actual framed-VOA decomposition polynomial, while remaining a counterexample to the weaker symmetrized-character conditions stated at the start of this note.

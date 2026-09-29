@@ -52,7 +52,7 @@ Equation (1) proves the stronger result
 
 No Lin–Pei hypothesis is needed for the factors in (3). Thus a tensor product with total central charge divisible by 24 and at least one holomorphic factor whose central charge is not divisible by 24 cannot be a counterexample.
 
-If all factor charges are \(24n_i\), (1) instead gives
+Any zero-central-charge factor has constant character one by modularity and can be discarded. If all remaining factor charges are \(24n_i\) with \(n_i>0\), (1) instead gives
 
 \[
 \operatorname{CT}\prod_i\chi_{V_i}\equiv\prod_i\operatorname{CT}\chi_{V_i}\pmod {24}.

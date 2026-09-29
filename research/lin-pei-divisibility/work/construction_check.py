@@ -1,7 +1,9 @@
 """Check orbifold constant-term formulas using exact Laurent-series arithmetic."""
 
 from math import gcd
+import sys
 
+sys.dont_write_bytecode = True
 from modular_check import colored_partition, divisor_sum, multiply, power
 
 
