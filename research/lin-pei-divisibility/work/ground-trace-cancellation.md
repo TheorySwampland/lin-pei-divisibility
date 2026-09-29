@@ -1,5 +1,7 @@
 # Ground trace cancellation
 
+The [balanced charge-72 theorem](unrestricted-pair-count.md) now completes the coupled modulo-four cancellation for every actual \(U_8^3\otimes U_{16}^3\) extension. The reductions and limitations of the individual arguments below remain valid; they are inputs to that later quotient-comparison proof.
+
 The [entry](../ENTRY.md), [problem](../input/problem.md), [conformal trace theorem](conformal-factor.md), [ground-count reduction](maximal-singular-parity.md), and Markdown skill were read for this investigation. This note proves a cancellation between actual ground-count families. It does not assume that their individual counts vanish modulo four.
 
 ## Result

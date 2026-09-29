@@ -1,6 +1,8 @@
 # Balanced dual count
 
-The [entry](../ENTRY.md), [problem](../input/problem.md), [actual module Fourier transform](module-orbit-fourier.md), [singular-ground Gauss theorem](singular-ground-gauss.md), and Markdown skill were read for this investigation. This note expresses the exceptional all-$S_{16}$ contribution as an exact dual marginal congruence. The remaining coupled ground-count equality is not proved.
+The [balanced charge-72 theorem](unrestricted-pair-count.md) now completes the coupled modulo-four cancellation for every actual \(U_8^3\otimes U_{16}^3\) extension. The reductions and limitations of the individual arguments below remain valid; they are inputs to that later quotient-comparison proof.
+
+The [entry](../ENTRY.md), [problem](../input/problem.md), [actual module Fourier transform](module-orbit-fourier.md), [singular-ground Gauss theorem](singular-ground-gauss.md), and Markdown skill were read for this investigation. This note expresses the exceptional all-$S_{16}$ contribution as an exact dual marginal congruence. The dual-count argument alone does not prove the coupled equality; the theorem linked above completes it at $(3,3,3)$.
 
 ## Result
 

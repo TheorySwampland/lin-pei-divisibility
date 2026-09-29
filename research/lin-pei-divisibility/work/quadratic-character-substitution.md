@@ -1,5 +1,7 @@
 # Quadratic character substitution
 
+The [balanced charge-72 theorem](unrestricted-pair-count.md) now completes the coupled modulo-four cancellation for every actual \(U_8^3\otimes U_{16}^3\) extension. The reductions and limitations of the individual arguments below remain valid; they are inputs to that later quotient-comparison proof.
+
 The [entry](../ENTRY.md), [problem](../input/problem.md), actual module-character formulas, and Markdown skill were read for this investigation. This note gives exact scalar character identities and reconstructs the balanced triple-$B_{16}$ marginal from three actual graded dimensions. It does not construct a conformal embedding or prove the remaining coupled ground-count cancellation.
 
 ## Character identity
