@@ -97,7 +97,7 @@ For \(p=2\), the resulting divisor is 12, which is a multiple of \(12/\gcd(12,n)
 
 ## Boundary
 
-Fixed-point-freeness is essential to this proof: with nonzero fixed lattice, the theta numerator changes (2), and the twisted weight can fall to or below \(n\). The argument also uses prime order, so that every nonidentity power has the same eigenvalue profile. It does not prove arbitrary lattice-orbifold divisibility. Its order-three 3-primary gap is resolved by the separate projection argument linked above, using additional structure of the actual lattice orbifold.
+Fixed-point-freeness is essential to this eta-product proof: with nonzero fixed lattice, the theta numerator changes (2), and the twisted weight can fall to or below \(n\). Its order-three gap is resolved by the separate projection argument linked above. The subsequent [lattice-defect theorem](lattice-defect.md) removes the fixed-point-free restriction by analyzing fixed currents and the twisted projection trace. It proves the full target for every type-zero standard-lift prime-order lattice orbifold with lift of the same order. Prime order and the standard-lift condition remain genuine boundaries of that broader result.
 
 As a consistency check, (3) makes the twisted top dimension \(p^{k/2}\). For an existing odd-prime example this is an integer, forcing \(k\) even. This is a restriction on the possible lattice isometry, not an additional unproved existence assumption used to construct examples.
 
