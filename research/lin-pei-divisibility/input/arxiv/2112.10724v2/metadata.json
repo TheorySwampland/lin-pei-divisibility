@@ -1,0 +1,53 @@
+{
+  "arxiv_id_version": "2112.10724v2",
+  "source_url": "https://arxiv.org/src/2112.10724v2",
+  "abstract_url": "https://arxiv.org/abs/2112.10724v2",
+  "retrieved_at": "2026-09-29T07:28:48.319141+00:00",
+  "archive": "source.tar.gz",
+  "archive_bytes": 10186,
+  "archive_sha256": "8fc2c4f8c1cb0f22356bbab35748d5dfb6b7c029c31a3abbc9d1f5de1a187721",
+  "abstract_sha256": "1ec2b44675ed5958676eb0931981d8d49491472a21c6fbc18259b1b72fbaada0",
+  "citation_metadata": {
+    "citation_title": [
+      "Holomorphic CFTs and topological modular forms"
+    ],
+    "citation_author": [
+      "Lin, Ying-Hsuan",
+      "Pei, Du"
+    ],
+    "citation_doi": [
+      "10.1007/s00220-023-04639-3"
+    ],
+    "citation_date": [
+      "2021/12/20"
+    ],
+    "citation_online_date": [
+      "2022/09/16"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2112.10724"
+    ],
+    "citation_arxiv_id": [
+      "2112.10724"
+    ],
+    "citation_abstract": [
+      "We use the theory of topological modular forms to constrain bosonic holomorphic CFTs, which can be viewed as $(0,1)$ SCFTs with trivial right-moving supersymmetric sector. A conjecture by Segal, Stolz and Teichner requires the constant term of the partition function to be divisible by specific integers determined by the central charge. We verify this constraint in large classes of physical examples, and rule out the existence of an infinite set of extremal CFTs, including those with central charges $c=48, 72, 96$ and $120$."
+    ]
+  },
+  "file": [
+    {
+      "path": "source/draft.sty",
+      "bytes": 3355,
+      "sha256": "f3e4b268aa87a4f67a7426477d00bef4cbd6afa2603ff91c5ae5a9f070aed7b5"
+    },
+    {
+      "path": "source/tmf.tex",
+      "bytes": 24224,
+      "sha256": "2adaa38c6ad4b5ca93db8bcb1cb3a0cdbb308470ce4c45557926c9ef64e317fd"
+    }
+  ],
+  "version_date": "2022-09-16",
+  "version_date_basis": "arXiv submission history; checked 2026-09-29",
+  "latest_checked_on": "2026-09-29",
+  "latest_version_observed": "2112.10724v2"
+}

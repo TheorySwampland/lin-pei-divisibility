@@ -1,0 +1,49 @@
+{
+  "arxiv_id_version": "2609.17359v1",
+  "source_url": "https://arxiv.org/src/2609.17359v1",
+  "abstract_url": "https://arxiv.org/abs/2609.17359v1",
+  "retrieved_at": "2026-09-29T07:28:52.721040+00:00",
+  "archive": "source.tar.gz",
+  "archive_bytes": 9890,
+  "archive_sha256": "d56662b5ee7726152adf10f1d798492e534cf8d9de243430c279133cfded9135",
+  "abstract_sha256": "bb1c156294228ec8267a664f484d8927fbd53c150205a0ee05905ca76d38ef4b",
+  "citation_metadata": {
+    "citation_title": [
+      "Topological Modular Forms Constrain Threshold States in Extremal $\\mathcal{N}=1$ AdS$_3$ Gravity"
+    ],
+    "citation_author": [
+      "Yoshida, Yutaka"
+    ],
+    "citation_date": [
+      "2026/09/15"
+    ],
+    "citation_online_date": [
+      "2026/09/15"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2609.17359"
+    ],
+    "citation_arxiv_id": [
+      "2609.17359"
+    ],
+    "citation_abstract": [
+      "We identify a topological constraint on extremal $\\mathcal{N}=1$ AdS$_3$ spectra that is not implied by genus-one modular covariance of the three even spin structure partition functions. Assuming the expected topological modular forms divisibility of the Ramond Witten index, we show that for infinitely many odd $n$ at central charge $c=12n$, an extremal holomorphic $\\mathcal{N}=1$ superconformal field theory requires an odd number of Neveu--Schwarz primaries at the BTZ threshold. Thus the strict ansatz with no threshold primaries is excluded for this infinite family."
+    ]
+  },
+  "file": [
+    {
+      "path": "source/00README.json",
+      "bytes": 221,
+      "sha256": "3002ca5139751c6f4fae9947e0def303a17e265b9974c6508cf132a52ee11be5"
+    },
+    {
+      "path": "source/draft_arxiv1.tex",
+      "bytes": 27138,
+      "sha256": "87c84520ae7cf10ac35e060c0f4f84c9621f7ac5b24a2ae76a3b8f89a130e45a"
+    }
+  ],
+  "version_date": "2026-09-15",
+  "version_date_basis": "arXiv submission history; checked 2026-09-29",
+  "latest_checked_on": "2026-09-29",
+  "latest_version_observed": "2609.17359v1"
+}

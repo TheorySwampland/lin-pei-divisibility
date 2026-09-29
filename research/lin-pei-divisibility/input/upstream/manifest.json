@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/chimingchang/theoretical-physics-research-atlas",
+  "commit": "d0c8131eb9f51453042d264498160cf9bb410486",
+  "reference_checkout_commit": "d7e9b6539ea2336cc65745ba58370b94bf3e43fd",
+  "branch": "main",
+  "remote_checked_on": "2026-09-29",
+  "file": [
+    {
+      "path": "upstream/problem.md",
+      "repository_path": "research/problems/01-lin-pei-divisibility.md",
+      "git_blob": "33743be27cc3bd1618411cb630869cb2c1b9de31",
+      "sha256": "c3913252abc81b88862cd28f021390a418565f5794aa3ce725bfd1422d47869e",
+      "bytes": 5473
+    }
+  ]
+}

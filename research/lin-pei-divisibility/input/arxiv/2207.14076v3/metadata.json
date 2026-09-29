@@ -1,0 +1,54 @@
+{
+  "arxiv_id_version": "2207.14076v3",
+  "source_url": "https://arxiv.org/src/2207.14076v3",
+  "abstract_url": "https://arxiv.org/abs/2207.14076v3",
+  "retrieved_at": "2026-09-29T07:28:50.472984+00:00",
+  "archive": "source.tar.gz",
+  "archive_bytes": 25372,
+  "archive_sha256": "590b83ffbc80449d84a51a324321a0060da0f7cb1a3ae630fa6a3d5ec1ea346b",
+  "abstract_sha256": "2e46e4797a9ca1aed4f346794ef534d0b0ee5d6acc13af1c780ab79f03fb7a91",
+  "citation_metadata": {
+    "citation_title": [
+      "Topological modularity of Monstrous Moonshine"
+    ],
+    "citation_author": [
+      "Lin, Ying-Hsuan"
+    ],
+    "citation_date": [
+      "2022/07/28"
+    ],
+    "citation_online_date": [
+      "2023/07/25"
+    ],
+    "citation_pdf_url": [
+      "https://arxiv.org/pdf/2207.14076"
+    ],
+    "citation_arxiv_id": [
+      "2207.14076"
+    ],
+    "citation_abstract": [
+      "We explore connections among Monstrous Moonshine, orbifolds, the Kitaev chain and topological modular forms. Symmetric orbifolds of the Monster CFT, together with further orbifolds by subgroups of Monster, are studied and found to satisfy the divisibility property, which was recently used to rule out extremal holomorphic conformal field theories. For orbifolds by cyclic subgroups of Monster, we arrive at divisibility properties involving the full McKay-Thompson series. Orbifolds by non-abelian subgroups of Monster are further considered by utilizing the data of Generalized Moonshine."
+    ]
+  },
+  "file": [
+    {
+      "path": "source/draft.sty",
+      "bytes": 3355,
+      "sha256": "f3e4b268aa87a4f67a7426477d00bef4cbd6afa2603ff91c5ae5a9f070aed7b5"
+    },
+    {
+      "path": "source/monster.bbl",
+      "bytes": 12515,
+      "sha256": "043a9ab984453f149e7a35835be1a294593fe6fe8e342b9a6ffb63d45ead0aff"
+    },
+    {
+      "path": "source/monster.tex",
+      "bytes": 64723,
+      "sha256": "20914a216d7fd13750e4a11def79188a34c3b622c835825bc8cad470d63d4ad7"
+    }
+  ],
+  "version_date": "2023-07-25",
+  "version_date_basis": "arXiv submission history; checked 2026-09-29",
+  "latest_checked_on": "2026-09-29",
+  "latest_version_observed": "2207.14076v3"
+}
