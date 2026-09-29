@@ -1,6 +1,6 @@
 # Lattice orbifold with fixed vector
 
-The full [entry](../ENTRY.md) and [problem](../input/problem.md) have been read. This note extends the [fixed-point-free prime family](lattice-prime-orbifold.md) to all prime-order lattice isometries whose standard lift has that order and type zero. The new order-three argument combines integral fixed currents with an invariant Heisenberg projection and the twisted-module multiplicity. It proves a family theorem, not the universal VOA conjecture.
+The full [entry](../ENTRY.md) and [problem](../input/problem.md) have been read. This note extends the [fixed-point-free prime family](lattice-prime-orbifold.md) to all prime-order lattice isometries whose standard lift has type zero, including order-doubled involutions. The new order-three argument combines integral fixed currents with an invariant Heisenberg projection and the twisted-module multiplicity. It proves a family theorem, not the universal VOA conjecture.
 
 ## Result
 
@@ -13,7 +13,7 @@ Let \(L\) be a positive-definite even unimodular lattice of rank \(24n\), and le
 
 More precisely, the proof gives \(12\mid\dim W_n\) for \(p=2\), \(24\mid\dim W_n\) for \(p\ge5\), and \(24\mid\dim W_n\) for \(p=3\) when \(3\nmid n\). For \(p=3\) it always gives divisibility by eight; the only numerical branch where the argument does not give the extra three necessarily has \(3\mid n\), when the target does not require that factor.
 
-An odd-order standard lift automatically has the same order as its lattice isometry. For \(p=2\), the order assumption explicitly excludes standard lifts of order four. No shifted lift, composite-order orbifold, or arbitrary generation theorem is included in (1).
+An odd-order standard lift automatically has the same order as its lattice isometry. The order-doubled involution corollary below also covers standard lifts of order four. Together, the results prove (1) for every prime-order lattice isometry whose standard lift has type zero, whether or not its order doubles. No shifted lift, composite-order lattice isometry, or arbitrary generation theorem is included.
 
 ## Actual extension and fixed lattice
 
@@ -52,7 +52,7 @@ b=\gcd\{B(u,v):u,v\in K\}>0
 
 be its pairing content. Equation (2) implies \(b\mid p\): if \(k_i\) is a basis vector and \(k_i^*\) its dual, then \(pk_i^*\in K\) and \(B(pk_i^*,k_i)=p\).
 
-A standard lift fixes the lattice subVOA \(V_K\) pointwise. For \(u\in K\), the surviving Heisenberg current has integral zero-mode eigenvalues on all of \(W\). One can see this directly in the lattice twisted construction: the momentum space of a standard-lift twisted module is \(\pi L=K^*\), so its charges pair integrally with \(K\). The construction and charge action are recorded in [Möller–Scheithauer, §2.2 and §4.1](https://www.mathematik.tu-darmstadt.de/media/algebra/homepages/scheithauer/publications/geometric_class.pdf). Alternatively, the grading-preserving embedding of the rational lattice VOA \(V_K\) makes \(W\) an admissible module, decomposing into irreducibles indexed by \(K^*/K\), with the same integral charges.
+A standard lift fixes the lattice subVOA \(V_K\) pointwise. For \(u\in K\), the surviving Heisenberg current has integral zero-mode eigenvalues on all of \(W\). One can see this directly in the lattice twisted construction: the momentum space of a standard-lift twisted module is \(\pi L=K^*\), so its charges pair integrally with \(K\). The construction and charge action are recorded in [Möller–Scheithauer, §2.2 and §4.1](https://www.mathematik.tu-darmstadt.de/media/algebra/homepages/scheithauer/publications/Geometric_classification.pdf). Alternatively, the grading-preserving embedding of the rational lattice VOA \(V_K\) makes \(W\) an admissible module, decomposing into irreducibles indexed by \(K^*/K\), with the same integral charges.
 
 The [integral-charge torus criterion](voa-route.md#integral-charge-torus-criterion), followed by Bézout, gives
 
@@ -173,8 +173,56 @@ It remains to combine (7) with the condition \(B(K,K)\subset3\mathbb Z\). If \(r
 
 If \(t>0\), then \(t\ge3\), so \(D\ge27\) and (7) applies. If \(t=0\), then \(m=a=r=8n\). Type zero requires \(3\mid m\), forcing \(3\mid n\). In that branch, the already proven divisor eight supplies the entire target. This completes the proof of (1).
 
+## Order-doubled involution
+
+Suppose instead that \(\nu\) has order two and its standard lift \(g\) has order four and type zero. Then its standard holomorphic orbifold also satisfies
+
+\[
+12\mid\dim W_n.
+\tag{13}
+\]
+
+Indeed, \(K\ne0\), since a fixed-point-free involution is \(-1\), whose standard lift has order two on an even lattice. The lattice argument still gives \(2K^*\subset K\) and pairing content \(b\mid2\). The standard lift still fixes \(V_K\) pointwise. Thus the admissible-module proof above supplies integral charges on the entire extension, and (4) gives (13) independently of the order of the extension group.
+
+To verify the extension's existence, \(g\) and \(g^3\) have nonzero moving space and therefore positive oscillator vacuum anomaly. The square \(g^2\ne1\) lies in the kernel of the lift group mapping to \(O(L)\). This kernel is \(\operatorname{Hom}(L,\{\pm1\})\); unimodularity writes its nontrivial character as \(e^{2\pi i h_0}\) with \(h\in\tfrac12L\setminus L\). Its twisted module has momenta in \(-h+L\) and lowest weight
+
+\[
+\min_{\alpha\in-h+L}\frac{B(\alpha,\alpha)}2>0.
+\]
+
+The lift-group exact sequence, inner realization, and shifted-momentum formula are in [Möller–Scheithauer, §2.2](https://www.mathematik.tu-darmstadt.de/media/algebra/homepages/scheithauer/publications/Geometric_classification.pdf). Thus every nontrivial twist has positive lowest weight; the untwisted nonvacuum eigenspaces are also positive. The assumed order-four type zero now permits EMS Theorem 5.16, giving an actual strongly rational holomorphic extension. This verifies every hypothesis needed for (13).
+
+## Example with a nonzero twisted contribution
+
+Take \(L=E_8^{12}\), of rank 96, so \(n=4\). On its first nine factors let \(\nu\) act by three disjoint three-cycles of factors. On each of the remaining three factors use a fixed-point-free order-three isometry \(\sigma\). One explicit \(\sigma\) is the tenth power of the product of the eight simple-root reflections; the [exact check](lattice_defect_check.py) constructs an even unimodular rank-eight Gram matrix and verifies \(\sigma^3=1\), \(1+\sigma+\sigma^2=0\), and preservation of that matrix.
+
+Here
+
+\[
+K\cong\sqrt3E_8^3,\quad r=a=24,\quad 2m=72,
+\quad D=3^{(36-24)/2}=729,\quad\rho=m/9=4.
+\]
+
+The standard lift has order three and type zero. Its two nontrivial twisted modules both contribute their entire top at grade four. Their top multiplicity also follows independently by tensoring: each permutation twist contributes one top state, and each fixed-point-free rank-eight twist contributes nine, giving \(9^3=729\).
+
+The characters needed for the grade-four count are
+
+\[
+Z_{V_L}=j^4,\qquad
+G=\frac{E_4(3\tau)^3\eta(\tau)^{12}}{\eta(3\tau)^{36}}.
+\]
+
+Exact expansion gives \(\operatorname{CT}j^4=2042124031080\) and \(\operatorname{CT}G=-9171\). Therefore
+
+\[
+\dim W_4=\frac{2042124031080+2(-9171)}3+2\cdot729
+=680708005704=24\cdot28362833571.
+\]
+
+The nonzero twisted contribution is 1,458 states. This example checks the regime absent from the earlier fixed-point-free proof. An independent arithmetic review checked the fixed lattice, the type, both coefficient expansions, and the twisted multiplicity by the two methods above.
+
 ## Boundary and verification
 
 The order-three proof uses the standard-lift hypothesis at three concrete points: the fixed lattice VOA survives pointwise, the twisted momentum coset is unshifted, and the type is determined by \(m/9\). An arbitrary inner shift must be analyzed separately. Iterating covered lattice orbifolds does not automatically stay in this lattice-input family.
 
-The determinant identity was checked symbolically and modulo three in the earlier projection audit. An exact `uv run python` enumeration checked all 4,920 admissible integer tuples in (12) through \(n=120\): every tuple with \(a=r\), \(m-a\) nonnegative even, and \(3\mid m\) has either \(3\mid n\) or \(t\ge3\). The 40 defect-one tuples all have \(3\mid n\). The constant and first 120 fractional-power coefficients of the factor in (10) also have denominator dividing nine. These are checks on the branch and trace calculations, not claims of lattice existence for every tuple. Independent review of the fixed-current, multiplicity, modular-insertion, and extension steps is recorded in [the defect review](lattice-defect-review.md).
+The determinant identity was checked symbolically and modulo three in the earlier projection audit. Run `uv run research/lin-pei-divisibility/work/lattice_defect_check.py` to reproduce the new checks. It enumerates all 4,920 admissible integer tuples in (12) through \(n=120\): every tuple with \(a=r\), \(m-a\) nonnegative even, and \(3\mid m\) has either \(3\mid n\) or \(t\ge3\). The 40 defect-one tuples all have \(3\mid n\). The constant and first 120 fractional-power coefficients of the factor in (10) also have denominator dividing nine. It then verifies the rank-eight isometry and the actual \(E_8^{12}\) example above. The tuple enumeration makes no claim of lattice existence for every tuple. Independent review of the fixed-current, multiplicity, modular-insertion, and extension steps is recorded in [the defect review](lattice-defect-review.md).

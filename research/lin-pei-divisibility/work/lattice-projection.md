@@ -117,7 +117,7 @@ For the order-three orbifold, all nontrivial twisted modules start at weight \(4
 
 The determinant is prime to three, proving \(3\mid\dim W_n\). Combine this with the eta-product result \(8\mid\dim W_n\) to obtain (1).
 
-This argument does not assert that the rank-four Heisenberg algebra embeds in \(W\): its invariant conformal vector is enough. Nor does it require a globally bounded denominator for \(L_S(0)\) on all twisted sectors. If twisted sectors contribute at the distinguished grade, their traces require additional analysis. That analysis is supplied in [the later lattice-defect theorem](lattice-defect.md): fixed currents and twisted multiplicities extend full Lin–Pei coverage to every type-zero standard-lift prime-order lattice orbifold whose lift has the same prime order.
+This argument does not assert that the rank-four Heisenberg algebra embeds in \(W\): its invariant conformal vector is enough. Nor does it require a globally bounded denominator for \(L_S(0)\) on all twisted sectors. If twisted sectors contribute at the distinguished grade, their traces require additional analysis. That analysis is supplied in [the later lattice-defect theorem and corollary](lattice-defect.md): fixed currents and twisted multiplicities extend full Lin–Pei coverage to every prime-order lattice isometry with type-zero standard lift, including order-doubled involutions.
 
 ## Verification
 

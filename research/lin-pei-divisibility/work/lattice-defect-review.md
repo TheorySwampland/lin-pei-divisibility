@@ -157,4 +157,49 @@ This establishes every branch of the stated prime-order theorem. The finite inte
 
 ## Scope
 
-The verified assumptions are positive-definite even unimodular lattice input, prime lattice-isometry order, a standard lift of that same order, type zero, and \(n\geq1\). Arbitrary shifts, doubled order-two lifts, composite orders, and further orbifold iterations are not covered automatically. The conclusion is a rigorous family theorem within the fixed VOA class, not a completion of the universal research objective.
+The main theorem verified above assumes positive-definite even unimodular lattice input, prime lattice-isometry order, a standard lift of that same order, type zero, and \(n\geq1\). The next corollary handles order-doubled involution lifts separately. Arbitrary shifts, composite-order lattice isometries, and further orbifold iterations are not covered automatically. The conclusion is a rigorous family theorem within the fixed VOA class, not a completion of the universal research objective.
+
+## Order-doubled involution corollary
+
+The preceding main theorem assumes that the lift and the lattice isometry have the same prime order. A separately reviewed corollary removes that restriction for standard lifts of involutions: if \(\nu\) has order two, its standard lift \(g\) has order four and type zero, and \(L\) has rank \(24n\), then the actual standard orbifold exists and satisfies
+
+\[
+\boxed{12\mid\dim(V_L^{\operatorname{orb}(g)})_n.}
+\]
+
+The relevant general lattice formulas appear in §2.2, printed pages 6–7, of [Möller–Scheithauer, A Geometric Classification of the Holomorphic Vertex Operator Algebras of Central Charge 24](https://www.mathematik.tu-darmstadt.de/media/algebra/homepages/scheithauer/publications/Geometric_classification.pdf). That section gives the exact sequence
+
+\[
+1\longrightarrow\operatorname{Hom}(L,\{\pm1\})
+\longrightarrow O(\widehat L)
+\longrightarrow O(L)
+\longrightarrow1
+\]
+
+for arbitrary positive-definite even \(L\), identifies these kernel characters as inner automorphisms, and records the general twisted-module lattice-coset conformal-weight formula. The statements used here precede or are explicitly broader than its later specialization to the Leech lattice. The linked capitalized filename is the live source; the older lowercase filename returned a 404 when checked.
+
+Since \(g^2\neq1\) lifts the identity isometry, it is a nontrivial character in \(\operatorname{Hom}(L,\{\pm1\})\). Unimodularity realizes it as
+
+\[
+g^2=e^{2\pi ih_0},\qquad
+h\in\tfrac12L,\qquad h\notin L.
+\]
+
+Its unique twisted module has lowest conformal weight
+
+\[
+\rho_{g^2}=
+\min_{\alpha\in-h+L}\frac{B(\alpha,\alpha)}2>0.
+\]
+
+The strict inequality follows because this discrete positive-definite lattice coset does not contain zero. The sign of \(h\) does not affect the minimum. The \(g\)- and \(g^3\)-twisted modules have positive oscillator vacuum anomaly, since both underlying lattice isometries are the nontrivial involution \(\nu\). Thus every nontrivial twisted module has positive lowest weight; nonvacuum untwisted eigenspaces have positive weight as before. Type zero and EMS Theorem 5.16 now supply the strongly rational holomorphic order-four orbifold of central charge \(24n\).
+
+The fixed lattice \(K=L^\nu\) is nonzero. Otherwise \(\nu=-1\), whose standard lift has order two on an even lattice: the order-doubling obstruction \(B(\alpha,\nu\alpha)=-B(\alpha,\alpha)\) is always even. Because \(g\) is standard, \(V_K\) remains fixed pointwise, even though \(g\) has order four. The same admissible-\(V_K\)-module argument gives integral fixed-current charges throughout the extension. Moreover \(2K^*\subset K\) depends only on the underlying involution, so its pairing content divides two. The current theorem therefore gives \(12\mid\dim W_n\).
+
+This corollary requires no order-four analogue of the prime twisted-sector projection argument. Together with the main theorem, it proves Lin–Pei for the standard orbifold of every type-zero standard lift of a prime-order lattice isometry, including order doubling for involutions. It still does not cover arbitrary shifted lifts or arbitrary composite-order lattice isometries.
+
+## Numerical example audit
+
+The separate `arithmetic_review` agent independently checked the final \(E_8^{12}\) example in the derivation and [its exact script](lattice_defect_check.py). It reconstructed the root Gram matrix and reflection product, verified the fixed-point-free order-three isometry, and confirmed \(K\cong\sqrt3E_8^3\), \(r=a=24\), \(m=36\), and \(\rho=4\). Its review caught and corrected a preliminary arithmetic slip in the example: the multiplicity is \(3^{(36-24)/2}=3^6=729\), not \(3^{12}\). The general theorem's multiplicity formula was already correct and required no change.
+
+Independent coefficient expansion gives \(\operatorname{CT}j^4=2042124031080\) and \(\operatorname{CT}G=-9171\). Independently tensoring the three permutation twists and three fixed-point-free twists also gives the top multiplicity \(1^3\cdot9^3=729\). The two entire integer-grade tops contribute, giving the corrected final dimension \(680708005704=24\cdot28362833571\). The example and script passed after the correction.
