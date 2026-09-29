@@ -30,7 +30,7 @@ As before, $(a,b,c)$ denotes the numbers of local types $(S_{16},B_{16},B_8)$, w
 | $C_{300}$ | $446$ | $2$ |
 | Total | $64252$ | $0$ |
 
-In particular, neither $C_{033}$ nor $C_{211}$ is universally divisible by four under the stated support hypotheses. A proof keeping only $C_{122}$ and $C_{300}$ therefore misses additional contributions. This example does not disprove their pairwise congruence $C_{122}\equiv C_{300}\pmod4$, nor does it establish that congruence or $C_{033}\equiv C_{211}\pmod4$ universally.
+In particular, neither $C_{033}$ nor $C_{211}$ is universally divisible by four under the stated support hypotheses, so these families cannot be discarded individually. The later [ground-trace cancellation theorem](ground-trace-cancellation.md) proves that $C_{033}+C_{113}+C_{211}$ vanishes collectively modulo four. Together with the known bound for $C_{202}$, that actual trace identity does reduce the full obstruction to $C_{122}+C_{300}$. The pairwise congruence $C_{122}\equiv C_{300}\pmod4$ remains unproved; this example neither establishes nor disproves it.
 
 The [full-character reduction](maximal-singular-parity.md) gives $\dim V_3\equiv64252\equiv0\pmod4$. This is a surviving ground count, not the full integer dimension. Together with the framed factor three, the actual VOA satisfies $12\mid\dim V_3$.
 
