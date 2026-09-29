@@ -159,7 +159,7 @@ F\in\mathscr G_n\quad\Longrightarrow\quad
 
 would be a sufficient geometric theorem. It is not proved here or by the cited partition-function theorem. The assertion is potentially stronger than the original VOA conjecture because not every group-like form has been shown to be a VOA partition function; the reconstruction direction is part of Carpi–Codogni Conjecture 10.6.
 
-The remaining promising question is therefore arithmetic about *all-genus group-like sections*, or a direct restriction on the realizability of their contracted coefficients by a VOA. Ordinary integral genus-one modularity, elliptic-point invariance, and complex modularity/factorization through genus four have explicit obstructions recorded above. No actual VOA counterexample and no unconditional all-VOA proof were obtained on this route.
+The remaining promising question is therefore arithmetic about *all-genus group-like sections*, or a direct restriction on the realizability of their contracted coefficients by a VOA. Ordinary integral genus-one modularity, elliptic-point invariance, and complex modularity/factorization through genus four have explicit obstructions recorded above. The subsequent [integral-refinement audit](geometric-integrality.md) proves that canonical local sewing needs unimodular invariant pairings, and that even the actual Moonshine character has no nonnegative Jacobi lift at index one. It also isolates the information lost by ordinary categorical and line-bundle indices. No actual VOA counterexample and no unconditional all-VOA proof were obtained on this route.
 
 ## Review
 

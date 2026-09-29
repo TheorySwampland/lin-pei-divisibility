@@ -201,7 +201,7 @@ Triply evenness alone does not force the inequality in (3). For example, $\opera
 
 A proof that every relevant framed VOA admits a frame satisfying (3) would finish the framed target by the present argument. No such theorem has been established here. Likewise, local frame changes or triality should not be treated as reducing the support-code dimension without checking that the required conformal subalgebra and its extension action exist in the given VOA.
 
-The present bound, together with the exact residual count (10), is concrete progress beyond fixed small-code cases. The unrestricted framed $2$-primary assertion remains open in this record.
+The present bound, together with the exact residual count (10), is concrete progress beyond fixed small-code cases. The subsequent [sign-compatibility note](framed-sign.md) determines all realizable relative bilinear twists for a fixed code, rewrites the elliptic constant as a Walsh transform over that actual family, and transfers divisibility from one known extension to every extension when $s\le8n-\max\{0,2-v_2(n)\}+1$. The unrestricted framed $2$-primary assertion remains open.
 
 ## Independent verification
 
