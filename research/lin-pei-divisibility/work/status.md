@@ -29,7 +29,7 @@ The arithmetic route proves \(\operatorname{CT}P(j)\equiv P(0)\pmod{24}\), toget
 | Intrinsic VOA structure | [Derivation](voa-route.md), [review](trace-review.md) | Affine level and integral-current criteria; exact missing cases. |
 | Construction | [Derivation](construction-route.md), [exact check](construction_check.py) | Mixed central charges; symmetric and regular cyclic closure. |
 | Literature audit | [Audit](literature-audit.md) | Exact-class \(n=1\) theorem; lattice result; TMF scope; source discrepancy. |
-| Permutation operation | [Symmetric case](permutation-route.md), [general case](permutation-general.md), [exact check](permutation_general_check.py) | Arbitrary-group formal tower; unresolved general closure congruence. |
+| Permutation operation | [Symmetric case](permutation-route.md), [general case](permutation-general.md), [comparison failure](permutation-congruence.md) | Arbitrary-group formal tower; stronger comparison refuted by \(S_9,j+1\), while satisfying-seed closure remains open. |
 | Framed VOA | [Record](framed-route.md) | Formal Ising obstruction and actual code-module multiplicity exclusion. |
 | Conformal change | [Record](conformal-shift.md) | Admissible changes on the same vertex algebra preserve the character. |
 | Higher genus | [Record](geometry-route.md) | All-genus geometric reduction; finite-genus and integrality limitations. |
@@ -41,7 +41,7 @@ Each route owns separate files. The research lead integrates and commits explici
 1. **Genuine framed extension.** Use the exact code-module multiplicity constraint, which rejects the explicit \(j+1\) polynomial, to attack the whole framed subclass. Determine whether a precise lattice/orbifold generation theorem is available. Neither a universal generation theorem nor preservation for arbitrary internal 2-group orbifolds is assumed; the existing permutation closure theorem is insufficient for this step.
 2. **Missing current.** Find arithmetic structure operating when \(V_1=0\). The formal \(J^n+1\) examples show that imposing the complete Virasoro character and the absence of weight-one states still does not suffice. Tensoring with an \(E_8^3\) factor gives automatic positive-power-of-\(j\) congruences and loses the unknown polynomial constant.
 3. **All-genus arithmetic.** Investigate an integral or representation-theoretic refinement of the established complex Teichmüller partition function. Generic complex sewing coefficients are contracted structure constants, not integer state counts. Genus-one stack invariance and complex factorization through genus four are too weak.
-4. **General permutation closure.** Prove or disprove the observed congruence \(N(\operatorname{CT}F_H(P(j))-O_H(P(0)))\equiv0\pmod{12}\). The constant-color orbit lemma would then establish a general closure result. The modulus-24 analogue has an explicit formal counterexample. This subproblem has finite evidence, not a proof, and a solution would still not generate all VOAs.
+4. **General permutation closure.** The stronger comparison \(N(\operatorname{CT}F_H(P(j))-O_H(P(0)))\equiv0\pmod{12}\) is now disproved by \(H=S_9,P=j+1\); do not continue attempting to prove it. The independently checked [counterexample](permutation-congruence.md) leaves closure for satisfying seeds open. Any further approach must use the seed divisibility essentially, and still needs a separate generation theorem to reach arbitrary VOAs.
 
 ## Completion audit
 
