@@ -12,3 +12,8 @@
 * `Human alignment`: 人类审核或对齐状态。
 
 ## Research Unit
+
+### holomorphic-voa-divisibility
+
+* `Program`: Lin–Pei divisibility for strongly rational holomorphic VOAs.
+* `Status`: 启动材料已准备，待启动；Atlas Batch 3.1。见[研究入口](research/holomorphic-voa-divisibility/ENTRY.md)。
