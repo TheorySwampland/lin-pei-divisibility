@@ -2,6 +2,8 @@
 
 The full [entry](../ENTRY.md) and [fixed problem](../input/problem.md) were read, and the Markdown style skill is applied. This note refines the [order-four theorem](lattice-order-four.md) and [characteristic-shift calculation](lattice-order-four-shift.md). It does not assert the missing odd-\(n\) divisibility result.
 
+The later [square-parity theorem](lattice-square-parity.md) sharpens the actual defect bound, excluding the small square defects discussed below in this type-zero odd-\(n\) family, and reduces its remaining congruence to \(48\mid P_L(0)\). The independent shadow and Gaussian-shell results below remain valid; they are no longer needed to handle those excluded small-defect branches.
+
 ## Exact inserted trace
 
 Let \(g=\widehat\nu e^{2\pi i h_0}\) have actual order four and type zero on the positive-definite even unimodular lattice VOA \(V_L\), with \(\operatorname{rank}L=24n\) and \(h\) fixed by \(\nu\). Write \(r,t,s,s\) for the multiplicities of \(1,-1,i,-i\), and put \(K=L^\nu\). Write

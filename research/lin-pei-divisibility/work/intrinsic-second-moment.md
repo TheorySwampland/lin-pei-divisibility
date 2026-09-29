@@ -4,6 +4,8 @@ Status: a finite-insertion obstruction, an arithmetic criterion weaker than inte
 
 The later [contraction-span analysis](contraction-span.md) proves that the simple weight-seven normalization below is impossible whenever \(V_1=0\). More strongly, the [arithmetic obstruction](contraction-arithmetic.md) excludes every all-weight-seven realization of this criterion at central charge 24 with \(V_1=0\), regardless of multiplier pole order. The general conditional criterion remains valid; that specialization cannot provide a universal construction.
 
+The newer [mixed bracket criterion](mixed-bracket-moment.md) extends the skew-field class and allows complex modular multipliers, placing the finite arithmetic condition on coefficient matrices and combined operators. It is a sufficient construction with unresolved existence hypotheses, rather than a consequence of finite-grade skew realization alone.
+
 Throughout, \(V\) satisfies [the fixed problem](../input/problem.md), \(c=24n\), \(f=Z_V\), and \(E_2=1-24\sum_{r\geq1}\sigma_1(r)q^r\). Modular forms have trivial character for \(\mathrm{SL}_2(\mathbb Z)\) and may have poles only at the cusp. The sufficient target is
 
 \[

@@ -2,6 +2,8 @@
 
 The full [entry](../ENTRY.md), [fixed problem](../input/problem.md), [intrinsic second-moment criterion](intrinsic-second-moment.md), and Markdown skill were read. This note separates a finite-dimensional realization theorem from the primary and modular conditions needed by that criterion. It does not prove Lin–Pei divisibility.
 
+The subsequent [mixed bracket theorem](mixed-bracket-moment.md) identifies transpose parity with square-bracket parity and extends the clean recursion to that larger homogeneous class. It preserves the limitations below: the arithmetic belongs to combined operators, and the required multiplier matrix is additional data.
+
 ## Result
 
 Let \(V\) satisfy the problem's hypotheses, with \(c=24n\), and fix \(N\ge0\). Write \(B\) for its normalized invariant symmetric bilinear form, and
