@@ -1,6 +1,6 @@
 # General permutation transform
 
-Status: the graded-vector-space construction below is a complete formal derivation, independently reviewed by the construction-route agent and a separate permutation-theory agent. The construction-route agent separately reviewed the signed extension. It makes no assertion that the resulting functions are VOA characters. Closure for satisfying seeds remains open beyond the proved cases. The stronger comparison congruence proposed below was subsequently [disproved at degree nine](permutation-congruence.md); its initial finite evidence is retained for provenance.
+Status: the graded-vector-space construction below is a complete formal derivation, independently reviewed by the construction-route agent and a separate permutation-theory agent. The construction-route agent separately reviewed the signed extension. It makes no assertion that the resulting functions are VOA characters. Closure for satisfying seeds is now proved for every finite permutation group by the [integral Jacobi argument](permutation-closure.md). The stronger comparison congruence proposed below was separately [disproved at degree nine](permutation-congruence.md); its initial finite evidence is retained for provenance.
 
 ## Definition
 
@@ -124,7 +124,7 @@ A different question asks whether the condition \(12\mid m\operatorname{CT}(f)\)
 
 For the positive integral seeds of the theorem, there is also a simple fixed-point case. If \(H\) has \(r\geq1\) globally fixed sheets, then \(F_H(f)=f^r F_{H'}(f)\), where \(H'\) is its action on the remaining sheets. Both factors are integral polynomials in \(j\), so \(F_H(f)(0)\) is divisible by \(f(0)^r\). As constant coefficient and evaluation at \(j=0\) agree modulo 24, this gives every prime-power divisor already supplied by \(f(0)^r\). In particular, a \(p\)-group acting on \(N\) sheets with \(p\nmid N\) has a global fixed sheet and preserves the relevant seed divisibility at \(p\).
 
-No proof for arbitrary \(H\) is claimed here.
+The subsequent [integral Jacobi argument](permutation-closure.md) resolves this question for arbitrary \(H\): \(\gcd(12,\operatorname{CT}f)\mid N\operatorname{CT}F_H(f)\). It constructs an auxiliary integral Jacobi lift precisely when the seed meets the required divisor, and proves integrality of the refined permutation sum. The special cases and finite evidence below remain valid, but are no longer the limit of the closure result. Orbifold existence and a universal generation theorem remain separate questions.
 
 ### Constant seed lemma
 

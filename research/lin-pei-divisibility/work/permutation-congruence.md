@@ -150,6 +150,6 @@ The earlier finite evidence checked symmetric groups only through degree 5. Thos
 
 ## Research consequence
 
-The seed \(j+1\) itself violates Lin–Pei divisibility at label \(m=1\). The degree-nine output itself satisfies the original target, since its constant coefficient is divisible by 4. Therefore this example does not contradict the proven symmetric-product closure result for satisfying seeds. It also does not decide whether arbitrary permutation groups preserve the target for satisfying seeds.
+The seed \(j+1\) itself violates Lin–Pei divisibility at label \(m=1\). The degree-nine output itself satisfies the original target, since its constant coefficient is divisible by 4. Therefore this example does not contradict closure for satisfying seeds. That closure is now proved for every finite permutation group by the separate [integral Jacobi argument](permutation-closure.md), which uses the seed divisor essentially and does not rely on the rejected comparison.
 
 The failure identifies a precise problem with comparing a general seed to its value at \(j=0\). Even when the difference for \(j\) satisfies a weighted coefficient divisibility condition, adding one to the seed multiplies the generating function by \(\phi(p)^{-1}\). Its degree-one term moves a nonzero residue at degree 8 to degree 9, where the prefactor \(N\) no longer removes it. Thus one cannot obtain arbitrary-group closure by first proving the rejected comparison congruence and then applying the constant-color lemma.
