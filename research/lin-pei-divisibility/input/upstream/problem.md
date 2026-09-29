@@ -1,6 +1,6 @@
 # 1. Lin–Pei divisibility for holomorphic VOA characters
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-1) · [Review record](../a-grade-review-2026-09-29.md)
+[Main comparison table](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/d0c8131eb9f51453042d264498160cf9bb410486/research/hep-th-open-problems-significance-2026-09-28.md#problem-1) · [Review record](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/d0c8131eb9f51453042d264498160cf9bb410486/research/a-grade-review-2026-09-29.md)
 
 Stable problem ID: 1. Reviewed 2026-09-29. **Well-posedness: Pass after clarification. Precision: A. Open status: Supported open.**
 

@@ -9,8 +9,22 @@
       "path": "upstream/problem.md",
       "repository_path": "research/problems/01-lin-pei-divisibility.md",
       "git_blob": "33743be27cc3bd1618411cb630869cb2c1b9de31",
-      "sha256": "c3913252abc81b88862cd28f021390a418565f5794aa3ce725bfd1422d47869e",
-      "bytes": 5473
+      "sha256": "1b14511ff7df467288be4f80b0d2d4cfb89f17f4c4ae5348aaf8b50f7844b85d",
+      "bytes": 5711,
+      "original": {
+        "archive": "upstream/original.tar.gz",
+        "member": "research/problems/01-lin-pei-divisibility.md",
+        "sha256": "c3913252abc81b88862cd28f021390a418565f5794aa3ce725bfd1422d47869e",
+        "bytes": 5473
+      },
+      "transformation": "Markdown link destinations only; mathematical and explanatory text is unchanged."
     }
-  ]
+  ],
+  "original_archive": {
+    "path": "upstream/original.tar.gz",
+    "sha256": "ca9ec5f0aa079da4e945c9648df603deec63a6ecbdd17f8579c2813ef8ce43b4",
+    "bytes": 2673,
+    "scope": "Byte-for-byte upstream Markdown originals for the link-adjusted reading copies listed with an original field."
+  },
+  "file_checksum_note": "The sha256 and bytes fields describe the local reading copy. git_blob always identifies the pinned upstream source. For link-adjusted copies, original records the archived upstream bytes and their checksum; only link destinations were changed."
 }
