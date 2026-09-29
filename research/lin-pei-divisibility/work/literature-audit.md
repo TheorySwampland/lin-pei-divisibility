@@ -81,7 +81,9 @@ The supplied [2026 paper](../input/arxiv/2609.17359v1/source/draft_arxiv1.tex) c
 
 [Carpi–Codogni, arXiv:2605.26972v1](https://arxiv.org/html/2605.26972v1#S1), submitted 2026-05-26, provides an unconditional geometric construction relevant to the entire class. Section 2.2 defines holomorphic VOAs using strong rationality. Theorem 1.1 associates their normalized partition functions to Teichmüller modular forms in every genus, equivalently sections of the appropriate Hodge-bundle power on the compactified moduli space of curves. This supplies more structure than the genus-one character.
 
-[Section 10](https://arxiv.org/html/2605.26972v1#S10) also explains a crucial limitation: stable Siegel modular forms embed into stable Teichmüller modular forms, but the embedding is not onto; nonlattice VOA partition functions yield elements outside its image. Therefore one cannot simply express all such partition functions in the stable lattice-theta basis and inherit Borcherds' congruence. The paper provides no integral mod-12 conclusion used here. An arithmetic refinement of its construction is a possible research route, not an established bridge to the target.
+[Proposition 10.3](https://arxiv.org/html/2605.26972v1#S10.Thmtheorem3) gives a rigorous obstruction to reducing every partition function to stable lattice theta series: nonlattice **unitary** holomorphic VOAs provide additional Teichmüller modular forms. Those examples already prevent that universal shortcut.
+
+Scope caveat: Proposition 10.4 is stated for all nonlattice holomorphic VOAs, but its proof invokes Example 13.8, which assumes simple unitarity; Theorem 13.9 and Proposition 10.3 also explicitly require unitarity. This audit verifies the obstruction for the unitary subclass and leaves the broader proof dependency unresolved. No integral mod-12 conclusion is obtained here.
 
 ## Search boundary
 
