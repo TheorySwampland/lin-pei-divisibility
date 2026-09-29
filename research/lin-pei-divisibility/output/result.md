@@ -54,6 +54,60 @@ for every even positive-definite unimodular lattice of rank \(24n\), including r
 
 The level condition is sufficient, not necessary: the existing central-charge-24 example with \(V_1=A_{1,4}^{12}\) has \(d_1=36\), although \(g=4\nmid2\). The argument gives no information from simple factors when \(V_1=0\).
 
+## Framed VOA theorem
+
+Every strongly rational holomorphic framed VOA of central charge \(24n\) satisfies
+
+\[
+\boxed{3\mid d_n.}
+\]
+
+This includes VOAs with \(V_1=0\) and holds even when \(3\mid n\). In particular it proves the full Lin–Pei target for every framed VOA when \(4\mid n\).
+
+For an actual frame, let \(D\) be its binary \(1/16\)-support code and let \(s=\dim_{\mathbb F_2}D\). Stronger sufficient conditions are:
+
+| Frame condition | Divisibility for every \(n\) | Full Lin–Pei coverage |
+| --- | --- | --- |
+| \(s\le6\) | \(24\mid d_n\) | Every \(n\) |
+| \(s\le7\) | \(12\mid d_n\) | Every \(n\) |
+| \(s\le8\) | \(6\mid d_n\) | Every even \(n\) |
+
+The proof begins with each Ising conformal vector \(e_i\). The weight-two primary insertion \(e_i-\omega/(48n)\) gives \(\operatorname{Tr}_{V_n}L_i(0)=d_n/48\). If \(a_i\) is the negative-eigenspace dimension of its Miyamoto involution on \(V_n\), the three Ising spectra imply
+
+\[
+d_n\equiv3a_i\pmod{24}.
+\]
+
+The exact multiplicity of each Ising constituent within a support sector \(I\) is \(2^{|I|/2-u_I}\), where \(u_I\) is the rank of the restriction of \(D\) to \(I\). Only \(|I|\le16n\) contributes at grade \(n\). These multiplicities, together with divisibility of the outside-label coset enumerator for weight-eight supports, give the table. The proof and a more flexible local criterion are in [the framed arithmetic note](../work/framed-arithmetic.md), with an [independent review](../work/framed-trace-review.md). The review also states the precise spectral-denominator criterion for a general commuting conformal factor.
+
+A second proof of \(3\mid d_n\) uses a primary-source reconstruction of a reversible chain of \(s-1\) actual internal involution orbifolds from the given framed VOA to \(V_{D_{24n}^{+}}\), followed by the involution congruence below. Every intermediate VOA satisfies the problem's hypotheses. The chain acts on successive VOAs; it is not a single group action on the initial lattice VOA. See [the framed reduction](../work/framed-orbifold.md).
+
+The general framed \(2\)-primary requirement remains unresolved. No bound \(s\le8\) is asserted for every frame, and the reverse orbifold's negative eigenspace needs separate control when propagating divisibility from the lattice endpoint.
+
+## Internal orbifold theorem
+
+Let \(g\) be a type-zero automorphism of prime order \(p\in\{2,3,5,7,13\}\) of a target VOA \(V\). Assume the standard orbifold \(W\) exists in the same strongly rational holomorphic class. Write \(d=\dim V_n\), \(d'=\dim W_n\), and \(e=d-\dim(V_n)^g\). Then:
+
+| Order | Congruence | Divisibility preserved in both directions |
+| --- | --- | --- |
+| \(2\) | \(d'\equiv2d-3e\pmod{24}\) | Divisibility by three |
+| \(3\) | \(d'\equiv3d\pmod8\) | The full required \(2\)-primary part |
+| \(5\) | \(d'\equiv5d\pmod{12}\) | The full Lin–Pei target |
+| \(7\) | \(d'\equiv7d\pmod8\) | The full required \(2\)-primary part |
+| \(13\) | \(d'\equiv d\pmod4\) | The full required \(2\)-primary part |
+
+For \(p=2\), when the seed satisfies Lin–Pei, the orbifold satisfies it if and only if \(2^{\max(0,2-v_2(n))}\mid e\). That eigenspace condition is not proved for arbitrary involutions.
+
+These results use integral expansions at both cusps of \(\Gamma_0(p)\). Successive removal of cusp poles expresses the relevant twining function in integral powers of an eta parameter and its Fricke transform. A logarithmic derivative makes their constant coefficients divisible by \(24/(p-1)\). For odd \(p\), self-contragredience supplies a further factor of two by pairing inverse eigenvalues and inverse twisted modules. The [internal-orbifold note](../work/involution-route.md) proves the exact modular phases, integrality, and projections onto the actual extension. The argument does not assume that every formal orbifold exists.
+
+There is also an unconditional family of actual orbifolds: if an even positive-definite unimodular lattice \(L\) of rank \(24n\) has a fixed-point-free isometry of prime order \(p\), its standard lift produces a type-zero holomorphic orbifold \(W\) satisfying
+
+\[
+\boxed{\frac{24}{\gcd(24,p)}\mid\dim W_n.}
+\]
+
+All nontrivial twisted modules have lowest conformal weight \(n+n/p>n\), so they contribute nothing at the distinguished grade. The untwisted projection and an eta-product logarithmic derivative prove the divisor. This establishes the full target for \(p=2\), for every \(p\ge5\), and for \(p=3\) when \(3\mid n\). For \(p=3\) with \(3\nmid n\), this proof supplies only the \(2\)-primary part; the \(n=1\) case is independently known. The [lattice-orbifold note](../work/lattice-prime-orbifold.md) checks the lift order, positivity, and every VOA existence hypothesis from primary sources.
+
 ## Arithmetic reduction and closure
 
 Every target character is a monic polynomial \(P(j)\in\mathbb Z[j]\) of degree \(n\), and
@@ -97,10 +151,11 @@ uv run research/lin-pei-divisibility/work/modular_check.py
 uv run research/lin-pei-divisibility/work/construction_check.py
 uv run research/lin-pei-divisibility/work/permutation_general_check.py
 uv run research/lin-pei-divisibility/work/permutation_congruence_check.py
+uv run research/lin-pei-divisibility/work/cusp_check.py
 ```
 
-The first checks powers of \(j\) and the formal primary multiplicities through exponent/grade 120; the second checks symmetric and cyclic formulas for 21 seeds through tensor multiplicity 8. The third passes 690 seed/group closure checks and the original 576 finite comparison checks. The fourth disproves the extrapolated mod-12 comparison: \(H=S_9,P=j+1\) gives residue 6 modulo 12, verified by two exact methods. All four scripts passed their stated checks. The [comparison failure](../work/permutation-congruence.md) does not contradict satisfying-seed closure, since \(j+1\) fails the seed divisibility. The all-order conclusions above rest on written derivations and independent mathematical review, not finite extrapolation.
+The first checks powers of \(j\) and the formal primary multiplicities through exponent/grade 120; the second checks symmetric and cyclic formulas for 21 seeds through tensor multiplicity 8. The third passes 690 seed/group closure checks and the original 576 finite comparison checks. The fourth disproves the extrapolated mod-12 comparison: \(H=S_9,P=j+1\) gives residue 6 modulo 12, verified by two exact methods. The fifth compares two exact methods for 120 eta-parameter constant coefficients and checks the Leech and Leech-square inversion examples. All five scripts passed their stated checks. The [comparison failure](../work/permutation-congruence.md) does not contradict satisfying-seed closure, since \(j+1\) fails the seed divisibility. The all-order conclusions above rest on written derivations and independent mathematical review, not finite extrapolation.
 
-The central unresolved task is a realizability constraint that still works for \(V_1=0\), or for levels and charge pairings insufficient for the trace criterion. Two concrete directions remain: arithmetic constraints on genuine framed-VOA extensions, and an integral or representation-theoretic refinement of the all-genus partition function. General permutation closure for satisfying seeds remains a [separate open subproblem](../work/permutation-general.md#closure-question); the stronger comparison strategy has failed, and even a closure theorem would need a generation theorem to cover all VOAs. The evolving [research status](../work/status.md) records concrete next questions and the completion audit.
+The central unresolved task is a realizability constraint covering VOAs outside the proved families, including unframed cases with \(V_1=0\). Within the framed subclass, the precise remaining issue is the \(2\)-primary divisor for codes beyond the local criterion. Further work can examine compatibility among their actual support sectors or the reverse involution's eigenspace. An integral or representation-theoretic refinement of the all-genus partition function remains another route. General permutation closure for satisfying seeds remains a [separate open subproblem](../work/permutation-general.md#closure-question); the stronger comparison strategy has failed, and even a closure theorem would need a generation theorem to cover all VOAs. The evolving [research status](../work/status.md) records concrete next questions and the completion audit.
 
 Completion has not been established: there is neither a proof covering every VOA in the fixed class nor a constructed counterexample with all premises verified. The research goal remains active.
