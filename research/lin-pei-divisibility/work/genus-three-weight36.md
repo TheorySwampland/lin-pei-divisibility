@@ -151,7 +151,7 @@ No Sturm or finite-determination bound enters the proof of (7): the finite ident
 
 ## Scope
 
-This result extends the [weight-12 arithmetic theorem](genus-three-arithmetic.md) to the required two-adic divisor at weight 36. It does not establish an integral genus-three modular-form ring, an exact full integral image in weight 36, the analogous divisibility in every odd weight \(12n\), or integral Fourier coefficients for every actual VOA. The new conclusion is the unconditional modular-form implication (2) and its conditional charge-72 consequence (6).
+This result extends the [weight-12 arithmetic theorem](genus-three-arithmetic.md) to the required two-adic divisor at weight 36. It does not establish an integral genus-three modular-form ring, an exact full integral image in weight 36, or the analogous divisibility in every odd weight \(12n\). Full Fourier integrality is false for actual VOAs in general, as the [charge-216 genus-two boundary obstruction](genus-two-nonintegrality.md) proves. That counterexample does not alter the fixed charge-72 implication here. The new conclusion remains the unconditional modular-form implication (2) and its conditional consequence (6); arithmetic of the particular coefficient combination in (7) can be weaker than full Fourier integrality.
 
 ## Review
 

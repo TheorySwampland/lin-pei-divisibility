@@ -1,6 +1,6 @@
 # Genus-two arithmetic
 
-Status: a conditional divisibility theorem, an exact integral Fourier countertest, and an actual sewing-coordinate countertest. No universal integrality theorem for the VOA class in the [fixed problem](../input/problem.md) is assumed or proved. This continues the [geometry route](geometry-route.md) and the distinction between integral forms and normalized sewing in [geometric integrality](geometric-integrality.md).
+Status: a conditional divisibility theorem, an exact integral Fourier countertest, and an actual sewing-coordinate countertest. The Fourier-integrality premise is not universal: the subsequent [actual nonintegrality theorem](genus-two-nonintegrality.md) disproves it for the VOA class in the [fixed problem](../input/problem.md). The conditional theorem and the verified actual classes below remain valid. This continues the [geometry route](geometry-route.md) and the distinction between integral forms and normalized sewing in [geometric integrality](geometric-integrality.md).
 
 ## Conditional theorem
 
@@ -173,7 +173,7 @@ For the charge-24 class, this use of its already established divisibility proves
 
 The arithmetic input to (2) is exactly membership of the normalized genus-two form in \(M_{12n}(\mathrm{Sp}_4(\mathbb Z))_{\mathbb Z}\). Complex modularity and boundary factorization do not supply that membership. Integral state-space products and perfect pairings establish integrality only for compatible formal sewing operations; (9) shows why the coordinate and normalization comparison is a separate step. It does not refute a possible implication from a self-dual integral VOA form to Siegel Fourier integrality.
 
-Even a universal proof of that Fourier integrality would leave a factor of two unresolved for odd \(n\), as the full charge-24 family (6) demonstrates. No theorem cited here bridges both gaps for the exact strongly rational holomorphic complex VOA class.
+The subsequent [actual nonintegrality theorem](genus-two-nonintegrality.md) shows that this Fourier-integrality premise is false in general, with unbounded denominators at two and three. Its charge-216 example has the Siegel Fourier coefficient \(2169/2\); this is distinct from the sewing-coordinate coefficient in (9). Even within the Fourier-integral class, (2) leaves a factor of two unresolved for odd \(n\), as the full charge-24 family (6) demonstrates. A universal proof therefore needs weaker arithmetic or a different refinement.
 
 ## Review
 

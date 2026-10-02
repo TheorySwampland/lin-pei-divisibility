@@ -162,7 +162,7 @@ In particular, \(288\mid(d-744)^3\), which is equivalent to \(12\mid d\). The po
 
 ## Scope
 
-For the fixed VOA problem, complex genus-three modularity and the relevant boundary factorization are the geometric inputs discussed in the [geometry route](geometry-route.md). Fourier integrality remains additional arithmetic data. In charge 24, the already established theorem \(12\mid\dim V_1\), together with (7), in fact verifies this Fourier integrality for the actual normalized genus-three form; this is not a new classification proof.
+For the fixed VOA problem, complex genus-three modularity and the relevant boundary factorization are the geometric inputs discussed in the [geometry route](geometry-route.md). Fourier integrality is additional arithmetic data and is false as a universal premise: the [actual nonintegral genus-two boundary](genus-two-nonintegrality.md) obstructs an integral genus-three lift already for a charge-216 VOA. In charge 24, the already established theorem \(12\mid\dim V_1\), together with (7), does verify Fourier integrality for the actual normalized genus-three form; this is not a new classification proof.
 
 The weight-12 image (8) does not determine the corresponding image in weight \(12n\). Products of the displayed forms give some elements there, but do not prove generation or saturation of the full integral ring in higher weight. No claim that genus-three integrality settles every odd \(n\) is made here.
 

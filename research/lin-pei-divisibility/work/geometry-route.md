@@ -37,7 +37,7 @@ Section 10 obtains both kinds of boundary compatibility. With pullbacks by the g
 
 Consequently the normalized partition function is a group-like stable Teichmüller modular form. This is substantially more information than genus-one modularity.
 
-The theorem and its sewing construction are over \(\mathbb C\). They do not state that the normalized sections descend to integral sections over \(\mathbb Z\), have integral expansion in every sewing coordinate, or have an associated integral index. These are separate prospective inputs.
+The theorem and its sewing construction are over \(\mathbb C\). They do not state that the normalized sections descend to integral sections over \(\mathbb Z\), have integral expansion in every sewing coordinate, or have an associated integral index. Full Siegel Fourier integrality is now known to be false in general: the subsequent [actual nonintegrality theorem](genus-two-nonintegrality.md) constructs normalized genus-two coefficients with unbounded denominators at two and three. Weaker arithmetic of selected coefficient combinations remains a separate possible input.
 
 ## Genus-one stack obstruction
 
@@ -159,7 +159,7 @@ F\in\mathscr G_n\quad\Longrightarrow\quad
 
 would be a sufficient geometric theorem. It is not proved here or by the cited partition-function theorem. The assertion is potentially stronger than the original VOA conjecture because not every group-like form has been shown to be a VOA partition function; the reconstruction direction is part of Carpi–Codogni Conjecture 10.6.
 
-The remaining promising question is therefore arithmetic about *all-genus group-like sections*, or a direct restriction on the realizability of their contracted coefficients by a VOA. Ordinary integral genus-one modularity, elliptic-point invariance, and complex modularity/factorization through genus four have explicit obstructions recorded above. The subsequent [integral-refinement audit](geometric-integrality.md) proves that canonical local sewing needs unimodular invariant pairings, and that even the actual Moonshine character has no nonnegative Jacobi lift at index one. It also isolates the information lost by ordinary categorical and line-bundle indices. No actual VOA counterexample and no unconditional all-VOA proof were obtained on this route.
+The remaining promising question is therefore arithmetic about selected combinations of coefficients of *all-genus group-like sections*, or a direct restriction on the realizability of their contracted coefficients by a VOA. Full Fourier integrality cannot serve as a universal premise: the [actual charge-216 construction](genus-two-nonintegrality.md) has coefficient \(2169/2\), and its nonintegral genus-two boundary also rules out an integral genus-three lift. Ordinary integral genus-one modularity, elliptic-point invariance, and complex modularity/factorization through genus four have the other explicit limitations recorded above. The [integral-refinement audit](geometric-integrality.md) proves that canonical local sewing needs unimodular invariant pairings, and that even the actual Moonshine character has no nonnegative Jacobi lift at index one. It also isolates the information lost by ordinary categorical and line-bundle indices. No actual VOA counterexample to Lin–Pei and no unconditional all-VOA proof were obtained on this route.
 
 ## Review
 
