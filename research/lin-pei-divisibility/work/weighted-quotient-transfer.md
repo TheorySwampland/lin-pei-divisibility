@@ -1,5 +1,7 @@
 # Weighted quotient transfer
 
+The later [mixed-block completion](mixed-block-completion.md) proves $12\mid\dim V_n$ for every actual mixed $U_8/U_{16}$ extension, with no block-count or parity restriction. The scope and intermediate gaps described below belong to this earlier argument; they are no longer gaps in mixed-family divisibility.
+
 The full [entry](../ENTRY.md), fixed problem, actual module coordinates, and Markdown skill were read for this note. This isolates the common geometric argument in the [balanced charge-72 theorem](unrestricted-pair-count.md) and [four-U16 theorem](four-u16-extension.md). The transfer is uniform in the block counts; proving that a critical character coefficient has a suitable weighted representation remains a separate arithmetic task.
 
 ## Exact transfer

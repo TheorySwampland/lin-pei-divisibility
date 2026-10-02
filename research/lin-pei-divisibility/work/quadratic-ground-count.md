@@ -1,5 +1,7 @@
 # Quadratic ground count
 
+The later [mixed-block completion](mixed-block-completion.md) proves $12\mid\dim V_n$ for every actual mixed $U_8/U_{16}$ extension, with no block-count or parity restriction. The scope and intermediate gaps described below belong to this earlier argument; they are no longer gaps in mixed-family divisibility.
+
 The [entry](../ENTRY.md), fixed problem, current status, and Markdown skill were read before this note. The reviewed [ground-count reduction](maximal-singular-parity.md) and [global parity theorem](ground-count-cancellation.md) remain unchanged. This note proves an additional divisibility theorem for an entire class of ground-space patterns and gives an exact finite computation for specified maximal singular extension spaces. It does not settle four-divisibility for every mixed extension.
 
 ## Reviewed pattern theorem

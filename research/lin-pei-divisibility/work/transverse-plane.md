@@ -1,5 +1,7 @@
 # Mixed extension from a singular plane
 
+The later [mixed-block completion](mixed-block-completion.md) proves $12\mid\dim V_n$ for every actual mixed $U_8/U_{16}$ extension, with no block-count or parity restriction. The scope and intermediate gaps described below belong to this earlier argument; they are no longer gaps in mixed-family divisibility.
+
 The [entry](../ENTRY.md) and [problem](../input/problem.md) determine the scope of this note. The preceding [quadratic ground-count theorem](quadratic-ground-count.md) remains unchanged. The result here uses full characters and actual lattice currents to remove every block-count restriction from six-divisibility, and to prove twelve-divisibility for two specified subfamilies. The Markdown skill was read before preparing this note.
 
 ## Result

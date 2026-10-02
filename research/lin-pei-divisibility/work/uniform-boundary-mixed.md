@@ -1,5 +1,7 @@
 # Uniform mixed extension through the first boundary
 
+The later [mixed-block completion](mixed-block-completion.md) proves $12\mid\dim V_n$ for every actual mixed $U_8/U_{16}$ extension, with no block-count or parity restriction. The scope and intermediate gaps described below belong to this earlier argument; they are no longer gaps in mixed-family divisibility.
+
 The later [odd next-boundary theorem](odd-next-boundary-mixed.md) extends the result below to $N=n+2$ for every odd $n$, including the [seven-block charge-120](seven-block-charge120.md) and [nine-block charge-168](nine-block-charge168.md) cases. Together with the earlier pure and even-parameter results, it covers the Lin–Pei target at every charge for $N\le9$ and for $N=11$. The first unresolved odd-parameter presentation is $(n,M,N)=(7,1,10)$. The parity-free theorem below retains its original scope $1\le N\le n+1$.
 
 The full [entry](../ENTRY.md), [problem](../input/problem.md), local Fourier and filtration certificates, and Markdown skill were read for this continuation. Total singularity removes one indicator in each relevant product. The resulting extra power of two extends the [below-diagonal theorem](below-diagonal-mixed.md) to the balanced family and the next mixed boundary.

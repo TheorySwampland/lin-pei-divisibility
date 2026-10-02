@@ -1,5 +1,7 @@
 # Local support reduction
 
+The later [mixed-block completion](mixed-block-completion.md) proves $12\mid\dim V_n$ for every actual mixed $U_8/U_{16}$ extension, with no block-count or parity restriction. The scope and intermediate gaps described below belong to this earlier argument; they are no longer gaps in mixed-family divisibility.
+
 The [entry](../ENTRY.md), [problem](../input/problem.md), current status, and Markdown skill were read for this continuation. This note strengthens the reviewed [singular-plane theorem](transverse-plane.md). It uses its completed six-extension identity and leaves that proof unchanged.
 
 ## Result

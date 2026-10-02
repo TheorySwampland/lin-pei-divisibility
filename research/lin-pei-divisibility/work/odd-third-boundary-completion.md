@@ -1,5 +1,7 @@
 # Odd third-boundary completion
 
+The later [mixed-block completion](mixed-block-completion.md) proves $12\mid\dim V_n$ for every actual mixed $U_8/U_{16}$ extension, with no block-count or parity restriction. The scope and intermediate gaps described below belong to this earlier argument; they are no longer gaps in mixed-family divisibility.
+
 The full [entry](../ENTRY.md), [problem](../input/problem.md), and Markdown skill were read. The actual comparison below completes the [odd third-boundary reduction](odd-third-boundary-mixed.md), including its minimal odd support.
 
 For every odd $n$ and every actual holomorphic extension of $U_8^{\otimes M}\otimes U_{16}^{\otimes N}$ with $N=n+3$,

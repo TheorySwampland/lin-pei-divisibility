@@ -1,5 +1,7 @@
 # Odd next-boundary mixed theorem
 
+The later [mixed-block completion](mixed-block-completion.md) proves $12\mid\dim V_n$ for every actual mixed $U_8/U_{16}$ extension, with no block-count or parity restriction. The scope and intermediate gaps described below belong to this earlier argument; they are no longer gaps in mixed-family divisibility.
+
 The full [entry](../ENTRY.md), [problem](../input/problem.md), and Markdown skill were read. This note extends the [nine-block theorem](nine-block-charge168.md) to the next entire odd boundary.
 
 For odd $n$, every actual holomorphic mixed extension with $N=n+2$ satisfies

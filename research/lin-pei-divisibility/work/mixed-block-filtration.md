@@ -1,5 +1,7 @@
 # Mixed block filtration
 
+The later [mixed-block completion](mixed-block-completion.md) proves $12\mid\dim V_n$ for every actual mixed $U_8/U_{16}$ extension, with no block-count or parity restriction. The scope and intermediate gaps described below belong to this earlier argument; they are no longer gaps in mixed-family divisibility.
+
 The full [entry](../ENTRY.md), the new [incidence](isotropic-incidence.md) and [cutoff](isotropic-cutoff.md) records, and the Markdown skill were read on 2026-09-29. This note extends the reviewed [Reed–Muller block theorem](reed-muller-extension.md) to an additional standard framed block. It also gives an actual quadratic-module obstruction to strengthening the same filtration merely by imposing total singularity. The exact VOA class remains that in [the problem](../input/problem.md).
 
 ## Result

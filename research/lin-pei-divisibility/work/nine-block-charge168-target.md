@@ -1,5 +1,7 @@
 # Nine-block target at charge 168
 
+The later [mixed-block completion](mixed-block-completion.md) proves $12\mid\dim V_n$ for every actual mixed $U_8/U_{16}$ extension, with no block-count or parity restriction. The scope and intermediate gaps described below belong to this earlier argument; they are no longer gaps in mixed-family divisibility.
+
 The full [entry](../ENTRY.md), [problem](../input/problem.md), and Markdown skill were read. This note derives the next exact obstruction after the [seven-block charge-120 theorem](seven-block-charge120.md). It does not prove its vanishing or a new divisor.
 
 The later [nine-block theorem](nine-block-charge168.md) proves this obstruction zero and establishes $12\mid\dim V_7$ for the stated actual mixed presentation. The reduction below is retained as the independently checked Fourier and filtration input to that theorem.
