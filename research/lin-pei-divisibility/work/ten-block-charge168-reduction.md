@@ -1,6 +1,6 @@
 # Ten charge-sixteen blocks at charge 168
 
-The full [entry](../ENTRY.md), fixed problem, actual module coordinates, the [seven-block proof](seven-block-charge120.md), and Markdown skill were read for this continuation. This note gives the precise remaining paired correction at $(n,M,N)=(7,1,10)$ and proves the odd-dimensional summation formula it requires. It does not establish four-divisibility of that correction or the Lin–Pei target for this new case.
+The full [entry](../ENTRY.md), fixed problem, actual module coordinates, the [seven-block proof](seven-block-charge120.md), and Markdown skill were read for this continuation. This note gives the precise paired correction at $(n,M,N)=(7,1,10)$ and proves the odd-dimensional summation formula it requires. The subsequent [symmetric certificate](ten-block-charge168-certificate.md) removes every correction whose support has dimension at least sixty. The remaining support and conditional theorem below isolate the still-open dimension-fifty-nine case; the full Lin–Pei target for this presentation is not yet established.
 
 ## Critical reduction
 
@@ -324,6 +324,44 @@ The complete polar target is now symmetric in the nine residual forms. Before mu
 
 each of size 2,520. Its first term remains the 84-element orbit $(2,2,2,2,2,2,6,6,6)$. This symmetrization is available because the number of removable factors is five; it does not justify summing an even number of choices in the earlier six-form case.
 
+The [explicit sixteen-orbit certificate](ten-block-charge168-certificate.md) proves that this symmetric weight-thirty target belongs to the ideal $(\Gamma_6,\Gamma_8,\Gamma_{16})$. Those generators vanish because the sum of the nine residual forms has rank at most ten. It follows that every correction with $r=60$ vanishes modulo four. Together with the filtration result at $r\ge61$, only $r=59$ remains.
+
+## Remaining support
+
+The dimension bound (5) has an exact geometric form. In the ambient actual module space let
+
+\[
+\mathcal D_f=A_{16,f}\oplus\bigoplus_{i\ne f}P_i,
+\qquad \dim\mathcal D_f=18+9\cdot2=36.
+\]
+
+The space imposing the support conditions in (5) is $\mathcal D_f^\perp$. Since $L=L^\perp$, the pairing map from $L$ to $\mathcal D_f^*$ has rank $36-\dim(L\cap\mathcal D_f)$. Hence
+
+\[
+\boxed{\dim K_f=59+\dim(L\cap\mathcal D_f).}
+\tag{22}
+\]
+
+In particular the remaining minimal support $r=59$ forces $L\cap\mathcal D_f=0$. Its intersection with the radical $\bigoplus_{i\ne f}P_i$ is therefore also zero. A translation fiber from that radical cannot supply another factor two in this minimal case.
+
+Equations (4), (22), and the even-boundary certificate give the conditional theorem
+
+\[
+\boxed{
+L\cap\mathcal D_f\ne0\text{ for every }f
+\quad\Longrightarrow\quad12\mid\dim V_7.}
+\tag{23}
+\]
+
+Indeed every fixed-$f$ correction then has support dimension at least sixty and is divisible by four. The framed factor three supplies the remaining divisor. Put $P_{\rm tot}=\bigoplus_{i=1}^{10}P_i$. Since $P_{\rm tot}\subset\mathcal D_f$ for every $f$, a particularly simple sufficient condition is
+
+\[
+\boxed{L\cap P_{\rm tot}\ne0\quad\Longrightarrow\quad12\mid\dim V_7.}
+\tag{24}
+\]
+
+For a general extension, (4) may now be restricted to those $f$ with $L\cap\mathcal D_f=0$. If $\Phi_f\in\mathbb F_2$ denotes the odd functional in the first line of (17), the corresponding correction is $T_f+W_f\equiv2\Phi_f\pmod4$, with the actual local symbols and pullback maps retained. Thus that correction vanishes modulo four exactly when $\Phi_f=0$. Neither (23) nor (24) asserts that these intersections must be nonzero for every extension.
+
 ## Check and limitation
 
 The [companion program](ten_block_charge168_reduction_check.py) checks every pattern and normalization above, the universal summation formula and integral trace kernel on 254 filtration basis elements, all 1,024 basis products in five variables, 384 integral and reduced XOR pullbacks, all local finite differences, the explicit transvection coefficient, the extraction of (20), and the five-choice symmetrization. These checks support exact proofs (10), (14a), (16a), and (17a); they do not sample or construct a counterexample to the VOA divisibility statement. Run
@@ -332,6 +370,6 @@ The [companion program](ten_block_charge168_reduction_check.py) checks every pat
 uv run research/lin-pei-divisibility/work/ten_block_charge168_reduction_check.py
 ```
 
-The unresolved task is to prove that the paired functional (17), or its sum over the ten choices of $f$, vanishes for every actual extension. The odd-dimensional case requires the additional coordinate data in (18), while the even-dimensional case has the separate polar expression (20), optionally replaced by its symmetric version. Neither has been declared zero here.
+The [certificate replay](ten_block_charge168_certificate_check.py) separately checks all 464 weight-thirty output orbits against the saved sixteen-orbit identity. Its three checks pass. The unresolved task is now only to prove that the dimension-fifty-nine functional in (17), or its sum over the choices of $f$ surviving (22), vanishes for every actual extension. It requires the additional coordinate data in (18).
 
-The `u16_pair_review` agent independently derived the odd-sum formula, the full integral algebra and trace kernel, then read the complete saved reduction and ran all five checks successfully. The research lead also independently passed the complete reduction, integral model, and checker. The review corrected only the table's reference to its middle column and preserved the unresolved boundary identities.
+The `u16_pair_review` agent independently derived the odd-sum formula, the full integral algebra and trace kernel, then read the complete saved reduction and ran all five checks successfully. The research lead also independently passed the complete reduction, integral model, and checker. The `reed_muller_review` agent and research lead passed the later certificate pointer, exact support dimension, and conditional coverage in (22)–(24). The review clarified the table's reference to its middle column and the factor two converting the remaining odd functional to its correction modulo four. The unresolved dimension-fifty-nine case is retained.
