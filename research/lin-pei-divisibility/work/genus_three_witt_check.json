@@ -1,0 +1,143 @@
+{
+  "input_sha256": "f08f87d23066a09ce3dce218ff5cc01384e5c56d19cab6d414505c4eef8a1aae",
+  "source_sha256": "e612997a4572ff8f27bc2f35e983fd390e659f22ab8be2b312996f6ada690b81",
+  "diagonal_cutoff": 3,
+  "total_witt_diagonal_triples_checked": 1216,
+  "positive_semidefinite_indices_and_unique_integer_rows_checked": true,
+  "generator": [
+    {
+      "name": "Alpha4",
+      "support": 8512,
+      "bounded_coefficient_gcd": "14",
+      "witt_diagonal_triples_checked": 64,
+      "result": "PASS"
+    },
+    {
+      "name": "Alpha6",
+      "support": 8512,
+      "bounded_coefficient_gcd": "8",
+      "witt_diagonal_triples_checked": 64,
+      "result": "PASS"
+    },
+    {
+      "name": "Alpha10",
+      "support": 8472,
+      "bounded_coefficient_gcd": "393216",
+      "witt_diagonal_triples_checked": 64,
+      "result": "PASS"
+    },
+    {
+      "name": "Alpha12",
+      "support": 7701,
+      "bounded_coefficient_gcd": "2097152",
+      "witt_diagonal_triples_checked": 64,
+      "result": "PASS"
+    },
+    {
+      "name": "Alpha12p",
+      "support": 8472,
+      "bounded_coefficient_gcd": "32768",
+      "witt_diagonal_triples_checked": 64,
+      "result": "PASS"
+    },
+    {
+      "name": "Beta14",
+      "support": 7701,
+      "bounded_coefficient_gcd": "2097152",
+      "witt_diagonal_triples_checked": 64,
+      "result": "PASS"
+    },
+    {
+      "name": "Alpha16",
+      "support": 8472,
+      "bounded_coefficient_gcd": "16384",
+      "witt_diagonal_triples_checked": 64,
+      "result": "PASS"
+    },
+    {
+      "name": "Beta16",
+      "support": 7701,
+      "bounded_coefficient_gcd": "524288",
+      "witt_diagonal_triples_checked": 64,
+      "result": "PASS"
+    },
+    {
+      "name": "Chi18",
+      "support": 2396,
+      "bounded_coefficient_gcd": "268435456",
+      "witt_diagonal_triples_checked": 64,
+      "result": "PASS"
+    },
+    {
+      "name": "Alpha18",
+      "support": 8472,
+      "bounded_coefficient_gcd": "32768",
+      "witt_diagonal_triples_checked": 64,
+      "result": "PASS"
+    },
+    {
+      "name": "Alpha20",
+      "support": 5284,
+      "bounded_coefficient_gcd": "16777216",
+      "witt_diagonal_triples_checked": 64,
+      "result": "PASS"
+    },
+    {
+      "name": "Gamma20",
+      "support": 2396,
+      "bounded_coefficient_gcd": "38654705664",
+      "witt_diagonal_triples_checked": 64,
+      "result": "PASS"
+    },
+    {
+      "name": "Beta22",
+      "support": 2396,
+      "bounded_coefficient_gcd": "274877906944",
+      "witt_diagonal_triples_checked": 64,
+      "result": "PASS"
+    },
+    {
+      "name": "Beta22p",
+      "support": 5000,
+      "bounded_coefficient_gcd": "4294967296",
+      "witt_diagonal_triples_checked": 64,
+      "result": "PASS"
+    },
+    {
+      "name": "Alpha24",
+      "support": 5284,
+      "bounded_coefficient_gcd": "134217728",
+      "witt_diagonal_triples_checked": 64,
+      "result": "PASS"
+    },
+    {
+      "name": "Gamma24",
+      "support": 2380,
+      "bounded_coefficient_gcd": "34359738368",
+      "witt_diagonal_triples_checked": 64,
+      "result": "PASS"
+    },
+    {
+      "name": "Gamma26",
+      "support": 2380,
+      "bounded_coefficient_gcd": "17179869184",
+      "witt_diagonal_triples_checked": 64,
+      "result": "PASS"
+    },
+    {
+      "name": "Chi28",
+      "support": 303,
+      "bounded_coefficient_gcd": "422212465065984",
+      "witt_diagonal_triples_checked": 64,
+      "result": "PASS"
+    },
+    {
+      "name": "Alpha30",
+      "support": 1348,
+      "bounded_coefficient_gcd": "274877906944",
+      "witt_diagonal_triples_checked": 64,
+      "result": "PASS"
+    }
+  ],
+  "result": "PASS"
+}

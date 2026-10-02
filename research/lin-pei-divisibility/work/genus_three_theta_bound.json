@@ -1,0 +1,1670 @@
+{
+  "source_sha256": "e612997a4572ff8f27bc2f35e983fd390e659f22ab8be2b312996f6ada690b81",
+  "diagonal_cutoff": 3,
+  "maximum_theta_degree": 60,
+  "maximum_row_count": 3387774105,
+  "maximum_row_degree_and_odd_count": [
+    60,
+    0
+  ],
+  "partial_product_l1_bound": "38881528753552025523566207625",
+  "generator_accumulation_l1_bound": "3527332288522239755497926355740000",
+  "orbit_numerator_before_division_by_six_bound": "21163993731133438532987558134440000",
+  "signed_128_bit_arithmetic_certified": true,
+  "generator": [
+    {
+      "name": "Alpha4",
+      "weight": 4,
+      "source_terms": 945,
+      "feasible_terms": 945,
+      "minimum_diagonal_histogram": [
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            0,
+            0
+          ],
+          "terms": 14
+        },
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            0,
+            4
+          ],
+          "terms": 72
+        },
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            0,
+            8
+          ],
+          "terms": 3
+        },
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            4,
+            4
+          ],
+          "terms": 276
+        },
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            4,
+            8
+          ],
+          "terms": 24
+        },
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            8,
+            8
+          ],
+          "terms": 3
+        },
+        {
+          "sorted_scaled_diagonal": [
+            4,
+            4,
+            4
+          ],
+          "terms": 420
+        },
+        {
+          "sorted_scaled_diagonal": [
+            4,
+            4,
+            8
+          ],
+          "terms": 120
+        },
+        {
+          "sorted_scaled_diagonal": [
+            4,
+            8,
+            8
+          ],
+          "terms": 12
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            8,
+            8
+          ],
+          "terms": 1
+        }
+      ],
+      "absolute_coefficient_sum_bound": "367739618353326",
+      "bound_bits": 49
+    },
+    {
+      "name": "Alpha6",
+      "weight": 6,
+      "source_terms": 1080,
+      "feasible_terms": 1080,
+      "minimum_diagonal_histogram": [
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            0,
+            0
+          ],
+          "terms": 8
+        },
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            0,
+            4
+          ],
+          "terms": 24
+        },
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            0,
+            8
+          ],
+          "terms": 24
+        },
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            4,
+            4
+          ],
+          "terms": 72
+        },
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            4,
+            8
+          ],
+          "terms": 96
+        },
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            8,
+            8
+          ],
+          "terms": 72
+        },
+        {
+          "sorted_scaled_diagonal": [
+            4,
+            4,
+            4
+          ],
+          "terms": 136
+        },
+        {
+          "sorted_scaled_diagonal": [
+            4,
+            4,
+            8
+          ],
+          "terms": 240
+        },
+        {
+          "sorted_scaled_diagonal": [
+            4,
+            8,
+            8
+          ],
+          "terms": 288
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            8,
+            8
+          ],
+          "terms": 120
+        }
+      ],
+      "absolute_coefficient_sum_bound": "1021082980788461512",
+      "bound_bits": 60
+    },
+    {
+      "name": "Alpha10",
+      "weight": 10,
+      "source_terms": 30240,
+      "feasible_terms": 30240,
+      "minimum_diagonal_histogram": [
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            8,
+            8
+          ],
+          "terms": 1440
+        },
+        {
+          "sorted_scaled_diagonal": [
+            4,
+            8,
+            8
+          ],
+          "terms": 1176
+        },
+        {
+          "sorted_scaled_diagonal": [
+            4,
+            8,
+            12
+          ],
+          "terms": 240
+        },
+        {
+          "sorted_scaled_diagonal": [
+            4,
+            12,
+            12
+          ],
+          "terms": 24
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            8,
+            8
+          ],
+          "terms": 10512
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            8,
+            12
+          ],
+          "terms": 11112
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            8,
+            16
+          ],
+          "terms": 528
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            12,
+            12
+          ],
+          "terms": 3840
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            12,
+            16
+          ],
+          "terms": 672
+        },
+        {
+          "sorted_scaled_diagonal": [
+            12,
+            12,
+            12
+          ],
+          "terms": 456
+        },
+        {
+          "sorted_scaled_diagonal": [
+            12,
+            12,
+            16
+          ],
+          "terms": 240
+        }
+      ],
+      "absolute_coefficient_sum_bound": "960070687668236816744448",
+      "bound_bits": 80
+    },
+    {
+      "name": "Alpha12",
+      "weight": 12,
+      "source_terms": 336,
+      "feasible_terms": 336,
+      "minimum_diagonal_histogram": [
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            8,
+            8
+          ],
+          "terms": 132
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            8,
+            16
+          ],
+          "terms": 120
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            8,
+            24
+          ],
+          "terms": 12
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            16,
+            16
+          ],
+          "terms": 36
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            16,
+            24
+          ],
+          "terms": 24
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            16,
+            24
+          ],
+          "terms": 12
+        }
+      ],
+      "absolute_coefficient_sum_bound": "340548325302113459503104",
+      "bound_bits": 79
+    },
+    {
+      "name": "Alpha12p",
+      "weight": 12,
+      "source_terms": 945,
+      "feasible_terms": 945,
+      "minimum_diagonal_histogram": [
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            8,
+            8
+          ],
+          "terms": 30
+        },
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            8,
+            16
+          ],
+          "terms": 12
+        },
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            16,
+            16
+          ],
+          "terms": 3
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            8,
+            8
+          ],
+          "terms": 38
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            8,
+            12
+          ],
+          "terms": 240
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            8,
+            16
+          ],
+          "terms": 12
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            12,
+            12
+          ],
+          "terms": 288
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            12,
+            16
+          ],
+          "terms": 96
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            16,
+            16
+          ],
+          "terms": 6
+        },
+        {
+          "sorted_scaled_diagonal": [
+            12,
+            12,
+            12
+          ],
+          "terms": 120
+        },
+        {
+          "sorted_scaled_diagonal": [
+            12,
+            12,
+            16
+          ],
+          "terms": 72
+        },
+        {
+          "sorted_scaled_diagonal": [
+            12,
+            16,
+            16
+          ],
+          "terms": 24
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            16,
+            16
+          ],
+          "terms": 4
+        }
+      ],
+      "absolute_coefficient_sum_bound": "859094406964271473623040",
+      "bound_bits": 80
+    },
+    {
+      "name": "Beta14",
+      "weight": 14,
+      "source_terms": 4320,
+      "feasible_terms": 4320,
+      "minimum_diagonal_histogram": [
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            8,
+            8
+          ],
+          "terms": 272
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            8,
+            12
+          ],
+          "terms": 336
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            8,
+            16
+          ],
+          "terms": 576
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            12,
+            12
+          ],
+          "terms": 240
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            12,
+            16
+          ],
+          "terms": 576
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            16,
+            16
+          ],
+          "terms": 864
+        },
+        {
+          "sorted_scaled_diagonal": [
+            12,
+            12,
+            12
+          ],
+          "terms": 112
+        },
+        {
+          "sorted_scaled_diagonal": [
+            12,
+            12,
+            16
+          ],
+          "terms": 288
+        },
+        {
+          "sorted_scaled_diagonal": [
+            12,
+            16,
+            16
+          ],
+          "terms": 576
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            16,
+            16
+          ],
+          "terms": 480
+        }
+      ],
+      "absolute_coefficient_sum_bound": "44866671217396056640716800",
+      "bound_bits": 86
+    },
+    {
+      "name": "Alpha16",
+      "weight": 16,
+      "source_terms": 3780,
+      "feasible_terms": 3780,
+      "minimum_diagonal_histogram": [
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            8,
+            8
+          ],
+          "terms": 12
+        },
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            8,
+            12
+          ],
+          "terms": 24
+        },
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            8,
+            16
+          ],
+          "terms": 24
+        },
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            12,
+            12
+          ],
+          "terms": 36
+        },
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            12,
+            16
+          ],
+          "terms": 48
+        },
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            16,
+            16
+          ],
+          "terms": 36
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            8,
+            8
+          ],
+          "terms": 16
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            8,
+            12
+          ],
+          "terms": 12
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            8,
+            16
+          ],
+          "terms": 108
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            12,
+            12
+          ],
+          "terms": 24
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            12,
+            16
+          ],
+          "terms": 192
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            16,
+            16
+          ],
+          "terms": 504
+        },
+        {
+          "sorted_scaled_diagonal": [
+            12,
+            12,
+            12
+          ],
+          "terms": 44
+        },
+        {
+          "sorted_scaled_diagonal": [
+            12,
+            12,
+            16
+          ],
+          "terms": 312
+        },
+        {
+          "sorted_scaled_diagonal": [
+            12,
+            16,
+            16
+          ],
+          "terms": 1008
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            16,
+            16
+          ],
+          "terms": 1380
+        }
+      ],
+      "absolute_coefficient_sum_bound": "211871853249476734617387008",
+      "bound_bits": 88
+    },
+    {
+      "name": "Beta16",
+      "weight": 16,
+      "source_terms": 7560,
+      "feasible_terms": 7560,
+      "minimum_diagonal_histogram": [
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            8,
+            8
+          ],
+          "terms": 32
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            8,
+            12
+          ],
+          "terms": 96
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            8,
+            16
+          ],
+          "terms": 168
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            12,
+            12
+          ],
+          "terms": 192
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            12,
+            16
+          ],
+          "terms": 576
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            16,
+            16
+          ],
+          "terms": 768
+        },
+        {
+          "sorted_scaled_diagonal": [
+            12,
+            12,
+            12
+          ],
+          "terms": 192
+        },
+        {
+          "sorted_scaled_diagonal": [
+            12,
+            12,
+            16
+          ],
+          "terms": 960
+        },
+        {
+          "sorted_scaled_diagonal": [
+            12,
+            16,
+            16
+          ],
+          "terms": 2208
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            16,
+            16
+          ],
+          "terms": 2368
+        }
+      ],
+      "absolute_coefficient_sum_bound": "423463025918418667993825280",
+      "bound_bits": 89
+    },
+    {
+      "name": "Chi18",
+      "weight": 18,
+      "source_terms": 1,
+      "feasible_terms": 1,
+      "minimum_diagonal_histogram": [
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            16,
+            16
+          ],
+          "terms": 1
+        }
+      ],
+      "absolute_coefficient_sum_bound": "153499145246098774294528",
+      "bound_bits": 78
+    },
+    {
+      "name": "Alpha18",
+      "weight": 18,
+      "source_terms": 7560,
+      "feasible_terms": 7560,
+      "minimum_diagonal_histogram": [
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            8,
+            8
+          ],
+          "terms": 24
+        },
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            8,
+            12
+          ],
+          "terms": 48
+        },
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            8,
+            20
+          ],
+          "terms": 48
+        },
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            12,
+            12
+          ],
+          "terms": 72
+        },
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            12,
+            20
+          ],
+          "terms": 96
+        },
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            20,
+            20
+          ],
+          "terms": 72
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            8,
+            8
+          ],
+          "terms": 32
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            8,
+            12
+          ],
+          "terms": 24
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            8,
+            16
+          ],
+          "terms": 96
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            8,
+            20
+          ],
+          "terms": 120
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            12,
+            12
+          ],
+          "terms": 48
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            12,
+            16
+          ],
+          "terms": 192
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            12,
+            20
+          ],
+          "terms": 192
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            16,
+            16
+          ],
+          "terms": 192
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            16,
+            20
+          ],
+          "terms": 384
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            20,
+            20
+          ],
+          "terms": 432
+        },
+        {
+          "sorted_scaled_diagonal": [
+            12,
+            12,
+            12
+          ],
+          "terms": 88
+        },
+        {
+          "sorted_scaled_diagonal": [
+            12,
+            12,
+            16
+          ],
+          "terms": 288
+        },
+        {
+          "sorted_scaled_diagonal": [
+            12,
+            12,
+            20
+          ],
+          "terms": 336
+        },
+        {
+          "sorted_scaled_diagonal": [
+            12,
+            16,
+            16
+          ],
+          "terms": 384
+        },
+        {
+          "sorted_scaled_diagonal": [
+            12,
+            16,
+            20
+          ],
+          "terms": 768
+        },
+        {
+          "sorted_scaled_diagonal": [
+            12,
+            20,
+            20
+          ],
+          "terms": 864
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            16,
+            16
+          ],
+          "terms": 192
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            16,
+            20
+          ],
+          "terms": 576
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            20,
+            20
+          ],
+          "terms": 1152
+        },
+        {
+          "sorted_scaled_diagonal": [
+            20,
+            20,
+            20
+          ],
+          "terms": 840
+        }
+      ],
+      "absolute_coefficient_sum_bound": "1267329445309772399965110272",
+      "bound_bits": 91
+    },
+    {
+      "name": "Alpha20",
+      "weight": 20,
+      "source_terms": 63,
+      "feasible_terms": 63,
+      "minimum_diagonal_histogram": [
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            16,
+            16
+          ],
+          "terms": 3
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            16,
+            16
+          ],
+          "terms": 4
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            16,
+            20
+          ],
+          "terms": 24
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            20,
+            20
+          ],
+          "terms": 24
+        },
+        {
+          "sorted_scaled_diagonal": [
+            20,
+            20,
+            20
+          ],
+          "terms": 8
+        }
+      ],
+      "absolute_coefficient_sum_bound": "16616440666733755949383680",
+      "bound_bits": 84
+    },
+    {
+      "name": "Gamma20",
+      "weight": 20,
+      "source_terms": 7560,
+      "feasible_terms": 7560,
+      "minimum_diagonal_histogram": [
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            16,
+            16
+          ],
+          "terms": 1632
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            16,
+            20
+          ],
+          "terms": 2664
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            20,
+            20
+          ],
+          "terms": 2376
+        },
+        {
+          "sorted_scaled_diagonal": [
+            20,
+            20,
+            20
+          ],
+          "terms": 888
+        }
+      ],
+      "absolute_coefficient_sum_bound": "1813058037730403715303604224",
+      "bound_bits": 91
+    },
+    {
+      "name": "Beta22",
+      "weight": 22,
+      "source_terms": 30240,
+      "feasible_terms": 24768,
+      "minimum_diagonal_histogram": [
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            16,
+            16
+          ],
+          "terms": 5048
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            16,
+            20
+          ],
+          "terms": 4512
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            16,
+            24
+          ],
+          "terms": 5856
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            20,
+            20
+          ],
+          "terms": 1968
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            20,
+            24
+          ],
+          "terms": 3552
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            24,
+            24
+          ],
+          "terms": 2136
+        },
+        {
+          "sorted_scaled_diagonal": [
+            20,
+            20,
+            20
+          ],
+          "terms": 352
+        },
+        {
+          "sorted_scaled_diagonal": [
+            20,
+            20,
+            24
+          ],
+          "terms": 672
+        },
+        {
+          "sorted_scaled_diagonal": [
+            20,
+            24,
+            24
+          ],
+          "terms": 672
+        }
+      ],
+      "absolute_coefficient_sum_bound": "10226674403920691532700581888",
+      "bound_bits": 94
+    },
+    {
+      "name": "Beta22p",
+      "weight": 22,
+      "source_terms": 90720,
+      "feasible_terms": 90720,
+      "minimum_diagonal_histogram": [
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            16,
+            16
+          ],
+          "terms": 1872
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            16,
+            20
+          ],
+          "terms": 672
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            16,
+            24
+          ],
+          "terms": 1056
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            20,
+            20
+          ],
+          "terms": 96
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            20,
+            24
+          ],
+          "terms": 288
+        },
+        {
+          "sorted_scaled_diagonal": [
+            8,
+            24,
+            24
+          ],
+          "terms": 336
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            16,
+            16
+          ],
+          "terms": 2232
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            16,
+            20
+          ],
+          "terms": 12000
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            16,
+            24
+          ],
+          "terms": 4488
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            20,
+            20
+          ],
+          "terms": 17760
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            20,
+            24
+          ],
+          "terms": 14688
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            24,
+            24
+          ],
+          "terms": 4488
+        },
+        {
+          "sorted_scaled_diagonal": [
+            20,
+            20,
+            20
+          ],
+          "terms": 8736
+        },
+        {
+          "sorted_scaled_diagonal": [
+            20,
+            20,
+            24
+          ],
+          "terms": 11808
+        },
+        {
+          "sorted_scaled_diagonal": [
+            20,
+            24,
+            24
+          ],
+          "terms": 7776
+        },
+        {
+          "sorted_scaled_diagonal": [
+            24,
+            24,
+            24
+          ],
+          "terms": 2424
+        }
+      ],
+      "absolute_coefficient_sum_bound": "24982584154754809561777963008",
+      "bound_bits": 95
+    },
+    {
+      "name": "Alpha24",
+      "weight": 24,
+      "source_terms": 1260,
+      "feasible_terms": 556,
+      "minimum_diagonal_histogram": [
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            16,
+            16
+          ],
+          "terms": 24
+        },
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            16,
+            24
+          ],
+          "terms": 24
+        },
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            24,
+            24
+          ],
+          "terms": 12
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            16,
+            16
+          ],
+          "terms": 32
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            16,
+            20
+          ],
+          "terms": 96
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            16,
+            24
+          ],
+          "terms": 12
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            20,
+            20
+          ],
+          "terms": 96
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            20,
+            24
+          ],
+          "terms": 96
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            24,
+            24
+          ],
+          "terms": 24
+        },
+        {
+          "sorted_scaled_diagonal": [
+            20,
+            20,
+            20
+          ],
+          "terms": 32
+        },
+        {
+          "sorted_scaled_diagonal": [
+            20,
+            20,
+            24
+          ],
+          "terms": 48
+        },
+        {
+          "sorted_scaled_diagonal": [
+            20,
+            24,
+            24
+          ],
+          "terms": 48
+        },
+        {
+          "sorted_scaled_diagonal": [
+            24,
+            24,
+            24
+          ],
+          "terms": 12
+        }
+      ],
+      "absolute_coefficient_sum_bound": "678764215312014297100451840",
+      "bound_bits": 90
+    },
+    {
+      "name": "Gamma24",
+      "weight": 24,
+      "source_terms": 11340,
+      "feasible_terms": 11340,
+      "minimum_diagonal_histogram": [
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            16,
+            16
+          ],
+          "terms": 96
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            16,
+            20
+          ],
+          "terms": 384
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            16,
+            24
+          ],
+          "terms": 336
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            20,
+            20
+          ],
+          "terms": 840
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            20,
+            24
+          ],
+          "terms": 1296
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            24,
+            24
+          ],
+          "terms": 996
+        },
+        {
+          "sorted_scaled_diagonal": [
+            20,
+            20,
+            20
+          ],
+          "terms": 792
+        },
+        {
+          "sorted_scaled_diagonal": [
+            20,
+            20,
+            24
+          ],
+          "terms": 2112
+        },
+        {
+          "sorted_scaled_diagonal": [
+            20,
+            24,
+            24
+          ],
+          "terms": 3000
+        },
+        {
+          "sorted_scaled_diagonal": [
+            24,
+            24,
+            24
+          ],
+          "terms": 1488
+        }
+      ],
+      "absolute_coefficient_sum_bound": "1734618174001759941329682432",
+      "bound_bits": 91
+    },
+    {
+      "name": "Gamma26",
+      "weight": 26,
+      "source_terms": 22680,
+      "feasible_terms": 15384,
+      "minimum_diagonal_histogram": [
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            16,
+            16
+          ],
+          "terms": 48
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            16,
+            20
+          ],
+          "terms": 240
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            16,
+            24
+          ],
+          "terms": 264
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            20,
+            20
+          ],
+          "terms": 288
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            20,
+            24
+          ],
+          "terms": 1344
+        },
+        {
+          "sorted_scaled_diagonal": [
+            16,
+            24,
+            24
+          ],
+          "terms": 1584
+        },
+        {
+          "sorted_scaled_diagonal": [
+            20,
+            20,
+            20
+          ],
+          "terms": 192
+        },
+        {
+          "sorted_scaled_diagonal": [
+            20,
+            20,
+            24
+          ],
+          "terms": 1488
+        },
+        {
+          "sorted_scaled_diagonal": [
+            20,
+            24,
+            24
+          ],
+          "terms": 5112
+        },
+        {
+          "sorted_scaled_diagonal": [
+            24,
+            24,
+            24
+          ],
+          "terms": 4824
+        }
+      ],
+      "absolute_coefficient_sum_bound": "1713035773958228127982288896",
+      "bound_bits": 91
+    },
+    {
+      "name": "Chi28",
+      "weight": 28,
+      "source_terms": 135,
+      "feasible_terms": 98,
+      "minimum_diagonal_histogram": [
+        {
+          "sorted_scaled_diagonal": [
+            24,
+            24,
+            24
+          ],
+          "terms": 98
+        }
+      ],
+      "absolute_coefficient_sum_bound": "462791915321225230942208",
+      "bound_bits": 79
+    },
+    {
+      "name": "Alpha30",
+      "weight": 30,
+      "source_terms": 1260,
+      "feasible_terms": 140,
+      "minimum_diagonal_histogram": [
+        {
+          "sorted_scaled_diagonal": [
+            0,
+            24,
+            24
+          ],
+          "terms": 60
+        },
+        {
+          "sorted_scaled_diagonal": [
+            24,
+            24,
+            24
+          ],
+          "terms": 80
+        }
+      ],
+      "absolute_coefficient_sum_bound": "57592207556979880078868480",
+      "bound_bits": 86
+    }
+  ]
+}

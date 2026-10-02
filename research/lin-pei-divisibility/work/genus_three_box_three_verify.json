@@ -1,0 +1,12 @@
+{
+  "result": "PASS",
+  "input_sha256": "f08f87d23066a09ce3dce218ff5cc01384e5c56d19cab6d414505c4eef8a1aae",
+  "certificate_sha256": "098e21ac9d8a31db6f069b348486e257f5ea9f482b147d8ca322c6f52d5dc145",
+  "source_sha256": "e612997a4572ff8f27bc2f35e983fd390e659f22ab8be2b312996f6ada690b81",
+  "spanning_columns_checked": 102,
+  "nonzero_certificate_rows": 93,
+  "common_odd_denominator": 55,
+  "identity": "55 lambda = 32 sum_T n_T a(T), with integer n_T",
+  "direct_full_box_functional_and_source_CM_agree": true,
+  "scope": "Functional identity only; no determining-box or global-integrality claim."
+}

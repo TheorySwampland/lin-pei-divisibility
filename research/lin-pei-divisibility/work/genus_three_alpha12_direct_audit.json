@@ -1,0 +1,41 @@
+{
+  "generator": "Alpha12",
+  "normalization": "raw LR bold, unscaled",
+  "source_member": "anc/SiegelMF.txt",
+  "input_source_sha256": "e612997a4572ff8f27bc2f35e983fd390e659f22ab8be2b312996f6ada690b81",
+  "source_monomials": 336,
+  "methodology": [
+    "Independently parse all 336 positive source monomials, each containing six fourth powers; independently read letter-to-characteristic numbering from the source header, reducing 64 to 0.",
+    "Expand each theta characteristic directly as the sum over v congruent to upper characteristic modulo 2, with exact sign i^(v dot lower characteristic).",
+    "Compute fourth powers by four sequential theta convolutions; multiply the six factors separately for every source monomial.",
+    "Use six-coordinate std::array<int,6> dictionary keys and coordinatewise addition, with signed 128-bit integer coefficients; no packed-key addition.",
+    "Use nonnegative residual diagonal exponents only for valid truncation. No lower-characteristic sign shortcut, translation trace, permutation orbit, or source-monomial orbit reduction.",
+    "Sum all 336 monomial expansions, verify that every surviving row has integral Fourier exponents, and compare the complete exact row dictionary with the optimized box3 output restricted to diagonal cutoff2."
+  ],
+  "diagonal_cutoff": 2,
+  "nonzero_support": 856,
+  "fractional_rows": 0,
+  "coefficient_gcd": 2097152,
+  "full_rowwise_comparison_pass": true,
+  "optimized_comparison_path": "genus_three_raw_box3.json:generator.Alpha12",
+  "source_script_paths": [
+    "genus_three_alpha12_direct_audit.cpp"
+  ],
+  "source_term_input_path": "genus_three_alpha12_direct_terms.txt",
+  "result_path": "genus_three_alpha12_direct_box2.txt",
+  "result_sha256": "c99eda5a72f44f913cc6e0cdb2cc3ab0c6fc3ab57a4b2291c473381e4f6df02d",
+  "cpp_sha256": "0f67f5433fecf7d6131ac1406ffcc25b099463ae175b08b0129938ff39a56c61",
+  "runtime_seconds": 4.91258,
+  "box3_arithmetic_audit": {
+    "absolute_total_l1_bound": 340548325302113459503104,
+    "bound_bits": 79,
+    "signed_integer_bits": 127,
+    "packed_key_safety": "At cutoff3 every partial physical Gram matrix has diagonal entries at most24, so every off-diagonal entry lies in [-24,24]. The byte packing with bias64 is carry/borrow-free on all accepted convolutions.",
+    "theta_enumeration_safety": "The bounds |v_i|<=5 include every theta vector that can contribute at cutoff3."
+  },
+  "source_url": "https://arxiv.org/src/1907.07431v3",
+  "source_term_input_sha256": "7b9d28b0653d8d785834f3b07993fc17fcde3d7ea1e3716380e4ec88746cdc8f",
+  "canonical_reproduction_pass": true,
+  "canonical_reproduction_seconds": 4.80385,
+  "optimized_comparison_sha256": "f08f87d23066a09ce3dce218ff5cc01384e5c56d19cab6d414505c4eef8a1aae"
+}
