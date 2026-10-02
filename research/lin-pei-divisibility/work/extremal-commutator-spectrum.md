@@ -152,7 +152,7 @@ k(a)=\frac{25}{24}h(a)-\frac1{24}a.
 \tag{13}
 \]
 
-The contraction defining \(h(a)\) is independent of the orthonormal basis. Since \(o(u[0]v)=[o(u),o(v)]\), (11)–(12) imply
+The zero mode of the contraction defining \(h(a)\) is independent of the orthonormal basis; bracket-zero products are antisymmetric only modulo bracket derivatives. Since \(o(u[0]v)=[o(u),o(v)]\), (11)–(12) imply
 
 \[
 o(h(a))|_{V_3}=H_a,\qquad
