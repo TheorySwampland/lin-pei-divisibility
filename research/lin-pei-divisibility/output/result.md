@@ -342,6 +342,14 @@ An [explicit sharp example](../work/order-eight-sharp-content-four.md) realizes 
 
 For full fixed and minus-lattice content eight with \(D_4\ge4\), the [fourth-twining reduction](../work/order-eight-content-eight.md) leaves a sharper exact condition. If \(n\equiv2\pmod4\), Lin–Pei is equivalent to \(48\mid P_L(0)\). For odd \(n\), that divisor already holds, and the remaining condition is \(P_L(0)/48+A_4/32\equiv0\pmod2\), where \(A_4\in32\mathbb Z\) is the actual critical coefficient of the \(g^4\)-twined product of two minus-lattice currents with pairing eight times an odd integer. Its vanishing and the defect-one branch remain open.
 
+The [shifted defect-one construction](../work/order-eight-odd-neighbor.md) gives a separate actual rank-120 family with full fixed and minus-lattice content eight and \(D_4=1\). It uses an explicit even neighbor of \((D_{12}^{+})^8\), a rank-24 even unimodular lattice \(B\) with a fourvolution, and a characteristic shift cancelling the standard lift's order doubling. If \(R\) is the number of roots of \(B\), its canonical orbifold satisfies
+
+\[
+\dim W_5=161540985140544+(R-720)94505733018\in24\mathbb Z.
+\]
+
+The exact fourth-sector projection gives \(\dim W_5=\dim U_5/2\); the final divisor uses \(4\mid R\). For \(B\) the Leech lattice, \(\dim W_5=93496857367584\) and \(W_1\) is \(D_{12}\) at level eight. The general defect-one branch remains open.
+
 The [fixed-kernel audit](../work/lattice-order-eight-kernel.md) refutes replacing full fixed content eight by surviving-kernel content eight in the auxiliary bound \(D\ge4\). Actual type-zero examples on \(E_8^9\) have scalar defects one and two, but four ground states per odd sector and total odd contribution 16. Their last-factor isometries contain Weyl actions, so they do not refute a further statement restricted to chamber-preserving normal forms. Neither violates Lin–Pei.
 
 Every actual type-zero order-nine lattice orbifold has \(8\mid\dim W_n\). The [order-nine projection theorem](../work/lattice-order-nine-projection.md) supplies \(24\mid\dim W_n\) when the underlying isometry has order nine and a \(\nu\)-invariant rank-four rational subspace has a basis in \(M_3=L\cap\ker(\nu^2+\nu+1)\) with Gram determinant prime to three, and either the primitive defect \(D\ge9\) or the primitive critical sectors vanish. For characteristic polynomial \(\Phi_1^r\Phi_3^s\Phi_9^t\), the cutoff is \(6s+2t>9r\); it holds when \(K=0\). The witness follows from \(v_3(\det M_3)<s\); in particular \(K=0,t<2n\) suffices. The proof retains individual selected \(g^3,g^6\) sectors through their partial-energy spectra. An actual rootless Leech family has genuine outer order nine, \(W_1=0\), and divisor 24; its first case has charge 96. Neither the witness nor the needed defect bound is asserted universally.
@@ -353,6 +361,14 @@ A separate [Leech elliptic theorem](../work/lattice-order-nine-leech.md) proves 
 For general fixed-point-free genuine order-nine lattice actions, the same note proves \(v_3(\det L^{\nu^3})\le2t\). It improves the sufficient projection range to \(t<12n/5\), with \(s+3t=12n\), and proves that each selected nonprimitive sector has three-divisible dimension at every integer grade. Primitive critical sectors vanish, so the remaining factor three in this general fixed-point-free case is confined to the actual untwisted invariant critical space.
 
 The [equivariant discriminant theorem](../work/order-nine-discriminant-gluing.md) strengthens this to \(t<3n\), equivalently \(s>t\). For the primitive third-root lattice \(F\), put \(A=\nu-\nu^2\) and \(d=\log_3|\Delta_F/A\Delta_F|\). Equivariant unimodular gluing gives \(d\le\min(s,t)\), and the alternating form \(B(u,Av)\bmod3\) has rank \(s-d\). The required Gram-unit witness exists exactly when \(d<s\). In the remaining numerical range \(t>3n\), all nonidentity twisted sectors lie above the critical grade; at \(t=3n\), the selected cube-ground contribution is already divisible by three. Thus the unresolved factor remains in the untwisted invariant critical space.
+
+The [exact order-nine residue](../work/lattice-order-nine-residue.md) gives
+
+\[
+9P_W(0)\equiv P_L(0)+8c_0\pmod{27},
+\]
+
+where the actual cube-twining character is \(Q(z)\), \(z=(\eta(\tau)/\eta(3\tau))^{12}\), and \(c_0=[z^0]Q\) is divisible by the cube-twisted defect \(D_h\). Every fixed-point-free type-zero order-nine seed has \(72\mid P_L(0)\). If \(D_h\ge27\), in particular if \(t\ge6\), the missing factor is exactly \(3\mid\dim W_n\iff27\mid P_L(0)\). For \(n\ge2\), that seed condition suffices for divisor 24 even in the small-defect case. This covers every such action on an orthogonal sum of at least two Niemeier lattices, allowing the action to mix factors, and diagonal actions on at least two arbitrary fixed-point-free type-zero order-nine seeds. In rootless rank 48, the residual \(s=t=6\) case is equivalent to \(27\mid N_4(L)\); its cube-fixed lattice has \(N_4(F)=27+D_h>0\), excluding a seed of minimum norm at least six in that branch.
 
 The [order-nine boundary theorem](../work/order-nine-elliptic-boundary.md) gives the exact remaining condition \(3\mid\dim(U^k)_n\) when \(3\nmid n\), for the specific canonical order-three quotient of \(U=V_L^{\operatorname{orb}(g^3)}\). An integral nonnegative formal sector deformation preserves the exact lattice seed character while changing the intermediate and final constants by 24 and 8. It retains full modular covariance and the first-step divisor, but has no asserted VOA realization. Thus those modular and coefficient conditions alone do not settle the remaining factor three.
 
@@ -564,6 +580,9 @@ uv run research/lin-pei-divisibility/work/extremal_symmetric_product_check.py
 uv run research/lin-pei-divisibility/work/extremal_quartic_anisotropy_check.py
 uv run research/lin-pei-divisibility/work/order_eight_sharp_content_four_check.py
 uv run research/lin-pei-divisibility/work/uniform_boundary_mixed_check.py
+uv run research/lin-pei-divisibility/work/extremal_grade_four_arithmetic_check.py
+uv run research/lin-pei-divisibility/work/extremal_descendant_filter_check.py
+uv run research/lin-pei-divisibility/work/order_eight_odd_neighbor_check.py
 ```
 
 The first checks powers of \(j\) and the formal primary multiplicities through exponent/grade 120; the second checks symmetric and cyclic formulas for 21 seeds through tensor multiplicity 8. The third passes 690 seed/group closure checks and the original 576 finite comparison checks. The fourth disproves the extrapolated mod-12 comparison: \(H=S_9,P=j+1\) gives residue 6 modulo 12, verified by two exact methods. The fifth compares two exact methods for 120 eta-parameter constant coefficients and checks the Leech and Leech-square inversion examples. The sixth checks 4,920 order-three numerical branches and an actual \(E_8^{12}\) orbifold whose two twisted sectors contribute 1,458 states at grade four; its total dimension is \(680708005704\), a multiple of 24. All six scripts passed their stated checks. The [comparison failure](../work/permutation-congruence.md) does not contradict satisfying-seed closure, since \(j+1\) fails the seed divisibility. The all-order conclusions above rest on written derivations and independent mathematical review, not finite extrapolation.
@@ -613,6 +632,8 @@ The general pattern check passes 70,328 feasible patterns and 828,596 subset siz
 The commutator-spectrum and symmetric-product checks also pass their exact projection, adjoint, modular-trace, dimension, and finite-grade characteristic-polynomial identities. Their independent reviews retain the conditional existence hypothesis and distinguish a bounded grade-three realization from a global arithmetic argument.
 
 Two further exact checks pass: the nonzero harmonic quartic trace and the sharp lattice construction, including all 4,096 gluing elements, the fixed-lattice indices, lift parity, conformal weight, and three defects. Both written arguments received independent complete reviews. The former is conditional on an actual extremal VOA; the latter constructs an actual satisfying lattice orbifold.
+
+The next-grade check passes the exact normal-order blocks, quadratic traces, and integral norm obstruction. The descendant-filter check reconstructs the higher-Zhu coefficients and verifies transpose compatibility, with its restriction identity supplied by the cited theorem. The shifted defect-one check passes the odd-neighbor theta series, both canonical inserted traces, all constant coefficients, and the affine critical-dimension formula. All three arguments received independent review. The order-nine residue has a separate whole-proof review, retaining all negative Laurent powers and the actual cube-twisted normalization.
 
 The uniform-boundary check passes the local filtration certificates, 4,000 pointwise quadratic-charge profiles, 16,852 feasible patterns with 102,023 nonempty singular-indicator terms, and the all-charge coverage corollaries. Independent full proof review verifies the total-singularity removal and actual quotient comparison, including the balanced and even-parameter cases.
 
@@ -677,6 +698,14 @@ The [extremal charge-48 audit](../work/extremal-charge48-audit.md) retains the u
 The [primary associativity theorem](../work/extremal-primary-associativity.md) adds actual OPE constraints for that hypothetical extremal VOA. The alternating primary-three product \(\psi\) necessarily fails Jacobi: its Jacobiator has trace pairing \((48175/2)\langle\psi(a,b),c\rangle\). The primary-five map \(F:\Lambda^2P_3\to P_5\), \(F(a\wedge b)=\Pi_{P_5}(a_0b)\), satisfies \(FF^*=41I\). Hence \(G=F^*F\) obeys \(G^2=41G\), with explicit coefficients quadratic in \(\psi\) and rank \(8{,}463{,}511{,}703{,}277\), matching the character. The surviving primary-five action explains why VOA associativity does not imply Jacobi for the projected product.
 
 The [commutator-spectrum theorem](../work/extremal-commutator-spectrum.md) gives three explicit nonzero eigenvalues \(-8375/8,-325/8,3/8\) for \(a\wedge b\mapsto[\psi_a,\psi_b]\) on \(\Lambda^2P_3\). The actual primary-three zero modes generate all of \(\mathfrak{so}(V_3)\). Mixed odd bracket states of weights at most nine explicitly realize every skew operator on \(V_3\) while killing grades zero through two; one combined state has characteristic polynomial \(X^{42987518}(X^2+1)\) on \(V_3\). This supplies arithmetic only on that truncation, not on later grades or within a normalized multiplier matrix.
+
+The [next-grade arithmetic obstruction](../work/extremal-grade-four-arithmetic.md) shows that the canonical rank-two state has the same global zero mode as \(k'(a)=L[-2]a/18-a/24\). Its grade-four quadratic trace is
+
+\[
+\operatorname{Tr}_{V_4}o(k'(a))^2=-\frac{1759991}{3}\langle a,a\rangle.
+\]
+
+At the norm \(8/3\) producing the displayed integral grade-three characteristic polynomial, this trace is \(-14079928/9\), so grade-four integrality fails. More generally, characteristic-polynomial integrality on both grades forces \(\langle a,a\rangle\in24\mathbb Z\), with the corresponding statement over every \(\mathbb Z_{(p)}\). This is necessary only for this explicit family; other mixed states can change later grades. The [explicit descendant filter](../work/extremal-descendant-filter.md) preserves this rank-two action through grade three and kills grade four using ordinary weights at most fifteen. It supplies no modular-multiplier compatibility or global arithmetic.
 
 The [symmetric primary-product theorem](../work/extremal-symmetric-product.md) proves that \(S:\operatorname{Sym}^2P_3\to P_4\), \(S(a,b)=\Pi_{P_4}(a_1b)\), satisfies \(SS^*=1593I\). Its Gram projection has rank \(40{,}448{,}921{,}875\), again agreeing with the character. A crossing identity expresses its tensor in terms of \(\psi\), the bilinear form, and a constrained fully symmetric quartic tensor. These identities neither construct the hypothetical VOA nor exclude it.
 
