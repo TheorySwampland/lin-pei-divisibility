@@ -2,6 +2,8 @@
 
 The full [entry](../ENTRY.md) and [fixed problem](../input/problem.md) govern this continuation, and the Markdown style skill is applied. This note treats the complement glue left outside the [ramified-coordinate theorem](order-eight-ramified-glue.md). It proves a local rank-six module decomposition and reduces the remaining odd-parameter question to a normalized weighted critical coefficient on the pure primitive-eighth lattice. That normalized coefficient is not proved even.
 
+The subsequent [opposite-involution theorem](order-eight-opposite-involution.md#result) proves the required vanishing when \(b_0=s-r-e/2>0\), the number of unimodular Gaussian coordinates in the local complement. Thus the unresolved odd-parameter case within the exponent-two branch is now \(b_0=0\). The reduction below remains valid throughout its stated hypotheses.
+
 ## Result
 
 Let \(L\) be positive definite even unimodular of rank \(24n\), and let \(g=\widehat\nu e^{2\pi i h_0}\) have actual order eight and type zero, with \(\nu\) of order eight and \(h\) fixed by \(\nu\). Assume that \(K=L^\nu\ne0\) and \(N=L\cap\ker(\nu+1)\) both have full bilinear pairing content eight. Put
