@@ -331,14 +331,14 @@ The [order-eight defect theorem](../work/lattice-order-eight-defect.md) adds a g
 
 The [even fixed-form theorem](../work/order-eight-even-fixed-form.md) now constrains both higher minus-lattice contents. If \(A_N\cong(\mathbb Z/8)^r\oplus(\mathbb Z/4)^a\), then \(8\mid a\). Minus-lattice content four has \(a\ge8\), giving primitive-square, fourth-twist, and odd-twist defects at least \(256,16,4096\), respectively. Minus-lattice content eight has \(a=0\), \(D_2=D^2\), and \(D_4=1\) or \(D_4\ge4\). These statements retain the exact shift phases and do not infer actual lattices from feasible numerical tuples.
 
-For full fixed content eight and minus-lattice content four, the [current theorem](../work/order-eight-content-four.md) proves \(48\mid P_L(0)\), \(12\mid\dim U_n\), and \(6\mid\dim W_n\) for every \(n\). Thus every even \(n\) is covered. For every \(n\), its exact stronger criterion is
+For full fixed content eight and minus-lattice content four, the [completion theorem](../work/order-eight-content-four-completion.md) proves \(96\mid P_L(0)\), \(24\mid\dim U_n\), and \(12\mid\dim W_n\) for every \(n\), including indecomposable seeds. The earlier [current theorem](../work/order-eight-content-four.md) supplies the exact criterion
 
 \[
 12\mid\dim W_n\quad\Longleftrightarrow\quad24\mid\dim U_n
 \quad\Longleftrightarrow\quad96\mid P_L(0).
 \]
 
-Every nontrivially orthogonally decomposable seed satisfies that criterion, even when the action mixes its factors. The remaining seed parity for indecomposable inputs is not established. The general identity is \(\operatorname{CT}(E_2P(j))\equiv P(0)+48[j]P\pmod{96}\); removing the linear term here uses the actual lattice congruence \(P_L(X)\equiv X^n\pmod2\) and the structural exclusion of \(n=1\).
+The completion splits off a free rank-seven local orbit module, constructs an integral commuting endomorphism of trace one, and proves that its weighted seed-theta coefficients are divisible by eight. The current identity then forces the criterion for every permitted seed. The general identity is \(\operatorname{CT}(E_2P(j))\equiv P(0)+48[j]P\pmod{96}\); removing the linear term here uses the actual lattice congruence \(P_L(X)\equiv X^n\pmod2\) and the structural exclusion of \(n=1\).
 
 An [explicit sharp example](../work/order-eight-sharp-content-four.md) realizes this higher-content branch: an even unimodular overlattice of \(E_8\otimes A_7\), glued by a specified free subgroup \((\mathbb Z/8)^4\), is combined with an eight-cycle on \(E_8^8\). The resulting rank-120 action has \((r,t,s,u)=(8,16,16,16)\), full fixed content eight, minus-lattice content four, and actual type-zero standard lift. Its defects \((D,D_2,D_4)=(4096,256,16)\) attain all three bounds. Its odd twists lie above the critical grade and \(P_L(0)=0\), so its orbifold has the proved divisor twelve.
 
@@ -599,6 +599,7 @@ uv run research/lin-pei-divisibility/work/seven_block_charge120_check.py
 uv run research/lin-pei-divisibility/work/extremal_descendant_moment_check.py
 uv run research/lin-pei-divisibility/work/extremal_intrinsic_normalization_check.py
 uv run research/lin-pei-divisibility/work/order-nine-shifted-permutation.py
+uv run research/lin-pei-divisibility/work/order_eight_content_four_local_check.py
 ```
 
 The first checks powers of \(j\) and the formal primary multiplicities through exponent/grade 120; the second checks symmetric and cyclic formulas for 21 seeds through tensor multiplicity 8. The third passes 690 seed/group closure checks and the original 576 finite comparison checks. The fourth disproves the extrapolated mod-12 comparison: \(H=S_9,P=j+1\) gives residue 6 modulo 12, verified by two exact methods. The fifth compares two exact methods for 120 eta-parameter constant coefficients and checks the Leech and Leech-square inversion examples. The sixth checks 4,920 order-three numerical branches and an actual \(E_8^{12}\) orbifold whose two twisted sectors contribute 1,458 states at grade four; its total dimension is \(680708005704\), a multiple of 24. All six scripts passed their stated checks. The [comparison failure](../work/permutation-congruence.md) does not contradict satisfying-seed closure, since \(j+1\) fails the seed divisibility. The all-order conclusions above rest on written derivations and independent mathematical review, not finite extrapolation.
@@ -660,6 +661,8 @@ The two seven-block checks independently reconstruct and replay the fixed 259-mo
 The descendant-moment check verifies the exact Ward recursions and closed formulas, then checks the quadratic coefficient content through grade 82. The intrinsic-normalization check verifies exact polynomial and determinant certificates for the minimal pole and full profile image. Independent whole-note reviews retain the conditional existence hypothesis and distinguish these bounded-family results from the already-known nonintegral total.
 
 The shifted order-nine check reproduces the exact E8 charge enumeration and every critical sector coefficient. Independent complete reviews establish the actual normal form, shifted minima, trace obstruction, and canonical cube phase; the coefficient script does not replace those arguments.
+
+The content-four local check verifies the exact rank-seven orbit-ring pairing, trace-one operator, and even norm identity for its order-four eigenspace. Independent complete proof reviews establish the orthogonal splitting, signed-orbit theta divisibility, and current identity that complete the full fixed-content-eight/minus-content-four branch.
 
 The central unresolved task is a realizability constraint covering VOAs outside the proved families, including unframed cases with \(V_1=0\) and no suitable small conformal factor. Within the framed subclass, the remaining issue is the \(2\)-primary divisor beyond the code, transfer, recognition, block-extension, and local criteria. The incidence barriers show that exact multiplicity or branching-character information must be retained. All type-zero order-four lattice presentations are now covered. Every fixed-point-free type-zero order-nine normal form is also covered. The needed prime-power cases with nonzero fixed spaces or higher orders, the remaining genuine order-eight cases, and broader grade-specific projections remain concrete targets.
 

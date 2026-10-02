@@ -1,5 +1,7 @@
 # Order-eight orbifold with content-four minus lattice
 
+The [completion theorem](order-eight-content-four-completion.md) now proves the seed condition below for every permitted input, including indecomposable seeds. Thus this entire branch has \(12\mid\dim W_n\) for every \(n\). The present note retains the exact sector criterion used in that proof.
+
 ## Result and scope
 
 Let \(L\) be positive definite even unimodular of rank \(24n\), and let
