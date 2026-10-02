@@ -106,6 +106,8 @@ X=X_{12}^{(3)},\qquad H=H_{12}.
 \]
 Here \(H\) is denoted \(F_{12}\) in [Nagaoka–Takemori, Section 4.1, Proposition 1](https://arxiv.org/html/1504.06715#S4.SS1), which proves the integrality of \(X,Y,H\). The form \(E\) is the theta series of \(E_8^{\oplus3}\), so it is integral as well.
 
+The all-prime weight-12 box-1 criterion used in that finite-coefficient integrality argument is also proved independently in [the genus-three coefficient bound](genus-three-coefficient-bound.md#weight-12-corollary), avoiding reliance on the box-order norm amplification audited there.
+
 Their Theorem 1 gives the following polynomial for Niemeier lattices; interpolation at four distinct \(h\) identifies it with (1) for every \(d\):
 \[
 \begin{aligned}
