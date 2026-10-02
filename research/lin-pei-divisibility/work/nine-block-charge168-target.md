@@ -2,6 +2,8 @@
 
 The full [entry](../ENTRY.md), [problem](../input/problem.md), and Markdown skill were read. This note derives the next exact obstruction after the [seven-block charge-120 theorem](seven-block-charge120.md). It does not prove its vanishing or a new divisor.
 
+The later [nine-block theorem](nine-block-charge168.md) proves this obstruction zero and establishes $12\mid\dim V_7$ for the stated actual mixed presentation. The reduction below is retained as the independently checked Fourier and filtration input to that theorem.
+
 ## Actual correction
 
 Consider an actual extension of $U_8^{\otimes3}\otimes U_{16}^{\otimes9}$, with $n=7$ and maximal singular space $L$ of dimension 96. Use $B=B_{16}$, $v=Qh=h-16B$, and $J=(1+Q)/2$ as in the [uniform boundary proof](uniform-boundary-mixed.md). Its estimates before imposing the range restriction remain valid at $\sigma=\lceil(7-9)/2\rceil=-1$.
