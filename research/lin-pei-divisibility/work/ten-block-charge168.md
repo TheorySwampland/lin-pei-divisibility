@@ -247,6 +247,8 @@ Every minimal-support correction in (3) is now zero modulo four. The earlier eve
 
 Together with the previously proved mixed range, this covers every mixed \(U_8/U_{16}\) presentation at charge 168. It also proves the full Lin--Pei target at every charge for all feasible \(N\le11\): the only previously uncovered case with \(N=10\) was \((n,M,N)=(7,1,10)\), while \(N=11\) was already covered. This statement does not assert that every framed VOA admits such a mixed presentation or settle the universal conjecture.
 
+The separate [geometric comparison theorem](odd-third-boundary-completion.md) proves the larger uniform range \(N\le n+3\) for odd \(n\). The present proof is retained as an independent algebraic derivation of its first new case; it does not use that geometric completion.
+
 ## Verification
 
 Run the new certificate replay from the repository root:
