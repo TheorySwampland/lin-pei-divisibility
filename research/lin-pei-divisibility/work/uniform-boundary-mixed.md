@@ -1,5 +1,7 @@
 # Uniform mixed extension through the first boundary
 
+The later [seven-block charge-120 theorem](seven-block-charge120.md) completes the first residual case $(n,M,N)=(5,1,7)$. Combined with the uniform theorem below, it gives every mixed charge-120 presentation and the Lin–Pei target at every charge for $N\le8$. The next unresolved odd-parameter presentations are $(7,3,9)$ and $(7,1,10)$.
+
 The full [entry](../ENTRY.md), [problem](../input/problem.md), local Fourier and filtration certificates, and Markdown skill were read for this continuation. Total singularity removes one indicator in each relevant product. The resulting extra power of two extends the [below-diagonal theorem](below-diagonal-mixed.md) to the balanced family and the next mixed boundary.
 
 ## Result
@@ -192,7 +194,7 @@ Its known local-plane divisor is $12\mid\dim V(L_0)_n$. Formula (11) holds for $
 
 The balanced specialization settles all four residual families at $n=5$: after (8), the $C_{224}$ family has one vacuum coordinate and vanishes by (10), while the other three families combine into a quotient-compatible weight. No separate vanishing of every fully nonvacuum family is asserted.
 
-For $N=n+2$, the quantity $\sigma$ is $-1$. A fully nonvacuum expansion term with $k=1$ and a weighted pattern with one vacuum coordinate may then each have only the guaranteed factor two. This proof makes no claim for that boundary. The first remaining odd-parameter mixed presentation is $(n,M,N)=(5,1,7)$.
+For $N=n+2$, the quantity $\sigma$ is $-1$. A fully nonvacuum expansion term with $k=1$ and a weighted pattern with one vacuum coordinate may then each have only the guaranteed factor two. This proof makes no claim for that boundary. The first presentation left by this proof alone is $(n,M,N)=(5,1,7)$; the later theorem cited above now covers it.
 
 Together with the known all-even-parameter result, (1) proves the full Lin–Pei target at every charge for every mixed presentation with $N\le6$, and also for $N=8$. For the latter isolated block count, feasibility forces $n\ge6$, and every feasible odd $n$ has $n\ge7$ and hence $N\le n+1$. These are statements about the target divisor; uniform twelve-divisibility outside the range in (1) is not asserted.
 

@@ -1,5 +1,7 @@
 # Order-nine lattice residue
 
+The later [quadratic trace theorem](lattice-order-nine-quadratic.md) completes Lin–Pei for every actual fixed-point-free type-zero order-nine lattice normal form, with the stronger divisor 24 when the primitive third-root multiplicity is positive. The reductions and additional formulas below remain valid; any remaining obstruction within that fixed-point-free target is superseded by the later theorem. Nonzero fixed spaces are not covered by that completion.
+
 The full [entry](../ENTRY.md), [fixed problem](../input/problem.md), [order-nine projection](lattice-order-nine-projection.md), [Leech continuation](lattice-order-nine-leech.md), and [discriminant-gluing improvement](order-nine-discriminant-gluing.md) were read for this continuation. The Markdown style skill is applied. This note extracts an exact residue from the actual cube-twisted character. It proves new sufficient families and identifies the remaining seed-lattice congruence; it does not assert that congruence for every lattice.
 
 ## Result

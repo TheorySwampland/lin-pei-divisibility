@@ -1,5 +1,7 @@
 # Order-nine elliptic boundary
 
+The later [quadratic trace theorem](lattice-order-nine-quadratic.md) completes Lin–Pei for every actual fixed-point-free type-zero order-nine lattice normal form, with the stronger divisor 24 when the primitive third-root multiplicity is positive. The reductions and additional formulas below remain valid; any remaining obstruction within that fixed-point-free target is superseded by the later theorem. Nonzero fixed spaces are not covered by that completion.
+
 The full [entry](../ENTRY.md), [cyclic elliptic argument](cyclic-elliptic-congruence.md), and [canonical factor lemma](lattice-mixed-order.md#canonical-cyclic-factor) were read. This note determines the exact order-nine tower phases and the remaining three-primary condition. It supplies a formal obstruction to deriving that condition from the stated modular sector data alone, not an actual VOA counterexample.
 
 ## Canonical tower

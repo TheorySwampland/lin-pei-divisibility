@@ -1,5 +1,7 @@
 # Order-nine Leech continuation
 
+The later [quadratic trace theorem](lattice-order-nine-quadratic.md) completes Lin–Pei for every actual fixed-point-free type-zero order-nine lattice normal form, with the stronger divisor 24 when the primitive third-root multiplicity is positive. The reductions and additional formulas below remain valid; any remaining obstruction within that fixed-point-free target is superseded by the later theorem. Nonzero fixed spaces are not covered by that completion.
+
 The full [entry](../ENTRY.md), [fixed problem](../input/problem.md), [elliptic congruence](cyclic-elliptic-congruence.md), and [order-nine projection](lattice-order-nine-projection.md) were read for this continuation. The Markdown style skill is applied. This note proves an actual infinite family outside the projection hypothesis, and strengthens the numerical projection range for general fixed-point-free order-nine lattice actions.
 
 ## Result

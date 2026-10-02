@@ -1,5 +1,7 @@
 # Order-nine discriminant gluing
 
+The later [quadratic trace theorem](lattice-order-nine-quadratic.md) completes Lin–Pei for every actual fixed-point-free type-zero order-nine lattice normal form, with the stronger divisor 24 when the primitive third-root multiplicity is positive. The reductions and additional formulas below remain valid; any remaining obstruction within that fixed-point-free target is superseded by the later theorem. Nonzero fixed spaces are not covered by that completion.
+
 The full [entry](../ENTRY.md), [fixed problem](../input/problem.md), [order-nine projection note](lattice-order-nine-projection.md), and [Leech continuation](lattice-order-nine-leech.md) were read for this continuation. The Markdown style skill is applied. This note proves a stronger sufficient condition for an actual fixed-point-free lattice action. It does not prove the remaining order-nine case or a universal theta congruence modulo twenty-seven.
 
 ## Result
