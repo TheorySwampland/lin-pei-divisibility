@@ -171,7 +171,7 @@ This proves Lin–Pei for all even \(n\) in the mixed family, including every \(
 
 The stronger [local-support theorem](../work/local-support-reduction.md) proves \(12\mid d_n\) for every \(n\) whenever the maximal singular extension space contains **any nonzero vector supported on a single block**, of either type. A local \(U_{16}\) label in \(P^\perp\setminus P\) supplies neighboring full lattice extensions with current pairing one. For a singular label outside \(P^\perp\), an explicit character-preserving involution pairs two of the three opposite neighbors; the remaining neighbor has a level-one affine \(\mathfrak{sl}_2\). Both arguments make the entire right side divisible by 24. A nonzero local label in \(P\) gives twelve directly by the earlier pairing-two criterion. A local \(U_8\) label supplies \(V_{\sqrt2E_8}\) and current pairing two directly. This includes and strengthens the preceding local-plane conditions.
 
-Consequently, any remaining mixed-family counterexample has odd \(n\ge5\), has \(N\ge n\), and has zero intersection with every individual local module space. By maximal singularity this is equivalent to surjectivity of every coordinate projection. Zero local intersection does occur in actual extensions; it alone does not settle the remaining range.
+Consequently, any remaining mixed-family counterexample has odd \(n\ge5\), has \(N\ge n+2\), and has zero intersection with every individual local module space. By maximal singularity this is equivalent to surjectivity of every coordinate projection. Zero local intersection does occur in actual extensions; it alone does not settle the remaining range.
 
 The [paired-fermion theorem](../work/paired-fermion.md) also proves \(12\mid d_n\) when two half-weight pair sectors on three different blocks share the same label at their common block. Their actual superextensions contain three free fermions, giving an embedded affine \(A_1\) at level two. In the remaining case, the labeled half-weight graph is a matching, \(V_1\) splits into commuting block-pair ideals, and \(\dim V_1\le248M+240N\). This criterion does not require a nonzero local intersection.
 
@@ -204,10 +204,10 @@ The remaining charge-72 mixed presentations are now covered: the [one- and two-b
 
 For a fixed critical pattern with no \(S_{16}\) coordinate, \(b\) coordinates of type \(B_{16}\), and \(2n-b\) coordinates of type \(B_8\), the charge-120 proof gives the general bound \(v_2(C)\ge\max(0,\lceil(n+N-2b)/2\rceil)\). Its Fourier argument keeps \(32\delta_8-Q_8\) inside the Boolean divisibility filtration. The remaining charge-120 residue is an integer weighted count supported on all \(P_i^\perp\) and invariant under all \(P_i\); comparison with an actual extension containing local transverse planes supplies the final factor four.
 
-The [uniform mixed-extension theorem](../work/below-diagonal-mixed.md) now proves the stronger divisor
+The [uniform boundary theorem](../work/uniform-boundary-mixed.md) proves the stronger divisor
 
 \[
-\boxed{12\mid\dim V_n\qquad\text{whenever }1\le N<n,\quad M+2N=3n.}
+\boxed{12\mid\dim V_n\qquad\text{whenever }1\le N\le n+1,\quad M+2N=3n.}
 \]
 
 It holds for both even and odd \(n\), without restrictions on currents or locally supported vectors. The [general positionwise Fourier bound](../work/ground-pattern-fourier.md) gives
@@ -218,7 +218,9 @@ v_2(C_{abc}^{\mathrm{position}})\ge
 =\max\left(0,\left\lceil\frac{n-N}{2}\right\rceil+r\right),
 \]
 
-where \(r=N-a-b\) is the number of charge-sixteen vacuum coordinates. Such coordinates therefore remove a pattern modulo four when \(N<n\). In every remaining pattern, replace the outside-singular indicator by the sum of the full singular indicator and \(v=Qh=h-16B_{16}\) modulo four. The exact normalized Fourier identity \(\mathcal S_{16}v=-v\) and the Boolean filtration make every term containing at least one full singular indicator divisible by four. The remaining integer weight is supported on all \(P_i^\perp\) and invariant under \(P_i\), so the actual weighted quotient comparison supplies the divisor. At \(N=n\), both the one-vacuum term and the one-singular-indicator term retain a possible factor-two residue; the argument does not settle that boundary.
+where \(r=N-a-b\) is the number of charge-sixteen vacuum coordinates. The earlier proof used this bound to cover \(N<n\). The boundary theorem also uses total singularity to remove one full singular indicator after expanding the outside-singular indicator as \(J+v\pmod4\), with \(v=Qh=h-16B_{16}\) and \(\mathcal S_{16}v=-v\). This supplies an extra factor two in each term containing \(J\). On the resulting weights, total singularity removes one \(v\) factor while retaining its \(P_i^\perp\) support, eliminating every vacuum-coordinate pattern modulo four; the case without a \(v\) factor follows from feasibility. The remaining integer weight is supported on all \(P_i^\perp\) and invariant under \(P_i\), so the actual quotient comparison supplies the divisor. The argument covers all balanced presentations and the next boundary \(N=n+1\).
+
+Together with the established result for even \(n\), this proves Lin–Pei at every charge for all mixed presentations with \(N\le6\), and also for \(N=8\). The first remaining odd-parameter presentation is \((n,M,N)=(5,1,7)\). At the next general boundary \(N=n+2\), a term with one full singular indicator and a weighted term with one vacuum coordinate can each retain a factor-two residue; their coupled cancellation is not established.
 
 The [general weighted quotient theorem](../work/weighted-quotient-transfer.md) isolates the comparison used in these proofs. For arbitrary block counts, put \(P=\bigoplus P_i\), \(t=\dim(L\cap P)\), and let \(\overline S\) be the image of \(L\cap P^\perp\) in \(A_8^M\perp\bigoplus R_i\). Then \(\dim\overline S=5M+7N\), and \(L_0=\overline S\oplus P^*\) defines an actual comparison extension containing local transverse planes when \(N>0\). Every integer weight supported on \(P^\perp\) and invariant under \(P\) satisfies \(S_F(L)=2^tS_F(L_0)\). Divided weighted sums are permitted only after their denominators are justified for both spaces. The missing general input is a universal representation of the critical residue by such weights.
 
@@ -229,7 +231,7 @@ For balanced \(M=N=n\), the [pattern reduction](../work/balanced-pattern-reducti
 C_{n-k-\ell,2\ell,2k}\pmod4.
 \]
 
-At \(n=5\), this is \(C_{144}+C_{224}+C_{322}+C_{500}\). The all-singular Gauss theorem controls the last summand, but their collective cancellation remains unproved. The raw indicators fail the support or translation hypotheses needed for the quotient theorem; a new weighted reduction is required.
+At \(n=5\), this is \(C_{144}+C_{224}+C_{322}+C_{500}\). The uniform boundary theorem now proves their collective cancellation: the vacuum-coordinate family \(C_{224}\) vanishes modulo four, and the other families admit the invariant weighted quotient comparison. The raw indicators themselves need not be invariant, and separate vanishing of every family is not asserted.
 
 The separate [six-extension support proposition](../work/local-support-incidence.md) excludes one proposed odd-coefficient shortcut. When the original extension has no local support, if three opposite planes all have local support, at least one of the other two planes in the original plane's family has local support too. Consequently three uncovered planes related by product-character symmetries cannot be paired with three covered opposite planes in that configuration. Other character identities and larger changes of frame remain possible.
 
@@ -561,6 +563,7 @@ uv run research/lin-pei-divisibility/work/extremal_commutator_spectrum_check.py
 uv run research/lin-pei-divisibility/work/extremal_symmetric_product_check.py
 uv run research/lin-pei-divisibility/work/extremal_quartic_anisotropy_check.py
 uv run research/lin-pei-divisibility/work/order_eight_sharp_content_four_check.py
+uv run research/lin-pei-divisibility/work/uniform_boundary_mixed_check.py
 ```
 
 The first checks powers of \(j\) and the formal primary multiplicities through exponent/grade 120; the second checks symmetric and cyclic formulas for 21 seeds through tensor multiplicity 8. The third passes 690 seed/group closure checks and the original 576 finite comparison checks. The fourth disproves the extrapolated mod-12 comparison: \(H=S_9,P=j+1\) gives residue 6 modulo 12, verified by two exact methods. The fifth compares two exact methods for 120 eta-parameter constant coefficients and checks the Leech and Leech-square inversion examples. The sixth checks 4,920 order-three numerical branches and an actual \(E_8^{12}\) orbifold whose two twisted sectors contribute 1,458 states at grade four; its total dimension is \(680708005704\), a multiple of 24. All six scripts passed their stated checks. The [comparison failure](../work/permutation-congruence.md) does not contradict satisfying-seed closure, since \(j+1\) fails the seed divisibility. The all-order conclusions above rest on written derivations and independent mathematical review, not finite extrapolation.
@@ -610,6 +613,8 @@ The general pattern check passes 70,328 feasible patterns and 828,596 subset siz
 The commutator-spectrum and symmetric-product checks also pass their exact projection, adjoint, modular-trace, dimension, and finite-grade characteristic-polynomial identities. Their independent reviews retain the conditional existence hypothesis and distinguish a bounded grade-three realization from a global arithmetic argument.
 
 Two further exact checks pass: the nonzero harmonic quartic trace and the sharp lattice construction, including all 4,096 gluing elements, the fixed-lattice indices, lift parity, conformal weight, and three defects. Both written arguments received independent complete reviews. The former is conditional on an actual extremal VOA; the latter constructs an actual satisfying lattice orbifold.
+
+The uniform-boundary check passes the local filtration certificates, 4,000 pointwise quadratic-charge profiles, 16,852 feasible patterns with 102,023 nonempty singular-indicator terms, and the all-charge coverage corollaries. Independent full proof review verifies the total-singularity removal and actual quotient comparison, including the balanced and even-parameter cases.
 
 The central unresolved task is a realizability constraint covering VOAs outside the proved families, including unframed cases with \(V_1=0\) and no suitable small conformal factor. Within the framed subclass, the remaining issue is the \(2\)-primary divisor beyond the code, transfer, recognition, block-extension, and local criteria. The incidence barriers show that exact multiplicity or branching-character information must be retained. All type-zero order-four lattice presentations are now covered. The needed two- and three-primary prime powers, beginning with genuine order eight and order nine, and broader grade-specific projections remain concrete targets.
 

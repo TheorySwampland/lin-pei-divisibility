@@ -2,6 +2,8 @@
 
 The full [entry](../ENTRY.md), [problem](../input/problem.md), weighted conformal trace, quadratic pattern theorem, and Markdown skill were read for this note. This identifies the precise residual ground families for every balanced block count and specializes them to $n=5$. It does not establish their cancellation or an additional divisor in that case.
 
+The [uniform boundary theorem](uniform-boundary-mixed.md) now proves twelve-divisibility for every actual mixed extension with \(1\le N\le n+1\), including all balanced presentations. The earlier reduction below remains valid.
+
 ## General reduction
 
 Let $V$ be any actual holomorphic extension of $U_8^{\otimes n}\otimes U_{16}^{\otimes n}$, with $n\ge1$, and let $L$ be its maximal totally singular module space. Thus $\dim L=14n$ and the central charge is $24n$. Write $C_{abc}$ for the number of actual ground labels with $a$ coordinates of type $S_{16}$, $b$ of type $B_{16}$, and $c$ of type $B_8$, with every other coordinate vacuum. Counts include all choices of positions.

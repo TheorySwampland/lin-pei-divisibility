@@ -2,6 +2,8 @@
 
 The full [entry](../ENTRY.md), [problem](../input/problem.md), actual module Fourier data, and Markdown skill were read for this continuation. The argument combines the general ground-pattern bound with a Fourier eigenfunction and the exact weighted quotient transfer. It proves a new uniform range without requiring a restriction on currents or locally supported vectors.
 
+The [uniform boundary theorem](uniform-boundary-mixed.md) now proves twelve-divisibility for every actual mixed extension with \(1\le N\le n+1\), including all balanced presentations. The earlier reduction below remains valid.
+
 ## Result
 
 Let $M,N\ge0$ and $n\ge1$ satisfy $M+2N=3n$. Every actual holomorphic simple-current extension $V$ of
