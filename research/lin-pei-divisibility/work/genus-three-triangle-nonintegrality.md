@@ -2,6 +2,8 @@
 
 Status: a universal current-correlation calculation determines the first coefficient of the triangle Taylor term. For the actual charge-72 construction, that coefficient divided by four is \(3455015/8\). Thus coefficientwise integrality of this Taylor term cannot replace full Fourier integrality in the odd-weight argument. The single critical constant term has different scope: its two-integrality is equivalent to the desired two-part of Lin–Pei. Independent focused and whole-note review passed.
 
+The subsequent [Siegel descent lemma](genus-three-siegel-descent.md) supplies the unique normalized scalar representative for every strongly rational holomorphic VOA. Thus the existence qualification in the calculation below is now discharged, and both charge-72 coefficient obstructions are unconditional. This does not supply the critical constant-term arithmetic discussed below.
+
 ## Coefficient theorem
 
 Let \(V\) be strongly rational and holomorphic, with central charge \(c\). Suppose its normalized genus-three partition function is represented by a scalar Siegel form \(F_V\), with the normalization
