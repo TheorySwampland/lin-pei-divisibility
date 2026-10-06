@@ -1,0 +1,159 @@
+# Cubic lattice orbifold of the positive GSO extension
+
+This note verifies the actual cyclic orbifold and its weight-one dimension in the $C_2\times C_3$ test of the finite-fermion comparison. The actual Spin action and its conjugacy to the inner action below are audited separately in [clifford-cubic-gso-action-audit-2026-10-06.md](clifford-cubic-gso-action-audit-2026-10-06.md). The lattice construction here proves
+
+\[
+\dim\bigl(V_{D_{24}^{+}}^{\operatorname{orb}(C_3)}\bigr)_1=552,
+\qquad
+\dim(V_{D_{24}^{+}})_1=1128.
+\]
+
+It supplies an actual bosonic VOA, including the integral twisted-sector selection; the number $552$ is not obtained from a formal sum of unspecified twisted traces.
+
+## Setup
+
+Use the Euclidean coordinate realization
+
+\[
+D_{24}=\{x\in\mathbb Z^{24}:\textstyle\sum_i x_i\in2\mathbb Z\},
+\quad s=\tfrac12(1,\ldots,1),
+\quad L=D_{24}^{+}=D_{24}\cup(s+D_{24}).
+\]
+
+This is an even unimodular lattice. Put
+
+\[
+a=\tfrac13(1,-1,1,-1,\ldots,1,-1,0^{12}),
+\qquad a^2=\frac43,
+\qquad 3a\in D_{24}.
+\]
+
+There are six displayed $(1,-1)$ pairs. The action coming from six three-cycles and six fixed coordinates on $\mathbb C^{24}$ is conjugate, on the whole positive GSO extension $V_L$, to $\exp(2\pi i a(0))$. Replace its generator by its inverse and write
+
+\[
+g=\exp(-2\pi i a(0)).
+\]
+
+This does not change the subgroup or its orbifold. The sign is chosen to match the following source convention precisely.
+
+For an inner automorphism $\exp(2\pi i\alpha(0))$, Li's construction gives the twisted module $V^{(-\alpha)}$. On a lattice Fock summand with momentum $x$, its conformal energy is shifted to $(x-\alpha)^2/2$ and its Heisenberg charge to $x-\alpha$. Thus, for our $g$, the $g^j$-twisted module has momentum set $L+ja$ and the ordinary integer-moded Heisenberg oscillators. This is the specialization of the $\Delta$-operator in [Chigira–Lam–Miyamoto, Proposition 3.1 and §3.1, PDF p. 5](https://arxiv.org/pdf/2104.03098#page=5), quoting Li's Proposition 5.4.
+
+## Fixed lattice and neighbor
+
+Set
+
+\[
+L_0=\{x\in L:(a,x)\in\mathbb Z\}.
+\]
+
+The Heisenberg algebra is fixed by $g$ and the lattice exponential $e^x$ is fixed exactly when $x\in L_0$. Therefore $V_L^{\langle g\rangle}=V_{L_0}$.
+
+Choose $b=e_1+e_{13}\in D_{24}$. Since $(a,b)=1/3$, the character $x\mapsto(a,x)\bmod\mathbb Z$ is onto $\frac13\mathbb Z/\mathbb Z$; hence $[L:L_0]=3$ and $\det L_0=9$. Write $c=a+b$. Then
+
+\[
+c^2=\frac43+2+\frac23=4,
+\quad (c,L_0)\subset\mathbb Z,
+\quad 3c\in L,
+\quad (a,3c)=5\in\mathbb Z.
+\]
+
+Consequently $3c\in L_0$, while $c\notin L$. The lattice
+
+\[
+L'=L_0+\mathbb Zc
+  =L_0\cup(c+L_0)\cup(2c+L_0)
+\]
+
+is integral and even, has index three over $L_0$, and has determinant $9/3^2=1$. It is positive definite of rank $24$.
+
+For $x\in L$, integral conformal weight in the first twisted module means
+
+\[
+\frac{(x+a)^2}{2}
+ =\frac{x^2}{2}+(a,x)+\frac23\in\mathbb Z
+\iff (a,x)\equiv\frac13\pmod{\mathbb Z}.
+\]
+
+The selected momenta are therefore $a+b+L_0=c+L_0$. Likewise, in the second twisted module,
+
+\[
+\frac{(x+2a)^2}{2}
+ =\frac{x^2}{2}+2(a,x)+\frac83\in\mathbb Z
+\iff(a,x)\equiv\frac23\pmod{\mathbb Z},
+\]
+
+so the selected momenta are $2c+L_0$. As actual $V_{L_0}$-modules, the integral-weight parts are exactly $V_{c+L_0}$ and $V_{2c+L_0}$.
+
+## Orbifold identification
+
+The minimum squared norm in $a+D_{24}$ is $4/3$, attained at $a$. In $a+s+D_{24}$, the coordinatewise lower bound is
+
+\[
+12\left(\frac16\right)^2+12\left(\frac12\right)^2=\frac{10}{3}.
+\]
+
+Since $3a\in L$, the second shifted set $L+2a$ equals $L-a$ and has the same minimum. Both nontrivial twisted modules thus have conformal weight $\rho=2/3>0$. For order three, the type is $3^2\rho\bmod3=0$.
+
+The type-zero cyclic orbifold selects $W^{(i,0)}$ in the customary labeling with conformal weight $ij/3\bmod1$. For $i=1,2$, these are exactly the integral-weight parts, so there is no residual eigenspace choice in either nontrivial twisted sector. The existence theorem and this labeling are [van Ekeren–Möller–Scheithauer, Theorems 5.13 and 5.16 and the paragraph following Theorem 5.16](https://arxiv.org/html/1507.08142#S5).
+
+All their positivity hypotheses hold here: the two twisted modules have minimum $2/3$, and each nonvacuum untwisted eigenspace has positive integral weight. The canonical cyclic extension therefore has underlying $V_{L_0}$-module
+
+\[
+V_L^{\operatorname{orb}(C_3)}
+ =V_{L_0}\oplus V_{c+L_0}\oplus V_{2c+L_0}.
+\]
+
+The lattice VOA $V_{L'}$ explicitly provides the extension products on these three summands. It is isomorphic to the cyclic orbifold as an extension of $V_{L_0}$: the relevant simple-current intertwiner spaces are one-dimensional, so two nonzero coherent systems of extension products differ by a scalar two-cocycle on $C_3$; $H^2(C_3;\mathbb C^\times)=0$ removes that cocycle by rescaling the summands. Equivalently, this is the usual even-overlattice extension of $V_{L_0}$ associated with the isotropic order-three subgroup generated by $c+L_0$.
+
+## Root count
+
+Let $A=\{1,\ldots,12\}$ and $B=\{13,\ldots,24\}$, and write $a_i=\varepsilon_i/3$ on $A$, where $\varepsilon_i=\pm1$. The roots of $L$ are just the $D_{24}$ roots $\pm e_i\pm e_j$: the other coset has minimum norm $6$.
+
+The roots fixed by $g$ are:
+
+* $\pm(\varepsilon_i e_i-\varepsilon_j e_j)$ for $i,j\in A$, giving $2\binom{12}{2}=132$ roots;
+* all $\pm e_i\pm e_j$ for $i,j\in B$, giving $4\binom{12}{2}=264$ roots.
+
+There are no mixed roots in $L_0$. Including its rank-$24$ Heisenberg subspace gives
+
+\[
+\dim(V_{L_0})_1=24+132+264=420.
+\]
+
+In the first shifted integer coset $a+D_{24}$, the shortest vector $a$ has norm $4/3$. Changing coordinate $i\in A$ from $a_i$ to $a_i-\varepsilon_i$ raises its contribution by $1/3$. Any other nonzero integer change in $A$ raises it by at least $5/3$, and any nonzero change in $B$ raises it by at least $1$. Thus norm two requires exactly two of the former changes and no other changes. There are exactly
+
+\[
+\binom{12}{2}=66
+\]
+
+such roots. Their integer shifts have even coordinate sum, so all lie in $a+D_{24}$. Their weight is one, so all lie in the selected integral piece $c+L_0$. The half-integer shifted coset has norm at least $10/3$ and contributes none. The second sector has the same count because $L+2a=L-a$.
+
+The twisted Fock oscillators add nonnegative integers to their ground energies. Since the twisted minimum is $2/3$ and no zero-momentum state exists, an oscillator cannot contribute an additional weight-one state. Therefore
+
+\[
+\boxed{\dim(V_{L'})_1=420+66+66=552.}
+\]
+
+For comparison, the original lattice VOA has
+
+\[
+\dim(V_L)_1=24+4\binom{24}{2}=1128.
+\]
+
+## Root-system identification and scope
+
+Flip the six coordinates in $A$ where $\varepsilon_i=-1$. This is an isometry of $L$ and sends $a$ to $(1/3)^{12}\oplus0^{12}$. On the first twelve coordinates define the orthogonal reflection
+
+\[
+R(x)=x-\frac{\sum_{i\in A}x_i}{6}(1^{12}).
+\]
+
+It fixes the difference roots $e_i-e_j$, and
+
+\[
+R(e_i+e_j)=e_i+e_j-a.
+\]
+
+Hence the $132$ fixed roots on $A$ together with the $132$ new roots in the two twisted sectors form a $D_{12}$ root system. The unchanged $B$ roots form another $D_{12}$. Thus $L'$ is the Niemeier lattice with root system $D_{12}^2$.
+
+This example remains framed: after the displayed isometry, its root lattice contains the $24$ mutually orthogonal vectors $2e_i$ of norm four, supplying the usual lattice Ising frame. Its role in the finite-group investigation is the explicit discrepancy between the original parity extension and the actual additional $C_3$ orbifold. It is not a new nonframed case and does not affect the completed framed theorem.
