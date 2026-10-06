@@ -1,0 +1,15 @@
+# Final Frobenius character review
+
+Author: Lacia, `geometry/nodal_gluing`. Date: 2026-10-06. Independent complete saved-file read of [the durable character-bound note](../work/frobenius-character-bound.md), following its [author review](geometry-frobenius-character-author-review-2026-10-06.md). The complete final file was reread after the agreed wording clarification.
+
+**Verdict: PASS. No remaining correction is required.** The concise assembly preserves the proved statements and the actual countermodel's boundary. The agreed clarification now explicitly identifies the commuting modes as those of the nonconformal generators, matching the displayed hypotheses and equations.
+
+The uniform-mode proof works over $A/pA$, including its nonreduced ramified case. Enlarging the zero state to a prime-power normal power is legitimate operator composition. Commutativity moves a high-index mode to the right, where it kills the fixed vector; fixing the sum of indices then makes the entire coefficient calculation finite. The characteristic-prime identity and distinct Laurent exponents prove nilpotence of every mode. No extension of this Frobenius argument to characteristic $p^M$ is asserted.
+
+The creation-mode commutator has the correct coefficient and index. The ordering induction uses no division and keeps all resulting modes among creation modes. The factors, weights, and exponent ranges in the Hilbert product therefore count a spanning set. Reduction to the residue field gives the stated bound on the original integer dimensions. The note correctly separates this inequality from independence, a congruence equality, and finite free Frobenius-module structure. Its full-quotient, universal-jet, and nonreduced-Frobenius distinctions are preserved.
+
+Scalar modularity is explicitly added in the growth section. The transformed vacuum pole contributes $4\pi^2n$ to the logarithmic limit, while the spanning product contributes $(\pi^2/6)(1+\sum_s(1-Q_s^{-1}))$. Thus (7) has the correct constant and sign. The empty generating list is excluded by $n\geq1$; strict comparison with $1+|S|$ then proves $|S|\geq24n$. No individual coefficient residue is inferred.
+
+The lattice–Ising example retains generic strong rationality and every hypothesis actually used by the two model constructions. Its central charge and dimensions $24,11,87$ are correctly counted. Nonconformal generators remain necessary in degree one. The half-root module proves nonholomorphy, and the $q$-coefficient comparison proves failure of scalar modular invariance. Consequently it refutes the stated local inference while remaining outside the fixed holomorphic class. The additional square-zero and restricted examples are appropriately left in the linked archive.
+
+The final limitation is precise: further control of relations or module structure is needed, and no exclusion of all Frobenius methods is claimed. No numerical inventory or frozen proof was rerun or changed for this review. The saved note is ready for the research lead's final read; only its review-status paragraph remains to be updated.
