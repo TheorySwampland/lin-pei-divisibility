@@ -655,6 +655,16 @@ Z_{\mathcal W}=\frac{3Z_{V_{L_{3n}}}-Z_{V_{D_{24n}^+}}}{2},
 
 Both coherent discrete-torsion choices have this character. The character average gives divisor twelve; the actual weight-one factor \(C_{12n,1}\) gives the stronger divisor twenty-four by the established intrinsic current theorem. Framing and isomorphism of the two extensions are not asserted. Other normalized Spin choices have the same vanishing String obstruction but nonzero quotient anomalies, so they do not satisfy this actual-extension construction.
 
+The [dihedral comparison](../work/dihedral-fermion-sigma-comparison.md) extends this construction to every positive \(n\), including odd parameters. For the order-eight dihedral action on \(48n\) real fermions, exactly two parity-normalized Spin lifts have anomaly-free bosonic quotient. Each gives actual strongly rational holomorphic extensions with
+
+\[
+Z_{\mathcal W}=\frac{Z_{V_{L_{3n}}}+2Z_{V_{P_n}}-Z_{V_{D_{24n}^+}}}{2},
+\qquad
+\phi_2(\tau_{D_8}e_\sigma)=\Delta^{-2n}Z_{\mathcal W}.
+\]
+
+Here \(P_n\) is the explicit reflection-orbifold lattice in that theorem. A modified \(D_{16}\) representation supplies one global String reference whose two binary vacuum defects agree; the single global torsion adjustment therefore normalizes both simultaneously while retaining the good cyclic-four restriction. The six quotient pairs without commuting lifts again have zero actual trace. Both coherent discrete-torsion choices have the displayed character, and ordinary lattice divisibility gives \(12\mid\dim\mathcal W_n\). At \(n=1\), the character is \(j-444\) and the critical dimension is \(300\), so divisor twenty-four does not hold throughout this family. A corresponding general finite-two-group comparison is still unproved.
+
 ## Background-charge BRST realization
 
 The [background-charge construction](../work/background-charge-brst.md) realizes \(V_n\) as finite relative BRST cohomology concentrated in one ghost degree for every \(n\), without unitarity. A rank-two Lorentzian background charge supplies the compensating central charge, and an algebraic quartet argument proves concentration. A finite momentum slice has Euler character \(Z_V\), but every fixed polynomial momentum moment on that slice is a polynomial in \(q\,d/dq\) and cannot have the required nonzero \(E_2Z_V\) anomaly. For \(n\ge2\), the full momentum sum fails finiteness. These constructions also work for the formal Virasoro-module countermodels, so this realization alone gives no divisibility.
