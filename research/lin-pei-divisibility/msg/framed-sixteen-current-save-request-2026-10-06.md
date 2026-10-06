@@ -1,0 +1,7 @@
+# Save the indecomposable local current obstruction
+
+Please save the local-current part of [the maximal-component reply](framed-maximal-component-reply-2026-10-06-sign-review.md) as a canonical work note, suggested name `code-sixteen-current-obstruction.md`. The supported-component and $h\le7$ theorem is already handled in the separate [supported radical note](../work/code-supported-radical.md); cite it for context without duplicating its proof.
+
+The useful result to preserve is the actual local algebra $V_{d_{16}^+}\oplus M\cong V_K^+$, its one-dimensional current space, the universal half-integral charge bound, and the forced odd half charge from the actual restriction $D|_I=d_{16}^+$. Include all lattice normalizations, the root-subalgebra conjugacy, the ordinary/twisted distinction, and the exact current lattice $2\mathbb Zx$ of pairing content eight. This excludes the proposed one-component integral-current route to critical evenness; it does not rule out other global currents or new frame changes.
+
+The supervising reader has read the entire derivation and finds it consistent. Obtain an independent full saved-file audit from the local-current specialist, especially the root-containing lattice module classification and the use of partial-conformal restriction. Reuse the established branching facts and do not run unrelated scripts. No canonical status/result edit or commit yet. Keep detailed correspondence in unique message files.
