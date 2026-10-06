@@ -1,0 +1,18 @@
+{
+  "scope": "finite reciprocal-character system only; no physical phase assertion",
+  "quadratic_space_dimension": 10,
+  "anisotropic_vector_count": 496,
+  "local_character_dimension": 8,
+  "variable_count": 3968,
+  "reciprocity_equation_count": 63240,
+  "reciprocity_matrix_rank": 3924,
+  "reciprocity_solution_dimension": 44,
+  "alternating_generator_count": 45,
+  "alternating_image_dimension": 44,
+  "all_alternating_images_satisfy_every_equation": true,
+  "polar_form_has_zero_image": true,
+  "matrix_row_order": "anisotropic vectors in integer order; i increasing, then j<i increasing",
+  "matrix_row_encoding": "496 bytes, little-endian, eight variables per anisotropic vector",
+  "reciprocity_matrix_sha256": "4575cd64f7a226f07436dd9a4c42a6f5977b2e0320dea871d58edb8fbf83c07a",
+  "result": "every reciprocal homogeneous family is the restriction of an alternating form, unique modulo the polar form"
+}

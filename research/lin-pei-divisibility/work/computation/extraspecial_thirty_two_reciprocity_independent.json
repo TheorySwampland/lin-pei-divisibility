@@ -1,0 +1,16 @@
+{
+  "scope": "finite reciprocal-character system only; no physical phase assertion",
+  "ambient_variables": 4960,
+  "independent_local_equations": 992,
+  "reciprocity_equations": 63240,
+  "total_rows": 64232,
+  "total_rank": 4916,
+  "rank_increment_from_reciprocity": 3924,
+  "solution_dimension": 44,
+  "alternating_image_rank": 44,
+  "all_images_satisfy_reduced_equations": true,
+  "polar_image_zero": true,
+  "matrix_row_order": "all local vanishing and gauge rows, then i increasing and j>i increasing",
+  "matrix_row_encoding": "620 bytes, little-endian, ten ambient variables per anisotropic vector",
+  "independent_matrix_sha256": "83ee58fc8fe65fc5f2d879c49b852bfd848f61f37915415f3393151d3755847c"
+}
