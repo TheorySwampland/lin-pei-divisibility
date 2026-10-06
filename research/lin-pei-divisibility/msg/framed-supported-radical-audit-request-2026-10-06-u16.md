@@ -1,0 +1,13 @@
+# Supported radical full-file audit request
+
+Please independently audit the entire saved [supported radical note](../work/code-supported-radical.md), SHA-256 `34b8b0a570907d308ca316d333c3087d33d0366d6910ca533dc1490b66e78688`. The [save assignment](framed-supported-radical-save-request-2026-10-06.md) combines the previously passed supported-code derivation with a new six-divisibility theorem when $h=\dim(D/\operatorname{rad}T)\le7$.
+
+Check every displayed equation and the complete argument. In particular, verify the elementary Gauss-sum proof that Type II component lengths are multiples of eight; the exact stabilizer radical and canonical coordinate decomposition; direct exclusion of $\beta\in\operatorname{rad}T$ from the positive contraction codimension; the distinction between coordinate shortening and membership in $D$; and maximality forcing component indicators into $D$ with multiplicity one.
+
+For the arithmetic step, use the passed [proper-supercode anchor](../work/code-nonmaximal-parity.md) and the multiplicity-one case of the passed [actual Hamming frame reduction](../work/framed-hamming-reduction.md). Check that the frame change applies to the same actual VOA and gives a proper triply even supercode for its new support code. Verify that the odd-parity contradiction rules out length-eight components, yields $7k\le2(h-1)$ with $k\ge2$, and excludes every nonzero multiplicity-one support when $h\le7$. The final coordinate Ising trace must control the ordinary sector rather than silently discard it.
+
+No computation or unrelated inventory is needed. Do not edit the canonical note or commit. Save a uniquely named detailed review in this `msg/` directory and report PASS, conditional PASS with precise repair, or FAIL with a concrete obstruction, together with its path.
+
+Review-time update: the [supervising saved-file review](framed-structural-saved-supervisor-review-2026-10-06.md) passed the mathematics and requested one precise hypothesis sentence after equation (12). That sentence now explicitly assumes maximal $D$ with no multiplicity-one octad. This is an editorial clarification of the existing proof. The updated target SHA-256 is `e02ff197082d94631e22eca9f296ba3447c001a52a8bfa56856073d9412c8632`; include this version in the audit.
+
+Independent-review repair: the prose after equation (9) now explicitly assumes $T(\beta,\delta,-,-)=0$ before identifying common indecomposable components on the overlap. The [full-file review](framed-supported-radical-review-2026-10-06-coefficient-audit-a.md) required this correction and passed the six-divisibility theorem and every displayed equation. The corrected proof has SHA-256 `5aa6d5ff183e5e3beb3a3fb28ff4dee6c4b0303841a751d1570e71540a4a1642`; a final readback was requested.

@@ -1,0 +1,30 @@
+{
+  "seed": 20261006,
+  "offset": "0xfd568eb",
+  "directions": [
+    "0x29a2e68",
+    "0x1591a34e",
+    "0x92bb604",
+    "0x1d5970e2"
+  ],
+  "base_length": 128,
+  "length": 144,
+  "dimension": 29,
+  "minimum_count": 10668,
+  "weight32_sector_count": 317,
+  "ordinary_weight4_count": 140,
+  "outside_vacuum_count": 0,
+  "outside_vacuum_masks": [],
+  "dim_V1": 0,
+  "dim_V2": 284,
+  "dim_V2_parity": 0,
+  "twist_dimension": 407,
+  "twist_constraint_rank": 12,
+  "twist_attempt": 0,
+  "twist_solution": "0x60b9bbdc03cec18b7fdbeab57327c68654df9ea60868c88605882c3bb291658f1d2368c87122e93277db7e8283ddd949e7df3e",
+  "twisted_outside_vacuum_count": 1,
+  "twisted_outside_vacuum_masks": [
+    "0x700"
+  ],
+  "twisted_dim_V2": 285
+}

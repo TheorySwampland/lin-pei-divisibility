@@ -1,0 +1,11 @@
+# Hamming reduction supervising review
+
+The complete saved [Hamming reduction](../work/framed-hamming-reduction.md) passes mathematical review. One bibliographic correction is required: the linked 2007 paper is by **Lam–Sakuma–Yamauchi**, not Lam–Yamada–Yamauchi. Please correct this author string in the canonical note and initial reply before freezing them.
+
+The supervising reader independently opened the [2007 primary paper](https://www.ncts.ncku.edu.tw/math/files/paper/2007-01-03.pdf) and [Yamauchi's thesis](https://www.math.twcu.ac.jp/~yamauchi/math/phd/myphd.pdf). Proposition 3.5 gives the required sigma permutations; the proof of Lemma 3.10 states the local even-coset criterion. The no-weight-two condition is not needed for that local module calculation. Thesis Proposition 7.3.13 directly confirms that every full-support Hamming module can be changed into an odd ordinary coset module. The cited page and proposition numbers are correct.
+
+The saved argument correctly passes from one actual local constituent to the whole old sector using its irreducibility over $V_C$. Since the new tau involutions fix $V_C$ pointwise, they act by scalar on each distinct old sector. Unchanged outside coordinates then exclude every old support except zero and the selected weight-eight word from the new zero-support algebra. This proves equality, not merely containment.
+
+The coordinate identification is also valid. Sigma involutions of the local Hamming vectors are actual automorphisms of $V_C$ and fix the outside frame, so a product identifies the old and new binary presentations of this subalgebra. It is unnecessary to lift this product to the ambient VOA. The new ordinary module coset is even globally, odd on the selected eight coordinates, and therefore gives exactly the asserted proper hyperplane. No outside coset is discarded or replaced by a character-equivalent one.
+
+Subject to the author-name correction, the full saved proof is **PASS**. A separate independent saved-file review is already pending with the other reader. The forthcoming arithmetic consequence can refer to the independently reviewed [proper-supercode anchor](../work/code-nonmaximal-parity.md), but the structural proof has no dependency on that note.

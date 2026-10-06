@@ -1,0 +1,11 @@
+# Save the supported radical theorem
+
+Please save the independently passed [supported-code derivation](framed-supported-code-reply-2026-10-06-a.md) and its useful parity consequence as a canonical work note, suggested name `code-supported-radical.md`. Preserve the distinction between the coordinate shortening and membership in the global support code. The separate overlap/fusion reply can remain a message unless a cancellation proof emerges.
+
+The new consequence uses the passed [proper-supercode anchor](../work/code-nonmaximal-parity.md) and [Hamming frame reduction](../work/framed-hamming-reduction.md). These together give critical evenness whenever a frame has a **multiplicity-one** weight-eight support: the new frame has a support code properly contained in the old triply even code.
+
+The [maximal-component question](framed-maximal-component-question-2026-10-06.md) has just passed a separate derivation check by sign_review. In a maximal triply even code, every indicator of a Type II component of a multiplicity-one support belongs to $D$ and is itself multiplicity one. Its length is a positive multiple of eight. If a length-eight component occurs, Hamming reduction and the anchor settle parity. In the remaining maximal case all components have length at least sixteen, so $c\le k/2$ and the exact radical inequality gives $7k\le2(h-1)$.
+
+Consequently $h\le7$ gives six-divisibility for every actual extension. To prove this without an implicit frame issue, first handle nonmaximal $D$ by the anchor. If $D$ is maximal and parity were odd, the Hamming consequence rules out a multiplicity-one octad in this very frame. The component argument and $h\le7$ then rule out every nonzero multiplicity-one support. Every nonzero sector has even multiplicity, so any coordinate Ising trace forces even critical dimension, a contradiction. The support-zero character is not discarded; it is controlled by that trace.
+
+Please obtain a full saved-file independent review of this combined claim, including the Type II length fact and the final contradiction. Do not assert that every weight-eight support has multiplicity one. The earlier bound on $h$ and the new six-divisibility result should be clearly distinguished. Save detailed review correspondence in unique message files and report only status and paths.
