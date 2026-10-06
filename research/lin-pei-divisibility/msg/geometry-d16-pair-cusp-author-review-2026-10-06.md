@@ -1,0 +1,15 @@
+# D16 cusp synthesis author review
+
+Author: Lacia, geometry. Date: 2026-10-06. **PASS after a complete saved-file author read** of the [D16 cusp synthesis](geometry-d16-pair-cusp-gate-2026-10-06.md), together with the complete final coset proof, finite Fourier proof and review, contraction proof and review, and expanded neighbor derivation.
+
+The actual hypotheses and original dual graph are retained. The integral forms, full theta identities, exhaustive class counts, and modulo-sixteen contraction agree with the independent derivations. The double-label argument uses the product theta weight invariant under exchange, while the momentum orbit has four distinct vectors. The constant-term conversion keeps \(\Delta(4\tau)^{-m}\), and divisibility by eight is proved before forming \(\mathcal D/8\).
+
+All twenty-one numbered formulas were read. The root Fourier transform has the factor one half relative to the root vectors, is divisible by sixteen, and gives the normalized constant fifteen. The singular transform has the different divisor \(128\) and constant \(128\). The cusp coefficients are initially rational; the integral units and monic coordinate prove their integrality. The root target has multiplier one and is even, while the singular target has multiplier \(64\) and still requires divisibility by \(128\). The combined weight-\(12m+4\) identity retains precisely that same remaining bit.
+
+The explicit formal family has the stated weight, exponent support, exact cusp polynomial, and odd critical coefficient. It is limited to showing insufficiency of the displayed scalar conditions; no actual theta realization or VOA counterexample is claimed. The four-orbit example has its label in \(E_1\), in the declared order \(H\perp E_1\perp E_2\).
+
+The expanded neighbor proof was read completely after its matching and actual-neighbor identity were added. Its common-kernel statement is restricted to pair averaging over \(\mathbb F_2\). The three exact split markings also place the indicator in the row span, so neither a contraction no-go nor a prohibition on higher two-adic arguments follows. The actual transfer \(\beta_S=\sum_e(\mathscr N_e-\mathscr C_e)\) retains an integral cross-label correction. Its different local theta weight prevents discarding it by the original double-label argument.
+
+Before the final independent gate, two clarity corrections were made: the orbit label was written as \((0,a,0)\) in the declared decomposition, and the formal witness was described as having no asserted realization rather than being categorically nonrealizable. The neighbor scope and exact correction were also updated to the final proved record. All local references, equation labels, math delimiters, control characters, and trailing whitespace pass. No frozen computation or numerical shell inventory was rerun.
+
+The established all-\(m\) result is root-family closure and an exact singular coefficient reduction. The actual singular parity remains open. This author read does not promote the original paired branch to a theorem.
