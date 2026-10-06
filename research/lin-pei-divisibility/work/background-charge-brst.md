@@ -28,7 +28,7 @@ The following statements hold.
 * At every fixed momentum \(\lambda\), the relative complex is finite-dimensional and has Euler characteristic \(d_{n-\mu^2/2}\).
 * At \(\lambda=a\), its cohomology is concentrated in degree zero and is isomorphic as a vector space to \(V_n\).
 * The slice \(\mu=re+f_0\), with external energy \(-r\), has Euler character \(Z_V\). For \(n\ge3\), it is an actual cohomology character concentrated in degree zero.
-* No moment on this slice that is a fixed polynomial in its momentum can have the required nonzero \(E_2Z_V\) anomaly. The full Lorentzian momentum sum also fails the necessary finiteness condition.
+* No moment on this slice that is a fixed polynomial in its momentum can have the required nonzero \(E_2Z_V\) anomaly. For \(n\ge2\), the full Lorentzian momentum sum also fails the necessary finiteness condition.
 
 The auxiliary lattice vertex algebra is used with its separate momentum grading. Its indefinite conformal grading is not bounded below globally, and it is not an additional strongly rational VOA.
 
@@ -280,3 +280,5 @@ The full VOA still provides additional operations on BRST cohomology. No argumen
 The compensation, affine duality, finite Euler calculation, and quartet argument were independently reviewed in [the compensation message](../msg/duality-linear-dilaton-check-2026-10-06.md), [the Euler review](../msg/duality-brst-euler-review-2026-10-06.md), and [the quartet note](../msg/genus3-brst-quartet-2026-10-06.md). The polynomial proposition was independently checked in [the polynomial review](../msg/duality-tensor-polynomial-review-2026-10-06.md). Those reviews included the primary-source normalizations, level-preserving contractions, bounded filtration, and the absence of a unitarity assumption.
 
 A separate reviewer then read this complete note, requested a distinct symbol for ghost oscillator level, and reread the corrected whole note. The [final whole-note review](../msg/review-redistribution-background-brst-2026-10-06.md) passed the construction, scope, and polynomial obstruction. Local links, mathematical delimiters, and whitespace were checked. Final review status: **PASS**.
+
+The lead's [saved-file scope review](../msg/root-brst-scope-correction-2026-10-06.md) subsequently aligned the summary's full-momentum finiteness statement with its proved range \(n\ge2\). The centered realization and polynomial-anomaly statements retain their original ranges.
