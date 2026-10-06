@@ -2,7 +2,7 @@
 
 Research checkpoint: 2026-10-02. **The universal conjecture remains unresolved by this investigation.** This report records independently checked partial theorems and explicit limitations of several proof strategies. No actual VOA counterexample has been constructed, and no VOA–TMF correspondence is assumed.
 
-Work is paused at Owner's request after committing the current batch. The [brief handoff](../work/status.md#pause-handoff) records completed results and remaining questions; all research branches have stopped.
+Owner resumed research on 2026-10-06 after the preceding batch was committed. The [brief handoff](../work/status.md#pause-handoff) retains its completed results and remaining questions; the [resumption message](../msg/resume-2026-10-06.md) records the current assignment and communication convention. The mathematical conclusions below remain those of the reviewed 2026-10-02 checkpoint until further results pass review.
 
 ## Exact question
 
@@ -946,4 +946,4 @@ The direct [character certificate](../work/virasoro-character-normalization.md) 
 
 The [cyclic character obstruction](../work/lattice-orbifold-character.md) also shows that full scalar order-four modular data alone cannot supply lattice-seed parity. Starting from an actual rank-72 action, adding 24 to the seed identity trace alone preserves every other trace and all sixteen formal ordinary characters' positivity, integrality, modular transformations, minima and quantum-dimension limits. It adds six to the formal orbifold's critical dimension, violating the required divisor four. This is a formal obstruction to the listed constraints; no modified lattice or VOA is constructed.
 
-Completion has not been established: there is neither a proof covering every VOA in the fixed class nor a constructed counterexample with all premises verified. The research goal is paused at Owner's request after completion and preservation of this batch.
+Completion has not been established: there is neither a proof covering every VOA in the fixed class nor a constructed counterexample with all premises verified. The research goal is active again following Owner's 2026-10-06 resumption.
