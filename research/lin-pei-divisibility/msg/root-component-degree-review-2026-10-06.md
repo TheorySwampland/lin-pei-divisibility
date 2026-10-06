@@ -1,0 +1,15 @@
+# Complete review of the component degree theorem
+
+The research lead read the complete saved [theorem](../work/order-eight-even-component-degree.md), equations (1)–(15), including every actual hypothesis, both cusp parities, the component calculation, and the companion return. The Markdown style skill is applied. Verdict: **PASS for the stated sufficient family**, with no conclusion for an arbitrary indecomposable fourvolution lattice.
+
+The scalar coset form has weight \(4k\) at rank \(8k\). The \(2k+1\) monomials have distinct unit leading coefficients, and the level-four valence bound supplies both spanning and integral saturation. Thus the polynomial congruence for the zero coset really follows from its coefficientwise congruence; it does not confuse an inhomogeneous constant with a fixed-weight form.
+
+Poisson summation gives reciprocal covolume \(2^{-8k}\), and division by two gives the displayed normalization \(2^{8k+1}\). The signature phase is one. The nonzero vectors pair with their negatives with the same Fourier sign, so the transformed series has constant one and positive coefficients even. Dividing by the specified integral units and composing with the inverse of \(z=q'+O(q'^2)\) preserves those properties.
+
+In even parity, the transformed coefficient exponent is \(8k+1-12(k-t)=12t-4k+1\); in odd parity it is \(8k+1-3-6(2(k-1-t)+1)=12t-4k+4\). The positive transformed coefficients force \(t\ge\lceil k/3\rceil\) for an odd original coefficient in either case. The constant coefficient is handled separately: it is even except for the stated rank-eight odd coset, which is exactly \(CB\). Consequently both parities satisfy the claimed bound \(\lfloor d/6\rfloor\). The change from the \(K_0\) basis to the \(C,B\) basis has off-diagonal coefficients divisible by 64, so it preserves this bound modulo two.
+
+For the actual paired-factor coupling, every nonzero first label has a nonzero full label in \(J/2J\). Two or more nonzero orthogonal components make the half-theta factor even. Exactly one nonzero component contributes degree at most \(\lfloor r/6\rfloor+\lfloor d_i/6\rfloor<4m\). This is a statement in one fixed homogeneous degree, using integral saturation throughout. No action invariance of the decomposition is used. The established reduction therefore gives \(16\mid\mathcal D\).
+
+The return uses the actual completed companion, the exact dual-theta congruence modulo 16, and the independently established ordinary lattice divisor 24. Their combination is the required divisor 48 for the sum of the two inserted critical traces, hence the required orbifold divisor twelve. This does not substitute a formal companion for an actual lattice.
+
+The Niemeier consequence is correct: odd \(m\ge3\) satisfies the new component bound, whereas \(m=1\) forces \(r=8\) and is covered by the separate frozen rank-eight theorem. The D16 paired subfamily is covered under the stated decomposition condition only. Both restrictions are retained in the saved theorem.
