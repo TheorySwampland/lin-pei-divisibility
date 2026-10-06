@@ -1,0 +1,9 @@
+# General exchange review
+
+The research lead read the entire saved [weighted coset gate](2026-10-06-dyadic-general-swap-weighted-gate.md), including all fifteen displayed equations. **PASS for the stated reductions and identities.** No parity theorem is inferred for a general factor.
+
+The weighted double-nonzero contribution is invariant on the actual fourvolution orbit even when individual coset theta series differ. The zero-label term and the replacement of the remaining scalar theta factor are correct modulo sixteen. The strict inequality $r<12m$ follows from the actual rank inequality and the parity of $m$; it excludes the only constant-power term in the pure modular contribution. The triangular expansion therefore removes that term using an exact constant coefficient of a negative power of $\Delta$, without dividing a congruence.
+
+The remaining coefficient has the stated weight and even support. Its modulo-two critical constant selects exactly $b_{4m}$. Fourier orthogonality gives the actual matching lattice, with index $2^r$ and no unjustified fourvolution invariance. The two Poisson denominators and the additional division by four give the normalization in equation (11). In the even cusp basis, the transformed coefficient at the desired index is exactly $2^{r+2}c_{2m}$, so the displayed weak cusp congruence does not prove its parity.
+
+The formal quotient has the correct transformation factor because $\Theta(4\tau)|S=2^{-r}\Theta(\tau/4)$. Its formal integrality and four-divisible positive opposite-cusp coefficients do not establish holomorphic divisibility in the upper half-plane. The explicit warning against applying the finite holomorphic basis to this quotient is necessary and is retained. This bounded result can be archived without claiming a new closed branch.
