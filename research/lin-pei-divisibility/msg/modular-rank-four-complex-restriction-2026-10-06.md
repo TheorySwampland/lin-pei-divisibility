@@ -1,0 +1,11 @@
+# Complex restriction for the overlap test
+
+This is a proposed refinement of the lead's overlap-transgression test, not a completed sigma comparison.
+
+Let $D$ have distinguished all-one word $t$, rank $r\equiv0\pmod{16}$, and triply-even coordinate weights. For every subgroup $K\le D$ containing $t$ with $\dim K\le4$, every coordinate-character multiplicity of $\rho_D|_K$ is even. Indeed, the relevant affine character space has dimension $d=\dim K-1\le3$. Its multiplicity vector $m$ satisfies $H_dm\in16\mathbb Z^{2^d}$ by the frozen virtual representation lemma. Since $H_d^{-1}=2^{-d}H_d$, every entry of $m$ is divisible by $2^{4-d}$, hence is even.
+
+In particular, the proposed overlap law involving $(\beta,\delta,u)$ and the distinguished $t$ lives on $K=\langle t,\beta,\delta,u\rangle$, where the entire restricted representation admits an equivariant complex structure. Its complex determinant is trivial: the number of negative complex eigenlines of every element is $|v|/2$, divisible by four. The underlying real Spin class has vanishing $\lambda$, so its complex $c_2$ vanishes as well. The realification map on the $K(\mathbb Z,3)$ lifting fibre has degree minus one, as already used in the frozen topological note.
+
+Thus the first non-complex representation obstruction cannot occur in the subgroup needed to test the three-input overlap law. The remaining work is an explicit comparison of the complex sigma trivialization with the Clifford row on these subgroups, including matching the restricted Spin lift and vacuum convention. A global String lift must still be chosen once; one must not independently retune its restrictions.
+
+A useful Spin-lift detail, still to be fully audited, is that reversing the complex structure on a real isotypic two-plane changes the induced Spin splitting by its sign character. Reversing an even number preserves the fixed real orientation, and the sums $p+q$ of coordinate characters span the characters vanishing at $t$ when the restricted representation is faithful. This may let a fixed Spin splitting with normalized lift of $t$ be represented by an appropriate complex structure on every such $K$. It should be proved explicitly before use.
