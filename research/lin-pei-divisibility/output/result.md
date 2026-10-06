@@ -56,6 +56,10 @@ for every even positive-definite unimodular lattice of rank \(24n\), including r
 
 The level condition is sufficient, not necessary: the existing central-charge-24 example with \(V_1=A_{1,4}^{12}\) has \(d_1=36\), although \(g=4\nmid2\). The argument gives no information from simple factors when \(V_1=0\).
 
+## Local conformal model
+
+The [local conformal-model theorem](../work/local-conformal-model.md) supplies every target VOA with a conformal form over a finitely generated field and, at each prescribed prime, a model over a discrete valuation ring with finite residue field. It retains the original conformal vector and every graded dimension, makes the normalized invariant pairing integral, and preserves the divided Möbius operators. The proof uses finite quasiprimary strong generation, weight rescaling with the conformal vector fixed, and a local field embedding. It does not supply a perfect pairing or preserve simplicity, rationality, holomorphy, or \(C_2\)-cofiniteness after reduction; no rank divisor follows from the model alone.
+
 ## Universal complex normalization
 
 Every target VOA now has an explicit normalization by actual odd-state contractions. The [universal certificate](../work/virasoro-character-normalization.md) uses ten fixed odd vacuum Virasoro states \(b_i\), of bracket weights 9, 11, 13, and 15, and a rational symmetric modular multiplier matrix satisfying
@@ -177,6 +181,8 @@ The [explicit Clifford construction](../work/framed-clifford-phase.md) now ident
 The [exact critical-parity count](../work/framed-critical-parity-count.md) reduces \(\dim V_n\pmod2\) to an unsigned count in the actual outside-label cosets, including the ordinary sector. Only multiplicity-one supports of weight \(8k\le16n\) contribute. An outside word of weight \(w\) is counted exactly when \(w\le2n-k\) and \((2n-k-w)\mathbin{\&}(44n-6k-1)=0\). The explicit Clifford rows determine these cosets. Formal Ising identities, constant-term projection, and Lucas's criterion prove the formula; universal evenness of this count remains open.
 
 The [proper-supercode theorem](../work/code-nonmaximal-parity.md) now proves \(6\mid\dim V_n\) whenever the framed support code is not maximal among triply even codes of the same length. Realize one extension of a codimension-one supercode, take its even-coset involution orbifold, and transfer its even critical dimension through the unrestricted fixed-code parity theorem. This settles the full target for these codes at even parameters. The unproved framed evenness problem therefore reduces to maximal triply even support codes; the extra factor at odd parameters remains separate.
+
+Three [structural refinements](../work/code-supported-radical.md) strengthen this parity coverage. The [Hamming frame theorem](../work/framed-hamming-reduction.md) removes any weight-eight support, at arbitrary multiplicity, by an actual frame change to a proper hyperplane, so any frame containing an octad gives six-divisibility. The [doubly even radical criterion](../work/code-radical-parity.md) gives the same conclusion if \(\operatorname{rad}_2(D)\ne D\), by applying the supercode anchor to the actual tensor square. Finally, if the fourfold tensor has radical quotient dimension \(h\le7\), six-divisibility follows from the exact multiplicity-one support formula \(\operatorname{codim}\operatorname{rad}T_\beta=4k-c\le h-1\), where \(|\beta|=8k\) and \(c\) counts its indecomposable Type II components. A hypothetical odd critical dimension must therefore have an octad-free code with \(\operatorname{rad}_2(D)=D\) and \(h\ge8\) in every frame. The odd-parameter factor of four remains unresolved by these criteria.
 
 The pure subfamily also has a stronger polynomial-constant bound. Every holomorphic simple-current extension of
 
@@ -610,6 +616,10 @@ The [TMF normalization audit](../work/tmf-character-normalization.md) proves the
 The [height-two obstruction note](../work/tmf-k2-character-obstruction.md) retains the required two-primary coefficient obstruction in \(R=L_{K(2)}\mathrm{TMF}\): the degree-\(-48n\) edge image is \(\Delta^{-2n}(A_n\mathbb Z_2+j\mathbb Z_2[[j]])\), where \(A_n=2^{\max(0,2-v_2(n))}\). A triply-even coordinate-sign representation admits a String lift, whose Borel sigma Euler class has a normalized height-two trace in \(R\). The equality of that trace with \(\Delta^{-2n}Z_V\) is unproved. The [phase handoff](../work/framed-sigma-phase-gap.md) records the virtual representation lemma and the need for a coherent vacuum-normalized comparison with the actual Clifford phase. These results do not establish framed divisibility.
 
 The [nonvanishing decomposition](../work/sigma-nonvanishing-decomposition.md) expresses every admissible virtual sign representation at a nonzero Euler pair as an integer combination of rank-sixteen affine-flat blocks avoiding the zero fibre. For independent holonomies each block lies in a shifted vacuum row or column. The [overlap complex-description theorem](../work/sigma-overlap-complex-restriction.md) realizes the restrictions of one fixed normalized Spin lift and String structure by complex bundles on every subgroup generated by the parity word and at most three codewords. These are proved local reductions; neither supplies the missing global sigma/Clifford phase comparison.
+
+## Background-charge BRST realization
+
+The [background-charge construction](../work/background-charge-brst.md) realizes \(V_n\) as finite relative BRST cohomology concentrated in one ghost degree for every \(n\), without unitarity. A rank-two Lorentzian background charge supplies the compensating central charge, and an algebraic quartet argument proves concentration. A finite momentum slice has Euler character \(Z_V\), but every fixed polynomial momentum moment on that slice is a polynomial in \(q\,d/dq\) and cannot have the required nonzero \(E_2Z_V\) anomaly. For \(n\ge2\), the full momentum sum fails finiteness. These constructions also work for the formal Virasoro-module countermodels, so this realization alone gives no divisibility.
 
 ## Verified obstruction to a formal proof
 
