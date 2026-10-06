@@ -1,6 +1,6 @@
 # Complex description on the overlap subgroup
 
-Status: proved reduction for the open [sigma/Clifford reference comparison](framed-sigma-phase-gap.md). A fixed normalized Spin lift and a fixed String structure admit complex descriptions on every subgroup needed for the three-input overlap law. This does not prove that law for the sigma character.
+Status: proved reduction for the [sigma/Clifford reference comparison](framed-sigma-comparison.md), now completed using this theorem. A fixed normalized Spin lift and a fixed String structure admit complex descriptions on every subgroup needed for the three-input overlap law. This restriction theorem alone does not prove that law for the sigma character.
 
 ## Statement
 
@@ -66,7 +66,7 @@ f_{\beta,\delta}(u)
 
 Its relevant subgroup is $\langle t,\beta,\delta,u\rangle$, of rank at most four. Every restriction of a fixed normalized String choice to this subgroup therefore has the complex description proved above. An explicit complex sigma-transgression calculation can test the desired overlap law without an unresolved real square root on that subgroup.
 
-No equality of sigma and Clifford phases follows merely from the existence of these complex descriptions. In particular, this note does not retune String structures separately at each subgroup, assert their vacuum normalization, or identify an analytic theta expression with an HKR Euler character. Those remain comparison tasks.
+No equality of sigma and Clifford phases follows merely from the existence of these complex descriptions. In particular, this note does not retune String structures separately at each subgroup, assert their vacuum normalization, or identify an analytic theta expression with an HKR Euler character. Those additional tasks are completed by the [spectral complex calculation](complex-sigma-clifford-comparison.md) and [global partial Thom comparison](framed-sigma-comparison.md), which retain the matched-data requirement proved here.
 
 ## Review
 

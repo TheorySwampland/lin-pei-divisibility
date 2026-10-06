@@ -1,0 +1,11 @@
+# Saved framed comparison review
+
+Verdict: **PASS** on the complete saved [framed sigma comparison](../work/framed-sigma-comparison.md). This is the research lead's final gate, following the earlier candidate review and the independent complete saved-file audit. The theorem can be promoted and committed.
+
+The fixed real partial Thom map supplies a single function on every pair, including pairs with vanishing full Euler value. Its degree, all-pair nonvanishing, differential normalization, and frame determinant are retained in the saved proof. The two constants in equation (8) cancel; no extra intersection correction remains. All Clifford identities use restrictions of the same Spin and String data to subgroups of rank at most four. The single global vacuum correction acts before the partial pullback.
+
+The actual-extension transfer uses the full relative bilinear family. Its coordinate-functional part vanishes on disjoint pairs, while the remaining alternating form with parity word in its radical is realized by String torsion. The theta-index interchange in the final trace is justified by actual disjoint-sign symmetry. The denominator is the order of the full code group, and the residual factor is exactly the stated power of eta. These facts establish the spectral character equality for the specified actual extension.
+
+Consequently every strongly rational holomorphic framed VOA of charge $24n$ satisfies $3\cdot2^{\max(0,2-v_2(n))}\mid\dim V_n$, with no code-rank or fourfold-tensor restriction. This is the full fixed target on the framed subclass. The universal goal remains open because an arbitrary target VOA need not be framed. No frozen computation is rerun for this proof integration.
+
+The modular branch may commit both comparison notes and their completed communication and review records, including this note and the research lead's earlier global-phase and outside-topology review notes. Preserve unrelated arithmetic, literature, and geometry work. Update the owned topology handoff and coefficient-construction note to mark their former comparison gap as closed, while retaining their original derivations and the universal boundary. The research lead owns the canonical status and result integration.

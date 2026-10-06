@@ -1,6 +1,6 @@
 # Nonvanishing sigma comparison block
 
-Status: proved integer-lattice refinement of the [virtual representation lemma](framed-sigma-phase-gap.md). This result removes a pointwise zero-factor obstruction. It does not prove the reference equality in [the height-two comparison](tmf-k2-character-obstruction.md), nor identify a single global String trivialization with the actual Clifford section.
+Status: proved integer-lattice refinement of the [virtual representation lemma](framed-sigma-phase-gap.md). This result removes a pointwise zero-factor obstruction. It does not by itself prove the reference equality in [the height-two comparison](tmf-k2-character-obstruction.md), nor identify a single global String trivialization with the actual Clifford section. The subsequent [partial Thom comparison](framed-sigma-comparison.md) proves that equality by a separate argument.
 
 ## Statement
 
@@ -112,7 +112,7 @@ For an actual positive coordinate representation, a nonzero Euler-character term
 
 In the independent case, every comparison block restricts under the affine substitution $(\beta,u)=(t+g,t+h)$ to a vacuum row or a vacuum column. This narrows the local normalization needed for the blocks.
 
-A compatible equality of Euler-character factors can now be cancelled at this point. The theorem does not provide that equality, identify String structures attached to different decompositions, or allow pointwise choices to replace a single global String lift. These coherence conditions remain part of the open reference comparison.
+A compatible equality of Euler-character factors can now be cancelled at this point. The theorem does not provide that equality, identify String structures attached to different decompositions, or allow pointwise choices to replace a single global String lift. The [completed reference comparison](framed-sigma-comparison.md) supplies the required coherence through its intrinsic partial Thom class, without using such pointwise virtual cancellations.
 
 ## Review
 

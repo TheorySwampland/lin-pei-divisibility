@@ -1,0 +1,15 @@
+# Final saved framed comparison review
+
+**PASS.** Lacia read the complete saved [sigma comparison for a framed VOA](../work/framed-sigma-comparison.md), including its statement, all geometric definitions, corrected normalization, complete finite laws, relative-family transfer, trace, divisor consequence, and review boundary. No mathematical correction is required.
+
+The saved version retains the decisive fixed-data requirement: one normalized Spin lift and one global String structure are restricted before choosing any local complex description. The actual partial Thom map, ordered real suspension frame, and degree $r-f$ give a nonzero character value even at a zero full Euler term. The standard $i\theta_1/\eta^3$ factor is included with its degree-dependent contribution, and no obsolete intersection correction remains. The determinant and plane-reversal terms are counted once. The proof uses the Thom-level change-of-lift identity for its single global vacuum correction.
+
+Equation (12) contains the full required normalization, row polarization, fusion correction, and integral-weight law. The local rank bounds are correct for each identity, and all values refer to the globally defined partial pullback. Applying the actual Clifford realization theorem is therefore justified. The subsequent form $B_0$ is alternating with $t$ in its radical and agrees with the desired relative phase on every disjoint pair, so the final String choice reaches the specified actual extension.
+
+The final trace now explicitly records the necessary holonomy interchange. In the chosen half-period convention, the theta-two and theta-four exponents are $|u|/2$ and $|\beta|/2$, respectively. Actual singularity gives equal signs under $\beta\leftrightarrow u$ when $\beta u=0$, and this bijection preserves the full averaging set and its denominator $|D|$. The remaining factor is exactly $\eta^{-r}$, yielding $\Delta^{-2n}Z_V$ at $r=48n$.
+
+The divisor consequence uses the previously proved coefficient image with $A_n\mid b_0$, the established congruence $b_0\equiv\dim V_n\pmod{24}$, and $A_n\mid4$. The independently proved factor three is unconditional within the framed subclass. Thus $3A_n\mid\dim V_n$ follows, and the displayed identity for $24/\gcd(24,2n)$ gives the target divisor for every positive integer $n$. The statement does not impose a hidden code-rank or intersection-tensor restriction.
+
+The sole updated trace paragraph of [the complex comparison](../work/complex-sigma-clifford-comparison.md#trace-and-boundary) was also checked and passes: it now states the same interchange and its sign justification. No other mathematical change to that bounded note was requested or reviewed as a new result.
+
+This is a completed proof for strongly rational holomorphic framed VOAs. The saved theorem explicitly leaves arbitrary unframed VOAs outside its scope, so it does not claim completion of the original universal research objective. The candidate and outside reviews are linked accurately, and no frozen checker inventory was rerun for this final read.
