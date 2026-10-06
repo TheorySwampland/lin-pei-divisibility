@@ -1,6 +1,8 @@
 # Dihedral String restriction and affine compatibility
 
-**PASS for the cohomological gate; the absolute physical normalization remains to be supplied.** For the order-eight group
+**PASS for the cohomological gate.** The formerly pending affine normalization is now resolved for both good Spin lifts by [the completed compatibility audit](modular-dihedral-string-compatibility-audit-2026-10-06.md), using one global String reference on a modified order-sixteen dihedral representation. The bounded cohomological calculation below is unchanged.
+
+For the order-eight group
 
 \[
 G=D_8=\langle r,s:r^4=s^2=1,\ srs=r^{-1}\rangle,
