@@ -2,9 +2,9 @@
 
 Started 2026-09-29. The full [entry](../ENTRY.md) and [fixed problem](../input/problem.md) have been read. The research objective remains a proof for every specified strongly rational holomorphic complex VOA, or an actual VOA counterexample satisfying all premises. No TMF lift is assumed.
 
-## Active handoff
+## Pause handoff
 
-Owner resumed the universal research goal on 2026-10-07. The [resumption and strategy](../msg/resume-2026-10-07.md) records the new batch and allocation. The [2026-10-06 pause record](../msg/pause-2026-10-06.md) remains historical; research is active.
+Owner resumed the universal research goal on 2026-10-07. The [resumption and strategy](../msg/resume-2026-10-07.md) records the new batch and allocation. Owner requested a batch close and pause on 2026-10-08. The [pause handoff](../msg/pause-2026-10-08.md) records the completed batch and restart boundary.
 
 An earlier reviewed batch constructs a universal [mode-closed coordinate hull](genus-zero-coordinate-hull.md) over every prescribed local DVR, retaining integral pairing and all coordinate distributions. An [actual lattice-VOA model](coordinate-hull-cofiniteness-boundary.md) shows that these properties still do not force a cofinite reduction. Two subsequent actual-operation tests are complete: [centered BRST products](background-charge-brst-product.md) reduce to weight-one currents, and the [full-grade trace Casimir](full-grade-trace-casimir.md) requires descendant corrections and dual coefficients. Neither supplies a new divisor. After Owner's renewed entry reread and reassessment request, the coordinate and torsion reformulations were frozen. The subsequent global comparison below now supplies a new coefficient-sensitive theorem for the specified inner-action class.
 
@@ -58,6 +58,8 @@ A further reviewed construction gives an actual target at parameter \(2^{10414}\
 
 The first common-base tests beyond the pointed case and the bounded generality test of the D16 moment are complete. They supply conditional transfer but no universal coverage; the general paired-factor contraction still requires additional degree control. Further Pauli/code parameter ladders and scalar/Witt variants are deprioritized. Existing proofs and checks remain frozen unless a new issue justifies repeating them. The universal conjecture remains unresolved, and no actual counterexample has been constructed.
 
+The reviewed [tempered discrete-torsion unit](tempered-discrete-torsion-unit.md) constructs an actual global spectral unit for every specified class in \(H^3(BG;\mathbb Z)\), for any finite group. The finite homology algebra splits using the Weil pairing, including the exact alternating condition at two. Coherent finite-level transitions and a contractible rational Bockstein lift retain all odd and mixed holonomies. Its Borel image is the ordinary complex sigma lift-change unit, with the recorded sign for real String transport. This corrects a supplied reference class; it does not construct an arbitrary reference orientation or its physical comparison.
+
 ## Exact target
 
 Write
@@ -71,9 +73,9 @@ The target is \(D(n)\mid[q^0]Z_V\), equivalently \(12\mid n\dim V_n\). Its prime
 
 ## Current checkpoint
 
-Updated 2026-10-08. **Research active; the universal objective remains incomplete.**
+Updated 2026-10-08. **Research paused at Owner’s request; the universal objective remains incomplete.**
 
-The [canonical partial report](../output/result.md) states the strongest reviewed conclusions. The [current resumption](../msg/resume-2026-10-07.md) explains how the new results alter the allocation of effort. The first non-pointed tests are also proved and committed, with their actual-input and coverage boundaries retained.
+The [canonical partial report](../output/result.md) states the strongest reviewed conclusions. The [pause handoff](../msg/pause-2026-10-08.md) records the completed batch and restart boundary; the [resumption record](../msg/resume-2026-10-07.md) preserves its strategy. The first non-pointed tests are also proved and committed, with their actual-input and coverage boundaries retained.
 
 The first resumed batch closes the odd-fixed-form, zero-glue, fourth-defect-one order-eight branch and proves critical evenness for every framed support code properly contained in a triply even code of the same length. The balanced order-nine condition is reduced to a finite weighted shell count. The full sigma/Clifford comparison now proves Lin–Pei for every strongly rational holomorphic framed VOA, with no code-rank or fourfold-tensor restriction. Each result below has independent proof review.
 
