@@ -1,6 +1,6 @@
 # A holomorphic VOA with one-dimensional weight two
 
-Status: proved and independently reviewed. The [sole complete assembly review](../msg/arithmetic-one-dimensional-weight-two-review-2026-10-07.md) passes all fifteen displays, both actual reconstructions, the full anomaly argument, and the corollaries. The [entry](../ENTRY.md) and [fixed problem](../input/problem.md) govern this construction. It constructs an actual member of the target class and disproves a proposed universal integral-model premise. It does not compute the critical dimension or give a Lin–Pei counterexample.
+Status: proved and independently reviewed. The [sole complete assembly review](../msg/arithmetic-one-dimensional-weight-two-review-2026-10-07.md) passes the original fifteen displays, both actual reconstructions, the full anomaly argument, and the model corollaries. The independently reviewed supplements below prove its Lin–Pei divisibility. The [entry](../ENTRY.md) and [fixed problem](../input/problem.md) govern this construction. It constructs an actual member of the target class satisfying Lin–Pei and disproves a proposed universal integral-model premise. Its exact critical dimension is not computed.
 
 ## Result
 
@@ -20,7 +20,7 @@ B(\omega_W,M_2)=12nA,
 \]
 where \(B(\mathbf1,\mathbf1)=1\). Thus the sufficient condition \(n\in B(\omega_W,M_2)\) fails at both primes two and three. In particular it fails at three although \(3\nmid n\). A perfect normalized weight-two model does not exist at these primes, even if the conformal vector is not initially required to lie in the model.
 
-The construction also has no nontrivial splitting of its conformal vector into two weight-two Virasoro conformal factors. These are limitations of the proposed model and factor arguments, not of the fixed divisibility conjecture.
+The construction also has no nontrivial splitting of its conformal vector into two weight-two Virasoro conformal factors. It nevertheless satisfies \(3\mid\dim W_n\), its full Lin–Pei target. Thus these are limitations of the proposed model and factor arguments, not counterexamples to the fixed divisibility conjecture.
 
 ## Actual framed input and anomaly cancellation
 
@@ -146,10 +146,24 @@ More generally, without requiring \(\omega_W\) initially, write the full weight-
 
 Finally, any weight-two Virasoro conformal vector is \(e=t\omega_W\). The identity \(e_1e=2e\) forces \(t^2=t\), so \(e=0\) or \(e=\omega_W\). There is no nontrivial commuting conformal-factor decomposition. This does not exclude a proper subVOA sharing the full conformal vector, such as the Virasoro subalgebra itself.
 
+## Critical divisibility
+
+Choose one coherent trivialization of the full \(H\)-anomaly and restrict it to its normal subgroup \(E=C_3^2\). Let \(Y=A^{\otimes12}//E\). The [four-triple elliptic theorem](four-triple-elliptic-vanishing.md) proves \(P_Y(0)=0\), and hence \(24\mid\dim Y_n\). It uses the actual characters of \((A^{\otimes3})^{C_3}\), including their nonzero cyclic anomaly. At the cubic elliptic point these characters lie in a common pure-cubic multiple of an abelian number field; fourfold products cannot give a nonzero rational value. The four parallel classes of affine lines supply the required conformal subalgebra in \(Y\).
+
+The [actual pointed bridge](affine-line-pointed-transfer.md) constructs a common strongly rational conformal subVOA \(T\) of \(Y\) and \(W\). Its ribbon category is the untwisted double of \(H/E=C_8\), and the two extensions have electric and magnetic supports with overlap index eight. The frozen pointed transfer theorem therefore gives
+\[
+8\dim W_n\equiv\dim Y_n\equiv0\pmod3,
+\qquad\boxed{3\mid\dim W_n}.
+\tag{16}
+\]
+Since \(n=2^{10414}\), this is exactly the full required divisor. The intermediate \(Y\) is chosen compatibly with the full anomaly trivialization; the elliptic theorem applies to every such choice. The proof uses actual algebra inclusions and does not assume a sequential gauging theorem.
+
 ## Scope and review
 
 The construction uses finitely many actual code extensions, finite solvable actions, anomaly cancellation for the full groups, and actual magnetic reconstruction. The very large exponent in (1) follows from a uniform cohomological annihilation bound and is not optimized.
 
-No assertion about \(\dim W_n\) is made. The target here is \(3\mid\dim W_n\), since \(n\) is a large power of two. Failure of the proposed integral-model premise or absence of a proper weight-two conformal factor does not decide that target.
+The exact value of \(\dim W_n\) is not computed. Its required factor three follows from (16), independently of the failed integral-model premise and the absence of a proper weight-two conformal factor. This example does not settle arbitrary VOAs.
 
 The framed input has completed author and independent whole-proof review. The regular tensor theorem passed its [sole complete review](../msg/intrinsic-regular-tensor-anomaly-review-2026-10-07.md). The final affine-line group and Sylow calculation were independently checked, followed by the [sole complete assembly review](../msg/arithmetic-one-dimensional-weight-two-review-2026-10-07.md) of both reconstructions and all direct corollaries. The author read back the complete proof. No mathematical correction remained; the reviewer refined only the cyclic-type source citation.
+
+Each of the two divisibility supplements passed author readback and root's sole independent whole-proof review. Equation (16) is their direct composition at the same central charge and with the compatible intermediate extension.
