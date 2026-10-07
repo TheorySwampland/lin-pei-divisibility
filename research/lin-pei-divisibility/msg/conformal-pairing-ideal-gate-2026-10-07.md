@@ -2,6 +2,8 @@
 
 Date: 2026-10-07. This bounded assessment tests the weaker model condition from the [weight-two obstruction](weight-two-perfect-model-obstruction-2026-10-07.md). It proves a limitation of uniform dual enlargement and gives an actual example where every graded first trace is integral but the proposed state cannot belong to any mode-closed model. It proves neither a universal normalized model nor an optimal-order theorem.
 
+Subsequent result on the same date: the independently reviewed [one-dimensional weight-two construction](../work/one-dimensional-weight-two-voa.md) gives an actual target VOA for which every conformal model has \(I_\omega=12nA\). Thus universal realization of \(n\in I_\omega\), left open by this bounded assessment, is now false. The derivations and limitations below remain valid.
+
 ## Setup and numerical boundary
 
 Let \(V\) satisfy the [fixed problem](../input/problem.md), with \(c=24n\), \(d=\dim V_n\), and normalized invariant form \(B\). Fix a DVR \(A\) with uniformizer \(\pi\) and fraction field \(K\), and a full graded conformal model \(M\) closed under every mode, with finite free grades and \(B(M,M)\subset A\). Define

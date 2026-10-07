@@ -80,19 +80,25 @@ For an integral conformal model, (3) gives the sharper inclusion \(B(\omega,M_2)
 
 Here \(n=4\) and the required divisor is three, which \(d\) satisfies. The example is compatible with the weaker condition \(n\in B(\omega,M_2)\) below, but does not prove \(4\in B(\omega,M_2)\).
 
+## One-dimensional weight two
+
+The later independently reviewed [actual construction](../work/one-dimensional-weight-two-voa.md) gives a target VOA at \(n=2^{10414}\) with \(V_1=0\) and \(V_2=\mathbb C\omega\). For any conformal mode-closed DVR model, the conformal-ray argument using grades two and three forces \(M_2=A\omega\). Consequently \(I_\omega=12nA\), which cannot contain \(n\) above either two or three. Above three the parameter \(n\) is a unit.
+
+This actual example therefore disproves the universal weaker pairing-ideal premise proposed below, and also disproves perfectness restricted to primes not dividing \(n\). Even a model initially omitting \(\omega\) has \(M_2=aA\omega\) with \(a\in A\); its Gram entry \(a^2\,12n\) cannot be a unit at either relevant prime. These conclusions use no value or divisibility assertion for \(\dim V_n\).
+
 ## Consequence and review
 
-The [local conformal-model theorem](../work/local-conformal-model.md) and its [controlled degeneration](../work/local-model-degeneration.md) remain valid. A strengthening to universal perfectness fails at each of the two relevant primes. This does not exclude perfect models restricted to primes not dividing \(n\), or a weaker condition accounting for the parameter.
+The [local conformal-model theorem](../work/local-conformal-model.md) and its [controlled degeneration](../work/local-model-degeneration.md) remain valid. A strengthening to universal perfectness fails at each of the two relevant primes. The one-dimensional example additionally excludes a universal perfectness statement restricted to \(p\nmid n\), through its prime-three obstruction.
 
 For example, for an integral conformal model put \(I_\omega=B(\omega,M_2)\subset A\). Equation (3) gives \((d/12)I_\omega\subset A\). Therefore
 \[
 n\in I_\omega\quad\Longrightarrow\quad\frac{nd}{12}\in A,
 \tag{5}
 \]
-which is exactly the required local Lin–Pei divisibility. This is only a sufficient condition on an actual model; neither its universal existence nor necessity is proved. The seed above has \(n=3\) and \(I_\omega\subseteq3A\), so it is compatible with (5), despite excluding perfectness; this does not establish \(3\in I_\omega\) for that seed. A future reduction must preserve this distinction.
+which is exactly the required local Lin–Pei divisibility. This remains a sufficient condition on an actual model, but the one-dimensional example now disproves its universal realization. Necessity for Lin–Pei is not asserted. The charge-72 seed has \(n=3\) and \(I_\omega\subseteq3A\), so it is compatible with (5), despite excluding perfectness; this does not establish \(3\in I_\omega\) for that seed.
 
 One independent reviewer checked the complete trace derivation first for the current-free example, then for arbitrary \(V_1\), including derivative removal, skew weight-one modes, the dual-lattice step, nonzero grades two and three, and ramified coefficients. The complete saved note, including the unavoidable radical and the weaker sufficient condition (5), also passed the same independent reviewer. Existing seed construction and character checks were reused rather than repeated. The author read back the complete argument and retained the distinction between the stronger consequence (2) and the parameter-dependent target.
 
 After the charge-96 seed passed independent construction review, the same intrinsic reviewer checked the added prime-two corollary, including the exact inclusion in \(4A\), ramification, and primitivity using grade three. The corollary passed without correction.
 
-The subsequent [pairing-ideal assessment](conformal-pairing-ideal-gate-2026-10-07.md) rules out a direct uniform-dual normalization and separates all-grade integral first traces from integral mode action on an actual seed. It does not prove or disprove the universal existence of a selective model satisfying (5).
+The [pairing-ideal assessment](conformal-pairing-ideal-gate-2026-10-07.md) rules out a direct uniform-dual normalization and separates all-grade integral first traces from integral mode action on an actual seed. That assessment alone left selective normalization open. The later one-dimensional actual construction and its complete independent review now disprove universal existence of such a model satisfying (5).
