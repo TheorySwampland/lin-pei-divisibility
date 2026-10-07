@@ -72,9 +72,17 @@ Equation (2) therefore excludes every graded mode-closed model of this VOA whose
 
 The obstruction can also be seen inside every conformal model with an integral normalized pairing. Formula (3) forces \(B(\omega,M_2)\subseteq3A\). If \(\omega\in M_2\), its reduction is nonzero: otherwise \(\omega/\pi\in M_2\), for a uniformizer \(\pi\), and its zero mode would act by the nonintegral scalar \(2/\pi\) on \(M_2\). Hence the reduced \(\omega\) is a nonzero vector in the radical of the weight-two pairing. In this example the radical is unavoidable; it is not merely an artifact of the deliberately degenerate model constructed earlier.
 
+## Actual obstruction at two
+
+The independently reviewed [super-permutation construction](../work/iterated-super-permutation-odd-seed.md) gives an actual target VOA \(W\) of charge 96 with odd \(d=\dim W_4\), divisible by three. At any DVR above two, \(d/12\notin A\), so (2) excludes a perfect normalized weight-two pairing on every graded mode-closed model of \(W\).
+
+For an integral conformal model, (3) gives the sharper inclusion \(B(\omega,M_2)\subseteq4A\). The conformal vector is primitive: if \(\omega/\pi\in M_2\), its zero mode acts by the nonintegral scalar \(3/\pi\) on the nonzero lattice \(M_3\). Its reduction is therefore a nonzero vector in the weight-two radical. This is an unavoidable obstruction at two, just as the charge-72 example is at three.
+
+Here \(n=4\) and the required divisor is three, which \(d\) satisfies. The example is compatible with the weaker condition \(n\in B(\omega,M_2)\) below, but does not prove \(4\in B(\omega,M_2)\).
+
 ## Consequence and review
 
-The [local conformal-model theorem](../work/local-conformal-model.md) and its [controlled degeneration](../work/local-model-degeneration.md) remain valid. A strengthening to universal perfectness at all primes is false. This does not exclude perfect models restricted to primes not dividing \(n\), or a weaker condition accounting for the parameter.
+The [local conformal-model theorem](../work/local-conformal-model.md) and its [controlled degeneration](../work/local-model-degeneration.md) remain valid. A strengthening to universal perfectness fails at each of the two relevant primes. This does not exclude perfect models restricted to primes not dividing \(n\), or a weaker condition accounting for the parameter.
 
 For example, for an integral conformal model put \(I_\omega=B(\omega,M_2)\subset A\). Equation (3) gives \((d/12)I_\omega\subset A\). Therefore
 \[
@@ -84,3 +92,5 @@ n\in I_\omega\quad\Longrightarrow\quad\frac{nd}{12}\in A,
 which is exactly the required local Lin–Pei divisibility. This is only a sufficient condition on an actual model; neither its universal existence nor necessity is proved. The seed above has \(n=3\) and \(I_\omega\subseteq3A\), so it is compatible with (5), despite excluding perfectness; this does not establish \(3\in I_\omega\) for that seed. A future reduction must preserve this distinction.
 
 One independent reviewer checked the complete trace derivation first for the current-free example, then for arbitrary \(V_1\), including derivative removal, skew weight-one modes, the dual-lattice step, nonzero grades two and three, and ramified coefficients. The complete saved note, including the unavoidable radical and the weaker sufficient condition (5), also passed the same independent reviewer. Existing seed construction and character checks were reused rather than repeated. The author read back the complete argument and retained the distinction between the stronger consequence (2) and the parameter-dependent target.
+
+After the charge-96 seed passed independent construction review, the same intrinsic reviewer checked the added prime-two corollary, including the exact inclusion in \(4A\), ramification, and primitivity using grade three. The corollary passed without correction.

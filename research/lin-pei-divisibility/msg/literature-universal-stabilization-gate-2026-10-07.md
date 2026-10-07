@@ -1,6 +1,6 @@
 # Universal coverage and tensor stabilization gate
 
-Status: bounded audit completed on 2026-10-07. The tensor cancellation statement below is proved from the frozen character reduction. The checked primary sources provide no new universal coverage theorem, so this note does not extend the proved VOA family. No new broad source scan or independent review layer was opened.
+Status: bounded audit completed on 2026-10-07, then supplemented by the independently reviewed charge-96 seed. The tensor cancellation statement below is proved from the frozen character reduction. Two fixed actual seeds now supply both prime residues. The checked primary sources provide no universal coverage theorem for the stabilized products. No new broad source scan or independent review layer was opened.
 
 ## Exact tensor gate
 
@@ -40,7 +40,7 @@ This is an arithmetic cancellation criterion. It does not supply a theorem placi
 
 This follows by taking the least common multiple of the divisors in (2), prime by prime. Tensor powers of one seed cannot remove a prime factor already common to \(D(n)\) and its constant \(b\).
 
-For the nontrivial 3-primary target, (3) requires \(3\nmid b\). The seed condition then forces \(3\mid s\). For any nontrivial 2-primary target, retaining its full strength requires \(b\) odd, which forces \(4\mid s\). When \(n\) is odd and \(v_2(b)=1\), (2) retains only parity of \(a\), whereas the target requires \(4\mid a\). These statements do not assert existence or nonexistence of an odd-constant seed.
+For the nontrivial 3-primary target, (3) requires \(3\nmid b\). The seed condition then forces \(3\mid s\). For any nontrivial 2-primary target, retaining its full strength requires \(b\) odd, which forces \(4\mid s\). When \(n\) is odd and \(v_2(b)=1\), (2) retains only parity of \(a\), whereas the target requires \(4\mid a\). The subsequent actual construction below supplies the required odd-constant seed.
 
 ## Actual seed that preserves the 3-primary target
 
@@ -63,6 +63,29 @@ In particular, if \(3\nmid n\), a genuine coverage theorem for \(V\otimes S\) wo
 
 The seed in (5) has \(S_1=0\). If \(V_1=0\), then \((V\otimes S)_1=0\) as well, so the frozen [hyperbolic coverage audit](hyperbolic-invariant-source-audit-2026-10-07.md) puts this product in a singleton hyperbolic class. The seed's useful residue does not make hyperbolic coverage applicable. Tensoring a current-free \(V\) with a lattice VOA likewise leaves \(V\) as its Heisenberg commutant, rather than producing the trivial commutant of a lattice VOA.
 
+## Actual seed that preserves the 2-primary target
+
+The independently reviewed [iterated super-permutation construction](../work/iterated-super-permutation-odd-seed.md) supplies an actual strongly rational holomorphic VOA \(W\) with
+\[
+c(W)=96,\qquad \dim W_4\text{ odd},\qquad 3\mid\dim W_4.
+\tag{7}
+\]
+Thus \(W\) satisfies Lin–Pei at \(s=4\). If \(b_W=P_W(0)\), the constant-term lemma makes \(b_W\) odd and divisible by three as well. Formula (2) gives the exact complementary cancellation
+\[
+\boxed{\text{Lin–Pei for }V\otimes W
+\iff 4\mid nP_V(0).}
+\tag{8}
+\]
+Combining (6) and (8), with \(S\) the fixed charge-72 seed, proves for every actual target VOA \(V\)
+\[
+\boxed{\text{Lin–Pei for }V
+\iff
+\bigl(\text{Lin–Pei for }V\otimes S
+\ \text{and Lin–Pei for }V\otimes W\bigr).}
+\tag{9}
+\]
+These are two fixed actual seeds, independent of \(V\). Their constants have no common factor with twelve. The residue requirement in (4) is therefore fully supplied. The forward implication in (9) also follows directly from (2); neither direction assumes a coverage theorem. Establishing the two product statements universally remains necessary.
+
 ## Source boundary
 
 The latest checked versions remain Möller–Rayhaun I, [arXiv:2408.07117v1](https://arxiv.org/abs/2408.07117), II, [arXiv:2410.18166v2](https://arxiv.org/abs/2410.18166), and Gannon–Rayhaun, [arXiv:2606.05279v1](https://arxiv.org/abs/2606.05279). The earlier [hyperbolic](hyperbolic-coverage-source-2026-10-07.md) and [generalized-symmetry](hypergroup-coverage-source-2026-10-07.md) audits remain applicable.
@@ -71,8 +94,12 @@ In [Möller–Rayhaun II](https://arxiv.org/html/2410.18166v2), Theorem 5.17 pro
 
 Even a proof of unrestricted orbifold connectivity would still require arithmetic control of its particular intermediate extensions. The proved [pointed transfer](../work/pointed-extension-prime-transfer.md) and [finite-group fixed-base transfer](literature-nonpointed-transfer-gate-2026-10-07.md) require actual common bases and retain the relevant component only when the corresponding overlap index or subgroup order avoids that prime. They do not make an arbitrary common-base chain suitable.
 
-The remaining stabilization bridge is therefore concrete: construct, for every target \(V\), an actual covered \(V\otimes S\) with seed constants that satisfy (3), or enough such products to satisfy the joint criterion (4). The known seed (5) supplies the necessary residue for prime 3; no checked theorem supplies its universal coverage. This audit neither assumes such coverage nor closes the universal conjecture.
+The remaining stabilization bridge is therefore concrete: prove coverage of the two fixed products in (9), or supply other actual covered products satisfying (3) or (4). The seeds (5) and (7) supply both necessary residues; no checked theorem supplies their universal coverage. This audit neither assumes such coverage nor closes the universal conjecture.
 
 ## Check
 
 The author checked (1)–(6) directly against the frozen constant-term lemma and actual seed record. Source inspection distinguished theorem, conjecture, and conditional proposition. Only this bounded note was added; canonical result and status files were left untouched.
+
+Root independently read the complete saved note and checked all six equations, including the cancellation in (2), the primewise least-common-multiple identity in (4), and the Gemünden–Keller specialization (6). Root's verdict was PASS. No additional source audit or seed search was requested; integration and commit remain with root.
+
+After the charge-96 construction passed its sole independent whole-proof review, root added (7)–(9) by direct substitution in the already reviewed criterion (2). The seed proof and primary-source checks are reused; no new construction or universal coverage is inferred.
