@@ -1,0 +1,196 @@
+# Local coordinate model
+
+Status: proved; author verification and independent complete root review passed. This note strengthens the universal [local conformal model](local-conformal-model.md) by retaining the full formal coordinate-change group scheme. It then proves that the strong-identity hypothesis for ordinary sewing still fails on the actual [one-dimensional weight-two example](one-dimensional-weight-two-voa.md). The two statements are separate: coordinate descent exists universally, while the indicated sewing identity does not. Neither statement proves the [fixed divisibility target](../input/problem.md).
+
+## Statement
+
+Let \(V\) be a VOA in the fixed problem, with \(c=24n\). Take the finitely generated field \(K\), its complex embedding, and a DVR \(A\subset K\) of prescribed residue characteristic \(p\), with finite residue field, from the local conformal-model theorem. Put
+
+\[
+\mathcal G=\operatorname{Aut}\mathcal O,
+\qquad
+\mathcal G(R)=\left\{\rho(t)=a_1t+a_2t^2+\cdots:a_1\in R^\times\right\},
+\tag{1}
+\]
+
+for every commutative \(A\)-algebra \(R\). This is the group fixing the origin; translations by nilpotent constants belong to a different, enlarged functor and are not part of (1).
+
+**Theorem.** The rescaling exponent in the local conformal-model construction can be chosen so that its model \(M\subset V_K\) is preserved by the characteristic-zero action of \(\mathcal G\) as an affine group-scheme coaction over \(A\). It preserves the increasing conformal-weight filtration, with the expected scalar grading action on the associated graded. All previously proved conclusions remain: finite free graded pieces of the original dimensions, the original vacuum and conformal vector, integral normalized invariant pairing, all divided translations, and all divided positive Möbius operators.
+
+In particular \(M\otimes_A k\), and then its scalar extension to an algebraic closure of \(k\), have the full coordinate action compatible with vertex operators. This asserts a polynomial coaction, not merely stability under the set of \(A\)-valued points. It asserts no preservation of simplicity, rationality, holomorphy, or \(C_2\)-cofiniteness after reduction.
+
+## Finite generator calculation
+
+Use exactly the finite quasiprimary strong generating set \(S\) of the local-model proof, including \(\omega\). For \(s\in S\) of weight \(h\), the characteristic-zero coordinate action on \(s\) depends on only finitely many jets. Its coefficients are polynomials over \(K\) in
+
+\[
+H_K=K[a_1,a_1^{-1},a_2,a_3,\ldots].
+\]
+
+For a convenient convention write \(R(\rho)=\Pi(\rho)^{-1}\), where \(\Pi\) is the usual coordinate action with \(\Pi(at)v=a^{-\operatorname{wt}(v)}v\). Then
+
+\[
+R(\rho)s=a_1^h s+\sum_{\operatorname{wt}(w)<h} f_{s,w}(\rho)w,
+\qquad f_{s,w}\in H_K,
+\tag{2}
+\]
+
+where the sum uses finitely many strong words in \(S\). To justify finiteness, the positive Virasoro modes lower weight, so the action on \(V_{\le h}\) factors through a finite jet group; truncated logarithm and exponential give polynomial coefficients with rational denominators. The scaling subgroup is diagonal on each weight. Thus all terms other than \(a_1^hs\) have strictly lower weight. Each state coefficient in this finite expression can be written as finitely many strong words over \(K\).
+
+Replace \(s\ne\omega\) by \(\widetilde s=p^{N h}s\), retaining \(\widetilde\omega=\omega\). As in the local-model proof, let \(e(w)\) be the sum of weights of nonconformal generator occurrences in a strong word, so that
+
+\[
+\widetilde w=p^{Ne(w)}w,
+\qquad e(w)\le\operatorname{wt}(w).
+\]
+
+For every lower-weight term of (2), the new coefficient is
+
+\[
+p^{N(h-e(w))}f_{s,w}(\rho),
+\qquad h-e(w)\ge1.
+\tag{3}
+\]
+
+There are finitely many scalar coefficients in all \(f_{s,w}\), since \(S\) is finite. A single sufficiently large \(N\) makes all coefficients in (3) integral. Increasing the same exponent also retains the singular-product integrality conditions in the local-model proof. No generator is added, and there is no saturation operation on an unbounded collection of grades.
+
+For the unscaled conformal vector, the coordinate formula gives
+
+\[
+R(\rho)\omega
+=a_1^2\omega+\frac c2\left(\frac{a_3}{a_1}-\frac{a_2^2}{a_1^2}\right)\mathbf1.
+\tag{4}
+\]
+
+All coefficients are integral because \(c/2=12n\in A\). Formula (4) is the ordinary Schwarzian formula written with divided derivatives; it introduces no division by two or three. Thus the transformation polynomials of every rescaled generator belong to
+
+\[
+M\otimes_A H_A,
+\qquad H_A=A[a_1,a_1^{-1},a_2,a_3,\ldots].
+\tag{5}
+\]
+
+Here \(M\) is still the span of the strong words in the rescaled generators. The established local-model argument already proves full mode closure, finite free grades, the pairing statement, and divided Möbius stability for this enlarged choice of \(N\).
+
+## Propagation to every grade
+
+The required uniformity follows from coordinate covariance on the fixed word span, rather than a lattice generated by all coordinate orbits. Write
+
+\[
+\rho_z(t)=\rho(z+t)-\rho(z).
+\]
+
+The coefficient of \(t^j\) in this series is
+
+\[
+\beta_j(z)=\sum_{k\ge j}\binom{k}{j}a_kz^{k-j}.
+\tag{6}
+\]
+
+These series belong to \(H_A[[z]]\), and \(\beta_1(z)\) is a unit with constant term \(a_1\). Consequently substituting \(a_j\mapsto\beta_j(z)\) into the integral generator polynomials gives
+
+\[
+R(\rho_z)\widetilde s\in M_{\le h}\otimes_A H_A[[z]].
+\tag{7}
+\]
+
+No ordinary derivative factorial is divided out in (6). In the chosen convention, characteristic-zero coordinate covariance, [Frenkel, *Vertex algebras and algebraic curves*, §4.1, equation (16)](https://math.berkeley.edu/~frenkel/BOOK/bourbaki.pdf), reads
+
+\[
+R(\rho)Y(u,z)R(\rho)^{-1}
+=Y(R(\rho_z)u,\rho(z)).
+\tag{8}
+\]
+
+Suppose inductively that a strong word \(w\) of weight \(b\) transforms into \(M_{\le b}\otimes_AH_A\). The image of \(\widetilde s_{-r}w\), for \(r\ge1\), is the coefficient of \(z^{r-1}\) in
+
+\[
+Y(R(\rho_z)\widetilde s,\rho(z))R(\rho)w.
+\tag{9}
+\]
+
+This coefficient is a finite integral sum of modes of states in \(M\) acting on states in \(M\). Indeed, if a term uses an output state \(u\) of weight at most \(h\), a state \(v\) of weight at most \(b\), and the mode \(u_kv\), CFT type makes it zero for \(k>h+b-1\). The initial power of \(\rho(z)^{-k-1}\) is \(z^{-k-1}\); all remaining factors are nonnegative power series. Thus modes \(k<-r\) cannot contribute. Only
+
+\[
+-r\le k\le h+b-1
+\tag{10}
+\]
+
+are relevant. For each such \(k\), only finitely many coefficients of (7) and of the integral binomial expansion of \((\rho(z)/z)^{-k-1}\) are required. Mode closure puts every resulting state in \(M\). This proves the inductive step.
+
+Every strong word therefore transforms integrally. On each finite weight filtration, the action is a matrix of Laurent polynomials in finitely many jet variables. The weight-filtration statement holds because it holds over \(K\), and each graded piece of \(M\) embeds in its scalar extension. The group law, inverse law, covariance, and translation compatibility also descend coefficientwise: they hold over \(K\), and the universal polynomial and formal-series coefficient modules over \(A\) inject into their scalar extensions. Substitution inverse coefficients lie in \(H_A\), so the inverse action is integral as well. This gives the claimed \(\Pi\)-coaction over \(A\), and it can be specialized to every \(A\)-algebra, including nonreduced algebras.
+
+This is why no denominator can accumulate from high-weight words back into a fixed low weight: each word is handled by finite covariance inside a mode-closed lattice already known to have finite free grades. Neither an infinite coordinate saturation nor a compactness assertion about \(\mathcal G(A)\) is used.
+
+## Sewing boundary
+
+The contemporary source [Griffin, *Conformal blocks for modular vertex algebras*, §5](https://arxiv.org/html/2609.38376#S5) defines the required coordinate structure. Its §9.2 characterizes ordinary smoothing by strong identity equations in the mode transition algebra. The following obstruction concerns that additional hypothesis, not the coordinate action just constructed.
+
+Let \(\overline M=M\otimes_Ak\), with normalized reduced invariant form \(\overline B\). Let
+
+\[
+\mathcal R=\operatorname{rad}\overline B.
+\]
+
+The invariant-form adjoint identity, using the available divided positive Möbius operators, shows that \(\mathcal R\) is stable under every state mode. It is graded, and
+
+\[
+\mathcal R\cap\overline M_0=0,
+\tag{11}
+\]
+
+because \(\overline M_0=k\mathbf1\) and \(\overline B(\mathbf1,\mathbf1)=1\).
+
+The source's [§2.3](https://arxiv.org/html/2609.38376#S2.SS3) defines the degree-\(d\) mode transition space as
+
+\[
+\mathfrak A_d
+=\mathsf A_{d,0}(\overline M)
+\otimes_{\mathsf A_0(\overline M)}
+\mathsf A_{0,d}(\overline M).
+\tag{12}
+\]
+
+Its action on the regular-module grade \(\overline M_d\) factors through \(\overline M_0\). Every lowering factor therefore kills \(\mathcal R\cap\overline M_d\), by radical invariance and (11). This remains true for elements of the characteristic-\(p\) completed enveloping algebra that do not lift to characteristic zero: its action on a fixed admissible-module grade is continuous for the annihilation filtration, hence is represented there by a finite sum of mode words. Each word preserves the radical.
+
+On the other hand, a sequence of strong identities \(\mathfrak I_d\) with \(\mathfrak I_0=1\) satisfies
+
+\[
+J_{-d}(x)\mathfrak I_0
+=\mathfrak I_dJ_{-d}(x)
+\qquad(x\in\overline M_d),
+\tag{13}
+\]
+
+where \(J_{-d}(x)=x_{-1}\). Apply (13) to the vacuum. It requires
+
+\[
+\mathfrak I_dx=x.
+\tag{14}
+\]
+
+For nonzero \(x\in\mathcal R\cap\overline M_d\), (12) instead makes the left side zero. We have proved:
+
+**Proposition.** Under these model hypotheses, the strong identity condition for the reduced VOA forces its normalized invariant form to be nondegenerate in every grade. A nonzero graded radical obstructs that condition and thus the source's ordinary smoothing hypothesis.
+
+This uses only the factor-through-vacuum definition (12), not a claim that the whole reduced Zhu algebra is one-dimensional or that reduction preserves holomorphy. It also does not identify arbitrary derived sewing with ordinary smoothing.
+
+## Actual obstruction and arithmetic scope
+
+The reviewed [conformal-line construction](one-dimensional-weight-two-voa.md) gives an actual target \(W\) with \(n=2^{10414}\), \(W_1=0\), and \(W_2=\mathbb C\omega\). In every conformal mode-closed DVR model,
+
+\[
+M_2=A\omega,
+\qquad B(\omega,\omega)=12n.
+\tag{15}
+\]
+
+The conformal-ray argument in that note uses the nonzero grades two and three to prove the first equality; it does not assume a perfect pairing. At either residue characteristic two or three, \(\overline\omega\) is nonzero and lies in the reduced radical. Consequently no such reduction with the divided Möbius structure satisfies the strong identity condition, already at degree two. The Aut\((\mathcal O)\) theorem applies to this actual example, so full coordinate descent and failure of ordinary smoothing coexist.
+
+Finally, even local freeness of a conformal-block sheaf would not imply projectivity of its fiber as a representation of a wild stabilizer. For example, a rank-one bundle over \(BC_p\) is locally free as a sheaf, while its one-dimensional fiber is not projective over \(k[C_p]\) in characteristic \(p\): that local group algebra has free projective modules, of dimensions divisible by \(p\). A proposed divisor from a critical sewing coefficient therefore needs both an actual coefficient-sensitive module and an independently justified projectivity or trace theorem. Neither follows from the coordinate coaction.
+
+The bounded result adds universal coordinate data, and decisively excludes the source's ordinary strong-identity smoothing as an automatic next step. The Lin–Pei congruence remains unresolved for the full class.
+
+## Review
+
+The author checked the complete finite-generator scaling, the coefficient bound (10), polynomial descent over arbitrary coefficient algebras, and the regular-module radical obstruction. A bounded parallel assessment independently identified the same finite polynomial scaling argument and distinguished it from the insufficient compact-orbit argument. The root independently read the entire saved proof and its local-model dependency, checked every displayed equation, and verified the coordinate convention against Frenkel §4.1 and Griffin §5.2–5.3. The source's completed-module action, transition bimodule definition, and strong identity equations were checked against §2.2–2.3 and §9.2. The complete review passed, including the distinction between a group-scheme coaction and stability at integral points, the fixed-grade continuity argument, and the actual obstruction at both primes. No numerical calculation or stronger reduction hypothesis is used.

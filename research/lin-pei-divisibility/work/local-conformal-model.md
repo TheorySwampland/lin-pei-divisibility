@@ -4,6 +4,8 @@ Status: proved for every VOA in the fixed problem class. The constituent argumen
 
 This removes a product-model existence gap in the [integral-refinement route](geometric-integrality.md). It does not imply the fixed divisibility conjecture in [the problem](../input/problem.md).
 
+The subsequent [coordinate-model theorem](local-coordinate-model.md) strengthens this same construction to a full integral formal-coordinate group-scheme coaction, while retaining all conclusions below. It separately proves that the ordinary strong-identity sewing hypothesis can fail in every such model of an actual target VOA.
+
 ## Statement
 
 Let \(V=\bigoplus_{m\ge0}V_m\) be strongly rational and holomorphic over \(\mathbb C\), with central charge \(c=24n\), \(n\ge1\), and normalized invariant bilinear form \(B(\mathbf1,\mathbf1)=1\).
