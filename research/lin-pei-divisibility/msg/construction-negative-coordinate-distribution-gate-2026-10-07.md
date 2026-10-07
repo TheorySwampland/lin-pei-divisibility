@@ -1,6 +1,6 @@
 # Negative coordinate distribution gate
 
-Status: author verification and independent complete root review **PASS**, including the strengthened saturation argument. The argument supplies an integral pairing and coordinate distributions on a grade-wise finite orbit lattice, but does not prove its closure under vertex products. This is not a proof of the [fixed divisibility target](../input/problem.md).
+Status: author verification and independent complete root review **PASS**, including the strengthened saturation argument. The argument supplies an integral pairing and coordinate distributions on a grade-wise finite orbit lattice. The subsequent [genus-zero hull theorem](../work/genus-zero-coordinate-hull.md) closes the multiplication gap identified here by bounding its entire vertex-algebra hull. Finite generation remains separate, and the [cofiniteness boundary](../work/coordinate-hull-cofiniteness-boundary.md) disproves an automatic inference from the listed model properties. This is not a proof of the [fixed divisibility target](../input/problem.md).
 
 ## Calculation
 
@@ -160,7 +160,7 @@ these imply \([\omega]^2=0\) at two and \([\omega]^3=0\) at three. This is a sta
 
 The added state (4) is itself a possible new strong generator. Its reduction need not be a polynomial in the old generators: the identity \(2v=L_{-2}^2\mathbf1-L_{-4}\mathbf1\) cannot be solved for \(v\) modulo two. Repeated saturation by all negative distributions can introduce further divided states. A finite strong generating set for that saturated model, or a finite-dimensional quotient (13), has not been proved. Nilpotence of the original conformal generator therefore does not prove cofiniteness.
 
-The exact unresolved step is to obtain closure under all state modes while retaining the saturated lattice's integral pairing and coordinate structure, followed by finite strong generation or independent control of the full \(\mathcal C_2\)-quotient. The saturation theorem removes the pairing obstruction; it does not establish these multiplication and finiteness assertions. No critical-rank congruence follows from the present calculation.
+Within this note, closure under all state modes and finite strong generation are separate missing steps. The subsequent [genus-zero hull theorem](../work/genus-zero-coordinate-hull.md) resolves the first by bounding all multipoint correlations and the full mode hull. The second remains open for that minimal hull; the [actual model boundary](../work/coordinate-hull-cofiniteness-boundary.md) shows that the listed coordinate and pairing properties alone do not imply it. No critical-rank congruence follows from the present calculation.
 
 ## Review
 
