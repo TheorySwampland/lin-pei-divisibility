@@ -205,6 +205,8 @@ The full VOA multiplication, absent from the earlier Virasoro-only gate, is used
 
 ## Check
 
+The later [secondary-scalar calculation](background-charge-brst-secondary.md) tests the literal Lian–Zuckerman associator after this centered-square vanishing. For \(n\ge2\) and \(V_1=0\), its specified bilinear scalar with two auxiliary \(\chi\) insertions is well defined and identically zero. This is a separate bounded result; it does not exclude other higher operations.
+
 The endpoint differentials and the Lian–Zuckerman conventions were checked in parallel during the derivation. The endpoint top-product coefficient was independently calculated from its actual ghost and matter OPEs. The author read the complete saved proof, including the exceptional ghost classes, the centered cancellation, relative-versus-absolute distinction, pairing parity, and \(n=1\) scope: **PASS**.
 
 Root completed the sole independent whole-proof review of all twenty displays, both complete endpoint tables, and the primary-source operation and pairing conventions: **PASS**. The review requested only that the symmetric Lian–Zuckerman bilinear convention be named explicitly, including equation (3.42); that clarification is incorporated above. No mathematical correction remains. The note is frozen.

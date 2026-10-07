@@ -277,6 +277,55 @@ The form \(f\) is not identically zero: otherwise \(\psi=0\), contrary to the no
 
 This does not violate VOA associativity. The additional primary-five action in (9), together with the Virasoro descendant terms in (6), is exactly what a reduction to the projected product would omit.
 
+## Primary-product stabilizer
+
+The same identities determine the infinitesimal orthogonal stabilizer of \(f\). Use the natural exterior-power forms induced by \(B\), and retain \(a\wedge b\mapsto M_{ab}\). Define \(j:P\to\Lambda^2P\) and its adjoint \(j^*\) by
+
+\[
+\begin{gathered}
+B_\wedge(j(a),b\wedge c)=f(a,b,c),\qquad
+M_{j(a)}=-\psi_a,\qquad j^*(b\wedge c)=\psi(b,c),\\
+S=jj^*,\qquad j^*j=-\frac K2I_P,\qquad Gj=0.
+\end{gathered}
+\tag{21}
+\]
+
+Here \(j^*j=-K I_P/2\) follows from the trace form in (1), and \(Gj=0\) follows from the mixed trace in (10) and \(F^*p\leftrightarrow-R_p\). Thus \(S\) and \(G\) are commuting self-adjoint operators with disjoint images.
+
+For \(A\in\mathfrak{so}(P,B)\), put \(\delta_f(A)=A\cdot f\), where \((A\cdot f)(x,y,z)=-f(Ax,y,z)-f(x,Ay,z)-f(x,y,Az)\). If \(\alpha_a=\iota_a f\), then \(\delta_f(M_{ab})=a^\flat\wedge\alpha_b-b^\flat\wedge\alpha_a\), and \(B_{\wedge^2}(\alpha_a,\alpha_b)=-KB(a,b)/2\). Wedge–contraction adjunction now gives \(\delta_f^*\delta_f=-KI-2T\), where the matrix coefficient of \(T\) is the first line on the right of (16). Substituting (16) yields
+
+\[
+\boxed{\delta_f^*\delta_f
+=\left(-K+\frac34\right)I-\frac4{25}S-2G
+=26182I-\frac4{25}S-2G.}
+\tag{22}
+\]
+
+The three diagonal terms in the contraction contribute \(-KI\), and the six mixed terms contribute \(-2T\); this also fixes the normalization of (22). Equations (15) and (21) give an orthogonal direct sum and its eigenvalues:
+
+\[
+\begin{array}{c|ccc}
+\text{subspace}&j(P)&\operatorname{im}G&\ker S\cap\ker G\\ \hline
+\delta_f^*\delta_f&48175/2&26100&26182
+\end{array},
+\qquad
+\Lambda^2P=j(P)\mathbin\perp\operatorname{im}G
+\mathbin\perp(\ker S\cap\ker G).
+\tag{23}
+\]
+
+Every eigenvalue is nonzero. Therefore \(\delta_f\) is injective over \(\mathbb C\), without a positivity assumption, and the orthogonal stabilizer of \(f\) has zero Lie algebra.
+
+This also excludes derivations of \(\psi\) that were not initially assumed skew. If \(X\) is any derivation of the anticommutative product \(\psi\), then \([X,\psi_a]=\psi_{Xa}\), and
+
+\[
+0=\operatorname{Tr}_P[X,\psi_a\psi_b]
+=K\bigl(B(Xa,b)+B(a,Xb)\bigr).
+\tag{24}
+\]
+
+Since \(K\ne0\), \(X\) is \(B\)-skew. Its derivation property then gives \(\delta_f(X)=0\), so \(X=0\). Hence \(\operatorname{Der}(P,\psi)=0\). Every algebra automorphism preserves \(B\) through the nondegenerate trace identity (1). The algebraic group \(\operatorname{Aut}(P,\psi)\) therefore has zero Lie algebra and is finite in characteristic zero. These are further necessary properties of the hypothetical primary product; they give no contradiction to the extremal VOA.
+
 ## The arithmetic limit
 
 Equations (14)–(20) are actual algebraic restrictions on a hypothetical VOA. Their scalar constants do not make the unknown OPE coefficients integral. An operator satisfying \(G^2=41G\) is a scaled complex projection; choosing lattices separately in its eigenspaces would not give a lattice preserved by \(\psi\), the zero modes, or the VOA products.
@@ -290,3 +339,5 @@ Run `uv run research/lin-pei-divisibility/work/extremal_primary_associativity_ch
 ## Review
 
 An independent reviewer rederived the ordinary Virasoro projections, the cancellation of the primary-four and vacuum terms in the zero-mode commutator, the compression in (8), both modular trace identities, and the sign \(F^*=-R\). The reviewer verified the full Gram formula, the projection and rank identities, and the nonzero Jacobiator coefficient, then ran the exact check. The review found no use of positivity, integral OPE coefficients, or an assumed realization. It passed without correction.
+
+The primary-product stabilizer supplement (21)–(24) was derived separately by the author through an index contraction and independently checked by wedge–contraction adjunction. Exact small-tensor checks, including a general six-dimensional alternating tensor and the three-dimensional volume and seven-dimensional \(G_2\) forms, confirmed the sign and normalization. Complete root review of this supplement passed: it checked the sign of \(j\), the six-term contraction, the disjoint-image decomposition and eigenvalues, injectivity over \(\mathbb C\), and the derivation and algebraic-group arguments. The supplement is frozen. This review concerns only the supplement; the earlier reviewed proof is unchanged.
