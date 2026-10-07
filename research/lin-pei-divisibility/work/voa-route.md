@@ -138,6 +138,19 @@ c_{D_{4,36}}=\frac{36\cdot28}{36+6}=24.
 
 It satisfies the level criterion \(24\mid36\cdot28\), but \(12\nmid28\). The affine VOA at this level is **not holomorphic**; this numerical candidate is not a counterexample to the problem. Higher trace or extension constraints must exclude it. The cited classification paper records precisely this distinction: \(221\) affine structures satisfy (3), while the full constraints reduce them to the \(69\) semisimple entries of Schellekens' list.
 
+This boundary also holds for the full weight-two trace identity in an actual VOA whose critical dimension fails divisibility at both \(2\) and \(3\). Take \(W=L_{\mathfrak{sl}_4}(96,0)\otimes L_{\mathfrak{so}_5}(72,0)\). Its positive-level affine factors are simple, self-contragredient and of CFT type; [Dong–Li–Mason, Theorem 3.7 and Proposition 3.3](https://arxiv.org/html/q-alg/9508018v1) give regularity of the factors and tensor product, and [Li, Theorem 3.8](https://arxiv.org/html/math/9807077v1) gives \(C_2\)-cofiniteness. Thus \(W\) is strongly rational. It is nonholomorphic: the integrable module \(L_{\mathfrak{sl}_4}(96,\lambda_1)\otimes L_{\mathfrak{so}_5}(72,0)\), with \(\lambda_1\) the first fundamental weight of \(A_3\), has lowest weight \((15/4)/(2(96+4))=3/160\), by the [affine module and conformal-weight formula in Section 2 of van Ekeren–Lam–Möller–Shimakura](https://arxiv.org/html/2005.12248v2#S2). Let \(\omega_i\) be the two Sugawara vectors and \(\omega=\omega_1+\omega_2\). For clarity, use the invariant form \(B_W\) normalized by \(B_W(\mathbf1,\mathbf1)=1\); on currents it is the negative of the form \(B\) used above. Then
+
+\[
+\begin{gathered}
+c_1=\frac{72}{5},\qquad c_2=\frac{48}{5},\qquad
+c_W=24,\qquad \dim W_1=15+10=25,\\
+\operatorname{Tr}_{W_1}x_1=\frac{25}{12}B_W(\omega,x)
+\quad\text{for every }x\in W_2.
+\end{gathered}
+\]
+
+To prove the last identity for all states, put \(\mathfrak g=W_1=\mathfrak{sl}_4\oplus\mathfrak{so}_5\). PBW spanning and complete reducibility show that \(W_2^{\mathfrak g}=\mathbb C\omega_1\oplus\mathbb C\omega_2\): derivative currents have no invariants, each quadratic symmetric square has one invariant, and the tensor product of the two adjoint representations has none. Both functionals in the identity are \(\mathfrak g\)-invariant, since \((a_0x)_1=[a_0,x_1]\), \(a_0\omega=0\), and current zero modes are skew-adjoint. They therefore vanish on every nontrivial irreducible summand. On \(\omega_1,\omega_2\), their values are respectively \((15,10)\) and \((25/12)(c_1/2,c_2/2)=(15,10)\), proving the claim. The existing \(D_{4,36}\) example satisfies the analogous full identity by the same argument with one invariant vector. This strengthens the recorded boundary to the full weight-two trace identity but supplies no new divisor for the holomorphic problem.
+
 For general \(n\), the missing cases include \(V_1=0\), an abelian \(V_1\) without a suitable integral-charge pairing, and semisimple levels with \(g\nmid2n\) not otherwise covered by the torus criterion. The obstruction to the affine-level criterion is real already among existing \(c=24\) structures: for \(A_{1,4}^{12}\), \(g=4\nmid2\), so that criterion yields only \(6\mid d_1\), while the actual value \(d_1=36\) also has the missing factor \(2\).
 
 ## Limitation of bare duality and permutation integrality
