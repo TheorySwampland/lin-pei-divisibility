@@ -28,7 +28,7 @@ The chosen data and the tautological nullhomotopy on \(X\) give a String lift \(
 \tag{3}
 \]
 
-In particular, for \(d=48n\), this construction cannot produce the required nonzero normalized character of a holomorphic VOA. The statement also holds if \(\lambda(\rho)=0\) but an auxiliary fiber with \(m>1\) is nevertheless introduced. Taking \(m=1\) introduces no fiber and presupposes an existing String lift.
+In particular, for \(d=48n\), this construction cannot produce the required nonzero normalized character of a holomorphic VOA. If \(\lambda(\rho)\ne0\), the same vanishing holds for **every** String lift of \(\pi^*\rho\), not only the tautological one. If \(\lambda(\rho)=0\), (3) still holds for the tautological lift when an auxiliary fiber with \(m>1\) is introduced, but need not hold for a lift pulled back from the base. Taking \(m=1\) introduces no fiber and presupposes an existing String lift.
 
 ## Central unit and its character
 
@@ -102,6 +102,38 @@ Write \(J=\int_Xe_\sigma(\pi^*\rho,\ell)\). The shear \(T_X:K\times X\to K\times
 
 This is a direct identity for the global coefficient \(J\). It does not pull a class back along \(X\to BG\) and then assume that pullback is injective. Nor does it assert integral vanishing of the relative class \(\pi_!e_\sigma\in E^d(BG)\); that stronger claim is unnecessary here.
 
+## Arbitrary String lift
+
+Suppose \(\lambda(\rho)\ne0\). Any other String lift differs from \(\ell\) by \(\eta\in H^3(X;\mathbb Z)\). Write \(k\in C_m\) for its restriction to the fiber, using \(\delta_2\) as generator of \(H^3(K;\mathbb Z)=C_m\). The low-degree Serre sequence gives
+
+\[
+\operatorname{im}\bigl(H^3(X;\mathbb Z)\longrightarrow C_m\bigr)
+=\{k\in C_m:k\lambda(\rho)=0\}.
+\tag{9}
+\]
+
+Indeed, the transgression of the fiber generator is \(\pm\delta_3b=\pm\lambda(\rho)\). The earlier differentials vanish because \(H^1(K;\mathbb Z)=H^2(K;\mathbb Z)=0\), and no later differential can leave this bidegree. The sign does not affect its kernel.
+
+Since \(\pi_1X\) is finite, \(H^1(X;\mathbb Z)=0\). Integral Künneth in degree three consequently has no mixed tensor or Tor terms, and restriction to the two factors gives
+
+\[
+H^3(K\times X;\mathbb Z)
+\cong H^3(K;\mathbb Z)\oplus H^3(X;\mathbb Z),
+\qquad
+a^*\eta=\operatorname{pr}_X^*\eta+k\operatorname{pr}_K^*\delta_2.
+\tag{10}
+\]
+
+Here the action restricted to \(K\times\{x\}\) is the inclusion of the fiber, and its restriction to \(\{0\}\times X\) is the identity. Thus replacing \(\ell\) by \(\ell+\eta\) changes the multiplier in (8) to \(u^{1+k}\). If \(\lambda(\rho)\) has order \(2^s>1\), (9) forces \(2^s\mid k\), so \(1+k\) is odd. The same shear and full-level evaluation now give
+
+\[
+J_{\ell+\eta}(\zeta_m^{-(1+k)}-1)=0,
+\qquad J_{\ell+\eta}=0.
+\tag{11}
+\]
+
+In particular, no global change of String trivialization rescues the proposed integral when the original obstruction class is nonzero. When \(\lambda(\rho)=0\), a base String lift exists; pulling it back permits cancellation of the fiber multiplier and falls outside this strengthened vanishing assertion.
+
 ## TMF consequence
 
 Put \(R=L_{K(2)}\mathrm{TMF}\) at \(2\). Applying the same String orientation and higher-semiadditive pushforward in \(R\) may produce a class in \(\pi_{-d}R\). Extension of scalars to \(E\) preserves this integration: it is a left adjoint between the relevant higher-semiadditive module categories, hence preserves their norm identifications; see [Ben-Moshe, Proposition 2.21 and Proposition 3.9](https://arxiv.org/html/2411.00968v1#S2.SS3).
@@ -113,3 +145,5 @@ The obstruction is the nontrivial sigma unit on the new \(B^2C_m\) fiber. It is 
 ## Review
 
 Root read the complete saved proof and checked all eight numbered displays. The independent review verified the group-like central map, degree-minus-one realification, primitive Weil character and faithful coefficient detection, both shear arguments, the continuous mapping-space cardinality, and compatibility of scalar extension with integration. The primary passages in Chatham–Hahn–Yuan, Ando–Hopkins–Rezk, Ando–French, and Ben-Moshe were inspected directly. No correction was required. The relative pushforward and possible TMF torsion remain outside the vanishing claim.
+
+Root subsequently supplied the arbitrary-lift strengthening (9)–(11). The original author independently checked the Serre transgression, the complete low-degree Künneth decomposition, the action formula, and the primitive exponent, and passed the strengthening without correction. The case \(\lambda=0\) is explicitly excluded from the strengthened claim.
