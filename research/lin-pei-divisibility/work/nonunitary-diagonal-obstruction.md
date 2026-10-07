@@ -4,6 +4,8 @@ Status: proved, independently reviewed, and frozen. The [sole whole-proof and pr
 
 This note closes the proposed construction from a nonunitary Virasoro minimal model and an actual ribbon-reverse partner. More generally, any actual full diagonal extension of CFT type forces both constituent strongly rational VOAs to have nonnegative simple-module conformal weights and positive canonical categorical dimensions. No assumption that the least-weight module is unique is needed. The conclusion is a restriction on this construction route, not a proof of unitarity or of the universal Lin–Pei conjecture.
 
+Subsequent strengthening: the independently reviewed [holomorphic-extension theorem](holomorphic-extension-positivity.md) removes the diagonal and ribbon-mirror hypotheses when the ambient extension is strongly rational and holomorphic. The proof below remains useful under its original, weaker ambient hypotheses and supplies the least-weight lemma used in the strengthening.
+
 ## Hypothesis
 
 Here strongly rational means simple, self-contragredient, of CFT type, rational, and \(C_2\)-cofinite. No positivity of nonvacuum module weights is included.
@@ -169,4 +171,4 @@ No claim is made that every proposed nonunitary diagonal construction is a Galoi
 
 The earlier [conformal-shift obstruction](conformal-shift.md) rules out a different way of changing the conformal structure of a known admissible VOA. The present argument instead uses actual characters of two rational factors and their full ribbon-mirror pairing.
 
-This assessment produces a class obstruction, not an uncovered holomorphic example. It leaves open potential constructions using nonunitary factors with positive canonical categorical dimensions and nonnegative module weights. It also makes no assertion about partial pairings, nonrational commutants, or arbitrary strongly rational holomorphic VOAs without the hypotheses in (1)–(2). Existence of a diagonal algebra in an abstract category does not supply those VOA and grading hypotheses.
+This assessment produces a class obstruction, not an uncovered holomorphic example. It leaves open potential constructions using nonunitary factors with positive canonical categorical dimensions and nonnegative module weights. The subsequent holomorphic-extension theorem now excludes negative-weight or nonpositive-dimension factors even with partial branching and an arbitrary strongly rational partner, provided the actual finite conformal extension is strongly rational, holomorphic, and of CFT type. Nonrational commutants and nonconformal embeddings remain outside both results. Existence of a diagonal algebra in an abstract category does not supply the required VOA and grading hypotheses.
