@@ -140,6 +140,8 @@ extended linearly over homogeneous components. A single state gives a compatible
 
 Therefore an intrinsic use of higher Zhu theory must retain and exploit this marked state-to-mode information, or some other genuine OPE structure. Semisimplicity, the number of irreducible modules, the complete unmarked bimodule system, transpose, energy, and cyclic matrix traces alone do not impose the critical congruence. This result does not rule out filtered Zhu, \(C_2\)-multiplication, or local-field arguments.
 
+The subsequent [finite-support zero-mode theorem](../work/finite-support-zero-mode.md) proves a concrete restriction on this common map: its only finite-rank operator is zero. In particular, the compatible finite-grade projectors in the completed matrix tower cannot be represented by single finite states. This is an actual-state obstruction beyond the unmarked comparison above; it makes no assertion about eventual cancellation of traces.
+
 ## Review
 
 An independent mathematical and primary-source review passed the block decomposition, coefficient-one product maps, shift quotient, duality, energy relation, vanishing-grade convention, and formal-witness implication. It emphasized that the retained Virasoro action needs the displayed energy grading and a contravariant symmetric form, and that formal transpose must not be described as induced from a state map that has not been constructed. Both qualifications are explicit above. No numerical check is needed for the matrix-system construction, whose identities are exact blockwise compositions. Existing formal-character checks were not repeated.
