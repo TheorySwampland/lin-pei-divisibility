@@ -2,6 +2,8 @@
 
 Status: author full saved-file readback and root's sole independent complete proof and source review **PASS**; the note is frozen. This note proves an oriented finite-group lift of the action on the code algebra, an actual-action-compatible Spin lift, and a common-base reduction to an actual finite $2$-group orbifold of $V_{D_{24n}^+}$. It does not assert a String structure or a sigma comparison for the resulting twisted traces.
 
+The subsequent [Semispin vanishing theorem](semispin-omitted-holonomy.md) proves that every quotient holonomy pair with noncommuting Spin lifts has zero actual twisted trace. The global anomaly and surviving-phase comparison remain separate.
+
 ## Statement
 
 Let $V$ be a strongly rational holomorphic framed VOA of central charge $24n$, with ordered frame
