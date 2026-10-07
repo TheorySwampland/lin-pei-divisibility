@@ -4,6 +4,8 @@ Status: independent whole-note review **PASS**. The construction below realizes 
 
 This makes precise the background-charge possibility left open in [the signed-refinement note](signed-refinement.md). The VOA class and target remain exactly those in [the problem](../input/problem.md).
 
+The later [full-operation calculation](background-charge-brst-product.md) goes beyond the Virasoro-only test: the centered Lian–Zuckerman product and bracket land in the original weight-one current summands and both vanish when \(V_1=0\). The centered relative pairing is symmetric. This uses the actual VOA multiplication but supplies no additional rank divisor; other momenta and higher operations remain separate.
+
 ## Convention and statement
 
 Let \(V\) be strongly rational and holomorphic, of central charge \(24n\), with
