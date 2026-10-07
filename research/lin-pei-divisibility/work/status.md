@@ -12,6 +12,8 @@ The newest structural theorem supplies an actual [Spin normalizer lift](frame-no
 
 At three, the integral anomaly comparison is now proved. The reviewed [GSO transfer](odd-gso-anomaly-transfer.md#combined-three-primary-conclusion) and [monomial anomaly calculation](monomial-three-group-anomaly.md) give \(\alpha(V_{D_{24n}^+},H)=\lambda_\rho\) for every finite three-group inner action. They use actual equivariant lattice inclusions, coprime marked dualization, and a stable Sylow construction with explicit wreath-product mixed-term detection. The same equality of three-primary classes holds for any finite compact inner group whose fixed algebra is strongly rational, by transfer. This removes the anomaly-class obstruction at three; it does not supply a normalized sigma character, the two-primary comparison, or universal VOA coverage.
 
+The subsequent [GSO spectral construction](three-primary-gso-class.md) gives an integral three-primary class using the sigma/Witten-signature Thom ratio and additive level-two transfer. Its vacuum normalization, relative String-change law, and algebraic odd-torsion coordinate are proved; the absolute VOA phase comparison remains the missing step. The [phase obstruction](commuting-phase-transgression-obstruction.md) shows that centralizer characters, all torus determinant laws, and compatible two-cocycles on every abelian subgroup do not suffice: a Hall–Witt relation remains. An associative finite multiplication-line comparison would suffice. The [current obstruction](three-group-current-obstruction.md) also supplies an actual anomaly-free group of order \(3^6\) at parameter 13 whose magnetic orbifolds have all simple affine factors at level three. A separate toral example has no invariant Ising vector. These notes passed complete independent review.
+
 Earlier resumed results give actual current-free unframed sign-code families satisfying the target, close the paired D16 order-eight branch for arbitrary allowed \(J\), and prove transfer through a supplied pointed common subalgebra with exact overlap index. The balanced order-nine arithmetic batch proves concrete limitations of several methods; its actual modulo-twenty-seven residue remains open.
 
 The newest construction also supplies an actual charge-96 seed with odd critical dimension, divisible by three. Together with the known charge-72 seed it settles the residue requirement for two fixed tensor stabilizations of an arbitrary VOA. Universal coverage of those products remains open. The two seeds also refute universal perfect weight-two integral models at both relevant primes.
@@ -33,7 +35,7 @@ The target is \(D(n)\mid[q^0]Z_V\), equivalently \(12\mid n\dim V_n\). Its prime
 
 ## Current checkpoint
 
-Updated 2026-10-07. **Research active; the universal objective remains incomplete.**
+Updated 2026-10-08. **Research active; the universal objective remains incomplete.**
 
 The [canonical partial report](../output/result.md) states the strongest reviewed conclusions. The [current resumption](../msg/resume-2026-10-07.md) explains how the new results alter the allocation of effort. The first non-pointed tests are also proved and committed, with their actual-input and coverage boundaries retained.
 
