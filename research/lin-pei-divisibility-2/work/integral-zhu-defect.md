@@ -1,6 +1,6 @@
-# An unavoidable integral Zhu defect
+# Conformal torsion in the ordinary circle quotient
 
-Status: new algebraic obstruction to an integral collapse of the ordinary Zhu quotient, proved below for the current-free part of the full target class. It does not prove or disprove Lin–Pei. No independent proof review was commissioned.
+Status: an algebraic obstruction to an integral collapse of the quotient by ordinary Zhu circle products, proved below for the current-free part of the full target class. The quotient is defined explicitly in (1); it is not identified with every integral construction called a Zhu algebra. The later [higher-Zhu analysis](higher-zhu-relative-trace.md) adds divided-translation relations and exhibits torsion killed by the enlarged module presentation; it separately states the source scope of its completed native-algebra identification. The proof below remains valid for the ordinary circle quotient. It does not prove or disprove Lin–Pei. No independent proof review was commissioned.
 
 ## Setup
 
@@ -21,7 +21,7 @@ a\circ b
 \tag{1}
 \]
 
-Let \(O_R(M)\) be the \(R\)-span of these products and \(A_R(M)=M/O_R(M)\) the integral Zhu quotient. The proof uses its underlying module; no semisimplicity statement in residue characteristic two is needed.
+Let \(O_R(M)\) be the \(R\)-span of these products and \(A_R(M)=M/O_R(M)\) the ordinary circle quotient. The proof uses only this underlying module; no semisimplicity or universal representation property in residue characteristic two is assumed. In particular, the definition here does not additionally impose every relation \(T^{(k)}a-\binom{-\mathrm{wt}(a)}k a\). Those relations are redundant over the fraction field but need not be redundant over \(R\).
 
 ## The conformal line is saturated
 
@@ -94,10 +94,10 @@ and \([\omega]\) is a torsion element of \(A_R(M)\). Combined with (5)–(6), it
 
 This does not require \(A_R(M)\) to be finitely generated: vanishing of one element after localization already supplies a nonzero scalar annihilator. Equivalently, a finite generic expression for \(\omega\) as a sum of circle products can have its denominators cleared, but the resulting scalar cannot be a unit and must lie in \(2R\).
 
-Hence a flat rank-one integral Zhu quotient is impossible under the stated hypotheses, even though its characteristic-zero fiber is the one-dimensional semisimple algebra (7). Adding a perfect pairing or more coordinate distributions does not change the argument, provided the model remains graded, mode closed, and finite free in each grade.
+Hence a flat rank-one ordinary circle quotient is impossible under the stated hypotheses, even though its characteristic-zero fiber is the one-dimensional semisimple algebra (7). Adding a perfect pairing or more coordinate distributions to the model does not change the argument, provided its quotient is still taken by the same circle span. Enlarging the defining relation module is a different operation, and the proof does not assert that the conformal class survives it.
 
 ## Consequence for the selected trace
 
-The [selected OPE transgression](selected-kdv-cycle.md) starts from an actual generic Zhu relation for \(\omega\). Such a relation exists over the characteristic-zero field. The result here shows that requiring it to be integral at two is not a harmless strengthening for current-free targets; no model with the stated basic properties can supply it.
+The [selected OPE transgression](selected-kdv-cycle.md) starts from an actual generic Zhu relation for \(\omega\). Such a relation exists over the characteristic-zero field. The result here shows that requiring a presentation by integral ordinary circle products at two is not a harmless strengthening for current-free targets; no model with the stated basic properties can supply it.
 
-The conclusion is not a failure of the target divisibility. It is an unavoidable defect of this integral quotient. A possible derived construction must retain the conformal torsion class and its connecting map, rather than force the ordinary Zhu quotient to collapse flatly to the vacuum. In particular, the needed arithmetic comparison must explain the contribution of this torsion or use a different integral cycle. Its vanishing cannot be inferred merely from characteristic-zero rationality or holomorphicity.
+The conclusion is not a failure of the target divisibility. A derived construction based on this circle quotient must retain its conformal torsion class and connecting map. A construction using the native integral Zhu algebra must instead track the comparison with its larger relation module; the conclusion here does not determine that algebra's conformal torsion. In either setting, characteristic-zero rationality and holomorphicity do not by themselves supply the selected integral trace comparison.

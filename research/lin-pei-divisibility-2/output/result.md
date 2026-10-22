@@ -1,6 +1,6 @@
 # Lin–Pei divisibility: research result
 
-Checkpoint: 2026-10-22, after the sixth research batch. **The specified universal proposition remains unresolved.** The cyclic OPE construction now has a finite origin pushforward and an explicit collision-boundary residue module retaining the full modulo-four obstruction. Its comparison with the critical rank remains missing. The earlier coefficientwise Zhu certificate is now excluded as a universal route, and an uncorrected Bockstein trace loses the required prime information. A genuine square-zero vertex algebra with the wrong phase shows why actual OPE identities alone are insufficient; nondegenerate sewing or other strong rationality and holomorphy input must enter. No counterexample satisfying the complete VOA hypotheses has been constructed. The new derivations have not received an independent proof review.
+Checkpoint: 2026-10-22, after the seventh research batch. **The specified universal proposition remains unresolved.** A corrected nondegenerate OPE residue now supplies a finite coefficient class with the exact moment \(n\dim V_n\). A separate canonical quadratic refinement retains the full quarter-phase on a finite four-leg Tate class. Their identification with global sewing and the required cancellation remain unproved. The ordinary elliptic Ward correction has also been constructed integrally, but cancels the desired phase together with the lift ambiguity. New integral Zhu theory requires distinguishing the ordinary-circle quotient from the native algebra with all divided-translation relations; the earlier torsion theorem is now explicitly restricted to the former. No counterexample satisfying the complete VOA hypotheses has been constructed. The new derivations have not received an independent proof review.
 
 ## Exact target
 
@@ -167,6 +167,17 @@ Consequently ordinary Zhu boundaries cannot simply be discarded when taking trac
 
 This also obstructs the naive secondary trace of a torsion Zhu relation. If \(dc=Dv\) and \(t_m(v)=\operatorname{Tr}_{V_m}o(v)\), changing the lift to \(c+Db\) changes \(t_m(v)/12\) by \(t_m(db)/12\). With boundary trace ideal \(J_m=t_m(dC_1)\), the canonical ambiguity quotient is exactly \(R/(12R+J_m)\). Accepted target examples make \(J_m=R\) at each relevant prime, destroying its entire component. A correction cochain is required. For current-free targets, the same note also fixes a conformal projection of every Zhu primitive to \(1/(12n)\); clearing a torsion presentation does not remove this normalization.
 
+The [selected Ward construction](../work/selected-trace-correction.md) now supplies an explicit integral elliptic deformation \(d_q\) of that circle map. Its kernel is
+
+\[
+\mathcal P(x,q)=\frac{x}{(x-1)^2}
++\sum_{s\ge1}\frac{s q^s}{1-q^s}(x^s+x^{-s}),
+\]
+
+and every coefficient is a finite sum of actual singular OPE products. The graded trace annihilates \(d_q\). At a selected grade, its correction is exactly \(W_m=-t_m d\), so adding \(W_m(c)/(12D)\) cancels the lift variation but also cancels the entire original value. Every linear correction preserving lift independence has the form \(W_m/12+f\), with \(f\) integral; the remaining task is to supply such an additional cochain with the required cycle periods and critical value.
+
+The same note explains why finite compression and a local heat equation do not automatically supply it. The finite compression cocycle is already an integral cyclic coboundary. The cokernel of \(D_q-n\) retains off-critical pieces \(R/(m-n)\), of unbounded prime-power exponent in the full series. The local theta kernels also forget a scalar unit whose selected normalized heat defect can change by \(n/12\). Global modular and divisor normalization can fix a theta potential; this local ambiguity is not asserted to survive those conditions. Identifying the resulting normalization with an actual VOA determinant remains additional work.
+
 ## Secondary obstruction
 
 The [secondary-index calculation](../work/secondary-net-index.md) defines an algebraic class
@@ -332,7 +343,13 @@ There is now an [unavoidable integral defect](../work/integral-zhu-defect.md) at
 \operatorname{pr}_2 O_R(M)\subseteq2M_2.
 \]
 
-It follows that the conformal class \([\omega]\) survives in the residue-field Zhu quotient. It is nevertheless torsion because the generic Zhu algebra is the vacuum field; every annihilator is divisible by two. This excludes a flat rank-one integral Zhu collapse even with an additional perfect pairing. A selected arithmetic trace construction must retain or compensate for this torsion, rather than assume an integral primitive for \(\omega\).
+It follows that the conformal class \([\omega]\) survives in the reduced **ordinary-circle quotient**. It is nevertheless torsion because the generic Zhu algebra is the vacuum field; every annihilator is divisible by two. This excludes a flat rank-one collapse for that explicitly defined quotient, even with an additional perfect pairing. It does not establish the same conclusion for a native integral Zhu algebra with additional relations.
+
+The [higher-Zhu analysis](../work/higher-zhu-relative-trace.md) makes the enlarged integral relation module explicit: it includes every \(T^{(k)}a-\binom{-\mathrm{wt}(a)}k a\). In a current-free model at two, \(T^{(2)}\omega-3\omega\) has exact annihilator \(2R\) in the ordinary-circle quotient, but maps to zero in this enlarged presentation. These divided-translation relations have zero physical zero modes, so they leave the boundary-trace ambiguity unchanged. No conclusion that the enlarged quotient's conformal class vanishes is inferred.
+
+The source's completed native-algebra theorem has a material scope qualification: despite its broad abstract, Griffin invokes invertibility of two in the ancillary Lie construction. This report uses that identification at three. At two, the enlarged presentation is retained as a module, without asserting its associativity or equality with that completed quotient. At both primes its physical zero-mode image is nevertheless a finite free associative order, and its kernel is exactly the presentation's torsion. Exact transition sequences retain the resulting torsion and congruence gluing.
+
+The physical creation and annihilation calculation gives another concrete object at both primes. The annihilation lattice in \(M_N^*\) is exactly \(B(M_N,-)\), so the trace ideal of the corresponding transition algebra is \(B(M_N,M_N)\subseteq R\). A native cocenter contraction, in its stated source scope, retains the marked value \(N\dim V_N\); the physical contraction exists independently at both primes. Lifting the selected rational coevaluation to its integral cocenter requires \(N\dim V_N/12\) to lie in this pairing ideal, an unproved and potentially stronger condition. The full balanced-mode order contains the first divided-energy polynomials \(\binom H2,\binom H3\); identifying it with the state-zero-mode order at two is not silently assumed.
 
 ## Integral cyclic collision
 
@@ -368,9 +385,37 @@ Retaining the collision divisor repairs this particular loss of arithmetic infor
 \qquad g\alpha=-\alpha,\quad g\beta=\beta.
 \]
 
-Its degree-zero \(C_4\)-Tate group is \(R/4R\), generated by \(\beta\), and the integral total residue sends \(\beta\) to \(-1\). Thus a concrete finite target retaining the full factor four exists. What remains unproved is an OPE boundary class whose coefficient equals \(n\dim V_n\), followed by its cancellation from holomorphy. Two independently closed pairings can produce a squared dimension, and the available integral model does not have a perfect invariant form; neither issue is resolved merely by this residue module.
+Its degree-zero \(C_4\)-Tate group is \(R/4R\), generated by \(\beta\), and the integral total residue sends \(\beta\) to \(-1\). Thus a concrete finite target retaining the full factor four exists.
+
+The [nondegenerate trace construction](../work/nondegenerate-collision-trace.md) now supplies its exact coefficient from actual OPE data. Let \(M\) be an available integral model and \(N=M^\vee\) its invariant-form dual. The inherited corrected full-grade Casimir is \(\kappa_n=(\dim V_n/12)\omega\in N_2\), with \(B(\kappa_n,\omega)=n\dim V_n\). Translation acts trivially on the finite coefficient quotient \(C=N_2/TN_1\), and
+
+\[
+[\bar\kappa_n\otimes\beta]
+\in\widehat H^0(C_4,C\otimes_RP)
+\]
+
+evaluates to \(n\dim V_n\bmod4R\). This is an integral external product of an actual corrected local OPE residue and the boundary generator. Its identification with a global sewing class, and its vanishing, remain unproved.
+
+The [dual-module analysis](../work/nondegenerate-trace-dual.md) obtains one trace factor, rather than a squared dimension, through canonical \(M_h\otimes N_h\) coevaluation. It also isolates the crossing issue: the opposite same-color collisions involve both the Gram matrix and its inverse. The dual is an integral module, and is closed as a vertex algebra only when \(M=N\). The weighted coevaluation lifts to two ordinary state lattices exactly when \(h(N_h/M_h)=0\). Generic nondegeneracy and the integral scalar trace do not establish this tensor condition.
+
+The global logarithmic extension is now explicit. With \(e=d\lambda/\lambda\), its invariant generator is \(\eta=e+2\beta\), its norm image is \(2R\eta\), and restriction sends \(\eta\) to \(2\beta\). Hence a scalar boundary \(m\beta\) has an invariant integral global lift exactly when \(2\mid m\); that lift is a norm exactly when \(4\mid m\). At three, the action \(\lambda\mapsto1/(1-\lambda)\) has a corresponding fixed-point divisor \(\lambda^2-\lambda+1=0\): an invariant logarithmic lift of its primitive residue exists exactly when \(3\mid m\), and can then be chosen to be a norm. This latter divisor lies inside the open configuration, so its use requires a justified fixed-point kernel; no OPE pole there is assumed.
 
 The [translation Cartier quotient](../work/translation-cartier.md) supplies another actual operation in characteristic \(p\): \(\ker T/T^{p-1}V\) is a vertex algebra after reindexing its modes by \(m\mapsto p(m+1)-1\). At two, singular OPE terms correct the naive normal square; for example \(\omega_{-1}\omega+D^{(2)}\omega\) is translation-closed. This retains information erased by a commutative \(C_2\)-quotient, but supplies neither a critical-rank identification nor the required vanishing.
+
+## Quadratic four-leg refinement
+
+The [quadratic construction](../work/quadratic-tate-refinement.md) supplies additional structure beyond the additive open Tate theory. For \(D=\operatorname{rank}M_n\), the endomorphism module \(E=\operatorname{End}_R(M_n)\) has its canonical perfect trace pairing regardless of whether the VOA pairing is perfect. The function
+
+\[
+q_n([X])=\frac n4\operatorname{Tr}(X^2)\pmod R,
+\qquad [X]\in E/2E,
+\]
+
+is independent of lifts and basis, with polarization \(n\operatorname{Tr}(XY)/2\), and \(q_n([I])=nD/4\). A genuinely alternating four-leg carrier is induced from the swap action of \(C_2\) on \(E\otimes E\). Its \(C_4\)-Tate diagonal is canonically the endomorphism module of the Frobenius-twisted reduction of \(M_n\); the canonical coevaluations select its identity. The trace-square quadratic refinement therefore recovers the full quarter-phase on this finite class. The Euler factor weights the quadratic form: multiplying the Tate class first would instead give \(n^2D/4\), losing the needed value at even parameters. Naively dividing an invariant bilinear form on the original carrier fails on norms, so this correction is substantive.
+
+Over \(\mathbb Z_2\), the trace quadratic form decomposes into \(D\) rank-one forms and hyperbolic off-diagonal pairs. The Gauss phase of \(2n\) copies is exactly \(\exp(2\pi i nD/4)\). Requiring the single form itself to be metabolic would impose a false stronger condition. Over the general supplied DVR, the intrinsic value in its fraction field modulo the ring is retained without assuming an unramified scalar-trace normalization. What is still missing is quadratic descent through the actual OPE sewing relations and a holomorphic reason for the distinguished value to vanish.
+
+The [open refinement](../work/open-quadratic-trace.md) also gives a canonical version on the horizontal endomorphism target over the shape ring. If \(A=S^{C_4}\), its norm image is \(2A\), and \(n\operatorname{Tr}(X^2)/4\bmod A\) is a well-defined quadratic function on its Tate group. Constants \(R/4R\hookrightarrow A/4A\) inject, so the identity retains the exact divisibility obstruction without selecting a scalar functional on shapes. Such a functional is additional data for general nonconstant classes. The shape module is not finite over \(R\), and no map identifying an actual full OPE class with its marked identity has yet been constructed.
 
 ## An actual OPE limitation
 
@@ -393,4 +438,4 @@ A direct higher-pole Monster-Lie construction is impossible with the proposed fu
 
 ## Continuation
 
-The full objective remains active. The most concrete algebraic target is an actual nondegenerate OPE comparison with the finite collision-boundary residue class, retaining the full factor four and the selected critical rank. At three the finite origin pushforward exists, while the rank comparison and vanishing remain open. A corrected secondary Zhu trace or a quadratic refinement is another possibility; the coefficientwise certificate and uncorrected Bockstein trace are now excluded as universal solutions. Geometrically, the required operation still has to identify the Pfaffian filling state across its closing monodromy with the prescribed connection. The [research status](../work/status.md) records these remaining constructions and their source boundaries.
+The full objective remains active. The most concrete algebraic targets are global sewing descent for the finite class \([\bar\kappa_n\otimes\beta]\), or quadratic descent for the alternating four-leg or horizontal open identity class. They now have the exact desired local value; their global identification and cancellation remain missing. The logarithmic extension separates parity from the final norm condition at two and gives a single extension condition at three. A selected secondary Zhu argument must supply the integral cochain left over after the explicit Ward correction, while distinguishing the ordinary-circle quotient, the enlarged presentation and its torsion, and the actual finite physical orders. Geometrically, the required operation still has to identify the Pfaffian filling state across its closing monodromy with the prescribed connection. The [research status](../work/status.md) records these remaining constructions and their source boundaries.

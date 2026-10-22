@@ -220,7 +220,7 @@ J_i=\{\lambda\in K:v_A(\lambda)\geq v_A(12)-q_i\}.
 
 If every relevant \(Q_i(s)\) is zero, put \(J_i=K\). Let \(O_{\mathrm{vac}}\) be the field span of the vacuum-input circle products. The coefficientwise certificate is exactly a presentation of the class of \(\omega\) in \(V_K/O_{\mathrm{vac}}\) lying in the image of \(\bigoplus_iJ_i\) under the circle-product map for that list. The ideals \(J_i\) may be fractional. In a ramified DVR the valuations in (19) are uniformizer valuations, so \(v_A(p)\) is retained; reducing modulo the residue field alone would not suffice.
 
-This is a sufficient certificate, not a necessary condition for Lin–Pei. Actual cancellation among the \(\tau_{i,s}\) may establish integrality even when (17) fails. Nor does holomorphy establish the required lattice membership. Its ordinary conclusion is only the field-level presentation (15). The [integral Zhu defect](integral-zhu-defect.md) gives an obstruction to treating that conclusion as an automatically integral primitive.
+This is a sufficient certificate, not a necessary condition for Lin–Pei. Actual cancellation among the \(\tau_{i,s}\) may establish integrality even when (17) fails. Nor does holomorphy establish the required lattice membership. Its ordinary conclusion is only the field-level presentation (15). The [ordinary-circle defect](integral-zhu-defect.md) obstructs an integral primitive using only circle products at two. That theorem does not determine the torsion after additional native divided-translation relations are imposed.
 
 ## A Zhu boundary need not be a cyclic boundary
 
