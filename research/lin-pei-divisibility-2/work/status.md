@@ -12,9 +12,9 @@ The [entry](../ENTRY.md) was read in full at the start of this unit. The [pinned
 
 Unitarity is not assumed. The [input guide](../input/README.md) authorizes direct use of the supplied September 25, 2026 unitary VOA–net theorem in its stated scope. The [old result](../../lin-pei-divisibility/output/result.md) is inherited research evidence with its recorded qualifications. The old unit is read-only; its pause and route restrictions do not govern this unit. This unit does not commission independent proof audits unless a specific need arises.
 
-## Current batch
+## Initial batch
 
-Four routes were developed in parallel, with emphasis on universal mechanisms rather than additional families.
+The initial batch developed general mechanisms and their limitations.
 
 | Route | Record | Established progress | Remaining issue |
 | --- | --- | --- | --- |
@@ -28,6 +28,19 @@ The net theorem is the main forward result of the batch. It uses the supplied co
 
 These statements include exact reformulations and obstructions to proposed proofs. None should be read as a counterexample to the original proposition. Their derivations are recorded; independent review has not been requested.
 
+## Continuation batch
+
+The entry was reread in full and the clean worktree at `be430c4` inspected before continuing. The previous goal turn was progress: it produced and committed the net transfer proof and the first route records. The second batch again preserves the full universal objective.
+
+| Route | Record | New result | Remaining issue |
+| --- | --- | --- | --- |
+| General extension relation | [Structural transfer](structural-transfer.md) | A raw rectangular Young symmetrizer gives a modulo-three relation among actual holomorphic pairing extensions for every residual elliptic Jordan type. One prime suffices for descent; all endpoints exist over the stated unitary base. | Construct a suitable common base for an arbitrary target and control the other endpoint values. |
+| Nonunitary construction | [Conformal-base obstruction](nonunitary-extension.md) | Every strongly rational conformal base of a holomorphic target has nonnegative module weights and positive categorical dimensions. Rational tensor factors with negative modules cannot produce such a target by mirror gluing. | These necessary properties do not imply VOA unitarity or construct a counterexample. |
+| Actual mode algebra | [Intrinsic OPE](intrinsic-ope.md) | No nonzero finite-rank operator is a finite polynomial in ordinary zero modes; a polynomial translation model detects a new vacuum-specialization constraint. Integral completed grade projectors exist explicitly. | Their constant critical trace is automatic; local-insertion and sewing compatibility is additional. |
+| Secondary index | [Secondary net index](secondary-net-index.md) | The algebraic secondary class has exact order \(24/\gcd(24,\dim V_n)\); its \(2n\)-annihilation is equivalent to Lin–Pei. | Physical realization, the degree-dependent annihilation, or the specified relative spin/string pairing. |
+
+The structural note also proves an exact obstruction to repairing a failed two-endpoint scalar relation by tensor stabilization with a cancellable auxiliary. Its several-endpoint relation is a different mechanism and remains available. No numerical family scan or independent review was added. The [result](../output/result.md) integrates the precise conclusions and qualifications.
+
 ## Arithmetic checkpoint
 
 The inherited character reduction gives \(Z_V=P_V(j)\), where \(P_V\) is a monic integral polynomial of degree \(n\), and
@@ -40,6 +53,8 @@ Thus the unresolved conditions are \(3\mid P_V(0)\) if \(3\nmid n\), \(4\mid P_V
 
 ## Next step
 
-The net comparison is recorded in full, including the coherent subgroup normalization, trace convergence, and actual endpoint grading. Its next useful application would require a structural connection between an arbitrary target and a seed with known arithmetic. Such connectivity is not proved by the supplied paper. An additional family check would not settle that issue.
+The extension route now has both net gauging transfer and a uniform several-endpoint relation. Its next useful application requires a structural construction of a common base connecting an arbitrary target to controlled endpoint values. An abstract Witt equivalence does not provide that base, and tensoring a cancellable factor does not repair the specified failed scalar relation. A repeated tensor-product base can make all pairing endpoints isomorphic and the new relation tautological; a useful construction must explain why it controls the desired target.
 
-For the intrinsic route, the concrete missing object is the critical determinant orientation, equivalently the required supersingular evaluation and its modulo-four refinement. A useful new construction must depend on actual VOA products: the formal witnesses already support Virasoro positivity, the linear state bundle, and all the permutation character data considered here. Further variants using only those data should not receive another exploratory batch.
+For the intrinsic route, the missing object can be stated as the critical determinant orientation, the specified supersingular evaluation with its modulo-four refinement, or annihilation of the computed secondary class by \(2n\). The actual zero-mode algebra now has a polynomial constraint absent from the unmarked higher Zhu tower. Its completed projector exists and is integral, so further work should address its local sewing or trace normalization, rather than reconstructing the projector again. A finite-polynomial lift is ruled out.
+
+A nonunitary construction must satisfy the new conformal-base positivity theorem. Pseudounitarity is not a substitute for a unitary VOA structure. The supplied correspondence continues to require that structure.
