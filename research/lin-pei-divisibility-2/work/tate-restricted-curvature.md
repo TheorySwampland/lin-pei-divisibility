@@ -2,6 +2,8 @@
 
 Research date: 2026-10-23. Status: the actual integral Tate Ward connection has zero restricted curvature modulo \(pR\), for \(p=2,3\), on its global Ward quotient. This includes ramified coefficient DVRs; reduction is modulo the rational prime, not merely the uniformizer. The proof lifts the curvature field to an original integral global current, so it does not enlarge the relation module after reduction. As a consequence, the fourfold ramified divided insertion agrees with the first-order insertion modulo four on the entire Ward quotient. No norm cancellation or Lin–Pei conclusion is asserted.
 
+Continuation: [Ward linking comparison](ward-linking-comparison.md#an-explicit-lift-on-the-ward-presentation) now proves that the divided operators constructed below preserve the original relation module: \(\alpha_2=\alpha_3=0\). The explicit global-current chain lift resolves that descent question. It does not identify this zero obstruction with the separate colored-row linking class.
+
 The [entry](../ENTRY.md) was reread in full. The accepted inputs are the [coordinate hull](../../lin-pei-divisibility/work/genus-zero-coordinate-hull.md), including its full positive and negative coordinate distributions, and the [proper Tate Ward construction](tate-global-euler-lift.md). Their unchanged proofs are not rechecked. The new work concerns the restricted operation, the lifting of its global current, and the resulting divided comparison.
 
 ## The integral relation module
@@ -283,7 +285,7 @@ Under the accepted forward sewing map \(\mathsf S\), the first-order identity \(
 
 ## A canonical divided-current obstruction
 
-The integral lift used above also locates the next obstruction explicitly. Fix \(H\) as in (13)–(15). By (8) and (15), the numerator
+The integral lift used above locates the descent obstruction explicitly. Its construction is retained here; the subsequent global-current chain lift proves its vanishing. Fix \(H\) as in (13)–(15). By (8) and (15), the numerator
 
 \[
 \nabla^p-\nabla+\rho(J_H)
@@ -379,12 +381,12 @@ The forward scalar sewing block does not by itself kill (29). Since it annihilat
 \tag{33}
 \]
 
-This is an integral coefficientwise identity, with eigenvalue \((h^p-h)/p\) on \(Q^h\). Its scalar value does not detect the torsion class \(\alpha_p\). A relation proving \(\alpha_p=0\), or comparing its selected linking value with the critical cyclic class, is additional information.
+This is an integral coefficientwise identity, with eigenvalue \((h^p-h)/p\) on \(Q^h\). Its scalar value does not detect the torsion class \(\alpha_p\). The subsequent proof of \(\alpha_p=0\) supplies the missing relation through an actual current primitive, independently of this scalar identity. A comparison with the selected colored linking remains additional information.
 
 ## Scope of the vanishing
 
 Restricted curvature and the selected norm class are different invariants. A logarithmic rank-one connection \(D-a\), for an integer \(a\), has zero \(p\)-curvature modulo \(p\), while its boundary character still records \(a\bmod p\). Thus (16) or (25) does not trivialize the determinant on the doubled fixed divisor, nor the threefold or fourfold smoothing residue.
 
-Nor does (16) by itself construct a full integral divided Tate connection. The corrected integral operator (27) is now explicit, but its descent obstruction is precisely (29); that obstruction has not been shown to vanish. The finite selected operators in (25) are already integral polynomials and require no such division.
+Nor does (16) by itself construct a full integral divided Tate connection. The corrected operator (27) has descent obstruction (29), now proved zero by the subsequent chain lift. Thus the second divided operator at two and third binomial operator at three exist on the original quotient. A fourth binomial operator at two or a full divided connection is not inferred. The finite selected operators in (25) are already integral polynomials and require no such division.
 
 The new theorem removes a definite obstacle in the global divided comparison. The holomorphic relation forcing the selected critical class to be a norm remains unproved.
