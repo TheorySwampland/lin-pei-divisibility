@@ -302,6 +302,8 @@ The underlying pairings are also described in [Damiolini–Gibney–Krashen, §1
 **Proof.** Balancing \((pb)\otimes q=p\otimes(bq)\) changes the contraction from \((qp)b\) to \(b(qp)\), a commutator in \(A\). For two pure tensors, the contractions of their products in opposite orders are
 \((q'p)(qp')\) and \((qp')(q'p)\), again differing by a commutator. Bilinearity proves the assertion. No torsion-free or projectivity assumption is used. \(\square\)
 
+If \(d_N=0\), the physical transition algebra and its marked trace are zero, and the selected criterion below is immediate. In identifying the rational matrix cocenter with \(F\), assume \(d_N>0\).
+
 Over \(F\), holomorphicity identifies \(A_F=F\), \(P_{N,F}=V_{N,F}\), \(Q_{N,F}=V_{N,F}^*\), and \(\mathfrak A_{N,F}=\operatorname{End}_F(V_{N,F})\). Its identity is the marked coevaluation
 
 \[
