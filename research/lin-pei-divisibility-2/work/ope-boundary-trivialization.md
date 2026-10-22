@@ -4,6 +4,8 @@ Research date: 2026-10-22. The [entry](../ENTRY.md) was reread in full. The rela
 
 This continuation gives an actual bundle of vertex superalgebras realizing the finite twist, tests a differential that couples the VOA stress tensor to its auxiliary fields, and realizes the complete obstruction as the holonomy of a finite Pfaffian line over a circle. The mapping-torus construction preserves the string-bordism class integrally, and the Pfaffian parity vanishes, so neither the odd-primary nor the two-primary phase is lost. No vanishing theorem is obtained.
 
+The later [BRST and BV descent](pfaffian-ope-descent.md) supplies a finite global nilpotent resolution beyond the failed weight-three candidate. Its parallel real retract recovers the original critical bundle, and Gaussian descent recovers the unsquared Pfaffian line. The family also has a real smoothing taming, while its eta connection can retain the obstruction. Thus the remaining requirement is a compatible residual volume and closing identification, not the existence of a resolution or taming.
+
 The resulting circle is a parameter space for high-dimensional Dirac operators. It is not a replacement of the fiber by a two-dimensional worldsheet, and worldsheet sewing does not automatically supply a section of this line.
 
 ## Accepted input

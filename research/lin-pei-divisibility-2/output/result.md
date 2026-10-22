@@ -1,6 +1,6 @@
 # Lin–Pei divisibility: research result
 
-Checkpoint: 2026-10-22, after the fifth research batch. **The specified universal proposition remains unresolved.** The geometric relative test now has a finite eta realization, an exact Pfaffian holonomy formulation, and an actual bundle of vertex superalgebras realizing its twist. Actual Zhu products give a finite arithmetic certificate for the same critical trace, and integral cyclic OPE collisions admit an explicit contraction after adjoining a moving origin. The missing statements are the finite trace descent or the VOA compatibility with the closing Pfaffian monodromy. No counterexample satisfying the complete VOA hypotheses has been constructed. The new derivations have not received an independent proof review.
+Checkpoint: 2026-10-22, after the sixth research batch. **The specified universal proposition remains unresolved.** The cyclic OPE construction now has a finite origin pushforward and an explicit collision-boundary residue module retaining the full modulo-four obstruction. Its comparison with the critical rank remains missing. The earlier coefficientwise Zhu certificate is now excluded as a universal route, and an uncorrected Bockstein trace loses the required prime information. A genuine square-zero vertex algebra with the wrong phase shows why actual OPE identities alone are insufficient; nondegenerate sewing or other strong rationality and holomorphy input must enter. No counterexample satisfying the complete VOA hypotheses has been constructed. The new derivations have not received an independent proof review.
 
 ## Exact target
 
@@ -152,7 +152,9 @@ n\dim V_n=\sum_{i,s}\lambda_i Q_i(s)
 \operatorname{Tr}_{V_n}(U_{i,s}V_{i,-s}),
 \]
 
-where the explicit integer polynomial \(Q_i\) has a factor \(2s^2\) for equal weight parity and \(2s\) for opposite parity. In an existing mode-closed DVR model, the mixed traces are integral. Thus the finitely many conditions \(\lambda_iQ_i(s)/12\in R\) give a sufficient certificate at that prime. The formula permits fractional primitive coefficients and records their exact required compensation. Holomorphy alone does not establish the certificate, and cancellation among mixed traces could give a weaker sufficient condition.
+where the explicit integer polynomial \(Q_i\) has a factor \(2s^2\) for equal weight parity and \(2s\) for opposite parity. In an existing mode-closed DVR model, the mixed traces are integral. Thus the finitely many conditions \(\lambda_iQ_i(s)/12\in R\) give a sufficient certificate at that prime, permitting fractional primitive coefficients.
+
+The [secondary-trace calculation](../work/zhu-secondary-trace.md) proves that this coefficientwise certificate cannot cover the full target class. The same coefficients would force \(12\mid m\dim V_m\) for every \(m\le n-2\). In particular it would require \(6\mid\dim V_2\) when \(n\ge4\), contradicted by the inherited actual target with \(n=2^{10414}\) and \(\dim V_2=1\). That target itself satisfies Lin–Pei. The exact OPE formulas survive; a universal argument must use the selected grade's mixed-trace cancellation or another refinement.
 
 This is an actual OPE primitive, but not automatically a physical cyclic boundary. Universally,
 
@@ -162,6 +164,8 @@ This is an actual OPE primitive, but not automatically a physical cyclic boundar
 \]
 
 Consequently ordinary Zhu boundaries cannot simply be discarded when taking traces on higher physical grades.
+
+This also obstructs the naive secondary trace of a torsion Zhu relation. If \(dc=Dv\) and \(t_m(v)=\operatorname{Tr}_{V_m}o(v)\), changing the lift to \(c+Db\) changes \(t_m(v)/12\) by \(t_m(db)/12\). With boundary trace ideal \(J_m=t_m(dC_1)\), the canonical ambiguity quotient is exactly \(R/(12R+J_m)\). Accepted target examples make \(J_m=R\) at each relevant prime, destroying its entire component. A correction cochain is required. For current-free targets, the same note also fixes a conformal projection of every Zhu primitive to \(1/(12n)\); clearing a torsion presentation does not remove this normalization.
 
 ## Secondary obstruction
 
@@ -275,7 +279,13 @@ There is also an actual fiberwise OPE realization. For \(N=3n-1\), the vertex-su
 
 has central charge \(24N\), and its critical weight \(N\) even-minus-odd bundle is \(E_V(TF)_{\mathbb C}\). Here \(\mathcal H\) is the Heisenberg bundle and \(\mathrm{SF}(1)\) has two odd weight-one symplectic fermions. This is a fiberwise bundle with the actual multiplication of \(V\), not a sheaf of chiral differential operators on the base. No real form compatible with all those products is assumed.
 
-The first universal mixed candidate, \(\mathsf Q=o(:\!\psi T_V\!:)\), fails nilpotence. For every \(n\ge2\), no odd auxiliary correction of conformal weight three repairs it even on the critical bundle. The proof isolates a nonzero component proportional to \(L_{-N}\mathbf1\) in \(\mathsf Q^2\). The full construction therefore supplies the bundle and the parallel filling state, but not the operation connecting them around the circle. The fiber remains high-dimensional; ordinary worldsheet sewing does not automatically give that operation.
+The first universal mixed candidate, \(\mathsf Q=o(:\!\psi T_V\!:)\), fails nilpotence. For every \(n\ge2\), no odd auxiliary correction of conformal weight three repairs it even on the critical bundle. The proof isolates a nonzero component proportional to \(L_{-N}\mathbf1\) in \(\mathsf Q^2\).
+
+The [BRST and BV continuation](../work/pfaffian-ope-descent.md) now constructs a different nilpotent differential. A constant background-charge hyperbolic plane and ordinary ghosts give a finite global BRST complex with shifted Euler super-bundle \(E_V(TF)_{\mathbb C}\). Its parallel quartet contraction identifies its cohomology with the original critical bundle. A real Virasoro form suffices for its unsquared Pfaffian comparison, without assuming a real form of the full OPE. Thus this resolution preserves the full phase rather than cancelling it; its dependence on \(V\) is still through the stress tensor. The original critical super-space has strictly positive Euler rank, excluding an acyclic differential on that unchanged finite space.
+
+Finite BV contraction independently gives determinant-line cohomology. Gaussian spectral-band elimination constructs the inverse Pfaffian transitions, with connection defect \(\tfrac12\operatorname{Tr}(D^{-1}\nabla D)\). The actual real family index over the parameter circle is already zero, so a smoothing taming exists; its eta connection can nevertheless retain the same nontrivial holonomy. These constructions leave a precise task: a distinguished residual volume compatible with the prescribed analytic and string-corrected connection across the closing monodromy. The fiber remains high-dimensional; ordinary worldsheet sewing does not automatically supply that operation.
+
+The [mapping-class calculation](../work/mapping-torus-reduction.md) further locates the closing datum in the abelianized string mapping-class group modulo maps extending over the filling. Connected-circle monodromy has zero detector. When \(3\nmid n\), replacing the entire fiber by a connected sum of standard products \(S^{24n-11}\times S^{24n-11}\), with arbitrary monodromy, cannot retain its three-primary detector: those mapping tori come from framed bordism, whose tmf Hurewicz image vanishes in the required degree. The actual fiber's lower-degree topology cannot simply be removed in that range.
 
 ## Geometric target
 
@@ -322,7 +332,7 @@ There is now an [unavoidable integral defect](../work/integral-zhu-defect.md) at
 \operatorname{pr}_2 O_R(M)\subseteq2M_2.
 \]
 
-It follows that the conformal class \([\omega]\) survives in the residue-field Zhu quotient. It is nevertheless torsion because the generic Zhu algebra is the vacuum field; every annihilator is divisible by two. This excludes a flat rank-one integral Zhu collapse even with an additional perfect pairing. The selected arithmetic certificate above must retain or compensate for this torsion, rather than assume an integral primitive for \(\omega\).
+It follows that the conformal class \([\omega]\) survives in the residue-field Zhu quotient. It is nevertheless torsion because the generic Zhu algebra is the vacuum field; every annihilator is divisible by two. This excludes a flat rank-one integral Zhu collapse even with an additional perfect pairing. A selected arithmetic trace construction must retain or compensate for this torsion, rather than assume an integral primitive for \(\omega\).
 
 ## Integral cyclic collision
 
@@ -343,11 +353,37 @@ u_4=-\frac{t^3}{xy(x+y)}
 
 have cyclic norm one, by polynomial interpolation on their respective orbits. They give an explicit contraction for every semilinear collision module, including its homogeneous parts. This is a genuine integral cancellation using an OPE-compatible cyclic action.
 
-It does not yet prove Lin–Pei: those homogeneous spaces have infinite rank, and evaluation at \(t=0\) is not equivariant. No finite trace with value \(n\dim V_n\) has been transported through the contraction. The original order-four target also loses one factor of two upon projection to its invariant vacuum scalar sector, so that projection cannot replace the missing finite construction.
+It does not yet prove Lin–Pei: those homogeneous spaces have infinite rank, and evaluation at \(t=0\) is not equivariant. No finite trace with value \(n\dim V_n\) has been transported through the contraction.
 
-The retained obstruction is explicit. If \(\mathscr M_r\) is the fixed-origin target, the quotient \(\mathscr M_r[t]/\mathscr M_r\) has Tate cohomology equal to that of \(\mathscr M_r\), shifted by one. For an invariant OPE image \(m\), the relative norm cycle \(\overline{u_rm}\) maps back to \([m]\) under the connecting map. Thus the contraction relocates the fixed-origin obstruction into a concrete relative cycle. The missing task is its comparison with the finite critical trace or Pfaffian phase.
+The retained obstruction is explicit. If \(\mathscr M_r\) is the fixed-origin target, the quotient \(\mathscr M_r[t]/\mathscr M_r\) has Tate cohomology equal to that of \(\mathscr M_r\), shifted by one. For an invariant OPE image \(m\), the relative norm cycle \(\overline{u_rm}\) maps back to \([m]\) under the connecting map. The [finite pushforward](../work/collision-residue-pushforward.md) now replaces the polynomial origin variable by \(H^1(\mathbb P^1,\mathcal O(-D_r))\), of rank \(r-1\) over the shape ring, preserving that Tate class exactly. The output weights and shape variables still require a finite comparison over the DVR.
+
+The [next collision calculation](../work/collision-finite-trace.md) proves a stronger order-four limitation. On every ordinary open four-point configuration, the cross ratio satisfies \(q+gq=1\), hence \(N_4q=2\). An explicit natural chain homotopy therefore kills multiplication by two on the entire semilinear Tate complex, including all nonvacuum and relative-origin terms. Any additive derived pushforward that remains in this open theory has the same limitation. An independently proved parity statement or a nonlinear quadratic refinement is not excluded.
+
+Retaining the collision divisor repairs this particular loss of arithmetic information. On the shape line with \(\lambda=y/x\), keep \(D=(\lambda^2-1)\), with \(g\lambda=-1/\lambda\). Its finite rank-two residue module has basis
+
+\[
+\alpha=\left[\frac{d\lambda}{1-\lambda^2}\right],
+\qquad
+\beta=\left[\frac{\lambda\,d\lambda}{1-\lambda^2}\right],
+\qquad g\alpha=-\alpha,\quad g\beta=\beta.
+\]
+
+Its degree-zero \(C_4\)-Tate group is \(R/4R\), generated by \(\beta\), and the integral total residue sends \(\beta\) to \(-1\). Thus a concrete finite target retaining the full factor four exists. What remains unproved is an OPE boundary class whose coefficient equals \(n\dim V_n\), followed by its cancellation from holomorphy. Two independently closed pairings can produce a squared dimension, and the available integral model does not have a perfect invariant form; neither issue is resolved merely by this residue module.
 
 The [translation Cartier quotient](../work/translation-cartier.md) supplies another actual operation in characteristic \(p\): \(\ker T/T^{p-1}V\) is a vertex algebra after reindexing its modes by \(m\mapsto p(m+1)-1\). At two, singular OPE terms correct the naive normal square; for example \(\omega_{-1}\omega+D^{(2)}\omega\) is translation-closed. This retains information erased by a commutative \(C_2\)-quotient, but supplies neither a critical-rank identification nor the required vanishing.
+
+## An actual OPE limitation
+
+The [square-zero construction](../work/square-zero-ope-model.md) strengthens the earlier analytic witness. For every \(n\), the positive Virasoro direct sum realizing \(j^n+1\) is the underlying graded space of an actual split conformal vertex algebra
+
+\[
+B=L(24n,0)\ltimes M,
+\qquad Y(M,z)M=0.
+\]
+
+It has full vertex-algebra identities, finite nonnegative integer grades, a unique vacuum, algebraic vacuum cyclicity, and local mode-closed integral models with divided translations at two and three. Its character is \(j^n+1\), so its selected phase is \(n/12\bmod\mathbb Z\). The generic cyclic OPE and Cartier identities apply to it; their existence cannot by itself force that phase to vanish.
+
+This is outside the target class: \(M\) is a nonzero proper ideal and lies in the radical of every invariant pairing; the Virasoro quotient prevents \(C_2\)-cofiniteness; a nonsplit regular-module sequence prevents rationality; and infinitely many quotient modules prevent holomorphy. Thus the construction does not disprove Lin–Pei. It identifies a necessary use of the target hypotheses in any proposed trace comparison, such as nondegenerate sewing and holomorphic finiteness. Quotienting the normalized invariant form's radical returns the Virasoro algebra and discards the modular character.
 
 ## Denominator boundary
 
@@ -357,4 +393,4 @@ A direct higher-pole Monster-Lie construction is impossible with the proposed fu
 
 ## Continuation
 
-The full objective remains active. The most concrete forward targets are compatibility of the parallel Pfaffian filling state with its closing monodromy, a finite trace descent through the integral cyclic collision contraction, or a valid arithmetic certificate for the actual Zhu primitive. The constructions needed to state these targets are now available; their required compatibility or arithmetic condition remains unproved. Integral collapse of the Zhu quotient, integral values of all bracket-vacuum moments, and the full higher-pole hyperbolic denominator are false stronger requirements. The [research status](../work/status.md) records the current route and source boundaries for continuation.
+The full objective remains active. The most concrete algebraic target is an actual nondegenerate OPE comparison with the finite collision-boundary residue class, retaining the full factor four and the selected critical rank. At three the finite origin pushforward exists, while the rank comparison and vanishing remain open. A corrected secondary Zhu trace or a quadratic refinement is another possibility; the coefficientwise certificate and uncorrected Bockstein trace are now excluded as universal solutions. Geometrically, the required operation still has to identify the Pfaffian filling state across its closing monodromy with the prescribed connection. The [research status](../work/status.md) records these remaining constructions and their source boundaries.

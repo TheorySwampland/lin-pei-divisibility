@@ -200,7 +200,7 @@ More generally, every $\sigma_4$-invariant scalar $g$ satisfies $N_{R_4}(fg\math
 
 Over the supplied characteristic-zero DVR $A$ of residue characteristic two, the class of $\mathbf1$ has exactly order two. Indeed, projection to outgoing weight zero sends $R_4$ to $\sigma_4$. After reduction to the residue field, $\sigma_4^2=1$ on the coefficient ring, so its four-term norm is zero. Therefore no element of the completed target can have norm $\mathbf1$, while (16) makes $2\mathbf1$ a norm. This argument allows ramification of $A$ and does not require a perfect residue field.
 
-This concerns the vacuum scalar sector. It does not show that the entire target Tate group has exponent two, nor that the full collision class is zero. It does show that a modulus-four trace argument cannot simply project the present collision to an invariant vacuum scalar and retain an order-four obstruction.
+The [finite residue pushforward](collision-residue-pushforward.md#chain-homotopy-and-pushforward-limitation) strengthens this calculation: the scalar trace-two element induces a multiplication-by-two null-homotopy on the entire semilinear Tate complex. Thus every localized target Tate group has exponent at most two, without asserting that the full collision class is zero. A direct additive order-four obstruction must use additional boundary or refined data. A two-stage argument using separately established parity, or a quadratic refinement, is not excluded.
 
 ## Remaining realization
 
