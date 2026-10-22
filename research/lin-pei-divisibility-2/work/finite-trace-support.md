@@ -188,6 +188,8 @@ A_N(V)\cong\bigoplus_{m\leq N}\operatorname{End}(V_m),
 
 then a one-dimensional representation of this semisimple algebra would have to come from a one-dimensional block. Equation (13) forces that block to be \(V_n\). Thus such factorization requires \(N\geq n\) and \(\dim V_n=1\); it is impossible whenever the critical grade is absent or has larger dimension. This illustrates why one cannot identify \(\beta\) with an automatically available finite higher Zhu module.
 
+The subsequent [arithmetic operator calculation](zero-mode-arithmetic.md#failure-of-a-highest-weight-or-finite-zhu-realization) excludes the remaining one-dimensional possibility as well: a canonical operator \(K\) is nonnegative on every physical grade, while \(\beta(K)=-n/12<0\). Thus \(\beta\) does not factor through any finite higher Zhu algebra. The same note determines its unbounded denominators on an actual integral operator ring.
+
 ## Independence of the modular weights
 
 Here is a direct argument for the grading used in (11)–(12). Let \(f_k\), for finitely many integer weights \(k\), be quasimodular forms with transformation laws

@@ -1,6 +1,6 @@
 # Lin–Pei divisibility: research result
 
-Checkpoint: 2026-10-22, after the third research batch. **The specified universal proposition remains unresolved.** This unit has constructed a geometric relative-index test in every required degree, general transfer mechanisms, a necessary positivity condition on every rational conformal base, and sharper obstructions to several universal proof strategies. No counterexample satisfying the complete VOA hypotheses has been constructed. The new derivations have not received an independent proof review.
+Checkpoint: 2026-10-22, after the fourth research batch. **The specified universal proposition remains unresolved.** This unit has constructed a geometric relative-index test in every required degree and a finite Dirac eta realization of its residual phase. A canonical actual zero-mode operator gives the same fractional obstruction. The missing statement is cancellation of that selected phase using the VOA products. General transfer results and restrictions on several possible cancellation mechanisms are also recorded. No counterexample satisfying the complete VOA hypotheses has been constructed. The new derivations have not received an independent proof review.
 
 ## Exact target
 
@@ -103,6 +103,34 @@ The [intrinsic proof](../work/intrinsic-ope.md) constructs a polynomial translat
 
 The subsequent [finite-trace theorem](../work/finite-trace-support.md) closes a stronger possibility: if a finite zero-mode polynomial has zero trace on every sufficiently high grade, then its trace is zero on every grade. Thus finite trace cancellation cannot replace the critical projector. The proof also gives a character \(\beta\) of the actual zero-mode algebra with \(\beta(L_0)=n\), determined by bracket-vacuum projection. It corrects omitted integration constants in the cited recursion's coefficient homogeneity formula. Finite projector approximations all have weight-zero trace component \(Z_V\), although their limit has constant trace \(\dim V_n\); this explicitly locates a discontinuity in passing to the completion.
 
+The [arithmetic calculation](../work/zero-mode-arithmetic.md) now identifies a canonical element of that actual algebra:
+
+\[
+K=5\bigl(o(L_{-2}^2\mathbf1)-L_0(L_0+2)\bigr)
+=10\sum_{m\ge1}L_{-m}L_m,
+\qquad \beta(K)=-\frac n{12}.
+\]
+
+Its matrices preserve a Virasoro integral lattice on every grade, and \(\operatorname{Tr}_{V_s}K\in20\mathbb Z\). Nevertheless,
+
+\[
+\beta(\mathbb Z[K])=\mathbb Z[1/\delta_n],
+\qquad \delta_n=12/\gcd(12,n).
+\]
+
+Thus no nonzero finite multiple of \(\beta\) is integral on the whole operator ring when \(\delta_n>1\). The same operator proves that \(\beta\) never factors through any finite higher Zhu algebra: its value on \(K\) is negative, while \(K\) is nonnegative on every physical grade under the already available Virasoro Hermitian form. The critical central fiber has independent physical and bracket-vacuum cyclic traces.
+
+There is a selected first-moment formulation. For the standard cylinder KdV charge \(I_3\),
+
+\[
+5I_3|_{V_n}=K|_{V_n}+\frac n{12}I,
+\qquad
+\operatorname{Tr}_{V_n}(5I_3)
+\equiv\frac{n\dim V_n}{12}\pmod{\mathbb Z}.
+\]
+
+This trace integrality is equivalent to the target. At the relevant primes the operator itself cannot preserve any full integral lattice, even when its trace is integral. A proof must therefore establish this particular trace or relative pairing; requiring an integral operator or an integral character on all moments is demonstrably too strong.
+
 ## Secondary obstruction
 
 The [secondary-index calculation](../work/secondary-net-index.md) defines an algebraic class
@@ -150,7 +178,50 @@ For the character of an arbitrary target, the numerical expression obeys
 \equiv\frac{n\dim V_n}{12}\pmod{\mathbb Z}.
 \]
 
-The geometric test is therefore available in every degree. What is still missing is a theorem identifying this expression with an **integral** VOA or net index. The supplied correspondence constructs local operators and annulus estimates, but does not supply the required cancellation of the boundary eta invariant. Omitting that boundary correction from an APS formula would assume the desired arithmetic conclusion. This is a smaller sufficient construction than a full VOA-to-TMF assignment, with its remaining requirement now explicit.
+The geometric test is therefore available in every degree. The following finite analytic realization sharpens the remaining requirement.
+
+## Finite boundary phase
+
+The [finite eta construction](../work/net-relative-pairing.md) needs only an ordinary Dirac operator with a finite virtual real twist. Put \(d=48n-20\), \(B_V=\Delta^{1-2n}Z_V\), and write \(\Theta(T;q)=\sum_{r\ge0}\Theta_r(T)q^r\) for the symmetric-power Witten twist of the reduced real tangent bundle. Define
+
+\[
+E_V(T)=\sum_{r=0}^{3n-1}[q^{-r}]B_V\,\Theta_r(T).
+\]
+
+This is a finite bundle expression determined by the dimensions through grade \(3n-1\); it does not require a real form of \(V\). The half-index density factors as
+
+\[
+\frac12\bigl[\widehat A(T)\operatorname{ch}(E_V(T)_{\mathbb C})\bigr]_d
+=\lambda(T)Q_V(T),\qquad \lambda=p_1/2.
+\]
+
+The factorization follows from the zero constant term of weight-two modular forms. For a geometric string refinement with \(dH=\lambda\), the reduced eta invariant therefore defines the flat bordism character
+
+\[
+\chi_V(M)=\frac12\xi(D_{M,E_V})-\int_M H\wedge Q_V
+\pmod{\mathbb Z},
+\qquad
+\chi_V:\Omega^{\mathrm{String}}_{48n-21}\longrightarrow\mathbb R/\mathbb Z.
+\]
+
+The real twist and \(d\equiv4\pmod8\) make the complex APS index even, justifying the half-index normalization. Cylinder comparison proves independence of the differential choices refining a fixed topological string structure. On the boundary \(b_n=\partial y_n\),
+
+\[
+\boxed{\chi_V(b_n)=\frac{n\dim V_n}{12}
+=\operatorname{Tr}_{V_n}(5I_3)\pmod{\mathbb Z}.}
+\]
+
+The last equality is a numerical comparison with the actual operator above; it is not an assertion that this operator is an integral index. On the subgroup of spin-nullbordant string classes, \(\chi_V\) has exact order
+
+\[
+\frac{\delta_n}{\gcd(\delta_n,\dim V_n)}.
+\]
+
+Thus the analytic phase exists and the remaining sufficient statement is its triviality on \(b_n\). Ordinary APS integrality retains this boundary correction and does not prove its cancellation.
+
+The same note gives a stronger limitation on an annulus-only argument. For every \(n\), the violating function \(j^n+1\) is realized by a unitary positive-energy Virasoro representation with finite energy spaces, a unique invariant vacuum vector, trace-class round annuli, and a holomorphic bounded representation of the full centrally extended annulus semigroup. Every integral highest-weight summand is realized inside a lattice VOA, so their sum is an actual locally normal representation of \(\mathrm{Vir}_{24n}\). Its phase is \(n/12\), nonzero whenever \(\delta_n>1\).
+
+This representation supplies no state-field multiplication creating its extra primaries from the vacuum, and is not a holomorphic VOA or a vacuum net extension. It shows that the missing cancellation must use additional local fields and their sewing, beyond the Virasoro representation, gravitational cocycle and annulus operations.
 
 ## Geometric target
 
@@ -178,6 +249,19 @@ F_V(E_0,\omega_0)=(-27)^nP_V(0)\equiv0\pmod4.
 
 The [arithmetic note](../work/supersingular-obstruction.md) proves these equivalences and gives formal forms with identical characteristic-two data but different residues modulo four. Neither ordinary modularity nor reduction modulo two supplies the missing conclusion.
 
+## Actual sewing and derived relation
+
+The [sewing calculation](../work/sewing-critical-determinant.md) locates the critical coefficient in an actual genus-three OPE sewing sector. Put grade \(h\) around a triangle or square in the tetrahedral stable graph and vacuum on the complementary edges. Creation and pairing reduce the entire sector to
+
+\[
+\sum_{h\ge0}(\dim V_h)(t_1\cdots t_r)^h,
+\qquad r=3,4.
+\]
+
+One sewing Euler derivative gives \(n\dim V_n\) at the critical coefficient. Every contributing diagonal label is fixed by the cyclic symmetry. Even with an additional perfect integral lattice, the corresponding tensor spaces have nonzero Tate classes. Hence free-orbit counting or projectivity of those raw tensor spaces cannot provide the divisor. A further OPE differential would have to cancel the fixed contribution. The note also identifies the limits of extracting an orientation from closed scalar contractions or ordinary curve duality.
+
+The [chiral-homology analysis](../work/chiral-homology-boundary.md) identifies a relevant retained term. Applying Song–Zeng's June 2026 theorem, every nontrivial target VOA fails classical freeness. Therefore the translation Koszul group \(\operatorname{HK}_1(\operatorname{gr}^{\mathrm{Li}}V)\) is nonzero and surjects onto the first nodal chiral homology, while the ordinary Zhu algebra is \(\mathbb C\). The quotient may still vanish; no nonvanishing of smooth chiral homology is asserted. Classical-freeness collapse is unavailable for the entire target class, and ordinary admissible self-extensions split. An integral derived construction must retain the extra Li-filtration relations rather than replace them by the ordinary Zhu Hochschild complex.
+
 ## Continuation
 
-The full objective remains active. The relative geometric class no longer needs to be constructed: the task is its integral VOA or net pairing, or another actual OPE construction of the equivalent determinant or arithmetic constraint. Finite zero-mode trace isolation and the tested universal base constructions do not provide it. The extension relation remains available for an actual entangled rational base with controlled endpoints. Universal base construction and nonunitary coverage remain unproved. The [research status](../work/status.md) records the current route and source boundaries for continuation.
+The full objective remains active. Both the relative geometric class and its finite eta phase now exist. The most concrete remaining target is an OPE-dependent trivialization of that phase, equivalently the selected critical KdV trace integrality. Integrality of all bracket-vacuum moments, integral matrices for the normalized critical KdV charge, raw cyclic sewing projectivity, and classical-freeness collapse are false stronger requirements and should not be substituted for it. The extension relation remains available for an actual entangled rational base with controlled endpoints. The [research status](../work/status.md) records the current route and source boundaries for continuation.
