@@ -1,6 +1,6 @@
 # Lin–Pei divisibility: research result
 
-Checkpoint: 2026-10-22, after the seventh research batch. **The specified universal proposition remains unresolved.** A corrected nondegenerate OPE residue now supplies a finite coefficient class with the exact moment \(n\dim V_n\). A separate canonical quadratic refinement retains the full quarter-phase on a finite four-leg Tate class. Their identification with global sewing and the required cancellation remain unproved. The ordinary elliptic Ward correction has also been constructed integrally, but cancels the desired phase together with the lift ambiguity. New integral Zhu theory requires distinguishing the ordinary-circle quotient from the native algebra with all divided-translation relations; the earlier torsion theorem is now explicitly restricted to the former. No counterexample satisfying the complete VOA hypotheses has been constructed. The new derivations have not received an independent proof review.
+Checkpoint: 2026-10-22, after the eighth research batch. **The specified universal proposition remains unresolved.** An explicit integral OPE state now realizes every pairing rank-one operator in the critical state-zero-mode kernel, at both relevant primes. Its pairing suborder has a completely calculated augmentation resolution and cocenter. Actual genus-zero Ward reduction preserves the single critical trace, but the critical energy operator does not descend to the vacuum line. The global genus-one frame correction is now fixed, and recent derived nodal sewing supplies a specific higher algebra on which to seek the missing arithmetic relation. Quadratic OPE comparisons are also constructed, with their exact descent defects. None yet supplies the required cancellation, and no counterexample satisfying the complete VOA hypotheses has been constructed. The new derivations have not received an independent proof review.
 
 ## Exact target
 
@@ -178,6 +178,17 @@ and every coefficient is a finite sum of actual singular OPE products. The grade
 
 The same note explains why finite compression and a local heat equation do not automatically supply it. The finite compression cocycle is already an integral cyclic coboundary. The cokernel of \(D_q-n\) retains off-critical pieces \(R/(m-n)\), of unbounded prime-power exponent in the full series. The local theta kernels also forget a scalar unit whose selected normalized heat defect can change by \(n/12\). Global modular and divisor normalization can fix a theta potential; this local ambiguity is not asserted to survive those conditions. Identifying the resulting normalization with an actual VOA determinant remains additional work.
 
+The [higher Ward continuation](../work/higher-ward-descent.md) identifies the actual global frame using Carpi–Codogni's holomorphic covacua theorem, which does not assume unitarity. To separate character conventions, write \(\mathcal Z(q)=\operatorname{Tr}_Vq^{L_0}\), \(\chi=q^{-n}\mathcal Z\), and \(P=\prod_{m\ge1}(1-q^m)\). The vacuum section is
+
+\[
+F_V=P^{24n}\mathcal Z=\Delta^n\chi,
+\qquad
+\frac1{12}D_q\log P^{24n}
+=-2n\sum_{m\ge1}\sigma_1(m)q^m\in\mathbb Z[[q]].
+\]
+
+Thus the universal unit is a twelfth power and its normalized logarithmic contribution is integral. The cusp monomial \(q^n\) still contributes \(n/12\). The covariant derivative satisfies \(P^{-24n}(D_q-nE_2)F_V=q^nD_q\chi\); its critical coefficient vanishes because the connection term removes the very contribution under study. The theorem is complex analytic and supplies no integral sewing comparison. The conformal-block functional is horizontal, while the actual vacuum insertion is additional data; replacing \(F_V\) by \(F_V+a\Delta^n\) preserves the line and all lower coefficients but changes the critical coefficient by \(a\). This is a perturbation of sections, not a VOA construction.
+
 ## Secondary obstruction
 
 The [secondary-index calculation](../work/secondary-net-index.md) defines an algebraic class
@@ -351,6 +362,29 @@ The source's completed native-algebra theorem has a material scope qualification
 
 The physical creation and annihilation calculation gives another concrete object at both primes. The annihilation lattice in \(M_N^*\) is exactly \(B(M_N,-)\), so the trace ideal of the corresponding transition algebra is \(B(M_N,M_N)\subseteq R\). A native cocenter contraction, in its stated source scope, retains the marked value \(N\dim V_N\); the physical contraction exists independently at both primes. Lifting the selected rational coevaluation to its integral cocenter requires \(N\dim V_N/12\) to lie in this pairing ideal, an unproved and potentially stronger condition. The full balanced-mode order contains the first divided-energy polynomials \(\binom H2,\binom H3\); identifying it with the state-zero-mode order at two is not silently assumed.
 
+The [critical state construction](../work/critical-transition-state.md) now removes the state-realization gap for this particular rank-one ideal. For \(u,v\in M_N\), the finite integral state
+
+\[
+S_N(u,v)=\operatorname{Res}_z
+\frac{(1+z)^{2N}}{z^{2N+1}}
+Y(u,z)\bigl((-1)^N e^{L_1}v\bigr)
+\]
+
+has zero modes zero on every grade below \(N\), and \(o_N(S_N(u,v))=uB(v,-)\). It is a sum of two explicit relations of the level-\(N-1\) presentation. Therefore the pairing ideal \(T_N=M_N\otimes B(M_N,-)\) lies in the physical image of the presentation transition kernel at two as well as three, without assuming a native associative presentation at two. The remaining physical transition discrepancy is killed by the largest Gram elementary divisor. If the grade pairing is perfect, the full critical matrix block splits off integrally.
+
+The [derived order calculation](../work/critical-order-descent.md) is exact for the actual suborder \(A=R\oplus T_N\). Put \(d=\operatorname{rank}M_N>0\), \(t=d^2\), and \(B(M_N,M_N)=gR\). Then
+
+\[
+\operatorname{Tor}_k^A(R,R)
+\cong(R/gR)^{\,t^k-t^{k-1}+\cdots+(-1)^{k-1}t},
+\qquad
+HH_0(T_N)\cong R\oplus(R/gR)^{d^2-1}.
+\]
+
+A proper value ideal forces infinite projective dimension of the vacuum module. For a unit ideal there is an explicit resolution of length at most one, with \([A]-[R]=d[Ae]\). Its critical trace is exactly \(d\), without a new factor twelve. The free cocenter generator has physical trace \(g\), so its torsion does not change the selected coordinate \(Nd/(12g)\). Additional information must enter through the larger actual critical order or a specified secondary pairing. The same note locates possible energy gluing modulo four at two and modulo nine at three; those splittings alone impose no rank congruence.
+
+There is also now a concrete higher sewing object. [Nafcha's derived nodal gluing](../work/higher-ward-descent.md#the-derived-gluing-object-now-exists) uses the derived nonunital chiral Zhu algebra \(\mathfrak Z^0\); self-gluing is Hochschild homology with the specified punctured-normalization bimodule. Holomorphy identifies \(H_0(\mathfrak Z^0)=\mathbb C\), but the source does not prove general higher-homology vanishing. These September 2026 theorems are in characteristic zero. An integral cyclic enhancement must also address the actual coefficient bimodule: a general bimodule does not automatically carry a Connes operator. If such an enhancement is constructed and \(bc=D\omega\), its first negative-cyclic lifting obstruction is the \(D\)-torsion class \([B\omega]\in H_1\). Ordinary Jacobi compatibility already holds for the fractional trace cochain and does not establish its integrality.
+
 ## Integral cyclic collision
 
 The [cyclic collision map](../work/cyclic-collision-complex.md) retains the complete OPE at orders three and four. Triangle positions \((0,x,y)\) and parallelogram positions \((0,x,x+y,y)\), combined with divided translation, give exact cyclic actions and maps of the full two-periodic Tate complexes. The coefficient rings invert only pairwise coordinate differences, including \(x\pm y\) in the order-four case; they do not invert three or two. The divided Euler operators retain the original diagonal weight because
@@ -398,7 +432,11 @@ evaluates to \(n\dim V_n\bmod4R\). This is an integral external product of an ac
 
 The [dual-module analysis](../work/nondegenerate-trace-dual.md) obtains one trace factor, rather than a squared dimension, through canonical \(M_h\otimes N_h\) coevaluation. It also isolates the crossing issue: the opposite same-color collisions involve both the Gram matrix and its inverse. The dual is an integral module, and is closed as a vertex algebra only when \(M=N\). The weighted coevaluation lifts to two ordinary state lattices exactly when \(h(N_h/M_h)=0\). Generic nondegeneracy and the integral scalar trace do not establish this tensor condition.
 
-The global logarithmic extension is now explicit. With \(e=d\lambda/\lambda\), its invariant generator is \(\eta=e+2\beta\), its norm image is \(2R\eta\), and restriction sends \(\eta\) to \(2\beta\). Hence a scalar boundary \(m\beta\) has an invariant integral global lift exactly when \(2\mid m\); that lift is a norm exactly when \(4\mid m\). At three, the action \(\lambda\mapsto1/(1-\lambda)\) has a corresponding fixed-point divisor \(\lambda^2-\lambda+1=0\): an invariant logarithmic lift of its primitive residue exists exactly when \(3\mid m\), and can then be chosen to be a norm. This latter divisor lies inside the open configuration, so its use requires a justified fixed-point kernel; no OPE pole there is assumed.
+The global logarithmic extension is now explicit. With \(e=d\lambda/\lambda\), its invariant generator is \(\eta=e+2\beta\), its norm image is \(2R\eta\), and restriction sends \(\eta\) to \(2\beta\). Hence a scalar boundary \(m\beta\) has an invariant integral global lift exactly when \(2\mid m\); that lift is a norm exactly when \(4\mid m\). At three, the action \(\lambda\mapsto1/(1-\lambda)\) has a corresponding fixed-point divisor \(\lambda^2-\lambda+1=0\): an invariant logarithmic lift of its primitive residue exists exactly when \(3\mid m\), and can then be chosen to be a norm. This latter divisor lies inside the open configuration, rather than at an OPE collision.
+
+The [global collision continuation](../work/global-collision-descent.md) supplies two actual global comparisons. First, an explicitly defined integral two-point regular-current Ward quotient with the canonical dual has balance-zero part exactly \(R\). Canonical coevaluation maps to \(d_n\) and its energy-weighted version to \(nd_n\); possible positive-weight torsion does not affect this normalization. Second, both boundary generators are genuine [graph–diagonal Lefschetz kernels](../work/lefschetz-boundary-kernel.md), whose residue is the vacuum trace \(1\). Their primitive Tate classes are nonzero. Thus the kernel's geometric origin is established, but equivariant rank-one blocks do not force the required extension or norm.
+
+The missing insertion map is also explicit. For \(a\in M_n\) and \(\phi\in M_n^*\) with \(\phi(a)=1\), the single Ward relation \(a\otimes\phi-\mathbf1\otimes\varepsilon\) is zero in the two-point quotient. Applying \(L_0P_n\) to the first factor sends it to \(n\) times the free vacuum class. Consequently that critical energy operator does not induce an endomorphism of the vacuum line. Adding higher chain terms cannot fix a chain map whose degree-zero operator is kept unchanged. An actual smoothing or derived insertion must replace this operation while retaining the selected trace.
 
 The [translation Cartier quotient](../work/translation-cartier.md) supplies another actual operation in characteristic \(p\): \(\ker T/T^{p-1}V\) is a vertex algebra after reindexing its modes by \(m\mapsto p(m+1)-1\). At two, singular OPE terms correct the naive normal square; for example \(\omega_{-1}\omega+D^{(2)}\omega\) is translation-closed. This retains information erased by a commutative \(C_2\)-quotient, but supplies neither a critical-rank identification nor the required vanishing.
 
@@ -416,6 +454,19 @@ is independent of lifts and basis, with polarization \(n\operatorname{Tr}(XY)/2\
 Over \(\mathbb Z_2\), the trace quadratic form decomposes into \(D\) rank-one forms and hyperbolic off-diagonal pairs. The Gauss phase of \(2n\) copies is exactly \(\exp(2\pi i nD/4)\). Requiring the single form itself to be metabolic would impose a false stronger condition. Over the general supplied DVR, the intrinsic value in its fraction field modulo the ring is retained without assuming an unramified scalar-trace normalization. What is still missing is quadratic descent through the actual OPE sewing relations and a holomorphic reason for the distinguished value to vanish.
 
 The [open refinement](../work/open-quadratic-trace.md) also gives a canonical version on the horizontal endomorphism target over the shape ring. If \(A=S^{C_4}\), its norm image is \(2A\), and \(n\operatorname{Tr}(X^2)/4\bmod A\) is a well-defined quadratic function on its Tate group. Constants \(R/4R\hookrightarrow A/4A\) inject, so the identity retains the exact divisibility obstruction without selecting a scalar functional on shapes. Such a functional is additional data for general nonconstant classes. The shape module is not finite over \(R\), and no map identifying an actual full OPE class with its marked identity has yet been constructed.
+
+The [actual quadratic OPE comparison](../work/quadratic-ope-descent.md) now pulls this form back through the critical higher-Zhu action:
+
+\[
+Q_n([a])=\frac n4\operatorname{Tr}(o_n(a)^2)
+=\frac n4t_n(a*_n a).
+\]
+
+It is well-defined on the enlarged presentation modulo two, even without its abstract associativity, because the physical zero modes satisfy the product identity. Its vacuum maps to the raw identity. Ordinary Zhu holomorphy does not kill this higher-grade action. For a boundary whose operator image is \(C\), the full defect is \(n\operatorname{Tr}(C^2)/4+n\operatorname{Tr}(XC)/2\). On the full matrix algebra, the quadratic form descends through the additive commutator quotient exactly when \(n\) is even. For odd \(n\), that quotient loses the \(D\equiv2\pmod4\) value. This full-matrix statement is not silently imposed on the smaller integral OPE image order.
+
+There is a richer cyclic target available on the same actual operator image. The length-two Witt characteristic class \(\chi_2(X)=(\operatorname{Tr}X,-c_2(X))\bmod2\) maps to \(\operatorname{Tr}(X^2)\bmod4\) under the canonical map \((a,b)\mapsto\widetilde a^2+2\widetilde b\). It retains the second coordinate \(-\binom D2\) of the identity, recovering \(D\bmod4\), and respects direct sums and \(AB\leftrightarrow BA\). These formulas hold for the supplied ramified DVRs as well. This supplies a concrete characteristic class preserving the missing information, but no OPE relation forcing its selected value to vanish.
+
+A translation-invariant half-adjoint map \(w\mapsto(o_n(w)+o_n(w)^\dagger)/2\) gives a different comparison on weight two. Its integral-operator, quarter-value, and mod-two descent obstructions are calculated separately. It cannot also kill the divided Zhu relation \(T^{(2)}\omega-3\omega\) while retaining the conformal identity image. The sign twist of the four-input coefficient degree is removable by an explicit quadratic Tate isometry; nevertheless reflection forces the identical-input diagonal OPE to have only odd shape powers, so it cannot represent the constant identity class by this map. Alternating dual labels and coherent coordinate homotopies remain possible. Their comparison must retain the discriminant and Frobenius base change; canonical evaluation duality does not supply a self-dual sewing lattice.
 
 ## An actual OPE limitation
 
@@ -438,4 +489,4 @@ A direct higher-pole Monster-Lie construction is impossible with the proposed fu
 
 ## Continuation
 
-The full objective remains active. The most concrete algebraic targets are global sewing descent for the finite class \([\bar\kappa_n\otimes\beta]\), or quadratic descent for the alternating four-leg or horizontal open identity class. They now have the exact desired local value; their global identification and cancellation remain missing. The logarithmic extension separates parity from the final norm condition at two and gives a single extension condition at three. A selected secondary Zhu argument must supply the integral cochain left over after the explicit Ward correction, while distinguishing the ordinary-circle quotient, the enlarged presentation and its torsion, and the actual finite physical orders. Geometrically, the required operation still has to identify the Pfaffian filling state across its closing monodromy with the prescribed connection. The [research status](../work/status.md) records these remaining constructions and their source boundaries.
+The full objective remains active. The most concrete next construction is an integral derived sewing comparison that retains the critical insertion, the actual gluing bimodule, and the pairing discriminant. The new state transition makes the critical rank-one ideal available inside the actual zero-mode order at both primes; its finite torsion quotient in the larger order is another possible location for an additional OPE relation. A quadratic route must preserve the raw identity and its second characteristic information, while a selected linear route must supply the extra integral cochain left after the Ward correction. Rank-one reduction, the ordinary pairing resolution, and the global frame normalization now have explicit limits and should not be repeated as proposed cancellations. Geometrically, the required operation still has to identify the Pfaffian filling state across its closing monodromy with the prescribed connection. The [research status](../work/status.md) records the remaining constructions and source boundaries.
