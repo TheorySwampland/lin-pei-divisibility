@@ -2,6 +2,8 @@
 
 Research date: 2026-10-23. Status: an odd critical rank forces the nondegenerate residue quotient to be supported in weights divisible by four, with fields in the fourth power of the coordinate. An actual integral weight-eight coordinate state has unit norm when \(n\) is odd. Its divided translates give nonzero fixed-mode \(C_2\) torsion in infinitely many grades, with explicit annihilator bounds. This does not exclude the degeneration under the stated VOA hypotheses, and it does not treat the remaining case \(n\) odd and \(\dim V_n\equiv2\pmod4\).
 
+Continuation: [quartic vacuum model](quartic-vacuum-model.md) constructs an admissible model with this fourth-power quotient for every target, independently of its critical rank. It also proves vanishing of every second coordinate coefficient on that quotient. Thus existence of the degeneration is not an exclusion argument; the conditional implications below remain valid for the original selected model.
+
 The [entry](../ENTRY.md) was reread in full. The accepted inputs are the [integral coordinate hull](../../lin-pei-divisibility/work/genus-zero-coordinate-hull.md), its [low negative-coordinate distributions](higher-zhu-relative-trace.md#the-first-divided-energy-operators-in-the-mode-order), and the [holomorphic trace Casimir with its opposite-field operation](primary-sewing-relation.md#the-holomorphic-casimir-transports-the-pairing). No previously checked proof or individual VOA family is reexamined.
 
 ## An odd critical rank

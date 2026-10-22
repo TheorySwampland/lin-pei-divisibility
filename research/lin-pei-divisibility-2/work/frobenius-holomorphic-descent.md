@@ -6,6 +6,8 @@ The principal new result is a construction that changes the role of this quotien
 
 There is also a concrete finite sufficient condition for divisibility: a single degree-nine state must lie in the span of actual \((-2)\)-mode products. Failure of divisibility instead gives a split \(R/3R\) in that finite cokernel, and in infinitely many further specified degrees. The models just constructed exhibit this torsion regardless of \(D\), so the condition must be proved for a specially controlled model. Finally, the full central coordinate scalar already has a coherent cubic root; its first jet cannot cancel the selected determinant obstruction.
 
+Continuation: [the nonvacuum relation calculation](nonvacuum-relation-descent.md#the-conformal-line-branch-excludes-this-certificate) proves that the degree-nine condition fails in every admissible model on an already accepted nonempty conformal-line branch. Thus it remains a sufficient condition in its stated scope, but cannot be a universal model-selection target. The new conformal-channel construction instead retains the critical trace through actual rescaled pairing operators. The [quartic vacuum model](quartic-vacuum-model.md) also gives the analogous universal model degeneration at two.
+
 ## A model with a universal vacuum quotient
 
 Fix an accepted coordinate hull \(M\) over a characteristic-zero DVR \(R\) at three. Let \(K\) be its fraction field, \(\pi\) a uniformizer, and \(k=R/\pi R\). Its generic complex fiber is the given VOA of central charge \(24n\), its grades are finite free of ranks \(\dim V_r\), and its normalized invariant form \(B\) is integral. The supplied coordinate coefficient operators, including the negative distributions, preserve \(M\).

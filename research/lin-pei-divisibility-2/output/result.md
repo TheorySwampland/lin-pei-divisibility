@@ -1,6 +1,8 @@
 # Lin–Pei divisibility: research result
 
-Checkpoint: 2026-10-23, after the twelfth research batch. **The specified universal proposition remains unresolved.** Explicit global-current chain lifts now prove that the divided Tate operators preserve the original Ward relations. The selected colored coevaluation has an actual global smoothing current, with its physical lattice-descent defect and vacuum endpoint retained. An integral elliptic norm-one primitive also extends through the fixed shape divisor, but proper origin forgetting returns the full critical coefficient in \(H^1(\mathcal O_C)\). The marked OPE defect maps to the colored torsion class and recovers its linking under a precise midpoint integrality condition. New model constructions show that the ternary Frobenius quotient can occur for every target, while finite fixed-mode relations and a dyadic fourth-power descent give more selective obstructions. The required holomorphic cancellation is unproved, and no counterexample satisfying the complete hypotheses has been constructed. The new derivations have not received an independent proof review.
+Checkpoint: 2026-10-23, after the thirteenth research batch. **The specified universal proposition remains unresolved.** The selected global Ward chain now carries the original linking under the original-row integrality premise; an actual module correction removes the stronger midpoint requirement. Its vacuum and nonvacuum endpoints fit in a finite comparison, and an actual origin-current construction identifies the same linking value in a finite proper-node jet defect. A new conformal channel realizes rescaled critical pairing operators, with partial ordinary-state representatives. Both ternary and quartic vacuum degenerations can occur in allowed models of every target, and the proposed universal degree-nine model repair is excluded by accepted evidence. The required holomorphic cancellation is unproved, and no counterexample satisfying the complete hypotheses has been constructed. The new derivations have not received an independent proof review.
+
+Research is paused at Owner's request after this batch. The unresolved objective and the concrete continuation below are preserved.
 
 ## Exact target
 
@@ -779,6 +781,86 @@ is integral and has norm \(3n(4n+1)(6n+7)(12n+1)\equiv n\pmod2\). Its positive d
 
 Each corresponding grade surjects onto \(R/4R\), but no splitting or exact annihilator is claimed. This rules out a finite fixed-mode quotient under odd \(n,d_n\). No such finiteness follows from the generic hypotheses; even a parity conclusion for odd \(n\) would leave the case \(d_n\equiv2\pmod4\). The even-\(n\) dyadic case also remains unresolved.
 
+## Corrected torsion-vacuum comparison
+
+The [fractional-leg construction](../work/fractional-leg-descent.md) removes the midpoint premise from the selected chain itself. Under only \(\nu A_n\subseteq U_n\), put
+
+\[
+C_\nu=L\cap\nu^{-1}U,\qquad
+\mathcal Q_\nu=U/C_\nu,\qquad
+\mathcal E_\nu=(\nu A+L)/A.
+\]
+
+These are actual coordinate-stable \(A\)-modules, and the invariant form gives perfect finite linking pairings in every grade. The correction \(L_n/C_{\nu,n}\) is dual to the image of \(\delta_\nu:A_n\to U_n/L_n\), \(p\mapsto\nu p+L_n\). The lattice \(C_{\nu,n}\) is the largest row enlargement within \(L_n\) that preserves the original fractional cochain. The canonical tensor \(\sum_i p_i\otimes(p^i+C_{\nu,n})\) therefore carries the same linking as the original-row class.
+
+An actual product presentation records all the correction relations. It uses free sums of \(L_a\otimes L_b\) mapping by the original modes to \(U_n\); its full preimage of \(L_n\) supplies the relation module. Pairing two lifted presentations gives two cubic terms and the quartic term \(B(u_mv,x_ry)\bmod S\). Their changes cancel on every relation. Thus the original selected value is recovered from actual OPE coefficients without assuming that the fractional third leg lands in \(L_n/A_n\). The quartic term cannot generally be discarded.
+
+The [torsion-vacuum Ward construction](../work/torsion-vacuum-ward.md) sends this tensor to an actual global current chain. Its full selected boundary, modulo \(Q^{n+1}\), is
+
+\[
+\eta_\nu=\overline{\widetilde S_n}
+-Q^n\left(d_n[\mathbf1]+\overline{\widetilde G_n^+}\right),
+\]
+
+with state weights at most \(4n\). The vacuum output is \(-d_n[\mathbf1]\in S/dS\), where \(d\) is the denominator of \(\nu\); pairing with \(v_\nu=\nu\mathbf1+A\) gives exactly \(-\nu d_n\bmod S\). The actual adjoint-current coefficient is
+
+\[
+[Q^n]\rho(J_n(p))^\dagger v_\nu
+=\nu(-1)^{n-1}e^{-T}e^{-L_1}p.
+\]
+
+Only finitely many of these divided-coordinate terms pair with the selected carrier. Under the stronger midpoint premise, the appropriate ideal-current action gives a genuine invariants connecting class and an exact finite criterion for extending the vacuum functional across the Ward boundary. Even if an invariant lift \(v_\nu-h(Q)\) exists, it leaves the explicit nonvacuum relation
+
+\[
+B(\overline{\widetilde S_n},h_n)
+-B(\overline{\widetilde G_n^+},h_0)
+=-\nu d_n\pmod S.
+\]
+
+Thus invariance alone does not annihilate the selected value. Under the weaker original premise, the additional quotient action is retained rather than applying that midpoint-only connecting sequence unchanged.
+
+There is also a sharp scalar extension criterion. If \(\Delta_n\) generates \(\operatorname{Ann}(U_n/L_n)\), the original linking trace extends to the midpoint order after an integral coboundary correction exactly when \(\Delta_n\nu d_n\in S\). Extension to the full dual order would require \(\nu d_n\in S\) itself. This describes the remaining relation; it does not supply the desired vanishing.
+
+## Nonvacuum origin and node defect
+
+The [origin sewing comparison](../work/origin-nonvacuum-sewing.md), with its [current differential](../work/origin-current-differential.md) and [relative chain](../work/origin-relative-chain.md), connects these modules to the proper-origin obstruction. Set \(I_\nu=A\cap\nu^{-1}U\). The vacuum-generated submodule of \(\mathcal Q_\nu\) is \(V_\nu=A/I_\nu\), and currents labelled in \(I_\nu\) annihilate it. Vacuum projection of their action on \(\mathcal Q_\nu/V_\nu\) is consequently a well-defined relative current cochain. Its value on the selected periodized chain is \(-Q^nd_n\), while the nonvacuum closure term remains. A residue chain map sends the old proper-origin \(H^1(\mathcal O_C)\) endpoint to a degree-zero state with coefficient one.
+
+On the smooth-origin open, integral interpolation of the actual adjoint annihilator jets gives a current boundary \(B(w,p)[\mathbf1]\). Summing canonical dual pairs produces \(d_n[\mathbf1]\). This uses \(V_\nu\)-vacua at the retained marks, so all other ideal-current actions vanish. At a collision, however, this vacuum propagation would require the quotient \(\mathcal Q_\nu/(I_\nu\cdot\mathcal Q_\nu)\), which deletes the very torsion vacuum being evaluated. The explicit ordinary dual Cauchy current retains both endpoints before this quotient.
+
+The proper-node defect is finite and has an exact arithmetic evaluation. Stabilization introduces a rational bubble containing the origin and two nodes, with no old retained mark. The old pole line bundle has degree zero on this component. For a label of weight \(h\) acting on a weight-\(n\) row, the missing annihilator jet lies in
+
+\[
+\mathcal K_{n,h}
+=\frac{S[v]/v^{n+h}}{S(1+v)^{h-1}}.
+\]
+
+The required class \(v^{n+h-1}\) has unit highest coefficient. Vacuum projection of the actual residue \(\operatorname{Res} f(v)Y(a,v)w\,dv\) factors through this quotient. The signed adjoint sum and canonical coevaluation send the defect to \(d_n[\mathbf1]\), then to \(\nu d_n\bmod S\). Increasing the old pole bound does not change the bubble restriction. A nonvacuum bubble or derived sewing differential must therefore control this explicitly normalized defect; no such cancellation is established.
+
+## Critical channel beyond the fixed-mode criterion
+
+The [nonvacuum relation calculation](../work/nonvacuum-relation-descent.md) first makes the degree-nine criterion a finite connecting-map problem. With \(P=M\cap\operatorname{Vir}_K\), the exact sequence of two-term \((-2)\)-mode complexes gives a connecting map whose image contains the split class \([T^{(3)}(L_{-2}^3\mathbf1/3)]\) precisely when that state becomes a boundary in \(M\). But on the branch \(V_2=K\omega\), \(3\nmid n\), every admissible model has \(M_2=R\omega\), and the state has unit norm while every \((-2)\)-product pairs into \(3R\). It can never be such a boundary. The already accepted nonempty target branch therefore excludes a universal existence theorem for this proposed good model.
+
+The same branch admits a different, actual construction. The corrected bilinear Casimir and right OPE operation satisfy
+
+\[
+K_n(v,w)=\frac{B(v,w)}{12}\omega,
+\qquad \mathsf R_u(y)=\frac1n y_1u,
+\qquad
+\mathsf R_uK_n(v,-)=\frac1{12}uB(v,-).
+\]
+
+Both operations are integral combinations of actual fields and supplied coordinate distributions, and their composition annihilates every preceding grade. They realize the enlarged rank-one ideal \(\mathcal T_n/12\) in the coordinate-mode order, lowering its pairing depth by exactly \(v_\pi(3)\). Repetition stays in that ideal and does not produce further division by twelve.
+
+An explicit generalized Zhu composition through grade two gives a partial ordinary-state realization. With \(p_x=x_1\omega\), its critical action is
+
+\[
+\frac{p_xB(p_y,-)}{12n},
+\]
+
+and its action on every old grade is zero. For Virasoro-primary \(x,y\), this is \(n xB(y,-)/12\). The image of \(x\mapsto p_x\) kills \(T^2V_{n-2}\), and on a first derivative of a primary it has coefficient \(2-n\), potentially nonunit at three. Thus the construction does not yet realize the entire enlarged ideal in the ordinary state order. On this branch the earlier higher-depth insertion obstruction already has zero target; the surviving critical trace lies at the first nonzero pairing depth.
+
+At two, [quartic vacuum model](../work/quartic-vacuum-model.md) provides the corresponding scope correction. The pure vacuum coordinate lattice has \(Z_2=R\omega\): the zero mode of \(a\omega\) on its nonzero grades two and three forces both \(2a\) and \(3a\) to be integral. Thus every target admits \(Z+4^sM\), with \(\omega/4\) in its dual and the previously constructed fourth-power quotient, independently of \(d_n\). All second coordinate coefficients \((L_m^2+(m+1)L_{2m})/2\) are zero there by an integral normal-ordering comparison with the modes of \(u_2\). For odd \(n\), these allowed models exhibit the unit-norm \(v_4\) and infinite fixed-mode torsion regardless of divisibility. No conformal-vector reconstruction from \(v_4\) is asserted.
+
 ## An actual OPE limitation
 
 The [square-zero construction](../work/square-zero-ope-model.md) strengthens the earlier analytic witness. For every \(n\), the positive Virasoro direct sum realizing \(j^n+1\) is the underlying graded space of an actual split conformal vertex algebra
@@ -802,4 +884,4 @@ There is also a sharp [all-genus denominator obstruction](../work/factorization-
 
 ## Continuation
 
-The full objective remains active. The divided-current obstruction \(\alpha_p\) has vanished by an actual chain lift; the remaining selected linking has distinct physical lattice and vacuum-endpoint data. The next substantive comparison must control the global smoothing defect \(\eta_n\), or cancel the explicit proper-origin \(H^1(\mathcal O_C)\) class while retaining its critical coefficient. The marked cubic comparison and its torsion-vacuum module give actual relative data for that task. The residue-algebra route now requires a specially controlled finite model relation or nonvacuum extension information, since every target admits the pure vacuum degeneration. Universal perfect vacuum lattices and bounded all-genus denominators remain excluded. Geometrically, compatibility of the Pfaffian filling state with its closing monodromy is still unproved. The [research status](../work/status.md) records the remaining constructions and source boundaries.
+The full objective remains unresolved. The divided-current obstruction \(\alpha_p\) has vanished, and the original-row linking now has an actual corrected torsion-vacuum chain. The next substantive comparison must control its finite nonvacuum correction or provide a bubble differential acting on the normalized proper-node jet defect. The conformal-channel state formula offers another concrete route, but does not yet cover the descendant complement or annihilate the selected trace. Universal fixed-mode model repair, perfect vacuum lattices, and bounded all-genus denominators cannot be used as blanket premises. Geometrically, compatibility of the Pfaffian filling state with its closing monodromy is still unproved. The [research status](../work/status.md) records the remaining constructions and source boundaries.
