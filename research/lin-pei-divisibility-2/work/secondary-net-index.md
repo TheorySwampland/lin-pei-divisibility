@@ -183,7 +183,7 @@ The weight and dimension in (15) match: \(12(2n-1)+2=24n-10\). The modular ambig
 \tag{16}
 \]
 
-Neither a class satisfying (15) in every degree nor a net-theoretic integral pairing (14) is constructed here. The point is to specify a sufficient relative-index datum with the exact desired denominator.
+The subsequent [relative-class construction](relative-index-class.md) realizes this test in every degree modulo modular forms and even integral Laurent series. That extra ambiguity changes (14) by an integer, so it is sufficient for the arithmetic implication. Literal equality modulo modular forms alone remains a stronger assertion. The net-theoretic integral pairing (14) is still unconstructed.
 
 The obvious product construction does not provide the missing factor at 2. Let \(u=[D^4,S^3_{\rm Lie}]\); the cited paper's Lemmas 3.37 and 3.43 give \(\operatorname{Wit}_{\rm rel}(u)=E_2/12\) and the product formula. If a string manifold \(M\) has Witten genus \(a\Delta^{2n-1}\), then \(u\times M\) gives the fractional pairing
 
@@ -204,4 +204,4 @@ Since \(2n-1\) is odd, its gcd with 24 is either 1 or 3. Hence this product mech
 
 ## Research consequence
 
-The supplied theorem makes an analytic net available, but ordinary topological evaluation cannot be restricted to the critical eigenspace. The new useful reduction is that a specific secondary elliptic quotient already detects exactly the Lin–Pei defect, and all its other character dependence cancels by (7). A productive continuation must establish the degree-dependent annihilation (13), or build an integral relative pairing detecting (16), with genuine compatibility between annulus traces and the relevant deformation or bordism. Constructing another genus-one invariant without that compatibility does not advance the remaining arithmetic step.
+The supplied theorem makes an analytic net available, but ordinary topological evaluation cannot be restricted to the critical eigenspace. The new useful reduction is that a specific secondary elliptic quotient already detects exactly the Lin–Pei defect, and all its other character dependence cancels by (7). The geometric relative tests now exist by the linked construction. A productive continuation must establish the degree-dependent annihilation (13), or build their integral relative pairing detecting (16), with genuine compatibility between annulus traces and the relevant deformation or bordism. Constructing another genus-one invariant without that compatibility does not advance the remaining arithmetic step.

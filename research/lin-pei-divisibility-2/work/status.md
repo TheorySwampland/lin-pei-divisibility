@@ -41,6 +41,20 @@ The entry was reread in full and the clean worktree at `be430c4` inspected befor
 
 The structural note also proves an exact obstruction to repairing a failed two-endpoint scalar relation by tensor stabilization with a cancellable auxiliary. Its several-endpoint relation is a different mechanism and remains available. No numerical family scan or independent review was added. The [result](../output/result.md) integrates the precise conclusions and qualifications.
 
+## Relative-index batch
+
+The third batch reread the entry and inspected the clean worktree at `ed08073`. The preceding turn was progress: its new structural and intrinsic results were committed and synchronized. This batch worked on the missing constructions rather than additional family checks.
+
+| Route | Record | New result | Remaining issue |
+| --- | --- | --- | --- |
+| Geometric test | [Relative index class](relative-index-class.md) | An actual relative spin/string bordism test exists for every \(n\), modulo the modular and even-integral ambiguities harmless to the pairing. The image is exactly cyclic of order \(24/\gcd(24,2n)\). | Prove the integral pairing for an arbitrary VOA or net, including its boundary eta cancellation. |
+| Constructive representative | [Relative Toda generator](relative-toda-generator.md) | Explicit relative corners give exact representatives modulo modular forms in degrees 28 and 76. | Exact representatives in all degrees are stronger than the sufficient general theorem and are not a prerequisite for the remaining pairing. |
+| Trace isolation | [Finite trace support](finite-trace-support.md) | A finite zero-mode polynomial with eventual trace vanishing has identically zero graded trace. The bracket-vacuum character has \(\beta(L_0)=n\), and modular-weight extraction is discontinuous on completed projector approximations. | A genuinely completed or nonzero-mode local construction with an arithmetic trace normalization. |
+| Universal base construction | [Common base](common-base-construction.md) | Retained-factor constructions factor at every stage; diagonal closure is the swap fixed point; canonical holomorphic net inclusions are trivial. The common Virasoro subnet has infinite, non-discrete index. | An actual entangled rational base, or a new trace method accommodating the non-discrete inclusion. |
+| Morita invariant | [Character boundary](morita-character-boundary.md) | A multiplicative assignment of the required character to invertible net Morita classes is impossible: it would force a modular form with a smooth zero to be a unit. | Character-carrying boundary or geometric data beyond the invertible net object. |
+
+The finite-trace derivation found omitted integration constants in the cited zero-mode recursion's coefficient homogeneity assertion. The note derives and retains the correction; its lower modular-weight bound and mixed quasimodularity survive. The relative-index proof uses the exact character lattice and cusp-cofiber duality, not an inconsistent printed denominator in another statement of that source. Only the affected calculations were revisited. All new records remain at author-research stage without a separate independent review.
+
 ## Arithmetic checkpoint
 
 The inherited character reduction gives \(Z_V=P_V(j)\), where \(P_V\) is a monic integral polynomial of degree \(n\), and
@@ -53,8 +67,10 @@ Thus the unresolved conditions are \(3\mid P_V(0)\) if \(3\nmid n\), \(4\mid P_V
 
 ## Next step
 
-The extension route now has both net gauging transfer and a uniform several-endpoint relation. Its next useful application requires a structural construction of a common base connecting an arbitrary target to controlled endpoint values. An abstract Witt equivalence does not provide that base, and tensoring a cancellable factor does not repair the specified failed scalar relation. A repeated tensor-product base can make all pairing endpoints isomorphic and the new relation tautological; a useful construction must explain why it controls the desired target.
+The geometric relative test now exists in every degree, so its construction is no longer a gap. The most concrete sufficient target is to identify the expression in [relative index class, equation (28)](relative-index-class.md#consequence-for-the-voa-problem) with an integral index for the actual VOA or net. This requires cancellation of the boundary eta term on the specified spin-nullbordant string boundary. Neither a graded \(KO((q))\) class nor the supplied annulus estimates establish that cancellation. The exact-modular-form-only representative problem is stronger than needed and should not displace this target.
 
-For the intrinsic route, the missing object can be stated as the critical determinant orientation, the specified supersingular evaluation with its modulo-four refinement, or annihilation of the computed secondary class by \(2n\). The actual zero-mode algebra now has a polynomial constraint absent from the unmarked higher Zhu tower. Its completed projector exists and is integral, so further work should address its local sewing or trace normalization, rather than reconstructing the projector again. A finite-polynomial lift is ruled out.
+The extension route has both net gauging transfer and a uniform several-endpoint relation. An actual entangled rational common base with controlled endpoints remains missing. The tested retained-factor, diagonal, reflected, and canonical Longo–Rehren constructions do not produce it. The universal Virasoro subnet is available, but a method using it must handle infinite statistical dimensions rather than assume a discrete finite-sector transfer.
+
+For the intrinsic route, completed projectors and their integral graded action are already explicit. Both finite-polynomial operator isolation and finite-polynomial trace isolation are ruled out. The new algebra character \(\beta\) and polynomial translation representation retain genuine information about actual zero modes; their arithmetic or local sewing consequences are not known. Repeating grade-isolation or scalar-modularity arguments would not address the missing determinant or pairing.
 
 A nonunitary construction must satisfy the new conformal-base positivity theorem. Pseudounitarity is not a substitute for a unitary VOA structure. The supplied correspondence continues to require that structure.

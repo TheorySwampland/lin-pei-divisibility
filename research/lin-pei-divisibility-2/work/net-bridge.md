@@ -96,4 +96,6 @@ Nevertheless, the [net-gauging transfer](net-gauging-transfer.md) bypasses this 
 
 For the universal unitary theorem, a promising precise target is a trace-compatible extension to points with degree twist \(-48n\), built from the annulus operations and evaluation defects of \(A_V\), together with its integral elliptic obstruction. It must retain \(L_0\), the vacuum shift and the character in (1). The sector category alone discards the required graded information.
 
+The [relative-index construction](relative-index-class.md) now supplies a smaller sufficient target: one actual relative spin/string bordism test in every degree, whose integral net pairing would give the desired divisor. The geometric class exists; the required boundary eta cancellation does not follow from the supplied annulus estimates. A direct multiplicative assignment of (1) to Morita classes of invertible nets is [impossible](morita-character-boundary.md), because those classes are units while eligible characters can vanish at smooth elliptic points. Additional character-carrying boundary or geometric data are essential to that approach.
+
 No family-by-family divisibility check was performed. The nonunitary part of the original target remains outside the supplied theorem, and universal unitary divisibility is also unproved.

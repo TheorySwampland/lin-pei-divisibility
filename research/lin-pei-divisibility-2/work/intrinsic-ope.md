@@ -249,7 +249,7 @@ Every prescribed finite tuple of matrices therefore has a single-state represent
 
 This is an actual restriction on the marked state-to-mode system that the [unmarked tower comparison](../../lin-pei-divisibility/msg/2026-10-07-intrinsic-zhu-tower-gate.md) intentionally did not retain. The polynomial family (12) and its vacuum specialization (16) give a concrete way to test proposed lifts.
 
-No statement here rules out a convergent infinite product or series, a product involving nonzero modes, or a trace argument with cancellations between grades. In particular, eventual vanishing of \(\operatorname{Tr}_{V_m}A\) does not imply eventual vanishing of \(A|_{V_m}\), so (3) cannot be applied to trace support alone. Cyclic or Hochschild trace constructions would still have to control that distinction and the arithmetic of their normalization.
+No statement here rules out a convergent infinite product or series or a product involving nonzero modes. Eventual vanishing of \(\operatorname{Tr}_{V_m}A\) does not imply eventual vanishing of \(A|_{V_m}\), so (3) itself cannot be applied to trace support alone. The subsequent [finite-trace theorem](finite-trace-support.md) handles that separate question: for a finite zero-mode polynomial, eventual trace vanishing forces every graded trace to vanish. Its proof uses mixed quasimodularity, not the operator-support argument above. Completed, nonzero-mode, or modular-coefficient trace constructions remain separate.
 
 ## An exact integral completion
 

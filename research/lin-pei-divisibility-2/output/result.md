@@ -1,6 +1,6 @@
 # Lin–Pei divisibility: research result
 
-Checkpoint: 2026-10-22, after the second research batch. **The specified universal proposition remains unresolved.** This unit has obtained general transfer mechanisms, a necessary positivity condition on every rational conformal base, and sharper obstructions to several universal proof strategies. No counterexample satisfying the complete VOA hypotheses has been constructed. The new derivations have not received an independent proof review.
+Checkpoint: 2026-10-22, after the third research batch. **The specified universal proposition remains unresolved.** This unit has constructed a geometric relative-index test in every required degree, general transfer mechanisms, a necessary positivity condition on every rational conformal base, and sharper obstructions to several universal proof strategies. No counterexample satisfying the complete VOA hypotheses has been constructed. The new derivations have not received an independent proof review.
 
 ## Exact target
 
@@ -70,6 +70,8 @@ The proof sends a super vector space of dimension \(a|b\) into the stable repres
 
 This constructs all the endpoints over an existing base. It does not construct that base for an arbitrary target or control the other endpoint values. The same note proves that, when the elliptic representation has at least two nonprojective blocks, tensoring a two-endpoint scalar certificate with a cancellable auxiliary factor cannot repair it. The new relation uses several endpoints instead of relying on that failed scalar comparison.
 
+The [construction analysis](../work/common-base-construction.md) resolves two universal candidates for finding the base. Every conformal subalgebra and finite extension retaining a full holomorphic tensor factor keeps that factor in all endpoints. The canonical diagonal fields generate exactly the swap fixed-point VOA, while the canonical Longo–Rehren and multi-interval inclusions of a holomorphic net have index one. A universal common Virasoro subnet does exist, but its inclusions have infinite, non-discrete index. These constructions do not provide the required finite base or controlled endpoint values.
+
 ## Constraint on a conformal base
 
 There is also a result covering the full nonunitary scope. If \(A\hookrightarrow V\) is a strongly rational conformal subalgebra of a strongly rational holomorphic VOA, then
@@ -99,6 +101,8 @@ The second batch adds a restriction on the actual common state-to-mode map. Let 
 
 The [intrinsic proof](../work/intrinsic-ope.md) constructs a polynomial translation representation and identifies the vacuum character in its specialization at formal energy zero. It also gives an explicit integral, locally finite completion that does produce every grade projector. Its critical trace is the constant \(\dim V_n\), already modular for any value of that integer. The missing step is compatibility with a local insertion or sewing operation; operator integrality and scalar modularity alone do not force the divisor.
 
+The subsequent [finite-trace theorem](../work/finite-trace-support.md) closes a stronger possibility: if a finite zero-mode polynomial has zero trace on every sufficiently high grade, then its trace is zero on every grade. Thus finite trace cancellation cannot replace the critical projector. The proof also gives a character \(\beta\) of the actual zero-mode algebra with \(\beta(L_0)=n\), determined by bracket-vacuum projection. It corrects omitted integration constants in the cited recursion's coefficient homogeneity formula. Finite projector approximations all have weight-zero trace component \(Z_V\), although their limit has constant trace \(\dim V_n\); this explicitly locates a discontinuity in passing to the completion.
+
 ## Secondary obstruction
 
 The [secondary-index calculation](../work/secondary-net-index.md) defines an algebraic class
@@ -116,7 +120,37 @@ and computes it completely:
 2n\,s(V)=0\ \Longleftrightarrow\ 12\mid n\dim V_n.
 \]
 
-This algebraic statement needs no unitarity. The proposed interpretation through three right-moving free fermions identifies a specific secondary-genus target, but constructing its field-theoretic realization for every net and proving the required \(2n\)-annihilation remain additional tasks. The known multiplier-24 nullhomotopy supplies only the tautological range. The note also specifies a sufficient relative spin/string index test and shows why projecting ordinary net evaluation diagrams onto \(V_n\) is not a valid sector-intertwiner operation.
+This algebraic statement needs no unitarity. The proposed interpretation through three right-moving free fermions identifies a specific secondary-genus target, but constructing its field-theoretic realization for every net and proving the required \(2n\)-annihilation remain additional tasks. The known multiplier-24 nullhomotopy supplies only the tautological range. Projecting ordinary net evaluation diagrams onto \(V_n\) is not a valid sector-intertwiner operation. A direct multiplicative character assignment on invertible net Morita classes is also [excluded](../work/morita-character-boundary.md): such an assignment would make all these characters units, whereas an actual lattice character has a zero at a smooth elliptic point.
+
+## Geometric relative test
+
+The [relative-index image theorem](../work/relative-index-class.md) now constructs, for every \(n\geq1\), an actual class
+
+\[
+y_n\in\pi_{48n-20}(M\mathrm{Spin}/M\mathrm{String})
+\]
+
+with relative Witten genus
+
+\[
+\operatorname{Wit}_{\mathrm{rel}}(y_n)
+=\frac n6E_2\Delta^{2n-1}+F_n+2H_n,
+\quad F_n\in\mathrm{MF}^{!}_{24n-10,\mathbb Q},
+\quad H_n\in\mathbb Z((q)).
+\]
+
+The image in the quotient by these two ambiguities is exactly cyclic of order \(24/\gcd(24,2n)\). The proof combines the periodic TMF cusp-cofiber duality with a spin-null string lift obtained from the string-orientation source spectrum and the spin-bordism splitting. A triangular constant-term pairing handles the full infinite-rank modular-form lattice. The [Toda construction](../work/relative-toda-generator.md) additionally gives literal representatives modulo modular forms alone in the first two degrees; those examples are not the basis of the all-degree proof.
+
+For the character of an arbitrary target, the numerical expression obeys
+
+\[
+\frac12[q^0]\left(
+\Delta\,\Delta^{-2n}Z_V\,
+\operatorname{Wit}_{\mathrm{rel}}(y_n)\right)
+\equiv\frac{n\dim V_n}{12}\pmod{\mathbb Z}.
+\]
+
+The geometric test is therefore available in every degree. What is still missing is a theorem identifying this expression with an **integral** VOA or net index. The supplied correspondence constructs local operators and annulus estimates, but does not supply the required cancellation of the boundary eta invariant. Omitting that boundary correction from an APS formula would assume the desired arithmetic conclusion. This is a smaller sufficient construction than a full VOA-to-TMF assignment, with its remaining requirement now explicit.
 
 ## Geometric target
 
@@ -146,4 +180,4 @@ The [arithmetic note](../work/supersingular-obstruction.md) proves these equival
 
 ## Continuation
 
-The full objective remains active. The concrete intrinsic task is to construct the critical determinant trivialization, secondary annihilation, or equivalent arithmetic vanishing from actual VOA products and compatible sewing. The new extension relation gives a broader transfer mechanism once an appropriate common base and controlled endpoints exist. Universal base construction and nonunitary coverage remain unproved. The [research status](../work/status.md) records the current route and source boundaries for continuation.
+The full objective remains active. The relative geometric class no longer needs to be constructed: the task is its integral VOA or net pairing, or another actual OPE construction of the equivalent determinant or arithmetic constraint. Finite zero-mode trace isolation and the tested universal base constructions do not provide it. The extension relation remains available for an actual entangled rational base with controlled endpoints. Universal base construction and nonunitary coverage remain unproved. The [research status](../work/status.md) records the current route and source boundaries for continuation.
