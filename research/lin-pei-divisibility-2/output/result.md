@@ -1,6 +1,6 @@
 # Lin–Pei divisibility: research result
 
-Checkpoint: 2026-10-23, after the tenth research batch. **The specified universal proposition remains unresolved.** Actual global Ward connections now intertwine forward sewing on proper four-point and Tate families; the latter sends the vacuum to the conformal insertion and recovers the weighted rank series. The cyclic smoothing characters are realized in the genus-three deformation, with an explicit ramified Tate parameter. At three, a translation-invariant cubic trace and a determinant on the doubled fixed divisor retain the exact target residue. The self-dual module yields a canonical vertex overorder, but an accepted target excludes any universal repair to a perfect vertex lattice. Higher-genus denominator growth gives a second obstruction to such a repair. The required selected norm or cyclic cancellation is still unproved, and no counterexample satisfying the complete hypotheses has been constructed. The new derivations have not received an independent proof review.
+Checkpoint: 2026-10-23, after the eleventh research batch. **The specified universal proposition remains unresolved.** The cyclic deformation now has an actual integral finite radial transport through the selected third and fourth orders. The Tate Ward connection has zero restricted curvature modulo two and three, with a canonical torsion obstruction for the next divided operator. Colored mode composition transports the existing negative-cyclic chain to its vacuum endpoint and realizes the selected phase as a torsion linking value under a precise pairing-ideal condition. The actual multiplication defect also has a finite vertex-algebra carrier with torsion vacuum. At three, hypothetical failure now forces a conformal residue algebra with a nondegenerate invariant form, while pairing-layer identities locate the still-uncancelled rank. The required holomorphic norm or linking cancellation is unproved, and no counterexample satisfying the complete hypotheses has been constructed. The new derivations have not received an independent proof review.
 
 ## Exact target
 
@@ -419,6 +419,24 @@ Specializing Nafcha's actual first smoothing boundary gives the full operator \(
 
 where the \(G_r\) are explicit integral singular-OPE states. Thus the first Ward correction already cancels the critical coefficient, as well as the tail. Canonical mixed coevaluation gives an integral comparison with output \(M^\#\); these maps \(M\to M^\#\) have no intrinsic self-composition for transporting the higher terms of \(\Xi_n\). Neither calculation proves the selected cyclic class vanishes.
 
+The [colored composition](../work/colored-sewing-composition.md) now supplies two actual puncture directions and a selected vacuum-channel composition. Creation \(R\to M_n\) and dual annihilation \(M_n\to R\) compose without a return map on all of \(M^\#\). An explicit integral separability homotopy gives
+
+\[
+(b+zB)Y=\operatorname{ch}^-(P_n)-d_n\operatorname{ch}^-(P_0).
+\]
+
+It transports the existing degree-two and degree-four terms, with the whole higher homotopy retained. Multiplication by \(n\) sends \(\Xi_n\) to \(nd_n\operatorname{ch}^-(P_0)\); the endpoint is still nonzero. The actual finite-word puncture tensor also has vanishing first Tor, with the first possible derived correction explicitly a degree-two multiplication syzygy. No integral identification with the entire native derived gluing object is assumed.
+
+Keeping only original state rows instead gives a two-object order whose cocenter is
+
+\[
+R[P_0]\oplus(R/\mathfrak d_n)\alpha,\qquad
+\alpha=[P_n-d_nP_0],\qquad
+\mathfrak d_n=\operatorname{Ann}_R(M_n^\#/M_n).
+\]
+
+The cleared coevaluation gives a bar primitive of \(\mathfrak d_n\alpha\). If \(\nu J_n\subseteq R\), where \(J_n=B(M_n,M_n)\), the integral boundary cochain \(\nu t_{M_n}b\) defines an actual \(\operatorname{Ext}^1\) linking class with value \(\nu d_n\bmod R\) on \(\alpha\). Thus \(\nu=n/12\) gives the desired phase whenever \(nJ_n\subseteq12R\), including the accepted conformal-line branch. Full dual rows kill the torsion class but make this fractional cochain nonintegral. A holomorphic comparison must preserve both the class and its normalization.
+
 ## Self-dual module and corrected insertion
 
 The [module interpolation theorem](../work/self-dual-module-interpolation.md) removes a specific pairing obstruction without assuming a self-dual vertex algebra. For the coefficient DVR \(R\) with uniformizer \(\pi\), make the single extension \(S=R[t]/(t^2-\pi)\), and put \(M'=M\otimes_RS\), \(\mathcal N=(M')^\#\). In every grade define
@@ -458,6 +476,10 @@ B(P_n,P_n)\subseteq12S.
 \]
 
 Thus its critical pairing-value ideal remains proper at both primes. The earlier finite-resolution comparison requiring a unit ideal stays conditional.
+
+The [discriminant construction](../work/discriminant-sewing-invariant.md) places the actual defect in a vertex object. With \(A=\mathcal A(L)\), \(H=L/A\), and \(K=U/L\), all products descend to \(\mu:H\otimes H\to K\), whose linking cubic has zero common radical. The actual mode-word filtration begins \(F_0=A,F_1=L,F_2=U\). Its associated graded quotient through degree two is \(A\oplus H\oplus K\), with a cube-zero positive-degree ideal and generic fiber \(V_F\).
+
+One further layer \(J=F_3/U\) is necessary for the linking trace. The degree-three pairing induced by \(B\bmod S\) is invariant and pairs \(H\) perfectly with \(K\); its vacuum output is the actual torsion space \(F_3V_0/S\mathbf1\). If the largest exponents of \(H_h\) are unbounded, then \(F_3=V_F\). Nevertheless, a finite subquotient over \(S/t^eS\), for suitable \(e\), retains all critical defect data and a perfect invariant pairing. Its physically marked \(A\oplus H\) fails vertex closure exactly by \(\mu\); another Lagrangian subalgebra is closed, so ordinary unmarked Witt reduction discards the defect. The intermediate colored-row torsion has the same annihilator as \(H_n\), giving a common actual filtration for a future comparison, without identifying their selected linking values.
 
 The [actual plumbing construction](../work/relative-sewing-insertion.md) also repairs the earlier static Ward defect. For a mode of energy shift \(s\), its evaluation-oriented node relation is
 
@@ -501,6 +523,26 @@ The lift \(D_Q-Zz\partial_z\) is deck-compatible and regular at the node \(zw=Q\
 \]
 
 An explicit global current on the normalization sphere proves \(D_Q\mathsf S=\mathsf S\nabla_{\mathrm{Tate}}\) in the comparison Ward quotient itself. Its canonical integral scalar block sends the vacuum to \(\sum_h d_hQ^h\) and the conformal insertion to \(\sum_hh\,d_hQ^h\). This removes the missing global first-order construction for this family. It supplies neither an integral divided Tate connection nor the cyclic norm cancellation.
+
+The [restricted-curvature theorem](../work/tate-restricted-curvature.md) adds an integral relation on this entire quotient. The full coordinate distributions give a restricted Witt action modulo \(pR\), for \(p=2,3\). The field \(v^p-v\) is a global relative logarithmic vector field; its coefficient lifts through the affine Tate Weierstrass ring to an original integral Virasoro current. Hence
+
+\[
+(\nabla_{\mathrm{Tate}}^p-\nabla_{\mathrm{Tate}})\widehat E
+\subseteq I_R+p\widehat E.
+\]
+
+This is modulo the rational prime even for ramified DVRs. It does not assume flat coinvariants or replace the integral relation module by all new characteristic-\(p\) currents. Consequently \(\binom{3\nabla}{3}=\nabla\) modulo three and \(\binom{4\nabla}{4}=\nabla\) modulo four on the global Ward quotient. The dyadic equality uses the actual curvature relation, rather than only integer grade eigenvalues.
+
+The proof also constructs a corrected integral operator
+\(\mathcal R_p=(\nabla^p-\nabla+\rho(J_H))/p\) on the ambient state module. Its reduction to coinvariants is independent of the current lift. Its failure to preserve the relation module is the canonical map
+
+\[
+\alpha_p:I_R\longrightarrow\mathcal H_R[p],
+\qquad i\longmapsto[\mathcal R_pi],
+\quad \mathcal H_R=\widehat E/I_R.
+\]
+
+The obstruction is not known to vanish. Closed scalar sewing kills its torsion and returns only the integral coefficient \((h^p-h)/p\), so that scalar identity cannot supply the missing linking comparison.
 
 ## Integral cyclic collision
 
@@ -559,7 +601,11 @@ The [smoothing kernel construction](../work/smoothing-kernel-descent.md) supplie
 
 The [global plumbing comparison](../work/global-plumbing-comparison.md) now realizes both characters by blowing up explicit cyclic deformation planes of the actual \(K_4\) stable curve. The fourfold character belongs to its tautological radial line. It cannot occur on the original four-point collision normal, where the double rotation acts as \(+1\) under every unit change of smoothing coordinate. The selected shape divisor in the new family is a fixed-direction divisor, not an additional physical node.
 
-The active-cycle normalization has Tate parameter exactly \(Q=\prod_i t_i=u_r(\lambda)q^r\), with \(u_3=-\lambda(\lambda-1)\) and \(u_4=\lambda^2\). This follows from its explicit affine annular monodromy; the positions of the retained spoke or diagonal marks are also determined. Consequently its ordinary radial Euler derivative multiplies grade \(h\) by \(rh\). The integral scalar operator \(\binom{D_q}{r}\) instead gives \(\binom{rh}{r}\equiv h\pmod r\), retaining the critical residue for \(r=3,4\). Extending this divided operation to the full cyclic global Ward object requires formal transport compatible with all retained marks. The separate four-point and one-pointed Tate constructions do not yet give that compatibility.
+The active-cycle normalization has Tate parameter exactly \(Q=\prod_i t_i=u_r(\lambda)q^r\), with \(u_3=-\lambda(\lambda-1)\) and \(u_4=\lambda^2\). This follows from its explicit affine annular monodromy; the positions of the retained spoke or diagonal marks are also determined. Consequently its ordinary radial Euler derivative multiplies grade \(h\) by \(rh\). The integral scalar operator \(\binom{D_q}{r}\) instead gives \(\binom{rh}{r}\equiv h\pmod r\), retaining the critical residue for \(r=3,4\).
+
+The [finite global transport](../work/cyclic-global-transport.md), with its [marked-coordinate calculation](../work/marked-radial-connection.md), now realizes this selected derivative on the actual semistable marked-family Ward quotient. The arithmetic lemma \(\binom{j+p^aX}{k}\in\mathbb Z_{(p)}[X]\) for \(k<p^{a+1}\) makes the ramified genus transport integral through the required order. A separate exact translation-and-scaling operator moves every retained mark. Their connections commute, so their composition is the finite jet of the actual radial connection, including its necessary translation terms. Its selected vacuum scalar is precisely \(\binom{rn}{r}d_n\).
+
+There is also an integral global-current proof that every positive divided coefficient of a simultaneous multiplicative translation vanishes on a tensor with one active vacuum-module state and vacuum at the other retained marks. Changing the distinguished Tate identity changes the genus connection by an actual integral global Ward current. The ramified polynomial transport and the divided-current identity therefore prove cyclic invariance of the selected vacuum-source output, including its mark motion and deck resets. General colored-input cyclic equivariance and the primitive norm comparison are stronger statements and are not inferred from this sector calculation.
 
 This removes the obstruction to invariant extension in the enlarged total space, but moves the remaining arithmetic into its smoothing residue. Direct finite norm calculations give \([\Omega_3]\) exact order three and \([\Omega_4]\) exact order four. The residue at \(q=0\) is respectively \(1\) and \(-1\), and sends every norm to a multiple of the group order. Applying the corrected insertion above gives \(nd_n[\Omega_i]\). Its norm cancellation still requires precisely the desired prime divisibility. Thus the earlier horizontal extension criterion is not a universal obstruction once the smoothing direction is retained; the new invariant lift has a separately identified norm obstruction.
 
@@ -617,7 +663,11 @@ The same note identifies an infinitesimal geometric detector. The outgoing coord
 
 Its equivariant nonvanishing trivialization would give exactly the desired congruence. Reduction to the single point loses this obstruction, and canonical coevaluation cancels the characters of two dual lines rather than trivializing the selected one.
 
-Holomorphicity does supply a further actual OPE restriction. The dual trace Casimir \((d_n/12)\omega\) and its opposite field imply \(r d_n B(M_r,M_r)\subseteq12R\). If \(3\nmid d_n\), every Virasoro image lies in the mod-three pairing radical. Its nonzero radical quotient then has only weights divisible by three and fields in \(z^3\); after regrading it is a genuine graded vertex algebra. A new conformal vector, rationality, or contradiction is not inferred. The characteristic-three coordinate decomposition locates the remaining critical dimensions in explicit restricted-\(\mathfrak{sl}_2\) subquotients. Generic holomorphicity has not been shown to cancel them.
+Holomorphicity does supply a further actual OPE restriction. The dual trace Casimir \((d_n/12)\omega\) and its opposite field imply \(r d_n B(M_r,M_r)\subseteq12R\). If \(3\nmid d_n\), every Virasoro image lies in the mod-three pairing radical. Its nonzero radical quotient then has only weights divisible by three and fields in \(z^3\); after regrading it is a genuine graded vertex algebra. The characteristic-three coordinate decomposition locates the remaining critical dimensions in explicit restricted-\(\mathfrak{sl}_2\) subquotients. Generic holomorphicity has not been shown to cancel them.
+
+The [radical continuation](../work/primary-radical-filtration.md) now supplies the previously missing conformal vector under the hypothetical failure \(3\nmid nd_n\). On the residue-field radical quotient, the actual integral state \(u=L_{-2}^3\mathbf1/3\) gives \(\nu=-[u]\) after dividing the grading by three. Its modes satisfy \(L'_{-1}=T^{(3)}\), \(L'_0\) equal to the new grading, \(L'_1=L_1^{(3)}\), and the Virasoro bracket with central-charge parameter \(8n\) in the residue field. The original form descends to a normalized nondegenerate invariant form, with \(B(\nu,\nu)=n\). This is a genuine conformal residue algebra. Neither its cofiniteness nor its holomorphicity follows from the generic VOA.
+
+The same note gives exact OPE identities between the pairing layers \(G_s\). Their critical ranks sum to \(d_n\), while their canonical trace Casimirs satisfy \(\sum_s c_s=\bar\kappa_n\) in the dual weight-two space. Higher tails cancel to lower pairing depth. However, the conformal line splits integrally and has exact depth \(e=v_\pi(3)\); every layer of rank \(d_s\) retains conformal contribution \((d_s/12)\omega\) at that depth. Thus vanishing of a leading-layer Casimir does not imply divisibility of its rank. The new conformal residue algebra also has zero old critical grade when \(3\nmid n\), so it cannot replace the layers carrying that rank.
 
 The universal threefold permutation orbifold gives no additional congruence here. Its integral-weight lift is already trivial on the critical space; the ground-fixing lift retains determinant \(\zeta^{nd_n}\). Transposition and contragredience pair opposite characters and do not trivialize one sector's determinant.
 
@@ -644,4 +694,4 @@ There is also a sharp [all-genus denominator obstruction](../work/factorization-
 
 ## Continuation
 
-The full objective remains active. The next substantive task is a global OPE relation cancelling the selected smoothing-residue, determinant, or relative cyclic class while preserving its critical value. The first-order proper-family Ward and forward sewing maps are now explicit; the cyclic multi-node formal transport and its divided operation are still missing. A universal perfect vacuum lattice and uniform all-genus denominators are excluded, so the comparison must accommodate the actual dual-valued multiplication defect. The first smoothing boundary retains that defect and cancels the critical trace together with the tail; transporting only its ordinary zero-mode image cannot complete the argument. At three, the doubled fixed divisor and the holomorphic radical degeneration provide more specific targets for an additional relation. Geometrically, compatibility of the Pfaffian filling state with its closing monodromy remains unproved. The [research status](../work/status.md) records the remaining constructions and source boundaries.
+The full objective remains active. The selected divided global operation and a higher colored-chain composition now exist, while their vacuum endpoint retains the critical value. The next substantive comparison must trivialize the selected norm or torsion linking class while preserving its integral normalization. The canonical divided-current obstruction \(\alpha_p\), the actual colored-row primitive, and the finite marked cubic-defect object give specified source and target data for such a comparison. At three, an alternative is to control the lower-depth Casimir extensions or transfer enough holomorphic structure to the new conformal residue algebra. Universal perfect vacuum lattices and bounded all-genus denominators remain excluded. Geometrically, compatibility of the Pfaffian filling state with its closing monodromy is still unproved. The [research status](../work/status.md) records the remaining constructions and source boundaries.
