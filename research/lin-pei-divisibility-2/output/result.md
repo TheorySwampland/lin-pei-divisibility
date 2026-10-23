@@ -1,6 +1,6 @@
 # Lin–Pei divisibility: research result
 
-Checkpoint: 2026-10-23, after the seventeenth research batch. **The specified universal proposition remains unresolved.** Integral states now realize every grade projector on a finite range, so the physical state-order tower splits completely and the selected integral scalar has an actual state representative. A genuine two-mark global current lifts the resonant chain; its auxiliary creation term retains the full opposite linking value after fusion. A separate grading-tower argument proves CFT type for extensions whose weight-zero support reaches a Tannakian adjoint core, including nilpotent support. The selected trace cancellation is unproved, and no counterexample satisfying the complete hypotheses has been constructed. These author derivations and the preceding cyclic positivity argument have not received an independent proof review.
+Checkpoint: 2026-10-23, after the eighteenth research batch. **The specified universal proposition remains unresolved.** Integral ordinary vacuum forgetting now preserves the selected torsion pairing and returns an explicit old Ward relation, retaining the arithmetic obstruction. Above three on the conformal-line branch, the actual radical quotient reindexes to a conformal vertex algebra of central charge \(8n\). Literal circle boundaries retain the full normalized trace ambiguity despite projector localization. Every connected étale extension over a conformal base now embeds in a nonnegative holomorphic completion, whose CFT-type condition remains unproved. A critical BRST construction recovers the selected coefficient through a virtual insertion but supplies no arithmetic cancellation. No counterexample satisfying the complete hypotheses has been constructed. These author derivations and the preceding cyclic positivity argument have not received an independent proof review.
 
 Research has resumed at Owner's request and the full objective remains active.
 
@@ -113,7 +113,19 @@ e_B-(\dim B)\mathbf1
 =\mu_0(1-Q)t\left(\sum_i b_i\otimes b^i\right),
 \]
 
-where \(t\) is the actual top-output universal intertwiner and \(Q\) projects its fusion target onto the vacuum isotypic component. The remaining contribution lies in nonvacuum weight-zero fusion channels; positive-weight input descendants can contribute to it. Moreover, every ordinary one-point trace of a weight-zero state equals its residue-field character times the module character. Radical states therefore have zero trace in every grade, even when the genus-zero functional \(\lambda\) is nonzero on them. Ordinary trace modularity alone does not supply the missing comparison. The universal common-base and arithmetic-transfer questions remain.
+where \(t\) is the actual top-output universal intertwiner and \(Q\) projects its fusion target onto the vacuum isotypic component. The remaining contribution lies in nonvacuum weight-zero fusion channels; positive-weight input descendants can contribute to it. Moreover, every ordinary one-point trace of a weight-zero state equals its residue-field character times the module character. Radical states therefore have zero trace in every grade, even when the genus-zero functional \(\lambda\) is nonzero on them. Ordinary trace modularity alone does not supply the missing comparison.
+
+The [holomorphic completion theorem](../work/adjoint-core-sewing.md) now reduces the general extension problem to a more specific case. Every connected étale algebra over this base embeds in a Lagrangian algebra: a maximal enlargement has local-module category \(\operatorname{Vec}\), by Witt triviality and the existing target's Lagrangian algebra. Reconstruction gives an actual simple, rational, self-contragredient, \(C_2\)-cofinite, nonnegative holomorphic extension \(H\). Its weight-zero space has not been proved one-dimensional. Proving \(H_0=\mathbb C\) for these completions would therefore prove CFT type for every extension under consideration.
+
+There is an exact sewing test for that remaining condition. For \(B=H_0\), let \(\eta:B\to\mathbb C\) be the residue character and define \(s\) by \(\beta(s,a)=\eta(a)\). Then \(e_B=(\dim B)s\), and the leading separating coefficient of the ordinary genus-two trace sewing is
+
+\[
+[\epsilon^0]Z^{(2)}=\eta(s)\chi_H(\tau_1)\chi_H(\tau_2).
+\]
+
+It equals the product of characters when \(B=\mathbb C\), and vanishes when \(\dim B>1\), because then \(s\) lies in the radical. Weight-zero two-point functions also collapse to \(\eta(b)\eta(c)\chi_H\), even if \(\lambda(bc)\ne0\). Thus their scalar modularity cannot isolate the sphere pairing. An explicit unimodular Frobenius deformation with generically separable multiplication has the same boundary vanishing, so abstract factorization alone does not exclude it. Nonvanishing of the actual normalized vacuum section, or control of positive-weight probe channels, remains additional input.
+
+A finite-group closure over the unchanged base exists precisely for Tannakian fusion support; a closure with nilpotent support requires the original support already to be nilpotent. These stronger closures do not resolve an arbitrary adjoint core. The universal common-base and arithmetic-transfer questions also remain.
 
 ## Universal obstruction
 
@@ -874,6 +886,19 @@ The [first stress-current restriction](../work/torsion-stress-restriction.md) no
 
 The [simultaneous Virasoro system](../work/virasoro-torsion-correction.md) makes that remaining compatibility explicit above three. Its nodal generators are \(L_0+L_1\) and \(L_{k+1}+k(-1)^kL_2+(k-1)(-1)^kL_1\), \(k\ge2\); the Tate basis \(1,x^a,x^ay\) supplies an all-pole, all-sewing-order recursion. The isolated correction fails these additional equations. An apparent restricted-center incompatibility in the ordinary PBW vacuum module disappears in the accepted coordinate hull, which already contains \(L_{-2}^3/6\) and the corresponding full restricted relations modulo three. A proposed auxiliary Verma trace instead fails the required lattice descent at sewing degree one. These calculations leave the actual simultaneous correction problem open, with neither a valid finite obstruction nor an existence theorem.
 
+The [Frobenius conformal quotient](../work/saturated-virasoro-invariant.md) now identifies what survives in that saturated system. On the conformal-line branch above three, \(I/3A\) is exactly the pairing radical of \(A/3A\). The quotient \(N=A/I\) has ordinary Virasoro and translation action zero, weights in \(3\mathbb Z\), and field powers in \(z^3\). Reindexing by \(t=z^3\) gives an actual vertex algebra. Its full positive and negative coordinate actions descend through relative Frobenius; the calibrated central scalar obeys \(\mu_{24n}=\mu_{8n}^3\).
+
+Consequently the state
+
+\[
+w=L_{-2}^3\mathbf1/6,\qquad
+B(w,w)=32n(3n+1)(3n+2)\equiv n\pmod3
+\]
+
+survives and is the reindexed conformal vector of central charge \(8n\). Descended field covariance identifies \(w_{3j+5}=D_j\) on every state, where \(D_j\) are the new Virasoro generators; the result is stronger than a self-OPE calculation. No rationality, holomorphy, freeness, or characteristic-zero lift of this quotient is inferred. Its nontrivial conformal structure still does not give an invariant section of \(A/3A\to A/I\), and the larger \(H_I\)-valued lifting problem remains.
+
+The same actual state gives a [sharp auxiliary-block test](../work/heisenberg-frobenius-obstruction.md). The rank-\(24n\) Heisenberg trace passes the first ordinary stress weights, but its divided cubic expectation satisfies \(F_H(w)\equiv2nS_1^3\pmod3\). The coefficient of \(Q^3\) in \(\nu F_H(w)\) has exact denominator three. Its proposed correction therefore fails to belong even to \(U/A\), including after every scalar renormalization preserving the torsion vacuum. This excludes that characteristic-zero block, not intrinsic torsion corrections.
+
 ## Nonvacuum origin and node defect
 
 The [origin sewing comparison](../work/origin-nonvacuum-sewing.md), with its [current differential](../work/origin-current-differential.md) and [relative chain](../work/origin-relative-chain.md), connects these modules to the proper-origin obstruction. Set \(I_\nu=A\cap\nu^{-1}U\). The vacuum-generated submodule of \(\mathcal Q_\nu\) is \(V_\nu=A/I_\nu\), and currents labelled in \(I_\nu\) annihilate it. Vacuum projection of their action on \(\mathcal Q_\nu/V_\nu\) is consequently a well-defined relative current cochain. Its value on the selected periodized chain is \(-Q^nd_n\), while the nonvacuum closure term remains. A residue chain map sends the old proper-origin \(H^1(\mathcal O_C)\) endpoint to a degree-zero state with coefficient one.
@@ -949,7 +974,23 @@ where \(\iota\) is the genuine vacuum-insertion chain map and \(\mathfrak K_n\in
 \operatorname{pr}_0\mathsf F_t(\mathfrak K_n)=-d_n\mathbf1,
 \]
 
-so the compensator retains exactly \(-\nu d_n\) under the prescribed linking. Tensorwise vacuum projection kills its positive auxiliary weight, but gives a different functional. Thus global existence of the lifted current is settled; derived forgetting of the mark and compatibility with the original \(H_I\)-valued correction must still retain this full compensator and the node residues.
+so the compensator retains exactly \(-\nu d_n\) under the prescribed linking. Tensorwise vacuum projection kills its positive auxiliary weight, but gives a different functional.
+
+The [integral forgetting theorem](../work/vacuum-forgetting-linking.md), with its [collision chain map](../work/collision-expansion-map.md), now settles ordinary propagation and selected functional compatibility. For the \(I\)-labelled currents, the auxiliary module is \(A_I^\circ=R\mathbf1+I\), which contains every selected creation state. The actual Cauchy current gives
+
+\[
+P_t(u\otimes a)=-X_{a,t}u,\qquad P_t(u\otimes\mathbf1)=u.
+\]
+
+Vacuum insertion and \(P_t\) are inverse on ordinary coinvariants over the separated-mark ring. Formal collision is an actual chain map into the Laurent completion and proves injectivity on current homology; a higher separated-mark inverse is not inferred. The inverse vanishes on \((A/I)\otimes I\), so an old invariant correction propagates with positive-auxiliary component \(X_{a,t}^\dagger(v_\nu-h)\in H_I\). This closes the selected ordinary linking compatibility.
+
+The compensator is retained explicitly. Its forgotten state \(\mathcal B_n=P_t^{(0)}(\mathfrak K_n)\) has weights at most \(8n-2\) and vacuum \(-d_n\). The global chain gives the old Ward relation
+
+\[
+Q^n[\widetilde G_n+\mathcal N_n+\mathcal B_n]=0.
+\]
+
+Its vacuum terms cancel, leaving a nonvacuum relation. The propagated compensator value is exactly \(-\nu d_n-B(\mathcal B_n^+,h_0)\); invariance supplies \(B(\widetilde G_n^++\mathcal N_n+\mathcal B_n^+,h_0)=0\). Forgetting therefore reproduces the original arithmetic equation. It neither kills the selected scalar nor supplies the invariant correction, and requires its components through weight \(8n-2\), beyond the earlier finite cutoff. Holomorphic input constraining that pairing, or higher derived information, remains missing.
 
 ## Critical channel beyond the fixed-mode criterion
 
@@ -1031,6 +1072,16 @@ Let \(\delta_nR=\operatorname{Ann}(P^\#/P)\). The projector's transition class \
 
 An explicit old-level state product lifts the projector's idempotent relation. Both terms retain the same critical trace, so their difference does not prove its vanishing. Scalar existence, finite energy splitting and ordinary state realization are settled; the remaining arithmetic task is the selected equality \(\ell_g(\sigma_n)=0\).
 
+The [full field localization](../work/projector-holomorphic-relation.md) now makes the remaining circle ambiguity explicit. Projectors constructed through one common cutoff control every field block within that cutoff. Ordinary star products therefore isolate the single conformal channel \(2\to n\) and its adjoint \(n\to2\). On the conformal-line branch with \(n\ge3\), the literal enlarged circle
+
+\[
+\mathcal B_{u,v}=C_{0,n-3}(A_u,A_v^\sharp)
+\]
+
+has critical action \((n/12)uB(v,-)\) and zero action on every old grade. Its normalized trace, for \(B(v,u)=g\), is exactly \(1/\eta\), with annihilator \(\eta R\). Thus the full order-three, order-four, or even-\(n\) order-two ambiguity already occurs among actual integral circle boundaries after old-grade leakage has been removed. This construction does not cover \(n=2\), whose conformal channel has zero energy shift.
+
+An explicit integral elliptic periodization of each generalized circle transports that value to the single grade-two commutator trace \(-(n/12)B(v,u)\). The canonical Ward correction carries the entire opposite phase. Localizing a holomorphic primitive by the actual projector removes its old-grade traces but preserves its critical boundary-trace ideal exactly. Moreover, the selected state \(rE_n\), \(r=g/\eta\), cannot lie in \(O_{n-1}^{\mathrm{pres}}+gM\): its critical matrix modulo \(g\) has exact annihilator \(\eta R\), even when its trace vanishes. A successful relation must act at the cyclic or trace level and distinguish the selected scalar from these genuine boundary changes.
+
 ## An actual OPE limitation
 
 The [square-zero construction](../work/square-zero-ope-model.md) strengthens the earlier analytic witness. For every \(n\), the positive Virasoro direct sum realizing \(j^n+1\) is the underlying graded space of an actual split conformal vertex algebra
@@ -1044,6 +1095,16 @@ It has full vertex-algebra identities, finite nonnegative integer grades, a uniq
 
 This is outside the target class: \(M\) is a nonzero proper ideal and lies in the radical of every invariant pairing; the Virasoro quotient prevents \(C_2\)-cofiniteness; a nonsplit regular-module sequence prevents rationality; and infinitely many quotient modules prevent holomorphy. Thus the construction does not disprove Lin–Pei. It identifies a necessary use of the target hypotheses in any proposed trace comparison, such as nondegenerate sewing and holomorphic finiteness. Quotienting the normalized invariant form's radical returns the Virasoro algebra and discards the modular character.
 
+## Critical ghost comparison
+
+The [critical auxiliary construction](../work/critical-ghost-reduction.md) gives an actual nilpotent bosonic BRST complex for every \(n\): tensor \(V\) with a rank-two Lorentzian Heisenberg theory and \(12(n-1)\) fermionic \(bc\) systems of weights \((1,0)\), making matter central charge \(26\). The relative Euler trace at momentum weight \(1-n\) is \([q^n]D_V(q)A(q)\), where \(A\) is the auxiliary supercharacter.
+
+The natural selections do not preserve the desired coefficient. Zero-mode saturation fails to commute with BRST; every chain-map insertion built only from those zero modes has zero supertrace. Neutral charge selection gives \(A=\phi^{-12(n-1)}\) and has radical vacuum under every Virasoro-invariant form. The small symplectic-fermion algebra has a nondegenerate form, but gives normalized character \(\chi_V\Delta^{n-1}\), changing both the coefficient and modular weight.
+
+There is nevertheless an exact finite-coefficient construction. Integral weighted charge projectors give a BRST chain map with \(A(q)=1+O(q^{n+1})\), so its Euler trace is \(d_n\); its selfadjoint pairing completion gives \(2d_n\). These are virtual Lefschetz insertions, and no arithmetic theorem specific to them is available. In the same complex, an explicit selfadjoint integral projector has exactly two mass-shell cohomology states and superdimension \(2(-1)^n\). Thus criticality, pairing and integrality alone cannot force a universal \(24\mid n\,\mathrm{index}\). The factor of two is potentially sufficient for the target if the additional insertion-specific theorem can be supplied.
+
+Finally, a nonzero-central-charge auxiliary complex cannot retract to nonzero cohomology concentrated in weight zero through a Virasoro-equivariant differential: the relation \([L_2,L_{-2}]=4L_0+c/2\) would make its cohomology vanish. A coupled reduction or an additional global arithmetic structure lies outside this obstruction and remains open.
+
 ## Denominator boundary
 
 The [Borcherds-product analysis](../work/borcherds-character-phase.md) gives another exact form of the same phase: Lin–Pei holds precisely when \(\Psi_{Z_V}^{2n}\) has trivial character on \(SL_2(\mathbb Z)\times SL_2(\mathbb Z)\). Existence of the automorphic product allows a nontrivial character.
@@ -1054,4 +1115,4 @@ There is also a sharp [all-genus denominator obstruction](../work/factorization-
 
 ## Continuation
 
-The full objective remains unresolved. The selected scalar now has an actual integral state representative and a definite torsion class; the algebraic target is its normalized trace vanishing. The resonant current has a genuine two-mark global lift, but derived forgetting and the original \(H_I\)-valued correction must control its auxiliary compensator, which carries the full opposite linking. The nonpointed extension result now covers weight-zero support whose adjoint series reaches a Tannakian core; the unrestricted core, a useful common base and relevant-prime transfer remain open. Geometrically, compatibility of the Pfaffian filling state with its closing monodromy remains unproved. The [research status](../work/status.md) records the remaining constructions and source boundaries.
+The full objective remains unresolved. The selected scalar has an actual state representative, while integral circle boundaries retain the full normalized trace ambiguity. Ordinary vacuum forgetting and its \(H_I\)-valued linking compatibility are established; they return the original equation with an explicit nonvacuum pairing. The next intrinsic step is a compatible torsion invariant or a genuinely holomorphic cyclic cancellation, retaining the new Frobenius quotient. The general extension route reduces to CFT type of nonnegative holomorphic completions; boundary nonvanishing, a useful common base and relevant-prime transfer remain open. The critical ghost insertion needs an additional arithmetic structure specific to that insertion. Geometrically, compatibility of the Pfaffian filling state with its closing monodromy remains unproved. The [research status](../work/status.md) records the remaining constructions and source boundaries.

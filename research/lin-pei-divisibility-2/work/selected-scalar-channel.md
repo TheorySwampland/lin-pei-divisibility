@@ -4,6 +4,8 @@ Research date: 2026-10-23. The [entry](../ENTRY.md) was reread in full. A genus-
 
 The selected torsion class and its annihilator can then be written explicitly. Its normalized trace remains \(n\dim V_n/12\). An actual old-level product relation lifts its idempotent defect, but that relation retains the selected value on both terms rather than proving it zero.
 
+The subsequent [projector localization calculation](projector-holomorphic-relation.md) proves full truncated field-block control and realizes the entire normalized ambiguity by literal enlarged circle boundaries on the conformal-line branch for \(n\ge3\). An explicit elliptic kernel transports it to a grade-two mixed trace. The selected scalar cannot be nulled at the state level modulo the pairing ideal; the required cancellation must retain cyclic or trace information.
+
 ## A finite interpolation coordinate
 
 Let \(M\) be an accepted coordinate-hull model over the DVR \(R\), at either prime, with fraction field \(K\). It has the given target VOA as generic fiber and a normalized integral invariant form \(B\). All state modes and the supplied coordinate distributions preserve the lattice. No condition on \(V_2\) is imposed in the projector construction.

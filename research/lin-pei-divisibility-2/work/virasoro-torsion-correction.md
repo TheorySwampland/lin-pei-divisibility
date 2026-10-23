@@ -4,6 +4,8 @@ Research date: 2026-10-23. The Virasoro restriction of the original-row correcti
 
 The [entry](../ENTRY.md) was reread in full from this research unit. The accepted inputs are the [original-row module](original-row-invariant.md), [isolated stress restriction](torsion-stress-restriction.md), [normalized trace descent](normalized-trace-descent.md), and the full coordinate action of the inherited [genus-zero coordinate hull](../../lin-pei-divisibility/work/genus-zero-coordinate-hull.md). The latter includes every supplied negative coordinate distribution, not merely divided translations or positive Möbius operations.
 
+The subsequent [Frobenius conformal quotient](saturated-virasoro-invariant.md) identifies the actual quotient \(A/I\), after reindexing, as a conformal vertex algebra of central charge \(8n\), with conformal vector \(L_{-2}^3\mathbf1/6\). Its full field identification uses descended coordinate covariance. The [Heisenberg block test](heisenberg-frobenius-obstruction.md) excludes another generic auxiliary trace by an exact order-three defect, while the intrinsic \(H_I\)-valued lifting problem remains open.
+
 ## The coefficient module
 
 Work above three with \(3\nmid n\), assume \(V_2=F\omega\), and retain

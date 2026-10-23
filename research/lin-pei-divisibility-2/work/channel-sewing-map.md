@@ -2,6 +2,8 @@
 
 Status: the finite resonant node chain now has an explicit integral lift to a genuine two-mark global Tate Ward complex. Vacuum insertion gives an actual map from the old global complex, and its relative cone retains a specified auxiliary creation compensator. Formal module fusion evaluates that compensator with vacuum component \(-Q^nd_n\), exactly opposite to the retained main endpoint. Thus the auxiliary point cannot be removed by forgetting its positive-weight state before fusion. The construction supplies a finite global channel comparison with explicit correction, but does not prove holomorphic cancellation. Written 2026-10-23.
 
+The subsequent [vacuum-forgetting comparison](vacuum-forgetting-linking.md) supplies an integral inverse on ordinary coinvariants for the selected \(I\)-current auxiliary module \(R\mathbf1+I\), and propagates the correction within \(H_I\). Its explicit compensator state has vacuum \(-d_n\), so forgetting returns the original arithmetic equation. Higher derived equivalence and selected scalar cancellation remain open.
+
 ## Scope
 
 The [entry](../ENTRY.md) was reread in full. Retain the actual modules
