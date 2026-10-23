@@ -2,6 +2,8 @@
 
 Research date: 2026-10-23. The entry was reread in full for the continuation from `08d0b24`. This note starts from the accepted centered Jacobi theorem in [the preceding current-trace note](background-current-jacobi.md). It proves that the asymptotic complex-charge body is an ellipse, obtains a finite-grade charge bound, and excludes anomalous currents whose charge ellipse degenerates to a line. A genuinely two-dimensional ellipse remains possible under the derived inequalities, so this does not yet establish CFT type. These are author deductions; no separate review is claimed.
 
+The continuation [Joint current charge and the remaining torus direction](joint-current-charge.md) constructs a canonical torus from the actual charge group and shows that a surviving anomaly forces an outer integral-spectrum conformal derivation. It isolates the remaining current-lift obstruction and proves that finite-index repetition of the vacuum coset sector would eliminate the complex-charge alternative; the required lift or coset-sector finiteness is still unproved.
+
 ## Setting and result
 
 Let \(H=\bigoplus_{n\geq0}H_n\) be simple, rational and \(C_2\)-cofinite, with itself as its only irreducible ordinary module. Let \(u\in H_1\) satisfy

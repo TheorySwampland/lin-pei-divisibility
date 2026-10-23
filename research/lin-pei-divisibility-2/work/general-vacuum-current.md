@@ -2,6 +2,8 @@
 
 Research date: 2026-10-23. The entry was reread for the continuation from `08d0b24`. This note extends the [weight-two current construction](socle-mode-current.md) beyond a monogenic vacuum algebra. It proves criteria using square-zero tangent directions and freeness over a truncated-polynomial subalgebra, and a necessary prolongation condition on the associated graded algebra. These imply CFT type under low-weight Zhu generation when the radical cube is zero, and under a separate explicit cubic-geometric hypothesis. They do not establish low-weight Zhu generation or either geometric hypothesis for every holomorphic completion. The deductions are author work; no separate review is claimed.
 
+The subsequent [maximal-torus detector theorem](maximal-torus-detector.md) removes all additional vacuum-algebra restrictions from this weight-two route: every weight-two zero mode preserves the radical, and low-weight Zhu generation therefore forces CFT type for arbitrary \(B\). The geometric criteria below remain valid intermediate constructions. The existence of a weight-two detector without low-weight Zhu generation remains unresolved.
+
 ## Setup and mode identity
 
 Let \(H=\bigoplus_{n\geq0}H_n\) be simple, rational, self-contragredient, \(C_2\)-cofinite and holomorphic, with local Frobenius vacuum algebra

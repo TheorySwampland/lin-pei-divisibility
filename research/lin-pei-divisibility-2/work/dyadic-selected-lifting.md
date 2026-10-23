@@ -4,6 +4,8 @@ Research date: 2026-10-23. The [entry](../ENTRY.md) was reread in full. This not
 
 There are three new concrete conclusions. The full doubling obstruction has an explicit midpoint contribution, and the selected secondary cochain has a finite binary matrix whose trace is exactly the original selected residual, including its nonvacuum pairing. Separately, an actual integral half-divided coordinate commutator has normalized critical trace equal to the negative of the full quarter-phase. Finally, the second divided Tate operator detects a nonzero obstruction to its natural fixed-vacuum eigenlift, even with the full completed correction module. None of these results proves ordinary global-current invariance or the selected arithmetic cancellation.
 
+Continuation: the [ordinary dyadic Ward obstruction](ordinary-dyadic-ward-obstruction.md) now proves \(\beta_{I_4}\ne0\) for odd \(n\) in the conformal-line branch, using an actual weight-four current. Its finite witness appears at sewing cutoffs at least four and excludes the full completed ordinary invariant lift. This is not a Lin–Pei counterexample or an identification with the critical rank phase; the lifting and finite-pairing equations below retain their stated conditional scope.
+
 ## The full correction module and its doubling obstruction
 
 Work over a DVR \(R\) above two, assume the conformal-line branch and odd \(n\), and retain

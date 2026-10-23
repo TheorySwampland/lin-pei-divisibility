@@ -2,6 +2,8 @@
 
 Research date: 2026-10-23. The original row-integrality premise now gives an actual invariants connecting class for all selected currents. The correction module is larger than the midpoint quotient and has a canonical description as the part of the torsion-vacuum module pairing integrally with the vertex order. A finite exact sequence computes its obstruction without a midpoint hypothesis. This removes a restriction on the earlier comparison, but neither its vanishing nor the selected nonvacuum cancellation is established.
 
+Continuation: the [ordinary dyadic Ward obstruction](ordinary-dyadic-ward-obstruction.md) proves that the full ordinary class \(\beta_{I_4}\) is nonzero for odd \(n\) in the conformal-line branch. An actual weight-four current detects it at sewing cutoffs at least four, even with completed midpoint corrections. This excludes that full invariant lift; it is neither a Lin–Pei counterexample nor a determination of the critical rank phase. The finite criteria and conditional endpoint equations below remain valid.
+
 The [entry](../ENTRY.md) was reread in full. The lattices, current and finite selected boundary are the accepted constructions in [fractional leg descent](fractional-leg-descent.md), [torsion-vacuum Ward comparison](torsion-vacuum-ward.md), and [origin nonvacuum sewing](origin-nonvacuum-sewing.md). The midpoint-only invariants sequence in the second note remains valid in its original scope. The construction below uses a different kernel to reach the weaker premise.
 
 ## The intrinsic correction module
