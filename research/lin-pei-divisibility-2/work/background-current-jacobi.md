@@ -2,6 +2,8 @@
 
 Research date: 2026-10-23. The entry was reread in full for the continuation from `be338b4`. This note proves that a weight-one current \(u\) in a nonnegative holomorphic \(C_2\)-cofinite VOA cannot satisfy \(L_1u=a1\) with \(a\ne0\) if \(u_0\) has real spectrum. No scalar-level, semisimplicity or rational-charge hypothesis is needed for this final theorem. The first part proves centered Jacobi modularity for a scalar OPE; the final trace-ideal argument extends it to an arbitrary level \(u_1u\in H_0\), replacing the level by its residue only after proving the required radical vanishing. This strengthens [the finite-order spectral-flow calculation](background-current-spectral-flow.md). The proofs are author deductions from the cited one-point modularity, recursion and spanning results; no separate review is claimed.
 
+The continuation [Complex current trace and asymptotic charge ellipse](complex-current-trace.md) proves that full modular covariance forces the asymptotic complex-charge body to be an ellipse. A nonzero anomaly requires positive area and quantitative square-root transverse charge growth; a degenerate ellipse reduces to the real-spectrum case and is excluded. The structural bridge excluding the remaining nondegenerate ellipse is still open.
+
 ## Setting
 
 Let

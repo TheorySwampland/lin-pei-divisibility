@@ -2,6 +2,8 @@
 
 Research date: 2026-10-23. This note supplies a concrete sufficient hypothesis for the current lift left open in [the torus-lifting record](current-torus-lift.md). A weight-two state whose zero mode sends a square-zero weight-zero state to a unit forces a rational semisimple anomalous current, after a grading-preserving conformal deformation if needed. For the socle at the critical conformal structure, no additional conformal deformation is required. The proof uses two mode identities and finite-dimensional representation theory; it does not assume algebraicity of the current image or innerness of arbitrary derivations. The hypothesis is not established for a general holomorphic completion.
 
+The later [general vacuum-algebra construction](general-vacuum-current.md) extends this mechanism: low-weight Zhu generation excludes radical-cube-zero vacuum algebras; freeness over a truncated-polynomial subalgebra supplies another integral-current normalization; and the associated graded algebra must satisfy a first-prolongation condition with nonzero trace. Those statements retain their explicit additional hypotheses and do not assert a universal current lift.
+
 ## Finite-dimensional lemma
 
 **Lemma.** Let \(M\) be a finite-dimensional complex vector space and let \(E,F,K\in\operatorname{End}(M)\) satisfy

@@ -10,6 +10,8 @@ The formerly uncertain second coordinate layer is nonzero for odd \(n\). It cont
 
 An explicit divided-square relation connects this layer to the order-four state \(v_4\). The same middle module is exactly the obstruction to doubling an allowed half-correction into a quarter-correction. A specified obstruction survives the larger correction module that includes the midpoint lattice. These statements do not prove the selected quarter-phase vanishes; they identify concrete additional data required beyond solving its doubled equation.
 
+Continuation: [selected dyadic lifting](dyadic-selected-lifting.md) identifies the full selected quarter-phase with the normalized trace of an actual integral divided commutator defect, extends the lifting criterion to completed midpoint corrections, and computes the selected secondary row. It also detects a nonzero obstruction to a stronger divided-eigenlift condition. Ordinary global-current invariance and the required nonvacuum cancellation remain unresolved.
+
 ## The original quotient
 
 Work over the coefficient DVR \(R\) above two, in the conformal-line branch with odd \(n\). Retain the actual coordinate-stable lattices and scalar

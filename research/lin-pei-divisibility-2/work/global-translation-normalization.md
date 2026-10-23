@@ -129,3 +129,5 @@ Thus, if a completed global invariant exists, averaging produces another permitt
 Any successful correction must now address the full completion rather than stabilize at a bounded state cutoff, even at sewing order two. A useful next construction would control the tails in (10), including their compatibility for increasing \(P\), and then evaluate the selected finite nonvacuum pairing. Conversely, an obstruction for arbitrary completed corrections must detect these tails instead of assuming them absent.
 
 No nonvanishing of the full completed class \(\beta_I\), no invariant correction, and no Lin–Pei cancellation have been established in this note.
+
+The subsequent [completed translation invariant](completed-translation-invariant.md) supplies simultaneous normalization under all \(\mu_{3^r}\) and an exact inverse-limit classification of the resulting full-distribution invariants. Actual divided stress tails make their projection onto \(H_{I,2}\) surjective, while the finite stress nonvacuum pairing survives. Full global Ward solvability and the critical selected cancellation remain unresolved.

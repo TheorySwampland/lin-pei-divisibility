@@ -1,6 +1,6 @@
 # Lin–Pei divisibility: research result
 
-Checkpoint: 2026-10-23, after the twentieth research batch. **The specified universal proposition remains unresolved.** A centered Jacobi-trace argument now excludes any anomalous current with real spectrum in a nonnegative holomorphic completion; an explicit mode construction supplies such a current for a monogenic vacuum algebra under a low-weight Zhu-generation condition. General current lifting and complex charge directions remain open. Every higher-genus vacuum amplitude vanishes under the non-CFT alternative, while marked blocks can survive. Above three, ordinary global Ward invariance already requires unbounded conformal support among the first three sewing coefficients. The characteristic-four layer and an actual cyclic state-product tensor are now explicit, but neither supplies the selected arithmetic cancellation. No counterexample satisfying the complete hypotheses has been constructed. These author derivations and the preceding cyclic positivity argument have not received an independent proof review.
+Checkpoint: 2026-10-23, after the twenty-first research batch. **The specified universal proposition remains unresolved.** Complex-current modular covariance now forces an asymptotic charge ellipse; a nonzero anomaly requires positive area and quantitative transverse charge growth. Current constructions exclude further vacuum algebras under low-weight Zhu generation. Separately, unitarizable four-point monodromy on zero-weight base modules would force strict module positivity. Completed translation invariants are now classified and actual tails exist, but they retain a nonzero stress pairing. A global collision homotopy, selected finite cyclic correction criterion and dyadic divided-defect trace identify further exact arithmetic obstructions without cancelling them. No counterexample satisfying the complete hypotheses has been constructed. These author derivations and the preceding cyclic positivity argument have not received an independent proof review.
 
 Research has resumed at Owner's request and the full objective remains active.
 
@@ -174,6 +174,20 @@ The [socle-mode construction](../work/socle-mode-current.md) supplies such a bri
 The [relative lifting criterion](../work/relative-current-lift.md) gives another exact reduction. Every derivation of the connected separable extension that annihilates the original base \(U\) is zero. A chosen torus derivation \(E\) is therefore a current zero mode exactly when the finite linear system \(h_0s_j=Es_j\) is solvable on a generating space of \(U\). If \(Eb=mb\), then \(F=E+mD\) preserves the original conformal vector, fixes \(b\), and centralizes \(D\). Only this restricted conformal coefficient-derivation class needs innerness. Separability does not prove the finite system solvable, because the torus may move the embedded base.
 
 The [form-character calculation](../work/automorphism-form-character.md) also limits a finite-orbifold shortcut. For a cyclic automorphism with \(\chi(g)=\zeta^k\), the fixed algebra has contragredient module \((H^g)'\cong H^{(k)}\); it is self-contragredient exactly when \(\chi(g)=1\). Holomorphic twisted modularity forces this for involutions, so \(\chi|_T\) is twice an integral torus character. That character can still be nonzero. An explicit regular shifted-lattice example prevents using the cited unrestricted fixed-point self-duality implication outside CFT type without resolving its form-preservation issue. It is not a target counterexample. Neither this restriction nor the new current criterion supplies a universal common base or the remaining arithmetic transfer.
+
+The [complex-charge calculation](../work/complex-current-trace.md) now constrains the remaining spectrum. Let \(K\subset\mathbb C\) be the limiting convex charge body after dividing grade-\(m\) charges by \(\sqrt m\), and use the support convention \(h_K(v)=\sup_{z\in K}\operatorname{Re}(vz)\). Full Jacobi covariance along oblique modular rays forces
+
+\[
+h_K(v)^2=R|v|^2+\operatorname{Re}(\kappa v^2),\qquad R\ge|\kappa|.
+\]
+
+If this ellipse degenerates, the finite-grade envelope bounds the transverse charges uniformly. Simplicity makes the actual charge spectrum additive, so those transverse charges vanish identically; the preceding real-spectrum theorem then gives \(a=0\). A nonzero anomaly therefore requires \(R>|\kappa|\). At normalization \(a=1\), the explicit vacuum bound is \(R\ge3/c+|\kappa+3/c|\), and imaginary charges have limsup width at least \(\sqrt{6/c}\) after division by \(\sqrt m\). The positive-area ellipse remains compatible with the derived inequalities. A [finite-moment construction](../work/complex-charge-modular-jet.md) also shows why no fixed Taylor cutoff suffices: it retains positive multiplicities and a local Frobenius ground algebra while matching arbitrarily many modular moments, but fails full covariance and is not a VOA.
+
+The [tangent-algebra extension](../work/general-vacuum-current.md) broadens the explicit current criterion. A weight-two operator defines a functional on \(\mathfrak m/\mathfrak m^2\). Under low-weight Zhu generation some such functional is nonzero, while holomorphicity makes it vanish on every square-zero tangent direction. These directions span when \(\mathfrak m^3=0\), apart from the already solved monogenic case, so that additional condition forces CFT type. The same mode normalization works for a direction \(a\) satisfying \(\operatorname{Ann}(a^r)=aB\), equivalently freeness over \(\mathbb C[a]/(a^{r+1})\). More generally the associated graded algebra must have a degree-zero derivation prolongation with nonzero trace. The cited cubic-geometric theorem supplies another exclusion only with its irreducibility, nonzero Hessian and smooth reduced singular-locus hypotheses retained. An actual conformal torus with fixed vacuum algebra equal to the scalar line also yields the forbidden current when a detected weight space is one-dimensional; a torus on the finite algebra alone is insufficient. Neither low-weight generation nor these algebraic conditions is asserted universally.
+
+There is also a new [conditional strict-positivity theorem](../work/holomorphic-charged-sewing.md). Assume the full pure four-point monodromy representations with zero-weight external base modules are unitarizable. Nonnegative channel exponents make their ground-state block vectors bounded at all three punctures; an invariant positive norm and the maximum principle make those vectors constant. This proves coherence of the lax weight-zero functor. Its representing connected commutative Frobenius algebra is étale by pseudounitarity. Reconstructing its extension produces an explicit nontrivial weight-zero idempotent unless that representing algebra is the unit. Thus every nonvacuum base module has strictly positive lowest weight, and every connected étale extension is CFT type. A unitary braided tensor realization supplies the additional monodromy premise, but pseudounitarity or a unitary genus-one \(S\)-matrix alone does not.
+
+The same note makes the unproved comparison visible. Projecting all handles onto the conformal base recovers its nonzero vacuum sewing series, while categorical separability sends the base projector to \(d_A^{-1}\operatorname{id}\) and changes the scalar value. A positive-weight state from the base detects the full marked block. An explicit antisymmetric combination of distinct contragredient base modules has zero scalar vacuum evaluation but nonzero marked evaluation, so unrestricted scalar-evaluation injectivity cannot replace the monodromy premise.
 
 ## Universal obstruction
 
@@ -971,7 +985,22 @@ The [formal translation argument](../work/global-translation-normalization.md) n
 U_\lambda=\lambda^{L_0}\sum_{j\ge0}(\lambda-1)^jL_1^{(j)}
 \]
 
-and normalizes the full global \(I\)-current system. Its exact character-zero projector uses no division by three. It fixes the torsion vacuum and kills every correction with finite positive conformal support below \(3^r\). If all of \(h_0,h_1,h_2\) had finite support, averaging would make the uncorrected vacuum invariant modulo \(Q^3\), contradicting the nonzero stress coefficient \(-\nu\omega\). Thus every ordinary global invariant must have unbounded conformal support in at least one of its first three sewing coefficients, even with the full \(H_I\) allowed. Completed corrections evade this argument through an explicit higher-weight tail; neither their existence nor nonvanishing of \(\beta_I\) is proved.
+and normalizes the full global \(I\)-current system. Its exact character-zero projector uses no division by three. It fixes the torsion vacuum and kills every correction with finite positive conformal support below \(3^r\). If all of \(h_0,h_1,h_2\) had finite support, averaging would make the uncorrected vacuum invariant modulo \(Q^3\), contradicting the nonzero stress coefficient \(-\nu\omega\). Thus every ordinary global invariant must have unbounded conformal support in at least one of its first three sewing coefficients, even with the full \(H_I\) allowed. Completed corrections evade this finite-support argument through a higher-weight tail; the following theorem constructs translation-invariant tails, while their full Ward compatibility remains open.
+
+The [completed translation theorem](../work/completed-translation-invariant.md) now resolves the tail problem for this normalization. Linear compactness allows any global Ward solution, if one exists, to be chosen invariant under all translation distributions. Such positive-weight corrections are exactly the inverse limit of \(H_{I,3^r}\) with transitions
+
+\[
+\phi_{s,r}=c(3^s,3^r)^{-1}L_1^{(3^s-3^r)},\qquad
+c(m,b)=(-1)^{m-b}\binom{m-1}{b-1}.
+\]
+
+Every displayed normalizing coefficient is a unit above three. Finite pairings identify dually with a direct limit of actual divided-translation maps; they vanish on all translation invariants exactly when the transported class eventually vanishes. These invariant tails actually exist. For \(P=3^r\), \(m=(P-1)/2\), the integral negative-flow state \(x_P=T(L_{-2}^m\mathbf1/m!)\in I_P\) satisfies
+
+\[
+L_1^{(P-2)}x_P=2^{m-1}(m+1)^2\omega,
+\]
+
+with unit coefficient. Consequently translation-invariant corrections already surject onto the entire conformal line \(H_{I,2}\). Dually, \(\omega/(12n)\) survives the direct limit with exact annihilator \(3R\), and the actual first-stress endpoint attains the full order-three pairing. Translation normalization therefore does not provide the selected cancellation. The remaining task is the full global Ward system inside this explicit inverse limit, together with its transported critical endpoints.
 
 ## Nonvacuum origin and node defect
 
@@ -1099,7 +1128,46 @@ s\bigl(2nd_n-2(n-1)d_{n-1}+(n-2)d_{n-2}\bigr),
 
 The associated torsion functional is well-defined before current coinvariants, but has a computed Ward defect. No invariant class or arithmetic cancellation follows from this scalar alone. In contrast, the [cotangent construction](../work/cotangent-cyclic-tensor.md) gives the actual square-zero vertex algebra \(W=A\oplus\epsilon U\), its perfect hyperbolic pairing, and an integral cyclic three-input tensor \(\mathcal C\). The three placements of its single dual input form a free cyclic color orbit, so cyclic normalization requires no division by three. The ordered selected tensor has value \(\mathcal C(\sum_i\omega\otimes p_i\otimes\epsilon w_i)=nd_n\).
 
-The normalization retains a sharp arithmetic limitation: \(\xi\mathcal C\) is integral on the entire allowed domain with one dual input and one \(I\)-input exactly when \(\xi I\subseteq A\). The available \(\nu I\subseteq U\) is weaker. A torsion-valued version exists, but normalizing the conformal tensor to \(nd_n/12\) requires \(\mathcal C/12\); its descent is automatic from the existing denominator condition only when \(n\) is locally invertible. The even dyadic case retains an extra condition. An explicit integral local chiral residue homotopy compares the ordered product with its collision state, but preserves the selected value in that state. The [conformal product pairing](../work/conformal-product-pairing.md) further shows that the correct nodal coordinate transport removes the Ward defect while annihilating every product-kernel relation. A global main-point comparison, native cyclic sewing and control of the Shapiro defect are still needed.
+The normalization retains a sharp arithmetic limitation: \(\xi\mathcal C\) is integral on the entire allowed domain with one dual input and one \(I\)-input exactly when \(\xi I\subseteq A\). The available \(\nu I\subseteq U\) is weaker. A torsion-valued version exists, but normalizing the conformal tensor to \(nd_n/12\) requires \(\mathcal C/12\); its descent is automatic from the existing denominator condition only when \(n\) is locally invertible. The even dyadic case retains an extra condition. An explicit integral local chiral residue homotopy compares the ordered product with its collision state, but preserves the selected value in that state. The [conformal product pairing](../work/conformal-product-pairing.md) further shows that the correct nodal coordinate transport removes the Ward defect while annihilating every product-kernel relation. The following global comparison addresses the main-point faces; native cyclic sewing and the Shapiro defect remain separate.
+
+The [global cotangent comparison](../work/global-cotangent-comparison.md) now replaces that broad denominator requirement on the selected carrier. The conformal vector is primitive in every integral graded vertex lattice: if \(\omega/g\) belonged to the lattice, its zero mode would force \(g\) to divide every nonzero grade, including two and three. Therefore the actual selected cyclic orbit embeds after reducing its dual input, and its \(\mathcal C/12\) value is well-defined from \(\nu C\subseteq U\), including even \(n\). Off-grade collision faces still need a separate condition.
+
+That condition is computed in [the selected correction construction](../work/selected-collision-correction.md). Put \(P=A_n\otimes(U_n/C_n)\), let \(e\) be its canonical coevaluation, and set \(\beta(a\otimes\bar u)=\nu B(u,a)\bmod R\). In the original marked coordinates the actual nodal collision face has finite components
+
+\[
+F^{\rm act}=(L_{-2},T,n,L_1,\ldots,L_n)\otimes1.
+\]
+
+A state-dependent \(H_I\)-valued correction with zero value on \(e\) makes \(\beta\) descend exactly when
+
+\[
+\operatorname{Ann}(F^{\rm act}(e))\,\nu d_n\subseteq R.
+\]
+
+The annihilator is computed by the actual descendant lattice
+
+\[
+L_2U_{n+2}+L_1U_{n+1}+nU_n+
+\sum_{j=1}^nL_{-j}U_{n-j}\subseteq U_n.
+\]
+
+For locally invertible \(n\), the face is injective on the selected carrier and no correction is required. For \(v_2(n)=1\), the remaining kernel is the two-torsion killed by \(L_{-2},T,L_1,\ldots,L_n\); the image tensor loses at most a factor of two in its order, expressed by an ideal quotient valid over ramified DVRs. This is a finite selected cyclic cochain, not a global Ward invariant.
+
+There is also an actual higher global relation. The [elliptic product kernel](../work/elliptic-product-kernel.md)
+
+\[
+F_t(z,w)=\bigl(Z(z/w)-Z(z)+Z(w)-Z(t)\bigr)
+\bigl(Z(w/t)-Z(w)\bigr)
+\]
+
+is elliptic in both variables and has explicit integral node representatives. Its diagonal OPE face and both main-point faces give [a global cone homotopy](../work/global-product-cone-homotopy.md)
+
+\[
+\partial(\mathcal T_{b,a}(u),-\Omega_{b,a}(u))
+=\kappa_{b,a}(u)-\sigma(c_0,u),
+\]
+
+where \(\Omega\) is an explicit old-current chain and \(\sigma\) is the retained scalar-current cycle. On the selected conformal coevaluation its coefficient is \((\lambda f_{2,n+1}/d)T^{(n-2)}\omega\bmod C\), with \(\lambda\omega\in I\) and denominator \(d\) of \(\nu\). The label \(d\mathbf1\) cannot be divided out of the allowed current lattice. Integral [Fay identities](../work/tate-cyclic-kernel.md) compare exchanged kernels and retain all old-mark poles; their orientation gives an antisymmetric relation and does not annul the symmetric class. The displayed collision enlargement is not identified with the full native derived object. Its scalar endpoint, Shapiro defect and globally compatible selected cochain remain unresolved.
 
 ## Critical channel beyond the fixed-mode criterion
 
@@ -1169,6 +1237,29 @@ For odd \(n\), \(B(u_2,u_2)=18n(4n+1)\), so \([u_2]\) detects a nonzero second l
 \]
 
 The pairing \(B/2\bmod2\) on \(J\) is perfect, and the line of \(u_2\) has unit norm. Thus the half-correction \(2\nu u_2+A\) has no quarter lift; this obstruction still injects into the cokernel after adjoining the full midpoint corrections. The two-stage invariant-lifting criterion and a Gram identity coupling this layer to \(A/I_2\) are explicit. They do not prove the selected quarter-phase zero.
+
+The [selected dyadic calculation](../work/dyadic-selected-lifting.md) now includes the entire completed midpoint module. With \(H=L/A\), the full doubling cokernel \(C\) fits into
+
+\[
+0\longrightarrow J\longrightarrow C\longrightarrow
+H/(2H+H[2])\longrightarrow0.
+\]
+
+The selected doubled forcing has zero image in both stages; a nonzero obstruction can occur for its half-primitive. If the half-equation and its divisibility obstruction are solved, the remaining \(K_2\)-valued cocycle has an actual finite binary row matrix. Its trace is exactly the residual \(\nu d_n+F_n(h_4)\), including the original nonvacuum pairing. It is not automatically invariant under changes of primitive.
+
+An unconditional calculation retains the entire quarter-phase in a concrete integral operator. For \(X=Q_{-2,2}\), \(Y=Q_{2,2}\), put
+
+\[
+\mathcal K=\frac{[Y,X]-4Q_{0,2}-6nI}{2}.
+\]
+
+An explicit ordinary-mode formula proves integrality before any torsion quotient is taken. At odd critical weight \(n\),
+
+\[
+\nu\operatorname{Tr}_{A_n}\mathcal K=-\nu d_n\pmod R.
+\]
+
+Thus omitting this defect from the descended conformal commutator would omit the desired phase itself. The same note identifies the full second divided Tate operator with the square-conformal Tate connection on even sewing powers and its negative on odd powers. Its prescribed dual eigenlift is obstructed at sewing degree four by \(T^{(8)}u_2\), whose norm is \(2n\bmod4R\); this lies inside the selected bounds for odd \(n\ge5\). The obstruction survives all completed \(H_I\) corrections but concerns a stronger condition than ordinary global Ward invariance.
 
 There is now a positive [dyadic state construction](../work/dyadic-state-channel.md#quadratic-and-quartic-conformal-translation) from those coordinate states. Ordinary mode words with odd denominators send \(\omega\) to \(T^{(l)}\omega\) for every \(0\le l\le7\); an actual degree-zero word fixes \(\omega\) and kills the vacuum. For odd \(n\), they yield an operator \(A_u^{[7]}\) sending \(\omega\) to
 
@@ -1268,4 +1359,4 @@ There is also a sharp [all-genus denominator obstruction](../work/factorization-
 
 ## Continuation
 
-The full objective remains unresolved. The selected scalar has an actual state representative, while integral circle boundaries retain the full normalized trace ambiguity. An ordinary global Ward correction must now control unbounded conformal tails; the symmetric and cyclic product constructions require a global comparison preserving their arithmetic normalization. The characteristic-four lifting obstruction is explicit but has not yielded the selected cancellation. On the extension route, a real-spectrum anomalous current is enough for a contradiction, and the monogenic low-weight case is excluded. General current lifting, genuinely complex charge directions, and a holomorphic restriction on the vanishing higher-genus vacuum section remain open. A useful common base and relevant-prime transfer are separate requirements. Genuine finite ghost symmetries still need an insertion-specific arithmetic structure. Geometrically, compatibility of the Pfaffian filling state with its closing monodromy remains unproved. The [research status](../work/status.md) records these remaining constructions and source boundaries.
+The full objective remains unresolved. Completed translation invariants now have an explicit inverse-limit description and actual nonzero tails; the full Ward equations and critical endpoint pairing remain. The global collision homotopy ends in a specified scalar-current cycle, while a finite selected correction preserves the target normalization under its exact annihilator criterion. A native cyclic comparison must control those remaining faces. The dyadic divided defect retains the whole quarter-phase. On the extension route, the unresolved anomalous current must have a positive-area asymptotic charge ellipse; the new tangent-algebra criteria exclude further low-weight cases. Unitarizable zero-weight four-point monodromy would instead force strict module positivity, but is an additional hypothesis. A useful common base and relevant-prime transfer remain separate. Genuine finite ghost symmetries still need an insertion-specific arithmetic structure, and the Pfaffian filling state still needs compatibility with its closing monodromy. The [research status](../work/status.md) records these remaining constructions and source boundaries.
