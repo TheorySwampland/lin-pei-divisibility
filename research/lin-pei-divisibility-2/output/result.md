@@ -1,8 +1,8 @@
 # Lin–Pei divisibility: research result
 
-Checkpoint: 2026-10-23, after the thirteenth research batch. **The specified universal proposition remains unresolved.** The selected global Ward chain now carries the original linking under the original-row integrality premise; an actual module correction removes the stronger midpoint requirement. Its vacuum and nonvacuum endpoints fit in a finite comparison, and an actual origin-current construction identifies the same linking value in a finite proper-node jet defect. A new conformal channel realizes rescaled critical pairing operators, with partial ordinary-state representatives. Both ternary and quartic vacuum degenerations can occur in allowed models of every target, and the proposed universal degree-nine model repair is excluded by accepted evidence. The required holomorphic cancellation is unproved, and no counterexample satisfying the complete hypotheses has been constructed. The new derivations have not received an independent proof review.
+Checkpoint: 2026-10-23, after the fourteenth research batch. **The specified universal proposition remains unresolved.** On the conformal-line branch, the three-primary rescaled pairing ideal now has ordinary-state representatives covering all descendants. The proper-node defect has an exact two-smoothing extension, a normalized degree-two scalar dual, and an actual two-node current relation. The normalized torus trace gives an explicit invariant in a larger module but has an unavoidable low-weight obstruction to the required descent. A separate structural calculation determines the exact prime cost of every path through one pointed conformal base, including tensor stabilization. The required holomorphic cancellation is unproved, and no counterexample satisfying the complete hypotheses has been constructed. The new derivations have not received an independent proof review.
 
-Research is paused at Owner's request after this batch. The unresolved objective and the concrete continuation below are preserved.
+Research has resumed at Owner's request and the full objective remains active.
 
 ## Exact target
 
@@ -73,6 +73,16 @@ The proof sends a super vector space of dimension \(a|b\) into the stable repres
 This constructs all the endpoints over an existing base. It does not construct that base for an arbitrary target or control the other endpoint values. The same note proves that, when the elliptic representation has at least two nonprojective blocks, tensoring a two-endpoint scalar certificate with a cancellable auxiliary factor cannot repair it. The new relation uses several endpoints instead of relying on that failed scalar comparison.
 
 The [construction analysis](../work/common-base-construction.md) resolves two universal candidates for finding the base. Every conformal subalgebra and finite extension retaining a full holomorphic tensor factor keeps that factor in all endpoints. The canonical diagonal fields generate exactly the swap fixed-point VOA, while the canonical Longo–Rehren and multi-interval inclusions of a holomorphic net have index one. A universal common Virasoro subnet does exist, but its inclusions have infinite, non-discrete index. These constructions do not provide the required finite base or controlled endpoint values.
+
+The [prime-cost calculation](../work/holomorphic-structural-route.md) gives an exact limitation for paths through one pointed conformal base. If its holomorphic endpoints have Lagrangian supports \(I,J\) in a finite metric group, every path has total \(p\)-adic relative-index cost at least
+
+\[
+d_p(I,J)=v_p([I:I\cap J]),
+\]
+
+and the inherited prime-neighbor construction attains equality at every prime. A path avoiding \(p\) exists precisely when \(I_p=J_p\). Common tensor stabilization preserves this minimum, even when intermediate Lagrangians are entangled. This does not prohibit a path using a different conformal base. It shows that longer paths or this stabilization cannot repair the prime exclusion in the existing transfer argument.
+
+For the nonpointed rectangular relation, algebraic pairing algebras can replace the unitary endpoint construction if their finite branching objects contain no nonvacuum simple module of conformal weight zero. The actual conformal-base theorem gives nonnegative weights; the stated support condition supplies CFT type. The existing integral modular-lattice premise remains necessary. No universal construction of such a common base or proof of this support condition is supplied.
 
 ## Constraint on a conformal base
 
@@ -821,6 +831,14 @@ Thus invariance alone does not annihilate the selected value. Under the weaker o
 
 There is also a sharp scalar extension criterion. If \(\Delta_n\) generates \(\operatorname{Ann}(U_n/L_n)\), the original linking trace extends to the midpoint order after an integral coboundary correction exactly when \(\Delta_n\nu d_n\in S\). Extension to the full dual order would require \(\nu d_n\in S\) itself. This describes the remaining relation; it does not supply the desired vanishing.
 
+The [normalized trace construction](../work/normalized-trace-descent.md) supplies a canonical generic solution of the adjoint Ward equation. Define \(B(a,t_r)=\operatorname{Tr}_{V_r}o(a)\), let \(f(Q)=\sum_r d_rQ^r\), and put \(\psi=t/f\). Actual integral mode action gives \(\psi\in\widehat U[[Q]]\), with vacuum component one. The invariant \(\nu\psi+A\) belongs to the larger actual module \(\nu U/A\). Its obstruction to landing in \(\mathcal E_\nu\) is exactly
+
+\[
+\xi_\nu=\psi\bmod(A+\nu^{-1}L).
+\]
+
+On the branch \(V_2=F\omega\), for \(\nu=n/12\) and \(n\) a unit at the relevant prime, its weight-two component is \((D\log f)\omega/(12n)\bmod S\omega\). Since \(V_1=0\) and \(d_2=1\), the coefficient of \(Q^2\) is \(\omega/(6n)\bmod S\omega\), with exact annihilator \(3S\) above three and \(2S\) above two for odd \(n\). Any scalar renormalization preserving the torsion-vacuum value changes this coefficient by a unit, so cannot remove it. The accepted conformal-line target makes the three-primary obstruction an actual failure of the proposed universal descent premise. It does not exclude corrections intrinsic to the torsion module. Even when the canonical correction descends, its nonvacuum pairing is exactly \(-\nu d_n\), not an established zero.
+
 ## Nonvacuum origin and node defect
 
 The [origin sewing comparison](../work/origin-nonvacuum-sewing.md), with its [current differential](../work/origin-current-differential.md) and [relative chain](../work/origin-relative-chain.md), connects these modules to the proper-origin obstruction. Set \(I_\nu=A\cap\nu^{-1}U\). The vacuum-generated submodule of \(\mathcal Q_\nu\) is \(V_\nu=A/I_\nu\), and currents labelled in \(I_\nu\) annihilate it. Vacuum projection of their action on \(\mathcal Q_\nu/V_\nu\) is consequently a well-defined relative current cochain. Its value on the selected periodized chain is \(-Q^nd_n\), while the nonvacuum closure term remains. A residue chain map sends the old proper-origin \(H^1(\mathcal O_C)\) endpoint to a degree-zero state with coefficient one.
@@ -834,7 +852,17 @@ The proper-node defect is finite and has an exact arithmetic evaluation. Stabili
 =\frac{S[v]/v^{n+h}}{S(1+v)^{h-1}}.
 \]
 
-The required class \(v^{n+h-1}\) has unit highest coefficient. Vacuum projection of the actual residue \(\operatorname{Res} f(v)Y(a,v)w\,dv\) factors through this quotient. The signed adjoint sum and canonical coevaluation send the defect to \(d_n[\mathbf1]\), then to \(\nu d_n\bmod S\). Increasing the old pole bound does not change the bubble restriction. A nonvacuum bubble or derived sewing differential must therefore control this explicitly normalized defect; no such cancellation is established.
+The required class \(v^{n+h-1}\) has unit highest coefficient. Vacuum projection of the actual residue \(\operatorname{Res} f(v)Y(a,v)w\,dv\) factors through this quotient. The signed adjoint sum and canonical coevaluation send the defect to \(d_n[\mathbf1]\), then to \(\nu d_n\bmod S\). Increasing the old pole bound does not change the bubble restriction.
+
+The [two-smoothing continuation](../work/bubble-current-descent.md), with its [local algebra](../work/node-jet-algebra.md), extends this defect over \(B=S[[a,b]]\). Put \(D=n+h-1\). The old node \(XY=ab\) maps to the origin jets by \(X=a(1+v)\), \(Y=b/(1+v)\). Up to the invertible current frame, its cokernel is
+
+\[
+Q_D=\frac{B[v]/v^{D+1}}{\langle1,a^j(1+v)^j,b^j(1+v)^{-j}:j\ge1\rangle_B}.
+\]
+
+It is finite free of rank \(\binom{D+2}{3}\) over \(S\), and both the full module and its selected highest jet have exact annihilator \((a,b)^D\). An explicit length-two free resolution shows that, modulo the denominator \(d\) of \(\nu\), its scalar dual into \(B/dB\) is zero in degrees zero and one and is \(\operatorname{Hom}_{S/d}(Q_D/d,S/d)\) in degree two. The functional selecting the closed-node highest jet has value one and a normalized double-residue representative. Actual coevaluation still sends it to \(\nu d_n\).
+
+An integral polynomial bubble current now provides the corresponding two-node field relation. Its two terms are typed maps from the vertex order \(A\) into its dual \(U\), and their signed sum is \(d_n\) times the inclusion. On vacuum input, one node term vanishes and the other retains \(d_n[\mathbf1]\). Thus the missing comparison is a derived sewing map controlling this nonvacuum endpoint and its degree-two scalar dual; the coefficient resolution and field identity alone do not cancel it.
 
 ## Critical channel beyond the fixed-mode criterion
 
@@ -857,7 +885,17 @@ An explicit generalized Zhu composition through grade two gives a partial ordina
 \frac{p_xB(p_y,-)}{12n},
 \]
 
-and its action on every old grade is zero. For Virasoro-primary \(x,y\), this is \(n xB(y,-)/12\). The image of \(x\mapsto p_x\) kills \(T^2V_{n-2}\), and on a first derivative of a primary it has coefficient \(2-n\), potentially nonunit at three. Thus the construction does not yet realize the entire enlarged ideal in the ordinary state order. On this branch the earlier higher-depth insertion obstruction already has zero target; the surviving critical trace lies at the first nonzero pairing depth.
+and its action on every old grade is zero. For Virasoro-primary \(x,y\), this is \(n xB(y,-)/12\). This particular map kills \(T^2V_{n-2}\), and on a first derivative of a primary it has coefficient \(2-n\), potentially nonunit at three.
+
+The [full descendant construction](../work/descendant-channel-descent.md) removes that limitation at three. Ordinary Virasoro words \(W_l\), with coefficients in \(\mathbb Z[1/2]\), satisfy \(W_l\omega=T^{(l)}\omega\). For arbitrary \(u\in M_n\), the finite ordinary mode word
+
+\[
+A_u=\frac1n\sum_{l=0}^n(-1)^l\binom{n+2}{l+2}u_{l+1}W_l\frac{L_0}{2}
+\]
+
+has \(A_u\omega=u\) and \(A_u\mathbf1=0\). Hence \(A_uA_v^\dagger\) acts as \(uB(v,-)/(12n)\) on the critical grade and vanishes on every preceding grade. The accepted native comparison at three supplies actual state representatives, so \(\widetilde{\mathcal T}_n=\mathcal T_n/12\subseteq I_n\) in the ordinary state order. No residue-two extension of that comparison is made.
+
+This forces an injection of \((R/3R)^{d_n^2}\) into the presentation-torsion transition cokernel. If \(B(M_n,M_n)=gR\), its normalized trace \(\ell_g([X])=\operatorname{Tr}(X)/g\bmod R\) has image \((12n)^{-1}R/R\) on the forced block, and is necessarily nonzero. A relation killing the specific scalar value \(nd_n/12\) is still missing; vanishing of the entire trace extension cannot be the needed theorem. On this branch the earlier higher-depth insertion obstruction already has zero target, and passage to the smaller normalized discriminant loses the relevant order-three trace.
 
 At two, [quartic vacuum model](../work/quartic-vacuum-model.md) provides the corresponding scope correction. The pure vacuum coordinate lattice has \(Z_2=R\omega\): the zero mode of \(a\omega\) on its nonzero grades two and three forces both \(2a\) and \(3a\) to be integral. Thus every target admits \(Z+4^sM\), with \(\omega/4\) in its dual and the previously constructed fourth-power quotient, independently of \(d_n\). All second coordinate coefficients \((L_m^2+(m+1)L_{2m})/2\) are zero there by an integral normal-ordering comparison with the modes of \(u_2\). For odd \(n\), these allowed models exhibit the unit-norm \(v_4\) and infinite fixed-mode torsion regardless of divisibility. No conformal-vector reconstruction from \(v_4\) is asserted.
 
@@ -884,4 +922,4 @@ There is also a sharp [all-genus denominator obstruction](../work/factorization-
 
 ## Continuation
 
-The full objective remains unresolved. The divided-current obstruction \(\alpha_p\) has vanished, and the original-row linking now has an actual corrected torsion-vacuum chain. The next substantive comparison must control its finite nonvacuum correction or provide a bubble differential acting on the normalized proper-node jet defect. The conformal-channel state formula offers another concrete route, but does not yet cover the descendant complement or annihilate the selected trace. Universal fixed-mode model repair, perfect vacuum lattices, and bounded all-genus denominators cannot be used as blanket premises. Geometrically, compatibility of the Pfaffian filling state with its closing monodromy is still unproved. The [research status](../work/status.md) records the remaining constructions and source boundaries.
+The full objective remains unresolved. The strongest next construction is a derived sewing comparison linking the normalized degree-two node class to the actual two-node field relation, with control of its surviving nonvacuum endpoint. An intrinsic torsion Ward correction remains another possibility; scalar renormalization of the ordinary trace cannot supply it universally. At three on the conformal-line branch, the descendant gap is closed and the remaining arithmetic problem is the selected scalar class in the actual state order. A structural transfer route must change the relevant primary support through a new base, a relevant-prime relation, or a suitable nonpointed construction. Geometrically, compatibility of the Pfaffian filling state with its closing monodromy is still unproved. The [research status](../work/status.md) records the remaining constructions and source boundaries.
