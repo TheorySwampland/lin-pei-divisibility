@@ -2,6 +2,8 @@
 
 Research date: 2026-10-23. Above three, the actual original-row quotient has a Frobenius-reindexed conformal vertex algebra structure. Its conformal vector is the surviving divided cubic stress state, and all its field modes agree with the descended coordinate generators. The central parameter divides from \(24n\) to \(8n\). This identifies the nontrivial quotient through which a saturated Virasoro correction must lift; it does not construct that invariant lift or establish Lin–Pei divisibility. A separate [Heisenberg calculation](heisenberg-frobenius-obstruction.md) excludes a natural auxiliary block by an actual state in this quotient.
 
+Continuation: the [Frobenius Ward lift](frobenius-ward-lift.md) identifies the canonical successor with the full Tate connection on this quotient. Its dual connection obstructs a horizontal lift of the prescribed constant quotient vacuum, even with the full original-row correction module. Ordinary global Ward invariance remains open.
+
 The [entry](../ENTRY.md) was reread in full, starting from the clean worktree at `c26422d`. This is an author derivation from the [original-row module](original-row-invariant.md), [simultaneous Virasoro system](virasoro-torsion-correction.md), and the inherited [full coordinate hull](../../lin-pei-divisibility/work/genus-zero-coordinate-hull.md). The last input supplies both the positive coordinate coaction and all negative coordinate distributions, together with their actual field covariance and integral central scalar. No independent audit is being asserted.
 
 ## The actual radical quotient

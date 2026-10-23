@@ -2,6 +2,8 @@
 
 Research date: 2026-10-23. The [entry](../ENTRY.md) was reread in full. The [dyadic radical descent](dyadic-radical-descent.md) and the [ternary model construction](frobenius-holomorphic-descent.md) are accepted inputs. This note proves that the dyadic fourth-power quotient can likewise be arranged for every target by choosing an allowed model. Its existence, including its unit-norm weight-eight state for odd \(n\), is therefore not a contradiction to generic strong rationality.
 
+Continuation: the [quartic Frobenius conformal quotient](quartic-frobenius-conformal.md) now identifies every reindexed mode of \(v_4\) with a descended coordinate generator. The [integral scalar-root construction](quartic-scalar-root.md) supplies central charge \(6n\), retaining the half-central parameter \(3n\) in characteristic two. This completes conformal reconstruction of the residue quotient \(\mathcal Q(L)\); the original characteristic-four quotient and its selected quarter-phase remain a separate lifting problem.
+
 ## Saturation of the vacuum conformal line
 
 Let \(M\) be an accepted integral coordinate model over a DVR \(R\) above two. Its generic VOA has central charge \(24n\). Let \(Z\subseteq M\) be the smallest vertex subalgebra containing the vacuum and preserved by all supplied coordinate distributions. The negative-coordinate vacuum action supplies \(\omega\), and every resulting state is in the generic vacuum Virasoro algebra. In particular,
@@ -80,7 +82,7 @@ T^{(j)}=L_1^{(j)}=0\quad(4\nmid j).
 \tag{7}
 \]
 
-Thus \(\mathcal W_h=\mathcal Q(L)_{4h}\), with modes \(a'_r=a_{4r+3}\), is the same fourth-power Hasse-Möbius deflation constructed previously. It has a normalized nondegenerate invariant form and satisfies \(Y_{\mathcal Q}(a,z)=Y_{\mathcal W}(a,z^4)\). No conformal vector for \(\mathcal W\) is asserted here.
+Thus \(\mathcal W_h=\mathcal Q(L)_{4h}\), with modes \(a'_r=a_{4r+3}\), is the same fourth-power Hasse-Möbius deflation constructed previously. It has a normalized nondegenerate invariant form and satisfies \(Y_{\mathcal Q}(a,z)=Y_{\mathcal W}(a,z^4)\). This model argument alone did not identify a conformal vector; the continuation cited above proves that it is \(\bar v_4\).
 
 ## The second coordinate coefficient vanishes in every mode
 
@@ -153,11 +155,11 @@ Each indicated grade surjects onto \(R/4R\) by the normalized pairing with \(a_t
 
 There is also a limitation on choosing a different model. In the structural branch \(V_2=K\omega\), the same grade-two and grade-three scalar argument proves \(L_2=R\omega\) for every admissible model. Then (4)–(7) hold for every such model without changing it. If \(n\) is odd, (13) therefore excludes finite fixed-mode quotient for every admissible model in that branch. This is a conditional structural statement; no new odd-\(n\) example of that branch is claimed.
 
-The result changes the role of the dyadic degeneration. Its existence and its infinite fixed-mode torsion cannot themselves contradict generic strong rationality. A proof of the selected divisor must retain nonvacuum extension and trace information, or establish a more selective relation. The fourth coefficient (12) remains available for a possible conformal reconstruction, but that reconstruction and the full modulus-four critical conclusion are unproved.
+The result changes the role of the dyadic degeneration. Its existence and its infinite fixed-mode torsion cannot themselves contradict generic strong rationality. A proof of the selected divisor must retain nonvacuum extension and trace information, or establish a more selective relation. The fourth coefficient (12) now supplies the conformal vector of the residue quotient by the subsequent coordinate-covariance argument. The full modulus-four critical conclusion remains unproved.
 
-## The remaining fourth-coefficient calculation
+## The earlier fourth-coefficient calculation
 
-A prospective conformal reconstruction requires the actual field identities
+The earlier direct approach to conformal reconstruction sought the actual field identities
 
 \[
 (v_4)_3=T^{(4)},\qquad
@@ -167,7 +169,7 @@ A prospective conformal reconstruction requires the actual field identities
 \tag{14}
 \]
 
-The middle operator would be the new grading, since \(\binom{4h}{4}\equiv h\pmod2\). These identities have not been proved for all mode indices. The following unrestricted reduction records the precise remaining calculation.
+The middle operator is the new grading, since \(\binom{4h}{4}\equiv h\pmod2\). These identities, and the corresponding identities for every mode index, are now proved in the [all-mode coordinate comparison](quartic-frobenius-conformal.md#the-quartic-state-supplies-every-coordinate-mode). The following unrestricted reduction preserves the earlier direct PBW approach; no completion of that separate coefficient calculation is claimed here.
 
 The length-four part of the normal-ordered field has coefficient \(1/\prod_i m_i!\) on a sorted PBW word with multiplicities \(m_i\). This follows by counting permutations in \((A+B_+)^4\) with the already fixed negative-positive ordering; commutators reduce PBW length. Except for a pure fourth power, the only length-four type with coefficient outside \(\tfrac12R\) is \(L_i^2L_j^2/4\), \(i\ne j\). The identity (8) gives
 
@@ -184,7 +186,7 @@ The length-four part of the normal-ordered field has coefficient \(1/\prod_i m_i
 
 The first three terms map \(L\) into \(2N\), using (5), the stronger bound after (11), and preservation of both lattices by the coordinate operators. Thus only the last quadratic term needs to be combined with lower-length commutators and derivative corrections from the field (12).
 
-The missing coefficient lemma is now concrete: for total Virasoro indices \(-4,0,4\), these lower-length terms must combine, after the repeated-pair rewrite, into operators mapping \(L\) into \(2N\), leaving respectively \(T^4/24\), \((H^4-6H^3+11H^2-6H)/24\), and \(L_1^4/24\). Each fixed PBW coefficient is a finite calculation. The two index blocks are Lie subalgebras, and at most four initial modes occur; the initial indices contributing to a final word lie between its smallest index and its largest index plus three. This finite bound for a specified word does not prove the required statement for all words.
+The direct coefficient lemma sought in that approach was concrete: for total Virasoro indices \(-4,0,4\), these lower-length terms would combine, after the repeated-pair rewrite, into operators mapping \(L\) into \(2N\), leaving respectively \(T^4/24\), \((H^4-6H^3+11H^2-6H)/24\), and \(L_1^4/24\). Each fixed PBW coefficient is a finite calculation. The two index blocks are Lie subalgebras, and at most four initial modes occur; the initial indices contributing to a final word lie between its smallest index and its largest index plus three. This finite bound for a specified word does not itself prove the statement for all words.
 
 The pure grading polynomial itself can be determined without an index cutoff. On a Virasoro highest-weight vector of weight \(h\), the four terms in (12) have zero-mode scalars
 
@@ -200,4 +202,4 @@ o(v_4)={}&\frac{h(h+2)(h+4)(h+6)}{24}
 
 For example, repeated negative modes give these four scalars by the ordinary highest-weight zero-mode relation: applying \(L_{-r}\) to a vacuum-Virasoro state of weight \(k\) multiplies its Zhu polynomial by \((-1)^r((r-1)h+k)\). It follows directly from the vacuum derivative relation and the Zhu product with \(\omega\). Equivalently, only the positive normal-order block can contribute a pure \(H\)-word; its at most four leaves have indices at least \(-1\) and sum zero, so each is at most three. Thus this part is an exact finite coefficient calculation for every \(h\). It fixes the middle normalization in (14), but does not remove the mixed-mode terms on a general state.
 
-Vanishing of the first and second coordinate coefficients also suggests a fourth-Frobenius description of the coordinate action. The full negative-coordinate action has a central scalar correction, however, and identifying its descended infinitesimal action with the field of \(v_4\) needs an actual state-field comparison. Neither that identification nor (14) is inferred from the coefficient vanishing alone. They remain specific possible continuations, separate from the established model theorem above.
+Vanishing of the first and second coordinate coefficients suggested a fourth-Frobenius description of the coordinate action. The full negative-coordinate action also required its central scalar correction and an actual state-field comparison. These steps are now supplied by the [integral fourth root](quartic-scalar-root.md) and the [conformal reconstruction](quartic-frobenius-conformal.md); neither follows from coefficient vanishing alone. Their conclusion concerns the residue quotient in characteristic two. The original characteristic-four quotient retains an additional coordinate layer and the selected quarter-phase remains unresolved.

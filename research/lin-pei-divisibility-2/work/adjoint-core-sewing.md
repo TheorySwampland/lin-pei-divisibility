@@ -172,3 +172,7 @@ The general holomorphic completion (1) avoids these restrictions, but preserves 
 ## Tentative deformation direction
 
 A distinct possible test is whether a nonzero \(b\in\operatorname{rad}(H_0)\) can produce a nonsplit admissible \(H\)-module through a Li-type pseudoendomorphism or logarithmic deformation, contradicting regularity. No such module is constructed here. The ordinary change \(\omega\mapsto\omega-tTb\) is already conjugation by \(\exp(tb_0)\), so that trivial family cannot supply the contradiction. A useful deformation would have to satisfy the actual module Jacobi identity and the relevant grading/truncation conditions, and establish a nonsplit module; a formal expression containing logarithms alone would not do so.
+
+## Continuation
+
+The [regularity and conformal-deformation analysis](holomorphic-vacuum-regularity.md) strengthens the boundary calculation: every coefficient of the separating genus-two vacuum sewing series vanishes for a hypothetical non-CFT completion. Full marked-block injectivity is insufficient to exclude this, because the marked block can remain nonzero on other states. The [spectral-flow theorem](background-current-spectral-flow.md) would exclude the resulting anomalous current if its zero mode were rational and semisimple. The [torus-lifting analysis](current-torus-lift.md) obtains a rational torus derivation, but its lift to a weight-one current remains open.
