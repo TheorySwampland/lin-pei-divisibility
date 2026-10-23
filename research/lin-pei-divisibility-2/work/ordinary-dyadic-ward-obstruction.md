@@ -4,6 +4,8 @@ Research date: 2026-10-23. The [entry](../ENTRY.md) was reread in full. In the c
 
 The witness has sewing degree four and uses state weights at most sixteen. It survives the critical sewing truncation for odd \(n\ge5\). This is an obstruction to ordinary global-current invariance itself, not to the stronger divided-eigenlift condition considered previously. It rules out the proposed full invariant lift in this branch; it does not refute Lin–Pei divisibility or settle the smaller critical selected relation.
 
+The subsequent [selected characteristic calculation](selected-relative-characteristic.md) constructs an actual relative divided-coordinate operator that kills the vacuum and retains both critical dyadic rank bits through its first two exterior traces modulo two. This gives a selected target beyond the excluded full Ward lift; neither its vanishing nor a chain-level cancellation of the obstruction here is proved.
+
 ## The actual coefficient module
 
 Work over a DVR \(R\) above two, with odd \(n\), \(V_2=K\omega\), and the accepted coordinate-stable lattices

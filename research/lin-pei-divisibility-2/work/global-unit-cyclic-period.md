@@ -193,14 +193,14 @@ Its selected coevaluation is zero by (14). This gives an actual state-dependent 
 
 ## The period imposed by the new primitive
 
-Any degree-one cocycle on a larger cyclic or collision complex must vanish on the boundary (8). Therefore an extension retaining the values (12) must satisfy
+Any ordinary degree-one cocycle on the larger collision complex must vanish on the boundary (8). Therefore an ordinary extension retaining the values (12) must satisfy
 
 \[
 \boxed{B(v_n,h_t)=0\pmod R.}
 \tag{16}
 \]
 
-If it has been normalized as in (14), this value is exactly \(\mu\). Thus the colored primitive is now explicit, while the obstruction to extending that normalized cochain across it is the selected period itself. This does not prove \(\mu=0\): the existence of the required normalized extension has not been established.
+If it has been normalized as in (14), this value is exactly \(\mu\). Thus the colored primitive is now explicit, while the obstruction to extending that normalized cochain across it is the selected period itself. This does not prove \(\mu=0\): the existence of the required normalized extension has not been established. A total cyclic cochain with higher components has a different equation: once an actual Connes operator exists, \(\phi_0(bP)=-\phi_1(BP)\). The [mixed endpoint calculation](mixed-cyclic-endpoint-period.md) makes that distinction precise; no such operator on the present chiral primitive is inferred here.
 
 There is a useful relation already within the original \(I\)-labelled collision diagram. A finite global jet interpolation constructs an allowed current whose main action on weight \(m\) is \(\lambda L_0\) and whose auxiliary vacuum creation lies in \(I\). Combine its central-current two-field relation with the actual unit-product collision homotopy. The result is
 
@@ -327,3 +327,5 @@ Thus the ordinary cotangent sphere functional extends on the new primitive domai
 The scalar endpoint has now been contracted by the explicit colored global collision chain (5), and its old correction is specified. The family (11) covers every old binary face and normalizes the endpoint when the finite linking condition (14) permits it. Equations (13), (16), and (17) state the resulting current and collision periods precisely. The parameter and degree-three constructions supply additional actual homotopies while retaining their boundary data.
 
 What remains is a single normalized cyclic comparison assigning compatible values to all these chains and lift periods and identifying that assignment with the actual native sewn bimodule. It cannot be obtained by assuming a full ordinary quarter-invariant, by deleting the collision polar part of a parameter primitive, or by treating the color-moving enlargement as an already established native quasi-isomorphism. No Connes operator on the original current cone and no vanishing of \(nd_n/12\) are inferred from the explicit endpoint primitive alone.
+
+The subsequent [scalar cyclic comparison](scalar-cyclic-comparison.md) constructs an actual integral logarithmic cyclic lift and its nodal homotopy, exhibits the exact torsion lost under scalar-unit normalization, and retains its period in a degree-two comparison cone. The [selected cofiber calculation](normalized-cyclic-cofiber.md) separately gives the minimal relative object for the actual selected collision map and its lift-period extension. These sharpen the missing comparison without assuming that the scalar cyclic model already is the native chiral one.

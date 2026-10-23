@@ -209,3 +209,7 @@ then [Nikshych, Theorem 6.1.3](https://arxiv.org/pdf/math/0304098) and \(\operat
 ## Remaining issue
 
 The sufficient condition (7) covers the entire weakly group-theoretical zero sector, including categories reached only by Morita equivalence from a nilpotent category. The remaining hypothetical extension must instead have a nonunitarizable ground-detected four-point quotient within its zero-generated fusion sector. Neither categorical separability nor the existence of \(\mathcal C_A\) as a fusion category currently supplies positivity on that quotient. The weak-Hopf proposition explains why a direct module-algebra action on \(H_0\) cannot be the universal bridge beyond categories with an ordinary fiber functor.
+
+## Continuation
+
+The [matrix weak-Hopf bridge](matrix-weak-hopf-bridge.md) determines when a genuine weak-Hopf action on some \(M_r(B)\) exists: the fixed presentation must be coconnected and its dual fusion category must have an ordinary fiber functor. It also constructs an actual bialgebroid action over the physical base \(B\), containing the projector \(bI_r\mapsto\lambda(b)I_r\). The proposed conversion using the physical Frobenius pairing has a nonzero nilpotent unit coproduct, rather than the idempotent required for a weak Hopf algebra. Thus the remaining issue is a separable-base realization preserving the multiplication and projector; matrix amplification alone does not supply it.

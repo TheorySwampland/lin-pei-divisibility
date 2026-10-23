@@ -6,6 +6,8 @@ There are three new concrete conclusions. The full doubling obstruction has an e
 
 Continuation: the [ordinary dyadic Ward obstruction](ordinary-dyadic-ward-obstruction.md) now proves \(\beta_{I_4}\ne0\) for odd \(n\) in the conformal-line branch, using an actual weight-four current. Its finite witness appears at sewing cutoffs at least four and excludes the full completed ordinary invariant lift. This is not a Lin–Pei counterexample or an identification with the critical rank phase; the lifting and finite-pairing equations below retain their stated conditional scope.
 
+The subsequent [selected characteristic calculation](selected-relative-characteristic.md) subtracts the divided defect's vacuum scalar. The resulting actual relative operator kills the vacuum, while its first two exterior traces modulo two retain both bits of the original critical quarter-phase. This supplies a smaller selected target without proving its vanishing or changing the conditional Ward equations below.
+
 ## The full correction module and its doubling obstruction
 
 Work over a DVR \(R\) above two, assume the conformal-line branch and odd \(n\), and retain
