@@ -4,6 +4,8 @@ Research date: 2026-10-23. The [entry](../ENTRY.md) was reread in full. The four
 
 An even self-dual hyperbolic lattice supplies the required integral scalar root. Positive definiteness is unnecessary for its vacuum-sector calculation. Thus the missing scalar normalization and the all-mode identification are both resolved. The original quarter-phase and invariant lift are not resolved: their characteristic-four quotient is larger than the characteristic-two quotient constructed here. In that original quotient, \(v_4\) retains an exact order-four linking summand when \(n\) is odd.
 
+Continuation: the [characteristic-four square deformation](dyadic-square-deformation.md) constructs a conformal square descent of that larger quotient, with stress state \(u_2\) and half-central parameter \(6n\). Its nonzero middle linking module measures an actual obstruction to dividing a half-correction by two inside the allowed quarter-corrections; a specified obstruction survives midpoint enlargement. The selected quarter-phase cancellation remains unproved.
+
 ## The actual quotient and its coordinate action
 
 Let \(R\) be the coefficient DVR above two, with residue field \(k=R/\pi R\). Use an accepted full-coordinate lattice \(L\) at central charge \(24n\), with integral invariant form \(B\), satisfying

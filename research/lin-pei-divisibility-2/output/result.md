@@ -1,6 +1,6 @@
 # Lin–Pei divisibility: research result
 
-Checkpoint: 2026-10-23, after the nineteenth research batch. **The specified universal proposition remains unresolved.** The dyadic Frobenius quotient now has a conformal structure with central parameter \(6n\); above three, the full successor Tate connection is identified, but its prescribed horizontal vacuum lift is obstructed. The selected relative sewing class reduces to known unary relations, leaving symmetric state products and their cyclic pairing unresolved. A hypothetical non-CFT holomorphic completion has identically zero separating genus-two vacuum amplitude. A rational semisimple current would exclude it by spectral flow; a rational torus derivation exists, but its realization as a current remains unproved. An actual finite group of ghost isometries now extracts the critical coefficient, without supplying the required arithmetic cancellation. No counterexample satisfying the complete hypotheses has been constructed. These author derivations and the preceding cyclic positivity argument have not received an independent proof review.
+Checkpoint: 2026-10-23, after the twentieth research batch. **The specified universal proposition remains unresolved.** A centered Jacobi-trace argument now excludes any anomalous current with real spectrum in a nonnegative holomorphic completion; an explicit mode construction supplies such a current for a monogenic vacuum algebra under a low-weight Zhu-generation condition. General current lifting and complex charge directions remain open. Every higher-genus vacuum amplitude vanishes under the non-CFT alternative, while marked blocks can survive. Above three, ordinary global Ward invariance already requires unbounded conformal support among the first three sewing coefficients. The characteristic-four layer and an actual cyclic state-product tensor are now explicit, but neither supplies the selected arithmetic cancellation. No counterexample satisfying the complete hypotheses has been constructed. These author derivations and the preceding cyclic positivity argument have not received an independent proof review.
 
 Research has resumed at Owner's request and the full objective remains active.
 
@@ -135,7 +135,9 @@ e^{sD}\omega=\omega+\frac{1-e^{-s}}2T^2b.
 
 At \(t=1/2\), the current becomes conformal with \(L_1^*u=1\) and \(D^\dagger=-D-1\). The inverse sewing tensor has total \(D\)-weight \(-1\), whereas each torus trace annihilates \(D\); hence every genus-two vacuum sewing coefficient vanishes. This extends to the original normalized conformal structure: finite-grade Gram matrices and their inverses are polynomial in \(t\), while transport gives \(Z_2(t)=Z_2(0)/(1-2t)\). Regularity at \(t=1/2\) forces \(Z_2(0)\equiv0\), not merely a vanishing leading coefficient.
 
-Available non-CFT sewing injectivity theorems retain an external mark and require vanishing on every external state. They do not exclude a nonzero marked block whose value at the vacuum is zero. Positive-weight probes do detect the radical through \(\operatorname{Tr}_{H_0}(M_bP)=\lambda(b)\), for \(P(a)=\lambda(a)1\), but an explicit scalar two-point recursion sector remains compatible with that detection. Laurent pseudoderivation deformations of radical fields are actual gauges and give split module extensions; logarithmic variants are outside the ordinary module class. These proposed shortcuts therefore do not establish CFT type.
+The [all-genus calculation](../work/vacuum-sewing-charge.md) extends this to every connected vacuum sewing series of genus \(g\ge2\). Transport gives the factor \((1-2t)^{1-g}\), while each finite sewing coefficient is polynomial in \(t\); regularity forces every such coefficient to vanish. The [marked block line](../work/vacuum-volume-line.md) retains the invariant-form factor \(\mathcal L^{1-g}\) and the charge equation \(G_gD=(g-1)G_g\). Handle slides, OPE fusion and Virasoro transport preserve this equation. Nonzero marked blocks force generalized eigenvalues \(g-1\) and \(-g\) in a common grade; finite generation gives a lower bound of order \(g^2\) on the first detectable grade.
+
+Available non-CFT sewing injectivity theorems retain an external mark and require vanishing on every external state. They do not exclude a nonzero marked block whose value at the vacuum is zero. A [shifted rank-one lattice model](../work/charged-vacuum-probe.md) realizes the entire charge mechanism, with a nonzero external probe of weight \(g(g-1)\) already at zero internal sewing grades. It is not holomorphic and has another module of weight \(-1/4\), so it is not a counterexample to the completion assertion. It shows why a new contradiction must use holomorphicity or positivity of the conformal base. Positive-weight probes detect the radical through \(\operatorname{Tr}_{H_0}(M_bP)=\lambda(b)\), for \(P(a)=\lambda(a)1\), but the tested scalar recursion permits this detection. Laurent radical deformations are gauges; logarithmic variants are outside the ordinary module class.
 
 There is a separate [conditional spectral-flow obstruction](../work/background-current-spectral-flow.md). If the critical current can be chosen with rational semisimple \(D=u_0\), a translation correction makes \(u_0u=0\) and \(u_1u=\kappa1\) without changing \(D\) or \(L_1u=1\). Li's nonprimary construction then gives finite-order twisted modules with
 
@@ -151,7 +153,27 @@ The [torus-lifting analysis](../work/current-torus-lift.md) isolates the missing
 (I\cap(X_*(T)\otimes\mathbb Q))\not\subseteq\ker d\chi.
 \]
 
-Algebraicity of the current image would suffice. Ambient algebraicity, equivariance, the Frobenius pairing and Jordan closure alone do not: a finite-dimensional torus model satisfies them while its current-image line has irrational slope. This model is not a VOA counterexample. Existing scalar-coefficient innerness results assume CFT type, while the general module-coefficient assertion over the original base remains outside the cited proved cases. The recent regular non-CFT literature likewise separates semisimplicity and integral lattice hypotheses. A rational current lift or nonvanishing of the actual vacuum amplitude remains a concrete route to finishing this extension step; neither would by itself supply a universal common base or the remaining arithmetic transfer.
+Algebraicity of the current image would suffice. Ambient algebraicity, equivariance, the Frobenius pairing and Jordan closure alone do not: a finite-dimensional torus model satisfies them while its current-image line has irrational slope. This model is not a VOA counterexample. Existing scalar-coefficient innerness results assume CFT type, while the general module-coefficient assertion over the original base remains outside the cited proved cases. The recent regular non-CFT literature likewise separates semisimplicity and integral lattice hypotheses.
+
+The [centered Jacobi theorem](../work/background-current-jacobi.md) now weakens the required current hypothesis substantially. For any \(u\in H_1\) with \(L_1u=a\mathbf1\), put \(D=u_0\), \(\kappa=\eta(u_1u)\), and
+
+\[
+F(z,\tau)=\operatorname{Tr}_H e^{2\pi iz(D+a/2)}q^{L_0-c/24}.
+\]
+
+Square-bracket centering, generalized Zhu recursion and a radical trace-ideal argument give
+
+\[
+F(z/\tau,-1/\tau)=e^{\pi i\kappa z^2/\tau}F(z,\tau).
+\]
+
+The radical argument applies only inside the subalgebra generated by this current and derivatives of \(H_0\); it does not discard arbitrary positive-weight radical detectors. A difference-one spanning bound gives charges of size \(O(\sqrt{N})\) in grade \(N\), proving convergence for all complex \(z\). If \(D\) has real spectrum, the real twining trace is bounded by the ordinary character. The transformed trace has positive summands up to one common phase, so the vacuum contribution forces \(at+\operatorname{Re}(\kappa)t^2\ge0\) for every real \(t\), and hence \(a=0\). This requires neither diagonalizability, rational charges nor a scalar self-OPE. Genuinely complex charge directions remain outside this positivity argument; a real-spectrum current with nonzero anomaly is now enough for the structural bridge.
+
+The [socle-mode construction](../work/socle-mode-current.md) supplies such a bridge under an explicit detector condition. If \(H_0=\mathbb C[e]/(e^{r+1})\) and \(e_1f\) is a unit for some \(f\in H_2\), finite mode corrections yield a current derivation \(D'\) with \(D'e=2e\), integral semisimple spectrum, and \(\operatorname{Tr}_{H_N}D'=r\dim H_N\). A conformal projection preserving \(L_0\) makes its anomaly the nonzero scalar \(-2r\), contradicting the preceding theorem. The [Zhu-top argument](../work/weight-two-socle-detector.md) proves existence of this detector if the image of the Zhu algebra on \(H_0\) is generated by zero modes of weights at most two. Thus monogenicity together with that generation condition forces CFT type. For an arbitrary square-zero socle generator \(b\), the construction gives the necessary condition \(b_{-3}b=0\); higher initial self-OPE order and general vacuum algebras remain open.
+
+The [relative lifting criterion](../work/relative-current-lift.md) gives another exact reduction. Every derivation of the connected separable extension that annihilates the original base \(U\) is zero. A chosen torus derivation \(E\) is therefore a current zero mode exactly when the finite linear system \(h_0s_j=Es_j\) is solvable on a generating space of \(U\). If \(Eb=mb\), then \(F=E+mD\) preserves the original conformal vector, fixes \(b\), and centralizes \(D\). Only this restricted conformal coefficient-derivation class needs innerness. Separability does not prove the finite system solvable, because the torus may move the embedded base.
+
+The [form-character calculation](../work/automorphism-form-character.md) also limits a finite-orbifold shortcut. For a cyclic automorphism with \(\chi(g)=\zeta^k\), the fixed algebra has contragredient module \((H^g)'\cong H^{(k)}\); it is self-contragredient exactly when \(\chi(g)=1\). Holomorphic twisted modularity forces this for involutions, so \(\chi|_T\) is twice an integral torus character. That character can still be nonzero. An explicit regular shifted-lattice example prevents using the cited unrestricted fixed-point self-duality implication outside CFT type without resolving its form-preservation issue. It is not a target counterexample. Neither this restriction nor the new current criterion supplies a universal common base or the remaining arithmetic transfer.
 
 ## Universal obstruction
 
@@ -943,6 +965,14 @@ Two stronger lifting requirements are now excluded. A local Virasoro-equivariant
 
 The full \(H_I\)-valued correction cannot change this quotient obstruction. Ordinary invariance under global Ward currents is weaker and remains open; this calculation does not prove its connecting class \(\beta_I\) nonzero. A possible global invariant must be allowed a nonzero successor derivative.
 
+The [formal translation argument](../work/global-translation-normalization.md) now constrains that weaker problem itself. The diagonalizable group scheme \(\mu_{3^r}\) acts through
+
+\[
+U_\lambda=\lambda^{L_0}\sum_{j\ge0}(\lambda-1)^jL_1^{(j)}
+\]
+
+and normalizes the full global \(I\)-current system. Its exact character-zero projector uses no division by three. It fixes the torsion vacuum and kills every correction with finite positive conformal support below \(3^r\). If all of \(h_0,h_1,h_2\) had finite support, averaging would make the uncorrected vacuum invariant modulo \(Q^3\), contradicting the nonzero stress coefficient \(-\nu\omega\). Thus every ordinary global invariant must have unbounded conformal support in at least one of its first three sewing coefficients, even with the full \(H_I\) allowed. Completed corrections evade this argument through an explicit higher-weight tail; neither their existence nor nonvanishing of \(\beta_I\) is proved.
+
 ## Nonvacuum origin and node defect
 
 The [origin sewing comparison](../work/origin-nonvacuum-sewing.md), with its [current differential](../work/origin-current-differential.md) and [relative chain](../work/origin-relative-chain.md), connects these modules to the proper-origin obstruction. Set \(I_\nu=A\cap\nu^{-1}U\). The vacuum-generated submodule of \(\mathcal Q_\nu\) is \(V_\nu=A/I_\nu\), and currents labelled in \(I_\nu\) annihilate it. Vacuum projection of their action on \(\mathcal Q_\nu/V_\nu\) is consequently a well-defined relative current cochain. Its value on the selected periodized chain is \(-Q^nd_n\), while the nonvacuum closure term remains. A residue chain map sends the old proper-origin \(H^1(\mathcal O_C)\) endpoint to a degree-zero state with coefficient one.
@@ -1052,7 +1082,24 @@ H_1\operatorname{Cone}(\iota)
 
 without assuming integral PBW or a higher Shapiro isomorphism. The remaining comparison defect is retained.
 
-The [Cauchy curvature calculation](../work/cauchy-product-curvature.md) identifies the selected \(\Gamma_n\) residual entirely with explicit unary divided-translation-null currents. It is zero in the paired-operator presentation; a labelled presentation still retains those known unary classes. Antisymmetric product classes add a scalar current with opposite actions at the two marks, but its coefficient lies in \(I_0\) and \(\nu I_0\subseteq R\), so its selected linking is zero. More generally the augmentation \(\alpha:K\to I_0\) is invisible to that linking. Thus this selected cycle does not supply a new binary cancellation. Genuine symmetric state-product classes, a state-dependent cyclic pairing, and its comparison with native derived sewing remain uncomputed; the ordinary Chevalley complex alone supplies no Connes operator.
+The [Cauchy curvature calculation](../work/cauchy-product-curvature.md) identifies the selected \(\Gamma_n\) residual entirely with explicit unary divided-translation-null currents. It is zero in the paired-operator presentation; a labelled presentation still retains those known unary classes. Antisymmetric product classes add a scalar current with opposite actions at the two marks, but its coefficient lies in \(I_0\) and \(\nu I_0\subseteq R\), so its selected linking is zero. More generally the augmentation \(\alpha:K\to I_0\) is invisible to that linking. Thus this selected cycle does not supply a new binary cancellation. The following construction now supplies genuine symmetric and cyclic state data, while retaining the native comparison defect.
+
+The [symmetric detector](../work/symmetric-cyclic-sewing.md), derived in [the conformal calculation](../work/symmetric-conformal-detector.md), uses the enveloping coalgebra to send an actual product relation to
+
+\[
+\Theta_K(r_{b,a})=b\otimes a+a\otimes b+c_0\mathbf1\otimes\mathbf1.
+\]
+
+For the conformal coevaluation its first-product contraction is exactly
+
+\[
+s\bigl(2nd_n-2(n-1)d_{n-1}+(n-2)d_{n-2}\bigr),
+\qquad s\omega\in I.
+\]
+
+The associated torsion functional is well-defined before current coinvariants, but has a computed Ward defect. No invariant class or arithmetic cancellation follows from this scalar alone. In contrast, the [cotangent construction](../work/cotangent-cyclic-tensor.md) gives the actual square-zero vertex algebra \(W=A\oplus\epsilon U\), its perfect hyperbolic pairing, and an integral cyclic three-input tensor \(\mathcal C\). The three placements of its single dual input form a free cyclic color orbit, so cyclic normalization requires no division by three. The ordered selected tensor has value \(\mathcal C(\sum_i\omega\otimes p_i\otimes\epsilon w_i)=nd_n\).
+
+The normalization retains a sharp arithmetic limitation: \(\xi\mathcal C\) is integral on the entire allowed domain with one dual input and one \(I\)-input exactly when \(\xi I\subseteq A\). The available \(\nu I\subseteq U\) is weaker. A torsion-valued version exists, but normalizing the conformal tensor to \(nd_n/12\) requires \(\mathcal C/12\); its descent is automatic from the existing denominator condition only when \(n\) is locally invertible. The even dyadic case retains an extra condition. An explicit integral local chiral residue homotopy compares the ordered product with its collision state, but preserves the selected value in that state. The [conformal product pairing](../work/conformal-product-pairing.md) further shows that the correct nodal coordinate transport removes the Ward defect while annihilating every product-kernel relation. A global main-point comparison, native cyclic sewing and control of the Shapiro defect are still needed.
 
 ## Critical channel beyond the fixed-mode criterion
 
@@ -1105,7 +1152,23 @@ This is an all-state field identity, with \(D_{-1}=T^{(4)}\) and \(D_0=\binom{L_
 B(v_4,v_4)=3n(4n+1)(6n+7)(12n+1)
 \]
 
-splits an actual \(R/4R\) summand in its weight-eight part, and the selected linking on that state has exact order four. The residue conformal theorem therefore neither identifies the characteristic-four coordinate action nor cancels the quarter-valued obstruction. These residue models exist for every target independently of the desired congruence.
+splits an actual \(R/4R\) summand in its weight-eight part, and the selected linking on that state has exact order four. The residue conformal theorem alone does not identify the characteristic-four coordinate action or cancel the quarter-valued obstruction. These residue models exist for every target independently of the desired congruence.
+
+The [characteristic-four construction](../work/dyadic-square-deformation.md) now supplies that action. The quotient \(\mathcal N_4=A/I_4\) descends through the square coordinate, despite the integral carries of square substitution: the ordinary derivatives vanish and twice the descended derivatives vanish. The new conformal vector is \(u_2\), with central parameter \(12n\) and half-central parameter \(6n\). Writing \(D_m=Q_{m,2}\) and \(\Gamma_m=Q_{m,4}\), the actual coordinate action gives
+
+\[
+2\Gamma_m=D_m^2+(m+1)D_{2m},\qquad
+2[v_4]=D_{-2}[u_2]-T^{(4)}[u_2].
+\]
+
+For odd \(n\), \(B(u_2,u_2)=18n(4n+1)\), so \([u_2]\) detects a nonzero second layer. Put \(K_4=\nu I_4/A\), \(K_2=2\nu I_2/A\), and \(J=I_2/(I_4+2A)\). There is an exact sequence
+
+\[
+0\longrightarrow K_2\longrightarrow K_4
+\xrightarrow{2}K_2\longrightarrow J\longrightarrow0.
+\]
+
+The pairing \(B/2\bmod2\) on \(J\) is perfect, and the line of \(u_2\) has unit norm. Thus the half-correction \(2\nu u_2+A\) has no quarter lift; this obstruction still injects into the cokernel after adjoining the full midpoint corrections. The two-stage invariant-lifting criterion and a Gram identity coupling this layer to \(A/I_2\) are explicit. They do not prove the selected quarter-phase zero.
 
 There is now a positive [dyadic state construction](../work/dyadic-state-channel.md#quadratic-and-quartic-conformal-translation) from those coordinate states. Ordinary mode words with odd denominators send \(\omega\) to \(T^{(l)}\omega\) for every \(0\le l\le7\); an actual degree-zero word fixes \(\omega\) and kills the vacuum. For odd \(n\), they yield an operator \(A_u^{[7]}\) sending \(\omega\) to
 
@@ -1205,4 +1268,4 @@ There is also a sharp [all-genus denominator obstruction](../work/factorization-
 
 ## Continuation
 
-The full objective remains unresolved. The selected scalar has an actual state representative, while integral circle boundaries retain the full normalized trace ambiguity. The intrinsic task is an ordinary global Ward invariant or a holomorphic cyclic cancellation; canonical successor horizontality is too strong, and the selected unary relative class supplies no new cancellation. Symmetric state products and the characteristic-four layer remain concrete unexplored data. The extension route now has two precise sufficient targets: a rational semisimple current lift or nonvanishing of the entire separating vacuum amplitude in a nonnegative holomorphic completion. A useful common base and relevant-prime transfer remain separate. Genuine finite ghost symmetries extract the coefficient but still need an insertion-specific arithmetic structure. Geometrically, compatibility of the Pfaffian filling state with its closing monodromy remains unproved. The [research status](../work/status.md) records these remaining constructions and source boundaries.
+The full objective remains unresolved. The selected scalar has an actual state representative, while integral circle boundaries retain the full normalized trace ambiguity. An ordinary global Ward correction must now control unbounded conformal tails; the symmetric and cyclic product constructions require a global comparison preserving their arithmetic normalization. The characteristic-four lifting obstruction is explicit but has not yielded the selected cancellation. On the extension route, a real-spectrum anomalous current is enough for a contradiction, and the monogenic low-weight case is excluded. General current lifting, genuinely complex charge directions, and a holomorphic restriction on the vanishing higher-genus vacuum section remain open. A useful common base and relevant-prime transfer are separate requirements. Genuine finite ghost symmetries still need an insertion-specific arithmetic structure. Geometrically, compatibility of the Pfaffian filling state with its closing monodromy remains unproved. The [research status](../work/status.md) records these remaining constructions and source boundaries.
