@@ -1,5 +1,7 @@
 # A higher detector and its current descendant
 
+**Continuation update, 2026-10-24.** The [socle-bosonization argument](socle-bosonization.md), combined with the established spectral-flow obstruction, now proves [CFT type of every standing holomorphic completion and its étale subextension](holomorphic-completion-cft.md). This supersedes the completion-vacuum gap mentioned below. The earlier calculations retain their stated scope; the new author proof has not received independent review, and Lin–Pei divisibility remains unresolved.
+
 Research date: 2026-10-23. The entry was reread for the continuation from `516ca1c`. This note advances the first higher-weight detector problem left by the [general weight-two theorem](maximal-torus-detector.md). It gives a canonical actual current with scalar anomaly from any minimal detector, and determines why the highest multiplication commutators cannot supply a current with nonzero socle character. It also identifies the exact failure of symmetry in the direct current-anchor product. These results do not establish real spectrum or exclude every higher detector. They are author deductions, without a separate review claim.
 
 ## Minimal detector

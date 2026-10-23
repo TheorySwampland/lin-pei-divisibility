@@ -1,5 +1,9 @@
 # The matrix weak-Hopf bridge
 
+**Continuation update, 2026-10-24.** The [socle-bosonization argument](socle-bosonization.md), combined with the established spectral-flow obstruction, now proves [CFT type of every standing holomorphic completion and its étale subextension](holomorphic-completion-cft.md). This supersedes the completion-vacuum gap mentioned below. The earlier calculations retain their stated scope; the new author proof has not received independent review, and Lin–Pei divisibility remains unresolved.
+
+The subsequent [separable-base descent note](separable-base-descent.md) studies the actual free-module envelope and the natural Morita and derived attempts to preserve this note's physical projector. It identifies exact multiplication and bimodule-splitting obstructions; a different separable-base realization remains open.
+
 Research date: 2026-10-23. This continuation from `516ca1c` reread the [entry](../ENTRY.md) in full and advances the matrix-action proposal in [The zero-weight fusion sector](zero-weight-algebra-sector.md). It gives an exact criterion for a connected pseudounitary weak Hopf algebra to act on a matrix algebra over a local algebra. It also constructs an actual multiplication-compatible bialgebroid action containing the physical Frobenius projector, and computes the obstruction to converting that action into a weak-Hopf action. These are author derivations, without a separate review. No unrestricted VOA vacuum theorem or Lin–Pei divisibility theorem follows yet.
 
 ## The physical datum

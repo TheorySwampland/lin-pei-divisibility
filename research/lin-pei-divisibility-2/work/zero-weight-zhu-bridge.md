@@ -1,5 +1,7 @@
 # The finite Zhu obstruction to ground-state generation
 
+**Continuation update, 2026-10-24.** The [socle-bosonization argument](socle-bosonization.md), combined with the established spectral-flow obstruction, now proves [CFT type of every standing holomorphic completion and its étale subextension](holomorphic-completion-cft.md). This supersedes the completion-vacuum gap mentioned below. The earlier calculations retain their stated scope; the new author proof has not received independent review, and Lin–Pei divisibility remains unresolved.
+
 Research date: 2026-10-23. This continuation from `516ca1c` reread the [entry](../ENTRY.md) in full. It gives a finite algebra formulation of two different missing steps in the [four-point generation route](zero-weight-monodromy-route.md). One quotient detects three-point blocks invisible on ground spaces; a separate summand detects positive-weight intermediate channels. Their descriptions are exact. Neither vanishing follows from the rationality input used here. The deductions below are author derivations, without a separate review.
 
 ## The finite algebra
@@ -201,3 +203,7 @@ The \(a_0x\) term can therefore be replaced by bimodule actions and terms of str
 This range is empty for a generator of weight at most two, but starts with \(a_1x\) for a weight-three generator. A global reduction using a chosen generating set must also justify the relevant module-spanning statement. Rational semisimplicity by itself supplies neither that missing reduction nor the fusion closure in (12).
 
 The finite target is consequently precise: control \(D_X\) to prove three-point ground detection, and control the positive intermediate summands \(K_{X,Y}\) to connect zero-central-character compression with the four-point degree obstruction. These source-based identifications do not yet prove either required vanishing in the unrestricted case.
+
+## Continuation
+
+The [actual-extension analysis](extension-ground-obstruction.md) shows why the constant block supplied by extension multiplication does not yet establish these vanishings. Its positive-grade OPE image is isotropic, and local induction discards actual zero-energy nonlocal modules whose dual pairs return to the local sector. The [induction note](zero-weight-induction-defect.md) computes the return multiplicity and a finite sufficient condition for its absence on the relevant support. Under the standing finite-symmetry theorem, universal \(K\)-vanishing is already equivalent to strict positivity, because fusion closure makes the zero-weight sector Tannakian.

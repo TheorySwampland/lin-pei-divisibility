@@ -1,5 +1,7 @@
 # A finite criterion on the conformal base
 
+**Continuation update, 2026-10-24.** The [socle-bosonization argument](socle-bosonization.md), combined with the established spectral-flow obstruction, now proves [CFT type of every standing holomorphic completion and its étale subextension](holomorphic-completion-cft.md). This supersedes the completion-vacuum gap mentioned below. The earlier calculations retain their stated scope; the new author proof has not received independent review, and Lin–Pei divisibility remains unresolved.
+
 Research date: 2026-10-23. This continuation from `516ca1c` reread the [entry](../ENTRY.md) in full. It uses the accepted [weight-two detector theorem](maximal-torus-detector.md) and develops the positive-base route through finite Zhu data and a multiplication-compatible operator action. The main new sufficient condition is a finite invariant calculation in the original base's \(C_2\)-algebra. No low-weight generation condition on the completion is required. The unrestricted completion theorem and Lin–Pei divisibility remain open. These are author derivations, without a separate review.
 
 ## The new base criterion
@@ -134,3 +136,7 @@ The same note proves an exact eligibility criterion for a genuine connected pseu
 The new positive conclusion is the base criterion (3), together with the weaker split-vacuum exclusion in (8). A non-CFT completion would require an additional invariant in the finite quotient (2), a split low vacuum summand in a nonvacuum top, and a higher base-current singlet detector. These conditions narrow the remaining actual VOA data without assuming global monodromy unitarity.
 
 The finite Zhu bridge does not yet prove generic ground-state generation, and the explicit bialgebroid action does not convert to a weak-Hopf action over a separable base. Establishing one of these missing physical compatibilities, or excluding the remaining invariant detector, is still needed for the unrestricted conclusion.
+
+## Continuation
+
+The [actual-extension continuation](extension-ground-obstruction.md) sharpens the higher detector to a first even Virasoro-primary vacuum-channel coefficient of weight at least four, with a primary dual detector and a necessary additional degree-one module direction. It also computes the nonlocal ground channels discarded by local induction and their positive return multiplicity, and excludes the natural envelope, corner, and derived attempts to transfer the physical projector to a separable base. These are further restrictions on the surviving non-CFT alternative, not an unrestricted exclusion.

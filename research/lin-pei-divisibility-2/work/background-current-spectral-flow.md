@@ -1,5 +1,7 @@
 # Background current and spectral flow
 
+**Continuation update, 2026-10-24.** The [socle-bosonization argument](socle-bosonization.md), combined with the established spectral-flow obstruction, now proves [CFT type of every standing holomorphic completion and its étale subextension](holomorphic-completion-cft.md). This supersedes the completion-vacuum gap mentioned below. The earlier calculations retain their stated scope; the new author proof has not received independent review, and Lin–Pei divisibility remains unresolved.
+
 Research date: 2026-10-23. This note gives a conditional obstruction for the holomorphic completion in [the completion reduction](adjoint-core-sewing.md). It does not prove that the required current can always be chosen. The entry was read in full; no CFT-type theorem is used in the obstruction below. The calculations and the charge-growth argument are author deductions, with precise construction and modular-invariance inputs identified below.
 
 ## Conditional obstruction

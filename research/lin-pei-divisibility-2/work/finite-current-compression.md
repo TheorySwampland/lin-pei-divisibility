@@ -1,5 +1,7 @@
 # Finite state compression and the cost of an outer derivation
 
+**Continuation update, 2026-10-24.** The [socle-bosonization argument](socle-bosonization.md), combined with the established spectral-flow obstruction, now proves [CFT type of every standing holomorphic completion and its étale subextension](holomorphic-completion-cft.md). This supersedes the completion-vacuum gap mentioned below. The earlier calculations retain their stated scope; the new author proof has not received independent review, and Lin–Pei divisibility remains unresolved.
+
 Research date: 2026-10-23. The [entry](../ENTRY.md) was reread in full for the continuation from `516ca1c`. This note proves that a conformal derivation with a finite zero-mode representative is a weight-one current, without assuming that the vacuum space is one-dimensional. It also gives a quantitative finite approximation criterion: an outer derivation must require representative weight growing at least linearly with the grade through which it is represented. The [canonical charge torus](joint-current-charge.md) supplies a specific derivation to which this alternative applies. These are author derivations, not independently reviewed results.
 
 ## Setting

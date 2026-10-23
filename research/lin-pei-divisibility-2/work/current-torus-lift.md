@@ -1,5 +1,7 @@
 # Current image and torus lifting
 
+**Continuation update, 2026-10-24.** The [socle-bosonization argument](socle-bosonization.md), combined with the established spectral-flow obstruction, now proves [CFT type of every standing holomorphic completion and its étale subextension](holomorphic-completion-cft.md). This supersedes the completion-vacuum gap mentioned below. The earlier calculations retain their stated scope; the new author proof has not received independent review, and Lin–Pei divisibility remains unresolved.
+
 Research date: 2026-10-23. This note isolates the algebraic-group step needed after the [critical conformal deformation](holomorphic-vacuum-regularity.md#the-socle-current-and-its-missing-limit). It proves that a rational semisimple conformal derivation with nonzero socle character exists, and states exactly what is needed to represent it by a weight-one current. The current representation is not proved. A finite-dimensional obstruction model shows that equivariance, the Frobenius pairing and Jordan closure alone do not supply it. The entry was read in full; no family divisibility scan or independent audit is undertaken.
 
 ## Setup

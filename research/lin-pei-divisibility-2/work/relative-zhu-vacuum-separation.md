@@ -1,5 +1,7 @@
 # Relative separation of the vacuum Zhu block
 
+**Continuation update, 2026-10-24.** The [socle-bosonization argument](socle-bosonization.md), combined with the established spectral-flow obstruction, now proves [CFT type of every standing holomorphic completion and its étale subextension](holomorphic-completion-cft.md). This supersedes the completion-vacuum gap mentioned below. The earlier calculations retain their stated scope; the new author proof has not received independent review, and Lin–Pei divisibility remains unresolved.
+
 Research date: 2026-10-23. This continuation from commit 516ca1c reread the [entry](../ENTRY.md). It uses the accepted [maximal-torus detector theorem](maximal-torus-detector.md), which makes every weight-two zero mode preserve the radical of the prospective holomorphic vacuum algebra. The new conclusion is relative to the original CFT-type base: a non-CFT completion would force a split copy of the vacuum character in the low-weight restriction of a nonvacuum zero-weight Zhu top. A finite invariant quotient of the base's \(C_2\)-algebra gives a sufficient condition excluding this. No generation condition on the completion is imposed. These are author derivations, without a separate review pass.
 
 ## The zero-energy algebra of the base

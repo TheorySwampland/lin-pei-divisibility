@@ -1,5 +1,7 @@
 # Holomorphic completion and separating sewing
 
+**Continuation update, 2026-10-24.** The [socle-bosonization argument](socle-bosonization.md), combined with the established spectral-flow obstruction, now proves [CFT type of every standing holomorphic completion and its étale subextension](holomorphic-completion-cft.md). This supersedes the completion-vacuum gap mentioned below. The earlier calculations retain their stated scope; the new author proof has not received independent review, and Lin–Pei divisibility remains unresolved.
+
 Research date: 2026-10-23. The [entry](../ENTRY.md) was reread in full for this continuation from `c26422d`. There is a universal completion of every connected étale extension to a simple nonnegative holomorphic extension over the same base. This reduces the remaining CFT-type question to those completions. The genus-two calculation below detects the non-CFT alternative by a vanishing separating-boundary coefficient, but does not exclude it. Finite-group and nilpotent closures have exact support restrictions and cannot replace the general completion. These are author deductions; no separate independent review is claimed. Lin–Pei divisibility remains unresolved.
 
 ## Completion over the given base

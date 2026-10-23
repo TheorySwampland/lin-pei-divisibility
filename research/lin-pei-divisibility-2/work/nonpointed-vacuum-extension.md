@@ -1,5 +1,7 @@
 # The physical symmetry condition for a nonpointed extension
 
+**Continuation update, 2026-10-24.** The [socle-bosonization argument](socle-bosonization.md), combined with the established spectral-flow obstruction, now proves [CFT type of every standing holomorphic completion and its étale subextension](holomorphic-completion-cft.md). This supersedes the completion-vacuum gap mentioned below. The earlier calculations retain their stated scope; the new author proof has not received independent review, and Lin–Pei divisibility remains unresolved.
+
 Research date: 2026-10-23. The [entry](../ENTRY.md) was reread in full for this continuation from `b067955`. This note identifies a precise sufficient weak-Hopf action and proves that several weaker substitutes do not establish the required weight-zero conclusion. It does not prove the general extension theorem or Lin–Pei divisibility. The [finite-group-double result](extension-vacuum-positivity.md) is retained without a new audit.
 
 ## Extension setting

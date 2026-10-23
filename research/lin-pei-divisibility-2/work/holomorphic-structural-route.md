@@ -138,6 +138,8 @@ A route based on these constructions must therefore do at least one of the follo
 
 ## Nonpointed extension qualification
 
+The subsequent [nonunitary rectangular-transfer theorem](nonunitary-rectangular-transfer.md), using the author [completion CFT-type result](holomorphic-completion-cft.md), removes the zero-weight-support condition (12) below over an already supplied conformal base. The following paragraph records the earlier qualification; the actual-base, paired integral modular-lattice, and endpoint-value premises remain in the strengthened theorem.
+
 The supplied unitary correspondence constructs all the paired endpoints in the rectangular relation. There is a direct algebraic replacement under an explicit finite grading condition. Suppose a strongly rational conformal base \(U\) inside a target has a ribbon equivalence
 
 \[

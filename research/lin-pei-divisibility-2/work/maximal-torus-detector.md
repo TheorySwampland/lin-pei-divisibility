@@ -1,5 +1,7 @@
 # Every weight-two detector produces an anomalous current
 
+**Continuation update, 2026-10-24.** The [socle-bosonization argument](socle-bosonization.md), combined with the established spectral-flow obstruction, now proves [CFT type of every standing holomorphic completion and its étale subextension](holomorphic-completion-cft.md). This supersedes the completion-vacuum gap mentioned below. The earlier calculations retain their stated scope; the new author proof has not received independent review, and Lin–Pei divisibility remains unresolved.
+
 Research date: 2026-10-23. The entry was reread for the continuation from `5238d08`. This note removes the geometric restriction on the detected tangent direction. A maximal torus of a finite algebraic group acting on \(H_0\oplus H_1\oplus H_2\) puts the relevant current anchors into a common triangular form. A trace identity then forces a detected idempotent for their symmetric product. This is an actual state of the VOA, so the [principal-current normalization](current-principal-normalization.md) applies on every grade. No freeness, bound on embedding dimension, multiplicity-free action, or algebraicity of the current image is assumed. The remaining hypothesis for the resulting CFT-type criterion is the existence of a weight-two detector, for example from low-weight Zhu generation. The deduction is new author work and is not presented as separately reviewed.
 
 ## Statement
