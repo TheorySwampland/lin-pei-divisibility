@@ -1,6 +1,6 @@
 # Lin–Pei divisibility: research result
 
-Checkpoint: 2026-10-23, after the fourteenth research batch. **The specified universal proposition remains unresolved.** On the conformal-line branch, the three-primary rescaled pairing ideal now has ordinary-state representatives covering all descendants. The proper-node defect has an exact two-smoothing extension, a normalized degree-two scalar dual, and an actual two-node current relation. The normalized torus trace gives an explicit invariant in a larger module but has an unavoidable low-weight obstruction to the required descent. A separate structural calculation determines the exact prime cost of every path through one pointed conformal base, including tensor stabilization. The required holomorphic cancellation is unproved, and no counterexample satisfying the complete hypotheses has been constructed. The new derivations have not received an independent proof review.
+Checkpoint: 2026-10-23, after the fifteenth research batch. **The specified universal proposition remains unresolved.** An explicit integral residue recursion now represents every finite balanced ordinary mode word by a state on any fixed range of grades, at both primes. A dyadic conformal channel retains the full quarter normalization on the first eight primary translation levels. The node coefficient resolution now maps to actual Ward chains, with regular homotopies filling the nonresonant degree-two obstruction cycles at three. A larger actual correction module removes the midpoint restriction from the selected invariants problem. A separate finite-symmetry argument gives strict positivity and CFT-type extension results over finite-group-double bases, without VOA unitarity. The required holomorphic cancellation is unproved, and no counterexample satisfying the complete hypotheses has been constructed. The new derivations, including the separate cyclic positivity argument, have not received an independent proof review.
 
 Research has resumed at Owner's request and the full objective remains active.
 
@@ -94,7 +94,13 @@ There is also a result covering the full nonunitary scope. If \(A\hookrightarrow
 
 Thus its canonical categorical dimensions are positive Frobenius–Perron dimensions. The [proof](../work/nonunitary-extension.md) combines the rank-one extension modular invariant with the unique positive minimal column of the modular matrix; it allows a degenerate lowest conformal weight and does not assume unitarity.
 
-Consequently, a full rational tensor base cannot contain a factor with a negative-weight irreducible module or a nonpseudounitary category. Abstract mirror categories and their canonical Lagrangian algebra do not supply an eligible holomorphic CFT-type extension in that situation. This constrains a general counterexample strategy, but does not promote categorical positivity to a positive Hermitian structure on the VOA. Nonvacuum modules of weight zero outside the extension are not excluded.
+Consequently, a full rational tensor base cannot contain a factor with a negative-weight irreducible module or a nonpseudounitary category. Abstract mirror categories and their canonical Lagrangian algebra do not supply an eligible holomorphic CFT-type extension in that situation. This constrains a general counterexample strategy, but does not promote categorical positivity to a positive Hermitian structure on the VOA. For a general base, nonvacuum modules of weight zero outside the extension are not excluded.
+
+The new [finite-symmetry argument](../work/extension-vacuum-positivity.md) gives a stronger conclusion for a specified class. A simple nonnegative conformal extension with an actual finite automorphism group fixing a strongly rational CFT-type base has one-dimensional weight zero: averaging supplies a normalized invariant form and annihilates the nilradical of the weight-zero algebra, while simplicity excludes its nontrivial idempotents. For a pointed conformal base, a hypothetical nonvacuum weight-zero module would lie in an isotropic cyclic subgroup. The inherited actual isotropic extension and this lemma give a contradiction. Thus every nonvacuum simple module of that pointed base has strictly positive weight.
+
+Applied to cyclic fixed-point algebras, this derives strict positivity of every nontrivial twisted module of a strongly rational holomorphic CFT-type VOA. This is an author argument for the separate conjecture stated by Möller in 2018, using the inherited extension theorem; it is not attributed to the weaker published nonnegativity result, and remains subject to review.
+
+For an actual conformal base with ribbon category \(\mathcal Z(\operatorname{Vec}_G^\omega)\), its electric algebra reconstructs to a holomorphic CFT-type VOA \(W\) with \(W^G=U\). The preceding cyclic conclusion and the twisted-sector occurrence theorem make every nonvacuum \(U\)-module positive. Consequently every connected étale trivial-twist extension over this base is CFT type, and Lagrangian endpoints are holomorphic. This removes the earlier zero-weight-support condition over these nonpointed bases without assuming unitarity. General nonpointed categories and construction of a suitable common base for an arbitrary target remain open; the rectangular relation still retains its integral modular-lattice premise.
 
 ## Universal obstruction
 
@@ -372,7 +378,9 @@ The [higher-Zhu analysis](../work/higher-zhu-relative-trace.md) makes the enlarg
 
 The source's completed native-algebra theorem has a material scope qualification: despite its broad abstract, Griffin invokes invertibility of two in the ancillary Lie construction. This report uses that identification at three. At two, the enlarged presentation is retained as a module, without asserting its associativity or equality with that completed quotient. At both primes its physical zero-mode image is nevertheless a finite free associative order, and its kernel is exactly the presentation's torsion. Exact transition sequences retain the resulting torsion and congruence gluing.
 
-The physical creation and annihilation calculation gives another concrete object at both primes. The annihilation lattice in \(M_N^*\) is exactly \(B(M_N,-)\), so the trace ideal of the corresponding transition algebra is \(B(M_N,M_N)\subseteq R\). A native cocenter contraction, in its stated source scope, retains the marked value \(N\dim V_N\); the physical contraction exists independently at both primes. Lifting the selected rational coevaluation to its integral cocenter requires \(N\dim V_N/12\) to lie in this pairing ideal, an unproved and potentially stronger condition. The full balanced-mode order contains the first divided-energy polynomials \(\binom H2,\binom H3\); identifying it with the state-zero-mode order at two is not silently assumed.
+The physical creation and annihilation calculation gives another concrete object at both primes. The annihilation lattice in \(M_N^*\) is exactly \(B(M_N,-)\), so the trace ideal of the corresponding transition algebra is \(B(M_N,M_N)\subseteq R\). A native cocenter contraction, in its stated source scope, retains the marked value \(N\dim V_N\); the physical contraction exists independently at both primes. Lifting the selected rational coevaluation to its integral cocenter requires \(N\dim V_N/12\) to lie in this pairing ideal, an unproved and potentially stronger condition.
+
+The [direct integral composition theorem](../work/dyadic-state-channel.md#integral-composition-on-every-old-grade) now proves \(B_N^{\mathrm{mode}}=B_N\) at both primes. Generalized Zhu residues with integer coefficients realize each successive mode composition simultaneously on every grade through \(N\), including words passing through higher intermediate grades. If a word passes through a negative grade on the maximal input, it is zero on the whole range. The recursion produces an actual finite integral state. This places the previously constructed \(\binom H2,\binom H3\) in the state order at two as well as three. It concerns finite physical images; native associativity at two and general ordinary realization of divided coordinate distributions are not inferred.
 
 The [critical state construction](../work/critical-transition-state.md) now removes the state-realization gap for this particular rank-one ideal. For \(u,v\in M_N\), the finite integral state
 
@@ -827,7 +835,15 @@ B(\overline{\widetilde S_n},h_n)
 =-\nu d_n\pmod S.
 \]
 
-Thus invariance alone does not annihilate the selected value. Under the weaker original premise, the additional quotient action is retained rather than applying that midpoint-only connecting sequence unchanged.
+Thus invariance alone does not annihilate the selected value. The midpoint-only sequence cannot be used unchanged under the weaker premise.
+
+The [original-row invariant construction](../work/original-row-invariant.md) supplies the required replacement. Put \(I=A\cap\nu^{-1}U\), \(D=A\cap\nu^{-1}L\), and
+
+\[
+H_I=(\nu I+L)/A=((\nu A+L)\cap U)/A.
+\]
+
+The actual sequence \(0\to H_I\to\mathcal E_\nu\to A/I\to0\) is linking-dual to \(0\to A/I\to\mathcal Q_\nu\to\mathcal Q_\nu/(A/I)\to0\). Its added correction over \(L/A\) is \(I/D\), uniformly killed by the denominator of \(\nu\). Currents labelled in \(I\) annihilate the quotient. Under the original premise \(A_n\subseteq I_n\), all selected currents therefore define a genuine invariants connecting class \(\beta_I\) with coefficients in \(H_I\). Moreover \((A/I)_n=0\), so the finite selected complexes have the same degree-one carrier and an exact connecting criterion: the vacuum functional must annihilate the intersection of the vacuum-generated submodule with the actual boundary image. The displayed nonvacuum equation remains, now with \(h_r\in H_I\). Neither this criterion nor its selected pairing is proved to vanish.
 
 There is also a sharp scalar extension criterion. If \(\Delta_n\) generates \(\operatorname{Ann}(U_n/L_n)\), the original linking trace extends to the midpoint order after an integral coboundary correction exactly when \(\Delta_n\nu d_n\in S\). Extension to the full dual order would require \(\nu d_n\in S\) itself. This describes the remaining relation; it does not supply the desired vanishing.
 
@@ -864,6 +880,25 @@ It is finite free of rank \(\binom{D+2}{3}\) over \(S\), and both the full modul
 
 An integral polynomial bubble current now provides the corresponding two-node field relation. Its two terms are typed maps from the vertex order \(A\) into its dual \(U\), and their signed sum is \(d_n\) times the inclusion. On vacuum input, one node term vanishes and the other retains \(d_n[\mathbf1]\). Thus the missing comparison is a derived sewing map controlling this nonvacuum endpoint and its degree-two scalar dual; the coefficient resolution and field identity alone do not cancel it.
 
+The [derived node map](../work/derived-node-comparison.md) now takes the finite jet presentation through degree one into an actual regular-current Chevalley complex. Tensoring it with the two-smoothing Čech complex gives a strict bicomplex map. The obstruction to its degree-two extension is represented by the explicit regular current cycles
+
+\[
+\tau_s=[P_\alpha(a^{D-s}b^{s+1}x^{h-s-2}(x-1)^{D+1});\mathscr R_w(1)],
+\qquad 0\le s<D.
+\]
+
+Here \(P_\alpha\) denotes the Laurent-coefficient mode sum and \(\mathscr R_w\) the actual right module field. [Regular Virasoro homotopies](../work/taylor-tail-current.md) give primitives for \(2(h-s-1)\tau_s\). At three all indices with \(s\not\equiv h-1\pmod3\) are filled. At two an odd coefficient gives order dividing two, not a primitive. The residue index \(s=h-1\) remains. Opposite Euler transport retains all nonprimary terms and preserves resonance; its canonical sum telescopes rather than yielding divisibility.
+
+The canonical resonant cycle has two equal, explicitly normalized node endpoints. Their vacuum evaluations are \(a^n\Lambda_n(b)\), where
+
+\[
+\Lambda_n(b)=\sum_{\ell=0}^{n-1}b^{n-\ell}(b-1)^\ell
+\operatorname{Tr}_{A_n}(T^{(\ell)}L_1^{(\ell)}),
+\qquad \Lambda_n(1)=d_n.
+\]
+
+The last equality is a finite polynomial identity. The actual scalar Ward correction is still required: filling the remaining resolution cycles alone would not make the vacuum evaluation a cocycle. No identification of the resonant current class with \(\beta_I\) is asserted.
+
 ## Critical channel beyond the fixed-mode criterion
 
 The [nonvacuum relation calculation](../work/nonvacuum-relation-descent.md) first makes the degree-nine criterion a finite connecting-map problem. With \(P=M\cap\operatorname{Vir}_K\), the exact sequence of two-term \((-2)\)-mode complexes gives a connecting map whose image contains the split class \([T^{(3)}(L_{-2}^3\mathbf1/3)]\) precisely when that state becomes a boundary in \(M\). But on the branch \(V_2=K\omega\), \(3\nmid n\), every admissible model has \(M_2=R\omega\), and the state has unit norm while every \((-2)\)-product pairs into \(3R\). It can never be such a boundary. The already accepted nonempty target branch therefore excludes a universal existence theorem for this proposed good model.
@@ -899,6 +934,14 @@ This forces an injection of \((R/3R)^{d_n^2}\) into the presentation-torsion tra
 
 At two, [quartic vacuum model](../work/quartic-vacuum-model.md) provides the corresponding scope correction. The pure vacuum coordinate lattice has \(Z_2=R\omega\): the zero mode of \(a\omega\) on its nonzero grades two and three forces both \(2a\) and \(3a\) to be integral. Thus every target admits \(Z+4^sM\), with \(\omega/4\) in its dual and the previously constructed fourth-power quotient, independently of \(d_n\). All second coordinate coefficients \((L_m^2+(m+1)L_{2m})/2\) are zero there by an integral normal-ordering comparison with the modes of \(u_2\). For odd \(n\), these allowed models exhibit the unit-norm \(v_4\) and infinite fixed-mode torsion regardless of divisibility. No conformal-vector reconstruction from \(v_4\) is asserted.
 
+There is now a positive [dyadic state construction](../work/dyadic-state-channel.md#quadratic-and-quartic-conformal-translation) from those coordinate states. Ordinary mode words with odd denominators send \(\omega\) to \(T^{(l)}\omega\) for every \(0\le l\le7\); an actual degree-zero word fixes \(\omega\) and kills the vacuum. For odd \(n\), they yield an operator \(A_u^{[7]}\) sending \(\omega\) to
+
+\[
+C_7u=\frac1n\sum_{j=0}^7(-1)^jT^{(j)}(u_{j+1}\omega).
+\]
+
+Its adjoint composition has critical action \(C_7uB(C_7v,-)/(12n)\) and vanishes on every earlier grade. The new integral compression gives an actual state representative at two, retaining the full quarter normalization. The coverage is exact: \(M_n=C_7M_n+\sum_{j\ge8}T^{(j)}M_{n-j}\), without asserting an integral direct sum. On the first eight translates of a Virasoro primary, \(C_7\) is the identity; on its eighth translate it has the stated multiple-eight coefficient, and it kills later translates. Higher descendant channels and the selected trace relation remain unconstructed.
+
 ## An actual OPE limitation
 
 The [square-zero construction](../work/square-zero-ope-model.md) strengthens the earlier analytic witness. For every \(n\), the positive Virasoro direct sum realizing \(j^n+1\) is the underlying graded space of an actual split conformal vertex algebra
@@ -922,4 +965,4 @@ There is also a sharp [all-genus denominator obstruction](../work/factorization-
 
 ## Continuation
 
-The full objective remains unresolved. The strongest next construction is a derived sewing comparison linking the normalized degree-two node class to the actual two-node field relation, with control of its surviving nonvacuum endpoint. An intrinsic torsion Ward correction remains another possibility; scalar renormalization of the ordinary trace cannot supply it universally. At three on the conformal-line branch, the descendant gap is closed and the remaining arithmetic problem is the selected scalar class in the actual state order. A structural transfer route must change the relevant primary support through a new base, a relevant-prime relation, or a suitable nonpointed construction. Geometrically, compatibility of the Pfaffian filling state with its closing monodromy is still unproved. The [research status](../work/status.md) records the remaining constructions and source boundaries.
+The full objective remains unresolved. The strongest next construction is a comparison controlling the explicit resonant node cycles together with the original-row invariant class \(\beta_I\) and its nonvacuum pairing. Nonresonant resolution chains now have actual primitives, but the normalized scalar evaluation is not yet a Ward cocycle. The physical state/mode gap is closed at both primes; the dyadic channel still lacks higher Hasse descendants and a selected scalar cancellation. The finite-group-double extension argument removes one nonunitary endpoint restriction, while a useful common base or relevant-prime transfer remains missing. Geometrically, compatibility of the Pfaffian filling state with its closing monodromy is still unproved. The [research status](../work/status.md) records the remaining constructions and source boundaries.
