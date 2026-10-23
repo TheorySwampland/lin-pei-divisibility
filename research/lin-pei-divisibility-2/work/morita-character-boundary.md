@@ -50,3 +50,30 @@ This distinction matches the scope of Douglas–Henriques' proposal: their §§1
 Therefore full dualizability or \(\mu=1\) cannot simply be composed with a multiplicative Morita invariant to produce (1). A successful bridge must retain additional data on which the character depends and must explain its behavior under defects. The [spectral-projection obstruction](secondary-net-index.md#evaluation-defect-obstruction) gives a separate concrete reason why the critical eigenspace cannot be inserted into an ordinary sector-intertwiner diagram without such a construction.
 
 The lattice VOA in the proof is a witness against the proposed functor, not a counterexample to Lin–Pei. Its divisibility is already established in the inherited research. No new family verification is involved.
+
+## Doubled modular functor
+
+The source check of 2026-10-23 adds a precise boundary for a newer construction. [Müller–Woike, arXiv:2608.28579v2, Corollary 5.17](https://arxiv.org/pdf/2608.28579v2) identifies the closed-surface value of their modular functor with the endomorphism algebra of the algebraic-geometric conformal-block space. Corollary 5.14 recovers its simple module with a projective mapping-class action. Their §8 supplies a categorical Higman map and an annular trace pairing; Proposition 8.10 states the ordinary symmetric-Frobenius semisimplicity criterion over an algebraically closed field of characteristic zero. These statements do not supply an integral model at two or three.
+
+The following limitation is an elementary inference from the endomorphism description. For a representation \(W\) of a group \(\Gamma\) and any one-dimensional representation \(\chi\), the canonical map
+
+\[
+\operatorname{End}(W\otimes\chi)
+\cong\operatorname{End}(W)
+\tag{3}
+\]
+
+is an isomorphism of \(\Gamma\)-algebras. Indeed, conjugation by \(\rho_W(g)\chi(g)\) cancels the two scalar factors. The same assertion holds for a vector bundle tensored with a line local system, including the induced endomorphism connection. Thus reconstructing the simple module from its matrix algebra retains the projective representation but does not fix the missing scalar lift.
+
+For a holomorphic target the modular category is \(\mathrm{Vec}\), and each closed-surface block is a line. Its endomorphism algebra is canonically the scalar algebra, with trivial conjugation action. The doubled construction therefore supplies no additional scalar test for the selected order-three or order-four character phase. In particular, the existence of the doubled modular functor or its annular nondegeneracy cannot identify the character-carrying boundary needed above. A marked vector, scalar lift, connection or other additional datum might do so, but must be constructed and compared with the actual VOA grading.
+
+There is also a direct normalization check on a proposed use of the Higman map. In the matrix algebra \(M_d(F)\), use the Frobenius functional \(\lambda(A)=\operatorname{Tr}(A)\). The matrix units and their transposes are dual, so
+
+\[
+H(A)=\sum_{i,j}E_{ij}AE_{ji}
+=\operatorname{Tr}(A)I_d,
+\qquad H(I_d)=dI_d.
+\tag{4}
+\]
+
+The center–cocenter map is an isomorphism: the cocenter generator is the class of \(E_{11}\), which maps to \(I_d\). The class of the identity is \(d[E_{11}]\); nondegeneracy imposes no divisibility on \(d\). This computation already works integrally for a full matrix order. Applying a comparable construction to the actual critical order would additionally require an integral perfect Frobenius pairing and a comparison preserving the selected identity class. Neither follows from its generic matrix algebra or from the cited characteristic-zero theorem. This does not exclude a more selective integral trace construction.
