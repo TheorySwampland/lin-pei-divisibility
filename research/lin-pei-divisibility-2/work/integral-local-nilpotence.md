@@ -1,0 +1,185 @@
+# Integral local nilpotence
+
+Research date: 2026-10-25. The [entry](../ENTRY.md) and current next step were read in full. In the selected full coordinate hull, every fixed positive coordinate class is nilpotent in the **integral** full \(C_2\)-quotient. The same is true of every positive-degree class. Consequently every finitely generated subalgebra of that quotient is finite over the coefficient DVR, even for the actual minimal hull whose special-fiber quotient is infinite.
+
+Thus every finite set of positive-weight states in the bad hull has literal monic power relations with actual integral \(C_2\)-witnesses. Such finite witness sets do not themselves establish cofiniteness. In this setting the remaining condition is exactly finite ordinary strong generation of the full coordinate hull.
+
+## Actual setting
+
+Let \(R\) be the characteristic-zero DVR of the [coordinate-tower construction](coordinate-frobenius-tower.md), with uniformizer \(\pi\), fraction field \(K\), residue characteristic \(p\), and \(e=v_\pi(p)\). Use its selected integral model and minimal full coordinate hull \(H\). In particular, \(H_0=R\mathbf1\), the generic VOA is \(C_2\)-cofinite, and the nonconformal generator classes \(y_i\) satisfy integral relations \(y_i^{L_i}=0\).
+
+Write
+
+\[
+A=H/C_2(H),\qquad
+C_2(H)=\operatorname{span}_R
+\{a_{-j}b:a,b\in H,\ j\ge2\}.
+\tag{1}
+\]
+
+The accepted coordinate theorem supplies a graded algebra surjection
+
+\[
+\Gamma_R(x)[y_1,\ldots,y_s]/
+(y_1^{L_1},\ldots,y_s^{L_s})
+\twoheadrightarrow A.
+\tag{2}
+\]
+
+Let \(\gamma_m\in A_{2m}\) be the image of \(x^{[m]}\), with \(\gamma_0=1\). These are classes of the actual coordinate states \(q_m\in H\). Their integral multiplication is
+
+\[
+\gamma_a\gamma_b
+=\binom{a+b}{a}\gamma_{a+b}.
+\tag{3}
+\]
+
+No injectivity of (2) is assumed.
+
+## Each coordinate class is integrally nilpotent
+
+Fix \(m\ge1\). Generic \(C_2\)-cofiniteness and positive degree imply that some power of \(\gamma_m\) vanishes after inverting \(\pi\). Thus there are integers \(k\ge1\) and \(a\ge0\) with the actual integral relation
+
+\[
+\pi^a\gamma_m^k=0\quad\text{in }A.
+\tag{4}
+\]
+
+For example, if the generic quotient has no weights above \(B_K\), one may first take any \(k\) with \(2mk>B_K\). Relation (4) follows from the definition of localization and uses a finite torsion exponent for this one class.
+
+Iterating (3) gives, for every \(N\ge1\),
+
+\[
+\gamma_m^N
+=c_{m,N}\gamma_{mN},
+\qquad
+c_{m,N}=\frac{(mN)!}{(m!)^N}\in\mathbb Z.
+\tag{5}
+\]
+
+Take \(N=p^r\). If \(s_p(m)\) denotes the sum of the base-\(p\) digits of \(m\), the factorial valuation formula gives
+
+\[
+v_\pi(c_{m,p^r})
+=e\,\frac{s_p(m)(p^r-1)}{p-1}.
+\tag{6}
+\]
+
+Indeed, \(s_p(mp^r)=s_p(m)\); substituting
+\(v_p(n!)=(n-s_p(n))/(p-1)\) in (5) proves (6). Since \(m>0\), the right side tends to infinity.
+
+Choose \(r\) such that (6) is at least \(a\). Then \(c_{m,p^r}=\pi^a d\) for an actual scalar \(d\in R\). Multiplying (4) by \(d\gamma_{mp^r}\) yields
+
+\[
+\boxed{
+\gamma_m^{\,k+p^r}
+=\gamma_m^k c_{m,p^r}\gamma_{mp^r}
+=0.
+}
+\tag{7}
+\]
+
+This is a monic integral nilpotence relation. Only the integer coefficient in (5) was factored by \(\pi^a\); no state, quotient class, or \(C_2\)-boundary was divided by \(\pi\).
+
+Equivalently, the corresponding normally ordered power of \(q_m\), with any fixed bracketing, has a finite expression as an actual sum of negative products in \(C_2(H)\). The quotient multiplication and its integral associator identities provide these literal witnesses. The conclusion includes \(\gamma_1=[\omega]\), and holds at every residue prime.
+
+## Every positive class and finite algebra are controlled
+
+Each \(y_i\) in (2) is already integrally nilpotent. Every element of positive degree in \(A\) is the image of a polynomial involving only finitely many of the positive-degree variables \(\gamma_m,y_i\). These commute and are individually nilpotent by (7).
+
+If \(z_1,\ldots,z_t\) are commuting elements with \(z_j^{n_j}=0\), then
+
+\[
+(z_1,\ldots,z_t)^{\,1+\sum_j(n_j-1)}=0.
+\tag{8}
+\]
+
+This follows by counting factors in a monomial. Therefore
+
+\[
+\boxed{\text{Every element of }A_{>0}\text{ is nilpotent over }R.}
+\tag{9}
+\]
+
+The assertion also holds for finite sums of different positive degrees. Since \(A_0=R\) and \(R\) is reduced, the nilradical is exactly \(A_{>0}\), so \(A_{\mathrm{red}}\cong R\).
+
+More generally, take any finitely many elements \(a_1,\ldots,a_t\in A\), and subtract their degree-zero parts. The resulting elements \(z_j\in A_{>0}\) have finite nilpotence orders. Their algebra is spanned over \(R\) by the bounded monomials
+
+\[
+z_1^{b_1}\cdots z_t^{b_t},
+\qquad0\le b_j<n_j.
+\tag{10}
+\]
+
+Hence
+
+\[
+\boxed{
+\text{Every finitely generated }R\text{-subalgebra of }A
+\text{ is a finite }R\text{-module}.
+}
+\tag{11}
+\]
+
+This local finiteness statement supplies no uniform bound as the finite set varies.
+
+## The exact remaining strong-generation condition
+
+Say that \(H\) is ordinarily strongly generated by finitely many homogeneous states \(v_1,\ldots,v_t\) if it is spanned over \(R\) by their negative-mode words on the vacuum:
+
+\[
+(v_{i_1})_{-n_1}\cdots(v_{i_\ell})_{-n_\ell}\mathbf1,
+\qquad n_j\ge1.
+\tag{12}
+\]
+
+Coordinate distributions are not additional generators in (12).
+
+For the selected hulls satisfying (2), one has
+
+\[
+\boxed{
+A\text{ finite over }R
+\quad\Longleftrightarrow\quad
+H\text{ finitely ordinarily strongly generated over }R.
+}
+\tag{13}
+\]
+
+For the reverse implication, every word in (12) containing an index at most \(-2\) vanishes in the full quotient, using its ideal property to pass the outer \((-1)\)-modes. The surviving words are products of the \([v_i]\). Thus \(A\) is a finitely generated \(R\)-algebra, and (11) makes it finite over \(R\).
+
+For the forward implication, choose finitely many homogeneous lifts of generators of \(A\), including the vacuum. The integral filtration argument in the [mode-spanning theorem](integral-mode-spanning.md) proves ordinary strong generation: filter the cyclic module \(H\) on its vacuum by the sum of weights of its field labels. Full-\(C_2\) replacement and commutators lower the filtration, so its associated graded is generated by the commuting modes of the chosen lifts. Every nonnegative mode annihilates the vacuum, and hence the entire associated graded after commuting to the right. Only negative-mode words remain. Lifting through the nonnegative filtration proves (12). This uses integral binomial identities, with no division or freeness assumption on \(A\).
+
+Thus the issue is not the existence of ordinary power relations for finitely many proposed generators. It is whether a finite set genuinely strongly spans the entire coordinate hull, including its divided classes.
+
+## The actual infinite hull satisfies every finite power test
+
+Apply the preceding results to the accepted [minimal coordinate countermodel](minimal-coordinate-countermodel.md), with generic fiber \(V_{E_8^{\oplus3}}\) and \(R=\mathbb Z_{(p)}\). It has a split quotient
+
+\[
+A/\pi A\twoheadrightarrow\Gamma_k(x),
+\qquad
+\overline\gamma_m\longmapsto x^{[m]},
+\tag{14}
+\]
+
+so every \(\overline\gamma_{p^r}\) survives and \(A/\pi A\) is infinite-dimensional. All the integral nilpotence and local finiteness conclusions (7)–(11) nevertheless hold for this same actual hull. Its positive ideal is nil but not nilpotent: its image in \(\Gamma_k(x)\) has nonzero products of arbitrarily many distinct digit generators.
+
+In particular, given any finite set of positive homogeneous states \(a_1,\ldots,a_t\in H\), there are powers \(N_i\) and finite actual integral witnesses
+
+\[
+a_i^{(-1)N_i}
+=\sum_{\nu}(b_{i,\nu})_{-r_{i,\nu}}c_{i,\nu},
+\qquad
+b_{i,\nu},c_{i,\nu}\in H,\quad
+r_{i,\nu}\ge2.
+\tag{15}
+\]
+
+The notation on the left denotes a fixed normally ordered bracketing; on the right it denotes the corresponding mode product. The leading coefficient is one. These witnesses preserve the actual conformal vector, integral vertex products, full coordinate stability, finite free grades, and vacuum lattice \(R\mathbf1\) already present in \(H\).
+
+If the finite set includes the original chosen generators whose minimal full coordinate hull is \(H\), adjoining all the finitely many witness inputs in (15) does not change that hull: they already lie in \(H\). Thus a finite witness-adjoining step can satisfy these monic power tests while leaving the entire infinite coordinate tower unchanged.
+
+This strengthens the earlier [relation-height boundary](coordinate-relation-height.md) in a different direction. That theorem requires independent relations at every vanished digit height; the present theorem shows that all finite ordinary nilpotence tests already succeed **integrally** in an actual hull where none of those digits vanishes modulo \(\pi\).
+
+A successful finite certificate must therefore also control ordinary strong generation or supply a uniform actual field identity producing the missing relations at all heights, as the primitive lattice construction does. The result does not exclude such a certificate, a different integral model, or a good conformal base for the target. It excludes treating finitely many monic power witnesses by themselves as the missing cofiniteness mechanism.
