@@ -2,6 +2,8 @@
 
 Research date: 2026-10-24. This author deduction strengthens the earlier obstruction to a correction depending only on the Tate zeta variable. In the universal scalar algebra used for the prime-torsion deck lift, arbitrary normalized negative cyclic corrections cannot retain a unit logarithmic residue at prime-power order greater than one. The proof allows all three differential components and dependence on both multiplicative variables. It does not exclude a lift in the actual theta-function algebra, where additional relations hold, or in a native coefficient system with a different connection.
 
+The subsequent [actual theta construction](tate-prime-power-cyclic-lift.md) supplies the additional geometric relation and constructs prime-power scalar deck lifts, including a quarter-order lift matching the prescribed node. It falls outside the free-generator hypotheses below. The [native mark connection](native-mark-connection.md) retains a separate obstruction for an unpaired moving residue.
+
 ## The universal scalar algebra
 
 Let \(R\) be the coefficient DVR above a rational prime \(p\), let \(q\ge2\), and put \(k=R/p^qR\). Consider the smooth relative algebra

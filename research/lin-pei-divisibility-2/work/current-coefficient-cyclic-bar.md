@@ -1,5 +1,7 @@
 # Current coefficient cyclic bar
 
+Continuation: [the current-bar retraction](current-bar-retraction.md) now reduces the prescribed filling to an explicit actual module-bar cycle and proves that its image admits a negative cyclic lift exactly when that cycle is a boundary; every such lift is exact. The comparison with external theta coefficients and the required source shift are stated there.
+
 Status: the actual compatible current action gives an integral associative coefficient bimodule and explicit Chevalley-to-Hochschild maps in degrees zero through two. A square-zero associative extension gives a genuine Connes operator while retaining the physical dual color and the old-current map. The actual colored collision primitive does not automatically map into this bar: its boundary is an explicit relative Hochschild class. A calculation on the actual scalar/dual-current subdiagram detects its absolute logarithmic representative before the old source and further current relations are imposed. This identifies a concrete low-degree OPE comparison that must be supplied before the expression \(BP\) has a meaning in this associative model. Written 2026-10-23.
 
 ## Scope

@@ -2,6 +2,8 @@
 
 The prime-torsion Tate differential from the preceding batch has an actual normalized negative cyclic lift with an explicit deck homotopy. The construction uses only one-variable and two-variable bar primitives and the integral cyclic shuffle product. Its nodal specialization is homotopic to the previously constructed strict branch-kernel cycle. The moving conformal coefficient also lifts in the original scalar mixed complex at even dyadic weights. At residue characteristic three, its varying residue gives a concrete obstruction unless a coefficient connection is changed or supplied.
 
+The subsequent [prime-power theta lift](tate-prime-power-cyclic-lift.md) extends the constant-coefficient construction to every prime power and matches the earlier quarter-order node by an explicit elliptic correction. The [native connection calculation](native-mark-connection.md) gives the exact single-coefficient moving-residue obstruction and the horizontal paired alternative. These results supersede the outstanding scalar quarter-lift question, while leaving native attachment and arithmetic cancellation open.
+
 ## Scope and convention
 
 The [entry](../ENTRY.md) was reread in full. Fix a residue prime \(p\), put \(k=R/pR\), and let \(M_0\) be a constant \(k\)-module. The coefficient ring \(k\) need not be a field. All differentials in the Tate calculation are relative to \(R[[Q]]\), or its indicated torsion reduction: \(Q\) is fixed, while the marked parameter \(t\) varies.
