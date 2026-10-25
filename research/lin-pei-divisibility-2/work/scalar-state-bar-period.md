@@ -1,0 +1,405 @@
+# Scalar state bar and its relative period
+
+Research date: 2026-10-25. The [entry](../ENTRY.md) was read in full, together with the current next step, for batch 35 from `0cfd4ca`. The actual scalar state products give explicit bar fillings and a nonzero free-lift cycle. With the unchanged ordinary scalar-current source, the relative state-bar class has exact annihilator \(d^2R\), while its \(d\)-multiple has exact annihilator \(dR\). Retaining the old fused scalar two-chain supplies an actual three-boundary for that multiple. A separate alternating two-chain has exact annihilator \(dR\) and retains a possible marked-connection obstruction. The ordinary two-mark path and the closed-loop coefficient bar must be distinguished. A genuine square-zero cyclic completion exists, but the prescribed nonzero relative degree-two class is not itself a negative cyclic leading term.
+
+## The algebra uses the actual fused scalar products
+
+Let \(R\) be the standing DVR and \(d\ne0\) its allowed scalar generator. The actual cotangent scalar ideal is
+
+\[
+J_{\rm sc}=Re\oplus Rv,
+\qquad e=d\mathbf1,\quad v=\epsilon\mathbf1,
+\]
+\[
+\boxed{e^2=de,\qquad ev=ve=dv,\qquad v^2=0.}
+\tag{1}
+\]
+
+Its augmented unitization is
+
+\[
+A_{\rm sc}=R\oplus J_{\rm sc}
+=R[e,v]/(e^2-de,ev-dv,v^2),
+\qquad \varepsilon(e)=\varepsilon(v)=0.
+\tag{2}
+\]
+
+The adjoined augmentation unit and the allowed state label \(e\) remain distinct. The map to the ambient scalar vertex algebra sends \(e\) to \(d\mathbf1\); imposing \(e=d\,1_{A_{\rm sc}}\) inside (2) would change this augmented bar and its free label module. Only the genuine products (1) are used below.
+
+Write
+
+\[
+T=R/dR,
+\quad n=\mathbf1_{\rm main}\otimes\mathbf1_{\rm aux},
+\quad m=\epsilon\bar{\mathbf1}\otimes\mathbf1,
+\quad a=\mathbf1\otimes\epsilon\mathbf1.
+\]
+
+The scalar coefficient module with at most one physical dual color is
+
+\[
+\mathsf M=Rn\oplus Tm\oplus Ra.
+\tag{3}
+\]
+
+The main dual coefficient is torsion; the auxiliary one remains free.
+
+## An open path is not a closed scalar loop
+
+For the two-mark path bimodule, let the right action be the main state action and the left action the auxiliary state action. Then
+
+\[
+nv=m,\qquad vn=a,
+\qquad en=ne=dn,
+\]
+
+and \(e\) acts by multiplication by \(d\) on all coefficients. The normalized coefficient boundary is
+
+\[
+b(n[x])=nx-xn,
+\qquad
+b(n[x|y])=nx[y]-n[xy]+yn[x].
+\tag{4}
+\]
+
+The actual products give
+
+\[
+\boxed{
+b(n[v])=m-a,
+\quad
+b(n[v|e])=m[e],
+\quad
+b(n[e|v])=a[e].
+}
+\tag{5}
+\]
+
+For example, the last two faces in the middle expression are \(-d n[v]\) and \(+d n[v]\); their cancellation is the actual fused product, not a current-word relation.
+
+The genuine holomorphic dual scalar current \(K_{\mathbf1}\) is closed on the vacuum coefficient. It therefore cannot be assigned literally to the open chain \(n[v]\). In degree one of this coefficient bar, the other one-color generators are \(m[e]\) and \(a[e]\), both closed. Since \(a\) is free, no nonzero multiple of \(n[v]\) can occur in a closed one-chain. Matching only the net boundary of a proposed two-chain would miss this obstruction to its individual face assignment.
+
+For a closed loop based at the main mark, use instead the actual symmetric main bimodule \(\mathsf M_{\rm loop}\): both left and right actions are the main state action, and the auxiliary factor is passive. Thus
+
+\[
+vn=nv=m,\qquad en=ne=dn,
+\]
+
+with the same free auxiliary summand \(Ra\) retained. Then
+
+\[
+\boxed{
+b(n[v])=0,
+\qquad
+b(n[v|e])=b(n[e|v])=m[e].
+}
+\tag{6}
+\]
+
+This is a genuine coefficient bimodule and a different chain complex from (5). Relating the two through the geometric path and loop kernels, and distinguishing the old logarithmic current from the Cauchy current, remains an actual comparison problem. The following calculations concern this explicitly defined loop bar.
+
+## The complete one-color differential through degree three
+
+Put \(D=C_\bullet(A_{\rm sc},\mathsf M_{\rm loop})\), normalized by the augmentation in (2). Use the basis
+
+\[
+M_r=m[e|\cdots|e],
+\qquad A_r=a[e|\cdots|e],
+\]
+
+with \(r\) copies of \(e\), together with the chains having root \(n\) and exactly one barred \(v\). In degree two write
+
+\[
+V_1=n[v|e],\qquad V_2=n[e|v],
+\qquad L=V_2-V_1.
+\tag{7}
+\]
+
+Every one-color degree-two chain is uniquely a sum in
+
+\[
+D_2^{(1)}=TM_2\oplus RA_2\oplus RV_1\oplus RV_2.
+\]
+
+Its differential is
+
+\[
+\boxed{
+bM_2=0,\qquad bA_2=dA_1,
+\qquad bV_1=bV_2=M_1.
+}
+\tag{8}
+\]
+
+In degree three put
+
+\[
+W_1=n[v|e|e],\qquad
+W_0=n[e|v|e],\qquad
+W_2=n[e|e|v].
+\]
+
+All degree-three generators and their boundaries are
+
+\[
+\boxed{
+\begin{aligned}
+bM_3&=bA_3=0,\\
+bW_1&=M_2-dV_1,\\
+bW_0&=0,\\
+bW_2&=dV_2-M_2.
+\end{aligned}}
+\tag{9}
+\]
+
+Every term follows from (1) and (4), including the two endpoint actions. The passive auxiliary coefficient has not been omitted: its free differential \(bA_2=dA_1\) is part of (8).
+
+The cycles are generated by \(M_2\), \(dV_1\), and \(L\). The boundaries identify \(M_2=dV_1\) and kill \(dL\). Consequently
+
+\[
+\boxed{
+H_2(D)^{(1)}
+\cong (R/dR)[Z]\oplus(R/dR)[L],
+\qquad Z=[dV_1]=[M_2].
+}
+\tag{10}
+\]
+
+In particular, the free integrated lift \(dv\) gives the nonzero cycle \(dV_1=n[dv|e]\). It is not set to zero by \(dm=0\).
+
+## Two explicit integral detectors
+
+The alternating class has the degree-two cocycle
+
+\[
+\ell_L(V_2)=1\pmod d,
+\qquad
+\ell_L(V_1)=\ell_L(M_2)=\ell_L(A_2)=0.
+\tag{11}
+\]
+
+Equations (9) show directly that it kills every boundary. Also
+
+\[
+\boxed{dL=b(W_1+W_2).}
+\tag{12}
+\]
+
+Thus the annihilator of \([L]\) is exactly \(dR\). It has no integral primitive in this loop coefficient bar when \(d\) is nonunit.
+
+A second cocycle takes values in \(R/d^2R\):
+
+\[
+\boxed{
+\ell_Z(V_1)=\ell_Z(V_2)=1,
+\qquad \ell_Z(M_2)=d,
+\qquad \ell_Z(A_2)=0.
+}
+\tag{13}
+\]
+
+The assignment on \(TM_2\) is well-defined because \(d\cdot d=0\) in the target. Again (9) proves closure. It takes value \(d\) on \(Z\) and zero on \(L\), proving the other exact annihilator in (10) without choosing a scalar extension by injectivity.
+
+If the marked derivative of an actual comparison requires a multiple \(\alpha L\) with \(\alpha\notin dR\), (11) is its concrete test. The actual current external-product alternation is \(L\) up to its fixed antisymmetrization sign. A constant assignment to \(V_1\) has derivative zero, while \(L\) is not a boundary. An actual coefficient function or additional geometric connection term would have to account for that class. Equality of net two-chain boundaries does not supply such a term.
+
+## The ordinary scalar source retains an order-squared extension
+
+Keep the ordinary scalar current generator \(E\) distinct from its state image \(e\). Its original scalar module bar is
+
+\[
+O=\mathcal B(R[E],T),
+\]
+
+where \(E\) acts trivially on the main coefficient. The actual state map sends \(E\mapsto e\) and the coefficient to \(m\). Its degree-one image is \(m[e]=M_1\); choose the orientation of the old generator \(s=m[E]\) accordingly. The opposite current-to-bar convention changes the corresponding signs throughout, not the orders below.
+
+The ordinary source has \(H_1(O)=T[s]\) and \(H_j(O)=0\) for \(j\ge2\). There is an elementary integral contraction onto its degree-zero and degree-one scalar resolution. On a positive monomial word set
+
+\[
+h\bigl(m[E^{a_1}|\cdots|E^{a_q}]\bigr)
+=
+\begin{cases}
+-m[E|E^{a_1-1}|E^{a_2}|\cdots|E^{a_q}],&a_1>1,\\
+0,&a_1=1.
+\end{cases}
+\tag{14}
+\]
+
+The internal multiplication boundary gives \(bh+hb=1-\operatorname{pr}\), where \(\operatorname{pr}\) keeps only the one-bar \(m[E]\), and is the identity in degree zero. The formula remains valid with the torsion coefficient \(T\).
+
+In the ordinary relative cone
+
+\[
+D_{\rm rel}=\operatorname{Cone}(O\to D),
+\qquad b(y,o)=(by+fo,-b_Oo),
+\]
+
+the actual cycle is
+
+\[
+\boxed{\Gamma=(V_1,-s).}
+\tag{15}
+\]
+
+Its free relation is
+
+\[
+\boxed{d\Gamma=(dV_1,0),
+\qquad [d\Gamma]=[(M_2,0)]=Z.}
+\tag{16}
+\]
+
+The equality in homology is supplied by \((-W_1,0)\). Since \(dM_2=0\), a further actual boundary is
+
+\[
+\boxed{d^2\Gamma=b(-dW_1,0).}
+\tag{17}
+\]
+
+There is also a completely explicit relative detector. Use \(\ell_Z\) on the new degree-two component, and on an old one-bar use
+
+\[
+\lambda_O\bigl(\bar r[E^j]\bigr)
+=
+\begin{cases}
+-dr\pmod{d^2},&j=2,\\
+0,&j\ne2.
+\end{cases}
+\tag{18}
+\]
+
+This is well-defined for \(\bar r\in T\). For an old two-bar, its state image is zero unless both exponents are one; in that case its new value is \(\ell_Z(M_2)=d\), and the negative old differential has value \(-d\) under (18). Therefore
+
+\[
+\Theta(y,o)=\ell_Z(y)+\lambda_O(o)
+\tag{19}
+\]
+
+is closed and takes value one on \(\Gamma\). Equations (17)–(19) prove
+
+\[
+\boxed{
+\operatorname{Ann}_R[\Gamma]=d^2R,
+\qquad
+H_2(D_{\rm rel})^{(1)}
+\cong (R/d^2R)[\Gamma]\oplus(R/dR)[L].
+}
+\tag{20}
+\]
+
+These are exact statements about the specified scalar state-bar model. They do not establish that the native root cycle has the same order before a geometric comparison is constructed. The images of any additional closed ordinary Spencer cells must likewise be specified; a closed unary cell is not automatically the fused old two-bar used next.
+
+## Retaining the old fused two-chain changes the relation
+
+Now replace the old scalar current source by its actual fused state bar over
+
+\[
+A_d=R[e]/(e^2-de)
+\]
+
+with coefficient \(Tm\). Its normalized differential is zero: every term carries a factor \(d\) on \(T\). In particular it has the genuine old two-cycle
+
+\[
+T_2=m[e|e],\qquad b_{\rm old}T_2=0,
+\]
+
+whose image in the new bar is \(M_2\). Equation (9) now gives the literal relative boundary
+
+\[
+\boxed{
+b(-W_1,+T_2)=(dV_1,0)=d\Gamma.
+}
+\tag{21}
+\]
+
+The plus sign on the old component is forced by the cone convention. The class \(\Gamma\) then has exact annihilator \(dR\), since its connecting image is the old nonzero class \(m[e]\). The alternating class \(L\) remains detected by (11). In this fused-old model,
+
+\[
+H_2(D_{\rm rel,fused})^{(1)}
+\cong (R/dR)[\Gamma]\oplus(R/dR)[L].
+\tag{22}
+\]
+
+This is a real change of old source. The [geometric root-unit homotopy](root-unit-collision-homotopy.md) has the matching actual three-field identity when its specified old collision two-cell is retained. The state-bar formula (21) does not license adding that cell to a source which did not contain it, nor replacing a prescribed nonzero connecting class by the resulting quotient.
+
+## A genuine cyclic completion still retains a first obstruction
+
+The loop coefficient bimodule is not itself a cyclic algebra. There is, however, the specified actual square-zero completion
+
+\[
+\mathsf E_{\rm loop}=A_{\rm sc}\ltimes\mathsf M_{\rm loop},
+\qquad
+\mathcal C_{\rm loop}=C^{(1)}_\bullet(\mathsf E_{\rm loop}).
+\tag{23}
+\]
+
+Its multiplication uses the actual state algebra and both actual module actions. Thus its Connes operator is genuine. The [integral coefficient-position contraction](integrated-tail-kernel-class.md#the-integral-euler-formula-contracts-every-coefficient-position) applies to it, with
+
+\[
+\mathcal C_{\rm loop}\simeq\mathbb F(D),
+\qquad reB i=1_D.
+\tag{24}
+\]
+
+For the ordinary old source one can use its genuine current-coefficient completion
+
+\[
+R[E]\ltimes(T\otimes R[E])
+\longrightarrow A_{\rm sc}\ltimes\mathsf M_{\rm loop},
+\]
+
+where \(E\mapsto e\) and \(\bar r\otimes p(E)\mapsto\bar r\,\varepsilon(p)m\). This is an actual algebra map: positive \(E\)-tails act by zero on \(m\). The selected old one-cycle is \(s=(m\otimes1)[E]\). The same statements apply to the fused old completion with its actual coefficient map.
+
+All maps in (24) are natural under these old inclusions. In the relative mixed cone, use the usual negative signs for odd operators on the shifted old summand. The prescribed relative cycle has coefficient at the root on both components:
+
+\[
+\Gamma_{\mathcal C}=(iV_1,-is),
+\qquad e_{\rm rel}\Gamma_{\mathcal C}=0,
+\qquad
+re_{\rm rel}B_{\rm rel}\Gamma_{\mathcal C}=(V_1,-s).
+\tag{25}
+\]
+
+A negative cyclic lift would begin with a degree-four correction \(X_4\) satisfying
+
+\[
+bX_4=-B_{\rm rel}\Gamma_{\mathcal C}.
+\]
+
+Applying \(re_{\rm rel}\), with its anticommutation with \(b\), forces
+
+\[
+\boxed{b_D(re_{\rm rel}X_4)=(V_1,-s).}
+\tag{26}
+\]
+
+Thus the nonzero ordinary relative class is already the first obstruction. Conversely, if that coefficient-root relative class is a boundary, its exact total boundary supplies a negative cyclic lift. For the ordinary source, the order-\(d^2\) class above remains nonzero even in the genuine old completion: the detector (18) extends by first taking the counit of its old coefficient tail. For the fused source its remaining order-\(d\) connecting class is nonzero. Therefore neither prescribed class in (25) is an absolute negative cyclic leading term in these completions.
+
+The degree-three transgression
+
+\[
+B_{\rm rel}\Gamma_{\mathcal C}
+=(BiV_1,+B_{\rm old}is)
+\tag{27}
+\]
+
+is a genuine negative cyclic cycle and retains the surviving coefficient-root relative class under \(re_{\rm rel}\). It does not replace the original degree-two cycle by a degree-preserving comparison.
+
+There is also a different actual closed loop:
+
+\[
+x=n[v]\in Z_1(D),
+\qquad
+\eta_{\rm loop}=Bix=1[n|v]-1[v|n],
+\qquad re\eta_{\rm loop}=x.
+\tag{28}
+\]
+
+Its coefficient-root class is free over \(R\): in degree one the only boundaries are \(M_1\) and \(dA_1\), so
+
+\[
+H_1(D)^{(1)}=R\cdot[x]\oplus(R/dR)[A_1],
+\]
+
+where the first summand is the free rank-one module generated by the class \(x\). Adding (28) to a primitive cannot change (26), since \(B\eta_{\rm loop}=0\). Its free detected value must also cancel before it can represent a prescribed finite torsion connecting class.
+
+The actual fused products have therefore removed the previous current-word obstruction to a net scalar two-chain filling and have supplied an explicit retained lift-period extension. They do not alone identify the geometric old loop, open Cauchy path, marked derivative and deck terms, or make the original degree-two period a closed negative cyclic chain. Those comparisons must retain the source choice distinguished in (20) and (21), the free \(C_0\hookrightarrow U_0\) relation, and every actual fused face.
