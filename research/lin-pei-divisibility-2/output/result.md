@@ -1,6 +1,6 @@
 # Lin–Pei divisibility: research result
 
-Checkpoint: 2026-10-25, after the twenty-sixth research batch. **The specified universal proposition remains unresolved.** The completion CFT theorem supplies eligible algebraic extension endpoints. The new batch constructs actual coupled cyclic sources and an integral spectral algebra for paired characters, with automatic arithmetic lattices and explicit remaining compatibility obstructions. It also proves that the proposed Heisenberg stress block fails every admissible model when \(n\equiv2\pmod9\), and identifies the native multiplication defect of the marked dyadic reflection. These results advance or exclude specific arithmetic mechanisms; they do not prove the selected phase zero. No counterexample satisfying the complete hypotheses has been constructed. These author results have not received an independent proof review.
+Checkpoint: 2026-10-25, after the twenty-seventh research batch. **The specified universal proposition remains unresolved.** The completion CFT theorem supplies eligible algebraic extension endpoints. The new batch constructs an arithmetic connecting map from the genuine coupled source, a global old-node first cyclic jet and a finite-mode realization of the selected curvature. It also gives an actual stress correction through state weight eight, while proving that no fixed rational trace-moment recipe works uniformly in all weights. A determinant-twisted relative construction, a selected spectral trace criterion and a conditional finite native presentation advance the other routes. Their remaining arithmetic and native comparison conditions are explicit; none proves the selected phase zero. No counterexample satisfying the complete hypotheses has been constructed. These author results have not received an independent proof review.
 
 Owner resumed research on 2026-10-25 after the prior quota-limited pause. The entry was reread in full, and the continuation preserves the entire universal objective. Research remains active.
 
@@ -144,6 +144,27 @@ Every pairing permutation lies in \(\mathcal B\), all actual Fourier coefficient
 \]
 
 For invariant pairing combinations this is the selected Tate norm obstruction from \(M/\mathcal O\). If either the actual Fourier denominator defect or the selected norm defect has valuation \(\delta<v_\varpi(2)\), rational-integer descent still retains the full factor four. Thus the unresolved arithmetic premise is explicit finite descent or denominator control, rather than existence of an invariant lattice. Useful bases, useful block type, and endpoint control remain necessary.
+
+The [Perron calculation](../work/perron-spectral-norm-obstruction.md) now restricts that spectral premise. Actual positivity of \(X(i)\) gives a unique positive Perron line fixed by the elliptic operator \(S\). If its spectral root is separated modulo the relevant prime, the integral spectral projector places this trivial line in every joint lattice. A norm certificate on that line forces the augmentation of its pairing row to be divisible by four. More generally, a fully étale spectrum forces this condition on every rank-one spectral character. Thus useful operator-norm certificates require nonseparated spectral support. The actual reverse-category partner provides a rank-one paired matrix, but its cyclic endpoints are tensor powers of the original target; those powers can lose the second bit. The note also gives exact selected norm defects and a lower bound for the categorical conductor. A full conductor estimate can therefore be too weak even when a selected trace could suffice.
+
+The [selected spectral trace formula](../work/selected-spectral-trace.md) gives such a separate sufficient criterion. For an actual pairing combination \(Y\), decompose its product spectrum into \(\mathbb Q_2\)-Galois orbits, retaining their integer multiplicities \(B_\theta\). Its exact endpoint value is
+
+\[
+x_Y=\sum_{[\theta]}B_\theta\,
+\operatorname{Tr}_{\mathbb Q_2(\theta)/\mathbb Q_2}(\theta).
+\]
+
+Nilpotent spectral parts make no contribution to these traces. Put \(L=\mathbb Q_2(\theta)\), with ramification index \(e_L\), different exponent \(d_L\), and normalized valuation \(v_L\). The local trace-ideal formula gives the sufficient condition
+
+\[
+\boxed{
+v_2(B_\theta)+
+\left\lfloor\frac{v_L(\theta)+d_L}{e_L}\right\rfloor\ge2
+\quad\text{for every contributing orbit}.
+}
+\]
+
+Then \(4\mid x_Y\), even if the operator norm class remains nonzero. Only precision \(\mathfrak P_L^{\max(0,(2-v_2(B_\theta))e_L-d_L)}\) is needed for an exact residual test. The different is that of the field's integer ring; a polynomial discriminant cannot replace it without the corresponding order hypothesis. This reduces the selected arithmetic to finite spectral data, but uniform ramification, a useful base and endpoint control remain unproved.
 
 ## Constraint on a conformal base
 
@@ -480,6 +501,16 @@ It follows that the conformal class \([\omega]\) survives in the reduced **ordin
 The [higher-Zhu analysis](../work/higher-zhu-relative-trace.md) makes the enlarged integral relation module explicit: it includes every \(T^{(k)}a-\binom{-\mathrm{wt}(a)}k a\). In a current-free model at two, \(T^{(2)}\omega-3\omega\) has exact annihilator \(2R\) in the ordinary-circle quotient, but maps to zero in this enlarged presentation. These divided-translation relations have zero physical zero modes, so they leave the boundary-trace ambiguity unchanged. No conclusion that the enlarged quotient's conformal class vanishes is inferred.
 
 The source's completed native-algebra theorem has a material scope qualification: despite its broad abstract, Griffin invokes invertibility of two in the ancillary Lie construction. This report uses that identification at three. At two, the enlarged presentation is retained as a module, without asserting its associativity or equality with that completed quotient. At both primes its physical zero-mode image is nevertheless a finite free associative order, and its kernel is exactly the presentation's torsion. Exact transition sequences retain the resulting torsion and congruence gluing.
+
+The [native completion calculation](../work/native-completion-defect.md) gives a conditional finite replacement while retaining those terms. Assume the integral special fiber is finite and the native associative presentation exists in the stated prime scope. Over a complete DVR, let \(\tau\) be its presentation torsion. Then \(\tau=F+\pi\tau\) for a finite torsion module \(F\), and for a sufficiently large \(a\),
+
+\[
+D=\pi^a\tau=\pi D
+\]
+
+is its maximal divisible submodule. Completion is exactly the finite quotient by \(D\), preserving the physical order and the bounded critical discriminant quotient. Derived reduction still retains \(D[\pi^b]\); ordinary completion cannot be substituted for that reduction. Generic holomorphicity does not supply the integral special-fiber finiteness premise, and the native associativity premise at two remains separate.
+
+For this finite algebra \(A\), the [projective-rank calculation](../work/native-projective-rank.md) proves that \(K_0(A)\to K_0(A/\tau)\) is split surjective, with kernel generated by torsion projectives. The generic image is determined by the gcd of indecomposable generic multiplicities in each physical grade, with no additional cross-grade relation from presentation torsion. The vacuum-to-positive-grade derived tensor factors through the torsion kernel of the vacuum projective cover. Ordinary perfect-complex characteristic traces on that generically acyclic passage are trivial; a secondary trace remains necessary. Thus a finite native algebra would provide a controlled comparison target, not by itself the missing divisibility.
 
 The physical creation and annihilation calculation gives another concrete object at both primes. The annihilation lattice in \(M_N^*\) is exactly \(B(M_N,-)\), so the trace ideal of the corresponding transition algebra is \(B(M_N,M_N)\subseteq R\). A native cocenter contraction, in its stated source scope, retains the marked value \(N\dim V_N\); the physical contraction exists independently at both primes. Lifting the selected rational coevaluation to its integral cocenter requires \(N\dim V_N/12\) to lie in this pairing ideal, an unproved and potentially stronger condition.
 
@@ -1534,6 +1565,76 @@ At orders two, three and four, the same criterion is sufficient and necessary fo
 
 The actual unit-path chains and source resolution give a finite ordinary comparison diagram with \(H_2=R/m^2R\), generated by the selected cofiber period \(\Gamma\), and \([Z]=-m[\Gamma]\) for the retained unit-path class. It has an explicit comparison span to any scalar cycle over \(R/m^2R\), with the linking functional preserved up to a specified homotopy. That span does not ensure reduction to the prescribed scalar node: its missing compatibility is exactly the Bockstein condition above. A finite cyclic or relative target can instead keep the nonzero Bockstein as an additional differential component. Such a comparison must identify that component with the actual evaluator, old-source or collision term and carry its detector; merely allowing the component does not annul the phase.
 
+The [first Connes square](../work/connes-bockstein-square.md) distinguishes the two operations precisely. For the coupled source \(bc_0=\delta a_0\), \(Bc_0=a_1\), a first-jet map \(F_0+uF_1\) with \(A_0=F_0(a_0)\), \(C_1=F_0(c_0)\), \(H_2=F_0(a_1)\) and \(BA_0=0\) fills its first square exactly when
+
+\[
+\boxed{[H_2-BC_1]\in\delta HH_2.}
+\]
+
+The scalar detector kills primary Connes images but takes the arithmetic two-form to \(-1\). Consequently, when \(m\mid\delta\), an integral first-jet map cannot send \(a_1\) to a nonzero selected multiple of that two-form. A relative target can supply an old degree-two source entry carrying the same detector. Its existence transfers the obstruction into the source; the detector then cannot descend as a cochain vanishing on that source.
+
+The [arithmetic connecting construction](../work/arithmetic-cyclic-connecting-map.md) supplies a different, genuine map. Choose an integral componentwise lift \(\widetilde X\) of the prescribed scalar Tate cycle modulo \(m\), including its deck homotopy, and put
+
+\[
+U_m=\frac{D\widetilde X}{m},\qquad
+DU_m=0,\qquad mU_m=D\widetilde X.
+\]
+
+These are integral chain identities. If \(m\mid\delta q\), the complete coupled source maps by
+
+\[
+\boxed{
+a_0\longmapsto qU_m,\qquad
+c_0\longmapsto\frac{\delta q}{m}\widetilde X,
+\qquad a_j,c_j\longmapsto0\quad(j\ge1).
+}
+\]
+
+The identity maps to the arithmetic connecting class, while its first Connes generator maps to zero. Explicit homotopies make this map independent of the integral lift. Its nodal component begins with \(uY_m\), but its full deck component need not be divisible by \(u\) and is retained. On a specified subcomplex of the first cyclic truncation, the secondary trace \(-m^{-1}u^{-1}\Lambda\) gives \(q/m\bmod R\); no periodic inversion of \(u\) is used.
+
+The original degree-two free resolution maps through this coupled source by \(\Gamma\mapsto r a_0[2]\) when \(\delta^2\mid m^2r\). Its composite is explicitly \(\Gamma\mapsto rqU_m[2]\), with relation homotopy \(mrq\widetilde X[2]\). Write \(\nu=\epsilon_n/m\) and retain the actual pairing ideal \(gR\), so \(r=g\nu\). The full integral and normalization conditions are
+
+\[
+\boxed{m\mid\delta q,\qquad
+\delta^2\mid m^2r,\qquad
+rq\equiv\epsilon_n d_n\pmod{mR}.}
+\]
+
+When \(m\mid g\mid\delta\), the middle condition forces all three valuations to agree; on that branch the other two conditions admit a solution. This constructs a selected comparison span with the correct degree and trace. It does not prove that every target has those pairing valuations, extend the span to every old source chain, or annul the resulting arithmetic class.
+
+The [global old-node construction](../work/old-node-cyclic-bockstein.md) now supplies the scalar old degree-two component through the first cyclic jet. The actual old nodal algebra is
+
+\[
+\mathcal O=R[x,y]/(y^2-xy-x^3),
+\qquad x=e^2-e,\quad y=e^3-e^2.
+\]
+
+Explicit closed integral forms \(\overline\omega_{m-1}\) on \(\mathcal O\) normalize to \(e^{m-1}de\). A torsion differential with zero normalization image supplies the correction required for closedness on the singular node. Normalized bars then give an actual negative cyclic cycle modulo \(u^2\), whose product with \(-\chi(t)\) normalizes to \(-e^{m-1}de\wedge d\log t\) and has strict zero branch values. A strict-branch homotopy compares it to the selected nodal Bockstein. Global Tate coordinates deform this to an old first cyclic jet. Matching the full divided deck component remains separate. These chains are absolute in the marked parameter \(t\); the ordinary old current bar is relative to that parameter and needs its actual connection enlargement and state-labelled comparison.
+
+The [finite-mode construction](../work/finite-mode-curvature.md) supplies the corresponding physical omitted channels. For any finite current horizon, adjoin contractions \(\partial h_s=1_s\) of omitted grade objects. The words \(F_k(a_1,\ldots,a_k)=Ea_1h\cdots h a_kE\) give integral composition homotopies in every length, including the exact first Hochschild correction. On the branch \(V_2=K\omega\), \(n\ge3\), write \(\nu=\kappa/m\) with \(\kappa\) a unit. Actual conformal creation and annihilation arrows \(a,b\) satisfy \(ab=m^{-1}uB(v,-)\) and \(ba=(\gamma/m)1_{A_2}\), for a minimal pair with \(B(v,u)=\gamma\). The integral gauge
+
+\[
+\mathcal G=(1+te^m a)(1+t^{-1}b)
+\]
+
+has flat ambient connection but compressed critical curvature with normalized trace
+
+\[
+\frac1\gamma\operatorname{Tr}F_P
+=e^{m-1}de\wedge d\log t.
+\]
+
+The reference grade has the opposite curvature. The branch transition is the actual creation operator \(1+ta\), and the integral reference cycle \((ba)\chi(g)\) supplies normalized logarithm \(m^{-1}d\log g\). Subtracting the critical connection gives a strict branch-zero rational form \(\mathcal T_m\) with
+
+\[
+d\mathcal T_m=-e^{m-1}de\wedge d\log t,
+\qquad
+\mathcal T_m\bmod\Omega^1
+=\frac1m(d\log g-e^m d\log t)\bmod\Omega^1.
+\]
+
+Thus actual mode products realize the prescribed divided nodal curvature. The [derived-grade trace criterion](../work/derived-grade-trace.md) shows why contracting the reference grade does not cancel the selected phase: a trace descends exactly when it kills the returning-channel ideal, whose actual conformal return detects the full normalized obstruction. Multiplication by \(\kappa d_n\) gives the desired scalar value, but canonical coevaluation still carries the factor \(\delta/\gamma\). Identifying the gauge, reference logarithm and creation transition with the prescribed native old source and coordinate transport, while preserving that canonical normalization, remains the necessary next comparison.
+
 The [root transport correction](../work/root-transport-resolution.md) separately makes the four-point scalar kernel elliptic in every marked point, with its explicitly changed old-current face. Direct rotation of the allowed state labels still has discrepancy \(dU/d^2U\cong U/dU\); passing to torsion coefficients retains the corresponding Tor kernel. Scalar ellipticity therefore does not provide the missing integral root operation or erase the old source.
 
 At two, the [selected exterior comparison](../work/selected-exterior-comparison.md) transfers the relative perfect endomorphism through the actual critical row module, retaining rank \(d_n\), without a Gram-unit premise. A finite integral mode filter gives a swap-invariant tensor-square state whose trace on the actual alternating module is \(c_2(\mathcal K^\circ_n)\). Its perfect dual is an invariant-tensor quotient; choosing alternating dual states instead would introduce a factor two. The actual quotient OPE and collision relation preserve the second bit. They transport it without annihilating it. Nulling the full relative endomorphism class is impossible even modulo two; only its selected length-two characteristic data are a viable cancellation target.
@@ -1553,6 +1654,16 @@ The [adjoint chain construction](../work/adjoint-arf-chain.md) realizes this red
 
 There is nevertheless a concrete [trace reflection](../work/selected-reflection-obstruction.md), \(F(X)=X+\operatorname{Tr}(X)I\), which for \(d_n\equiv2\pmod4\) preserves the selected quadratic value and both bits, fixes the selected operator, and induces the required plane involution exchanging the Frobenius-conjugate isotropic lines. Its multiplicative defect on traceless inputs is exactly \(\operatorname{Tr}(XY)I\). Under the stated normalized-pairing rank hypothesis, actual circle operators realize this defect as the critical identity. Therefore higher homotopies cannot turn this reflection into an algebra map on the unchanged physical zeroth algebra. A relative native construction would have to retain that central correction while preserving the mark; merely making the unit a boundary in a unital differential algebra would collapse the whole algebra.
 
+The [determinant twist](../work/determinant-twist-relative-order.md) gives such a physical relative construction without killing the central defect. Actual filtered tensor states act on \(P\otimes\det P\) by \(X+\operatorname{Tr}(X)I\); this sector has rank \(d_n\) and grade \((d_n+1)n\). The defect is a genuine second operator corner. Actual determinant states couple the two corners with return scalar \(h=d_n!\det B_P\), and their energy-weighted traces retain the selected marked phase. Replacing that return by a unit while preserving these traces requires the missing divisibility; the return cannot simply be normalized away.
+
+The [selected quadratic bar extension](../work/selected-quadratic-bar-extension.md) separately puts the crossed and diagonal terms in one explicit label complex. On the actual trace-even operator labels modulo two, the additive cocycle
+
+\[
+c(X,Y)=\sum_{i<j}(x_{ii}y_{jj}+x_{ij}y_{ji})
+\]
+
+has diagonal \(c_2(X)\) and commutator \(\operatorname{Tr}(XY)\) on the trace-zero subspace. Its \(2\nu\)-weighted extension evaluates the marked cycle \([I|I]\) to \(\nu d_n\). The restriction to that order-two mark is precisely \((d_n/2)\) times the Bockstein for the half-to-quarter coefficient extension. Allowing quarter-valued primitives kills this restriction but retains any nonzero global crossed commutator. This is an additive bar construction, not a Lie two-cocycle or a full native collision map. Its comparison with the determinant-coupled physical source remains open.
+
 At three, the [simultaneous Virasoro relation](../work/simultaneous-virasoro-relation.md) proves that translation and the two currents \(R_x,R_{x^2}\), acting on all inputs, generate every global stress boundary integrally. The resulting Ward equations are explicit through \(Q^3\); through \(Q^2\), existence is equivalent to a specified vacuum functional vanishing on the kernel of a six-input map. The [common stress-flow calculation](../work/common-stress-flow-defect.md) constructs two actual completed corrections but excludes their entire span under the prescribed zero constant and linear terms. One fails the \(y\)-relation and the revised one fails \(x^4y\). This does not prove incompatibility of the full completed \(H_I\) system.
 
 The [auxiliary Cartier trace](../work/ternary-trace-cartier-support.md) supplies an all-state advance: on the actual integral rank-\(24n\) Heisenberg tensor cube, every invariant normalized trace reduces to the rank-\(8n\) Tate-quotient trace with \(Q\mapsto Q^3\). All positive states of its coordinate-generated Virasoro algebra pass the low-sewing integrality test through \(Q^2\); the divided cubic gives the known first obstruction at \(Q^3\). The [projection and glue calculation](../work/stress-projection-glue.md) identifies exactly what transfer to the target needs. If \(\pi\) is the rational vacuum Virasoro projection, the allowed projected carrier is \(\pi U/\pi(A+C)\). The auxiliary correction is in the actual \(H_I\) through \(Q^2\) exactly when its explicit finite characters on \(\pi(A+C)/\mathcal B_c\) vanish, where \(\mathcal B_c\) is the coordinate-generated Virasoro lattice. In that event it solves every actual stress input.
@@ -1568,6 +1679,51 @@ For \(3\nmid n\), membership of \(h\) in any allowed \(H_I\) requires \(3h_{1,8}
 
 The [midpoint return theorem](../work/midpoint-stress-return.md) also limits a proposed lattice remedy. Every uniformly bounded bilinear isometry commuting with Virasoro and fixing the vacuum produces an admissible midpoint change but preserves each vacuum-projected product \(\pi(u_m v)\), hence \(\pi U\) and \(A\cap\mathcal W\). The full projected correction carrier is not asserted invariant. Its splitting glue is the discriminant of the vacuum-summand lattice, and even a split midpoint retains returns of complementary primary products to the conformal vector. Reciprocal rescaling cannot suppress those returns. Different stress blocks or components outside the vacuum summand remain available; universal stress syzygies alone have zero source and do not decide the full system.
 
+The [general stress two-jet formula](../work/stress-trace-two-jet.md) makes the alternative trace freedom explicit on every stress input. If \(\mathcal P_h\) is the highest-weight zero-mode polynomial, \(\mathcal F_1\) its first descendant trace and \(\mathcal E\) the vacuum grade-two trace, a mixture of separately normalized blocks has, on positive states,
+
+\[
+\varphi_1=R\mathcal P_1,
+\qquad
+\varphi_2=\mathcal E+(\overline D-1)\mathcal P_2
++R(\mathcal F_1-\mathcal P_2)-S_2\mathcal P_1.
+\]
+
+Here the second moment \(S_2\) is independent of \(R^2\). Every individual integral normalized trace still fails on \(n\equiv2\pmod9\), but the [moment construction](../work/stress-trace-moment-obstruction.md) supplies a virtual mixture
+
+\[
+R=\overline D=0,\qquad S_2=-615/14,
+\qquad
+\varphi_2=\mathcal E-\mathcal P_2+
+\frac{615}{14}(\mathcal P_1-\mathcal P_0).
+\]
+
+Its representing vectors belong to the actual \(I\) through state weight eight for every \(3\nmid n\). Hence \(h_0=h_1=0\), \(h_2=-\nu\psi_2\) gives an actual correction in \(H_I\) at those weights and solves the full six-input \(M_2\) equations for inputs of weight at most three. The [exact moment certificate](../work/stress-trace-moment-certificate.py) proves this bounded assertion, including the divided weight-eight coordinate vector. It is a positive finite correction, without an all-weight completion claim.
+
+The [pole theorem](../work/stress-pole-cancellation.md) gives the uniform limitation. At the first vacuum singularity
+
+\[
+c_s=13-2s-18/s,\qquad b_s=2(s-1),
+\qquad s\equiv5\text{ or }8\pmod9,
+\]
+
+the Gram determinant has a simple zero and \(c_s/24\in\mathbb Z_3^\times\). A nonzero value of a proposed functional on its singular vector produces a simple inverse-Gram norm pole and violates the necessary midpoint norm integrality for positive integers \(n\) sufficiently close to that center. The singular Zhu polynomial \(P_s\) has \(P_s(1)\ne0\) and
+
+\[
+\frac{P_s(2)}{P_s(1)}
+=\frac23s^2-8s\log s+O(s).
+\]
+
+Thus a fixed rational triple \(R(c),\overline D(c),S_2(c)\) satisfying all those norm conditions would first require \(R=0\), then \(\overline D=1\) and \(S_2=0\): the nonrational ratio above prevents every other rational pole cancellation. The surviving coefficient \(\mathcal E\) has grade-two norm \(1/(3n)\), again nonintegral. No fixed rational trace-moment recipe can therefore provide a uniform all-weight correction through \(Q^2\).
+
+For the bounded repair, the [next-pole certificate](../work/stress-pole-certificate.py) detects the singularity \(c=-21/4\) in weight fourteen. Its nonzero norm residue has valuation four, giving
+
+\[
+v_3B(\psi_{2,14},\psi_{2,14})
+=3-v_3(32n+7)<0
+\]
+
+for positive integers sufficiently \(3\)-adically close to \(-7/32\). No sharp congruence depth is asserted. The bounded repair and this obstruction are compatible. Arbitrary nodal functionals on \(F[x]\), moment choices depending arithmetically on \(n\), and components outside the vacuum Virasoro summand remain available; the full stress system is not proved inconsistent.
+
 ## Continuation
 
-The full Lin–Pei objective remains unresolved. Structural work has exact relevant-prime endpoint identities and automatic arithmetic normalization; it needs useful bases, controlled endpoint values, and compatibility of the selected elliptic certificate with the character lattice. The native route has an actual coupled cyclic source, but must retain the torsion resolution, source shift and omitted current channels when attaching the prescribed period. The dyadic route must account for the central reflection defect without losing the marked value. At three, the chosen auxiliary block is excluded on \(n\equiv2\pmod9\), so a different block or a broader correction is needed there. The [research status](../work/status.md) records the detailed priorities. No further completion-vacuum classification or repeated auxiliary low-degree trace test is needed for the current author results.
+The full Lin–Pei objective remains unresolved. Structural work now has a selected spectral trace criterion in addition to its exact endpoint identities, but still needs actual spectral arithmetic and endpoint control. The native route has an arithmetic connecting span, a global old-node first jet and a physical curvature realization; their full old-source, deck, root and canonical-coevaluation comparisons remain necessary. The dyadic relative construction retains the central defect and marked Bockstein, awaiting the native collision map. At three, the bounded correction succeeds through weight eight, while a uniform rational trace recipe is excluded; the larger nodal and target-dependent correction space remains open. The [research status](../work/status.md) records the detailed priorities. No further completion-vacuum classification or repeated auxiliary low-degree trace test is needed for the current author results.
