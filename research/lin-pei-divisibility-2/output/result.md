@@ -1,6 +1,6 @@
 # Lin–Pei divisibility: research result
 
-Checkpoint: 2026-10-25, after the thirtieth research batch. **The specified universal proposition remains unresolved.** The new batch classifies all rational stress corrections on the vacuum summand, including a nonzero constant term, and gives exact actual-lattice character criteria through every sewing order. The three-character criterion has a bounded three-measure realization. Actual current bars and collision kernels now have explicit contractions and denominator-scaled fillers; preserving the selected trace remains additional. Coordinate centrality and an all-weight positive-Hasse defect identify the boundary corrections still needed for Frobenius-tail vanishing. Actual cyclic endpoints have an eventual repeating current algebra, yielding a full divisibility theorem under a local current-factor premise. No counterexample satisfying the complete hypotheses has been constructed. These author results have not received an independent proof review.
+Checkpoint: 2026-10-25, after the thirty-first research batch. **The specified universal proposition remains unresolved.** The new batch proves source cancellation for actual higher-Zhu and homogeneous stress relations, identifies the projected vacuum lattice through weight seven, and confines its possible weight-eight enlargement to one direction. Finite native completion now has an exact criterion in terms of an actual closed \(p\)-adic spectrum, while the original \(C_2\)-tower requires independent relations at arbitrarily high digit heights. Explicit endpoint fillers, native relative cochains and torus counterterms retain the remaining action and period obstructions. Open-chain commutants and current-charge bounds restrict the structural route; full supersingular descent isolates a sufficient filtered stress-section construction. No counterexample satisfying the complete hypotheses has been constructed. These author results have not received an independent proof review.
 
 Owner resumed research on 2026-10-25 after the prior quota-limited pause. The entry was reread in full, and the continuation preserves the entire universal objective. Research remains active.
 
@@ -202,6 +202,24 @@ preserving the invariant form and affine levels. Thus every current sewing momen
 
 If one open-chain extension has a level-one \(E_8\) current factor, equivalently if one \(W_k\) with \(k>K\) has such a factor, then \(e_*>0\). Every sufficiently long \(P_k\) consequently vanishes at zero. The finite spectral identity \(P_k(0)=\operatorname{Tr}X(\rho)^k\) and a Vandermonde argument then make \(X(\rho)\) nilpotent. Hence every cyclic endpoint, and every permutation endpoint built from its cycles, satisfies full \(24\)-divisibility of its critical character coefficient. The existence of a suitable paired base and of this local factor has not been proved universally.
 
+The [open-chain theorem](../work/open-chain-commutant.md) identifies the actual mutual commutants, with compatible embeddings,
+
+\[
+\operatorname{Com}(B_r,B_{r+t})=B_t,
+\qquad \operatorname{Com}(B_r,W_{r+t})=B_t.
+\]
+
+It also makes iteration coherent: blocking \(t\) adjacent sites and then \(r\) gives the same \(B_{rt}\) and \(W_{rt}\). The [boundary-current calculation](../work/open-chain-current-boundary.md) separates repeated interior simple factors from fixed left and right boundary factors, preserving affine levels. Its current charge satisfies
+
+\[
+c_{\mathrm{cur}}(B_\ell)=\ell c_*-\delta,
+\qquad \delta\ge0,\qquad c_*\le24n.
+\]
+
+Equality of current charge and total central charge forces the residual coset to be trivial, by the canonical lattice–affine inclusion and a bounded nonnegative character argument; no rationality assumption on an arbitrary coset is used. If the bulk charge saturates, the Witt class of its affine algebra is pointed, and is trivial when its abelian current dimension is zero. These restrictions are conditional on saturation.
+
+The same open-chain theorem supplies a universal limitation on the local-current strategy. For a nontrivial transitive solvable permutation base \(U=(V^{\otimes m})^G\), every nonvacuum base module has lowest weight at least one. Whenever a paired ribbon realization is specified, \((B_\ell)_1=U_1^{\oplus\ell}\) and \((W_k)_1=U_1^{\oplus k}\) for \(k\ge2\). All nonabelian levels in the diagonal \(U_1\) are multiplied by \(m\ge2\), and its current charge is strictly below \(24nm\). Odd cyclic permutation bases do supply actual paired categories, but this universal construction cannot force a local level-one \(E_8\) factor or charge saturation. A further consequence of the noncurrent products is needed.
+
 The [selected separating calculation](../work/elliptic-separating-stress.md) also gives a precise arithmetic target using actual genus-two sewing. Project the weight-four coefficient at \((i,i)\) onto the vacuum Virasoro subalgebra and divide by \(E_4(i)^2\). Its value is
 
 \[
@@ -232,6 +250,15 @@ At a good-reduction CM lift of \(j=1728\), let \(\kappa=c_4(E,\eta)\), and let \
 \]
 
 The desired condition is its additional vanishing modulo \(\kappa\), in a residue module of length \(2e\) or \(e\), respectively. This vanishing is exactly the relevant prime component of Lin–Pei. Integral evaluation of the unnormalized section therefore supplies no new divisibility; an actual multiplication or conformal-block argument must prove this specified residue vanishes.
+
+The [supersingular descent theorem](../work/supersingular-stress-descent.md) proves, on the full formal supersingular moduli stack at either prime and at every finite thickness,
+
+\[
+H^0(\widehat{\mathcal M}_{\mathrm{ss},W/p^r},\lambda^4)
+=c_4(W/p^r)[[j]].
+\]
+
+The proof uses the effective wild automorphism action on the full deformation neighborhood, then lifts by \(p\)-adic induction without averaging. Consequently an actual regular filtered replacement of the stress section, preserving its specified CM residue modulo four at two or modulo three at three, would prove the corresponding target divisibility. Constructing that replacement is the missing arithmetic step. The unchanged rational stress section generally cannot extend; its leading coefficient already has the forbidden denominator. Curve-direction divided connections and the stabilizer of the CM fiber do not supply full moduli descent or the residue match.
 
 ## Constraint on a conformal base
 
@@ -648,6 +675,43 @@ E_{p^e}T^{(p^e)}a\equiv a\pmod{C_2(H)+\pi H}
 \]
 
 The input \(T^{(p^e)}a\) is itself a \(C_2\)-state. Thus unrestricted positive-Hasse saturation recovers every positive class, including the potentially surviving Frobenius tower. An exact triangular defect also prevents lower-order finite corrections from cancelling a unit-leading highest defect; divided \(L_2\) has its own explicit defect at three. A useful Cartier operation would have to control the actual boundary witnesses and these corrections. None of these results proves eventual tower vanishing.
+
+The [integral coordinate Zhu theorem](../work/coordinate-binomial-zhu.md) retains the missing lower-weight corrections explicitly. For the universal Virasoro coordinate hull \(W_R\),
+
+\[
+A_0^{\mathrm{pres}}(W_R)\cong
+\operatorname{Bin}_R(x)=\bigoplus_{m\ge0}R\binom xm,
+\qquad [q_m]=\binom xm,
+\]
+
+and the exact product is
+
+\[
+[q_i]*[q_j]=
+\sum_{r=0}^{\min(i,j)}
+\frac{(i+j-r)!}{r!(i-r)!(j-r)!}[q_{i+j-r}].
+\]
+
+Torsionfreeness is proved before descending this identity from the fraction field, including at two. Every displayed state relation therefore has an integral witness in the actual target. At three its native algebra \(Z\) is a finite left module over this binomial image, generated by the bounded nonconformal monomials. At two the state spanning theorem is unconditional, while the associative native-target interpretation retains its existing qualification. The Rees relation is \(\widetilde q_{p^r}^{\,p}=t^{2(p-1)p^r}\widetilde q_{p^r}\) modulo the prime; its associated graded relation is only the known nilpotence of the divided-power digit.
+
+The [native spectrum theorem](../work/coordinate-native-spectrum.md) now gives a precise alternative finiteness target. The reduced coordinate image in \(Z/\pi Z\) is \(\operatorname{LC}(S_V,k)\) for an actual closed set \(0\in S_V\subseteq\mathbb Z_p\), defined by all native coordinate relations. Then
+
+\[
+\widehat Z\text{ is finite over }R
+\quad\Longleftrightarrow\quad |S_V|<\infty.
+\]
+
+In this case its completed coordinate subalgebra is exactly
+
+\[
+R\times\prod_{\lambda\in S_V\setminus\{0\}}
+R/(\pi^{b_\lambda}),
+\qquad f\longmapsto\bigl(f(0),(f(\lambda)\bmod\pi^{b_\lambda})_\lambda\bigr).
+\]
+
+These need not be central blocks of the whole target algebra. Finite native completion does not establish \(C_2\)-tower vanishing: the generic map from \(C_2\) to the associated graded Zhu algebra already kills the nonzero conformal class, and nonzero \(p\)-adic spectral points can have infinitely many nonzero digits.
+
+The [relation-height theorem](../work/coordinate-relation-height.md) makes the original requirement sharper. In the actual finite free surjection \(F\twoheadrightarrow A=(H/C_2(H))\otimes k\) over \(D=\Gamma_k(x)=k[z_r]/(z_r^p)\), each vanished digit gives a relation \(z_re_0\) independent modulo \(\mathfrak m\ker(F\to A)\), and a nonzero \(\operatorname{Tor}_1^D(k,A)_{2p^r}\). Eventual tower vanishing therefore requires a new independent relation at every sufficiently large height. A uniform vertex-algebra recursion could produce them; a fixed finite list multiplied only by divided coordinates cannot. Indeed every nonzero finitely presented graded \(D\)-module retains a free divided-power tail and is infinite-dimensional.
 
 The physical creation and annihilation calculation gives another concrete object at both primes. The annihilation lattice in \(M_N^*\) is exactly \(B(M_N,-)\), so the trace ideal of the corresponding transition algebra is \(B(M_N,M_N)\subseteq R\). A native cocenter contraction, in its stated source scope, retains the marked value \(N\dim V_N\); the physical contraction exists independently at both primes. Lifting the selected rational coevaluation to its integral cocenter requires \(N\dim V_N/12\) to lie in this pairing ideal, an unproved and potentially stronger condition.
 
@@ -1875,6 +1939,16 @@ The [colored current action cone](../work/colored-current-action-cone.md) gives 
 
 where \(\beta\) is the ordinary module-bar differential and \(\mu_{\mathrm{act}}\) the actual dual action. These are two successive homology obstructions. The absolute endpoint instead retracts to \((\xi_\sigma,0)\), and is a boundary exactly when \([\xi_\sigma]\) lies in the image of \((\mu_{\mathrm{act}})_*\) on \(H_1\). These criteria and the explicit filler-lifting algorithm are actual; their universal vanishing is not proved.
 
+The [divided-translation endpoint construction](../work/divided-translation-endpoint-filler.md) supplies actual global old currents whose vacuum action is
+
+\[
+T^{[r]}v-\binom{-\mathrm{wt}(v)}r v.
+\]
+
+Their module-bar chains fill the corresponding scalar Cauchy endpoints. For the selected state \(w=\lambda\omega/d\in U_2\), with \(dw\in C\), the absolute endpoint reduces to \((-1)^{n-2}(n-1)f\sigma_w\). Its displayed cyclic coefficient has annihilator \(((d):(n-1))\), and \(d\mid(n-1)\) gives an actual unscaled ordinary-bar endpoint filler. Subtracting the old-face primitive preserves the original relative source. The torsion-resolution period \(-dp_\sigma\) remains and retracts to an explicit divided-current action cycle; its second action-cone filling is still needed. No premise that the whole \(V_2\) is the conformal line is used.
+
+The [full Tate stress reduction](../work/full-tate-stress-lift-reduction.md) gives a further actual geometric relation. Integral functions \(P,V\) satisfy \(DP=-P-2V\) and \(DV=V-3P^2+AP+B\); their Wronskian identity isolates \(-c_4P\), where \(c_4=1-48a_4\) is a formal unit. Applied to the actual label \(c=m\omega/\kappa\in C\), this expresses the selected stress cycle using scalar periods, scalar and translation-null current labels, and one specified nonvacuum coefficient action. A nodal integral combination cancels the scalar period, but retains its scalar derivative, raw translation-null label and nonvacuum term. Vanishing zero-mode action alone does not erase any of these raw current labels. The calculation reduces the universal filler problem without solving it.
+
 The [full-mode calculation](../work/old-mode-transgression.md) independently gives \(J((T+k)v)=[L_0,J(v)]\) and the labelled bar primitive \(J(v)[E_d|L_0]-J(v)[L_0|E_d]\). It has no omitted-grade correction at the finite horizon and vanishes after critical compression. It therefore does not generate the canonical two-path return. A coefficient vacuum cannot be replaced by the operator identity without matching the actual creation action.
 
 The [physical colored resolution](../work/physical-colored-source-resolution.md) supplies a new actual map before that compression:
@@ -1928,6 +2002,10 @@ The [lattice word-trace calculation](../work/lattice-word-trace.md) makes this d
 \]
 
 still evaluates the logarithmic color class to \(\mu\). Additional operator relations cannot discard that period while preserving this trace. A native comparison must retain the fused OPE face, free color and relative source data.
+
+The [native face cochain](../work/native-face-relative-period.md) now represents the original degree-two period directly on the actual relative current complex. Its coefficient functional uses the vacuum part of the actual current action paired against the chosen state; its coboundary retains the ordinary product defect, mixed dual action and fused face. Correcting the old-source functional gives a closed relative cochain cohomologous to the original source detector, with value \(\mu\) on \(\Gamma\). The construction retains free integrated \(C\)-lift chains and the full deck and root Tor data. Normalizing it on the selected conformal line does not remove its correction on other states or prove \(\mu=0\).
+
+The separate [state-action counterterm](../work/relative-state-counterterm.md) has a precise limitation. The actual action determines \(\phi_1=-\phi_0be\), giving a finite cyclic cocycle, but the full cocycle is explicitly exact. Its leading value \(\mu\) is cancelled by the higher boundary value \(-\mu\). Thus this counterterm is not a replacement for the nonzero degree-two relative detector. The relative representative and the cyclic correction solve different parts of the comparison; combining them into the required native cyclic map remains open.
 
 The [cyclic connection transfer](../work/cyclic-connection-transfer.md) removes a separate formal uncertainty. Given an actual integral contraction \((i,p,h)\) from the current bar to a state-labelled collision complex, its full cyclic differential has coefficients \(B_r=(-1)^{r-1}pB(hB)^{r-1}i\). Explicit integral connection homotopies and absolute-parameter comparison maps follow in every cyclic order. The contraction and its source-compatible connection homotopy remain substantive inputs. In particular the absolute Cartan cap cannot be applied to relative marked-parameter bars: \(1|t=0\) there, whereas its cap would be \(1\). These formulas cannot bypass the color residue or replace the missing native state-product map.
 
@@ -1999,6 +2077,17 @@ b\mathscr H_2(X)=\bigwedge\nolimits^2X-c_2(X)e_{\omega\otimes\omega},
 and crossed term \(2\nu\operatorname{Tr}(XY)\). The actual singular OPE supplies the fused face, and torus cyclicity retains the energy factor \(q^{2n-4}\). The original vacuum return contributes \((12n)^2\), which loses the selected phase; a nonunimodular channel similarly retains its conductor. These are actual state and collision identities, with no assertion that the energy-weighted trace is closed on their boundaries.
 
 The [full matrix Fock construction](../work/physical-fullmatrix-fock-root.md) also realizes the entire binary matrix cocycle, and every finite \(\mathbb F_2\)-coefficient subspace, by physical Clifford and Pauli words under the stated channel hypothesis. A fixed-energy tensor encoding is available. An actual four-root word gives \(\operatorname{diag}(1+t,(1+t)^{-1})\), cancelling the determinant second jet but retaining the quadratic bar square. Thus neither root transport nor the added auxiliary carrier supplies selected-phase cancellation; the original vacuum evaluator and native comparison remain substantive.
+
+The [torus stress counterterm](../work/torus-stress-counterterm.md) constructs the missing fused stress-return state in this channel. With energy difference \(\Delta=2n-4\) and conductor \(\beta\), the actual torus boundary is \(\beta(\bigwedge^2X-q^\Delta c_2(X)e_L)\). Differentiating its trace requires the counterterm \(-q^\Delta W_X\), where \(W_X=\Delta\beta c_2(X)e_L\) is an actual integral state. The two energy-trace contributions cancel exactly, with full crossed polarization \(\operatorname{Tr}X\operatorname{Tr}Y-\operatorname{Tr}(XY)\). Conjugating the categorical cyclic bar by \(q^H\) also supplies a compatible connection \(D+H\) on the energy-shifted integral path lattice. This is not yet a comparison with the original unshifted old-current source, and the original vacuum return still carries \(\kappa^2\).
+
+The [Euler Bockstein calculation](../work/old-return-euler-bockstein.md) identifies the arithmetic cost of the cancellation. If \(T_2=(\frac12R)/R\), \(T_4=(\frac14R)/R\), and \(r_X\) is the conductor-weighted quadratic coefficient, the required old primitive is
+
+\[
+\gamma=\frac{r_Xq^{2n}}{12}\in T_4[[q]],
+\qquad D\gamma=2\nu r_Xq^{2n}\,d\log q.
+\]
+
+For odd \(n\), its derivative is a nonzero Euler cohomology class over \(T_2\) exactly when \(r_X\notin2R\). The quarter-valued primitive kills it, whereas half-valued coefficients retain the selected obstruction. The exact old connection condition \(rDf\in4R[[q]]\), applied to the required shift \(f=q^\Delta\), holds precisely when that phase is already zero. A period-preserving map from the original \(\Gamma\) to this quarter-valued coefficient has even coefficient and kills its prescribed connecting class. Equality of torsion orders therefore does not identify the original degree-two source with this new degree-zero primitive.
 
 At three, the [simultaneous Virasoro relation](../work/simultaneous-virasoro-relation.md) proves that translation and the two currents \(R_x,R_{x^2}\), acting on all inputs, generate every global stress boundary integrally. The resulting Ward equations are explicit through \(Q^3\); through \(Q^2\), existence is equivalent to a specified vacuum functional vanishing on the kernel of a six-input map. The [common stress-flow calculation](../work/common-stress-flow-defect.md) constructs two actual completed corrections but excludes their entire span under the prescribed zero constant and linear terms. One fails the \(y\)-relation and the revised one fails \(x^4y\). This does not prove incompatibility of the full completed \(H_I\) system.
 
@@ -2205,6 +2294,52 @@ No extra boundedness hypothesis on \(G\) remains. The actual source condition on
 
 The [nodal top-lift calculation](../work/nodal-top-lift-ceiling.md) proves that the actual normalizers \(X,Z\) both act by two on the bottom trace modulo three. Every polynomial relation in the actual cyclic \(S\langle X,Z\rangle\)-orbit of a seed with nonzero Zhu polynomial consequently has zero source; coordinate-generated inputs with \(P=D=0\) also have zero source in every weight. These results do not cover the full secondary kernel. An actual quotient of \(I/3^rA\) or \(C/3^rA\) with zero grade zero must kill \(3A/3^rA\), so the same bottom-module construction cannot thicken the conformal character to order nine. The explicit circle value with valuation one is not a saturation counterexample because its state is not divisible by three.
 
+The [divided higher-Zhu construction](../work/divided-higher-zhu-source.md) supplies a family of actual secondary-kernel triples. For homogeneous \(a\in A\cap\mathcal W\) of weight \(p\) and \(b\in\mathcal K\), the coefficientwise integral state
+
+\[
+\Delta_2(a,b)=\frac{a*_2b-a*_1b}{3}
+=\operatorname{Res}_z(1+z)^{p+1}(z+2)z^{-5}Y(a,z)b
+\]
+
+has \(P\Delta_2=D\Delta_2=0\), and a specified actual compensator \(J_+\) satisfies \(G\Delta_2=PJ_+\). Its source is \(\mathcal E(\Delta_2)=s(a)r(b)+s(b)r(a)\in3S\). For homogeneous rational input \(u\), the stress-label output \(\Delta_2(\omega,u)\) has zero source whenever it is actual, with no bound on the division depth. The [homogeneous saturation theorem](../work/nodal-homogeneous-saturation.md) further treats arbitrarily divided homogeneous stress-generator columns with their actual canonical compensators. Its key conclusion is that actual positive output of the homogeneous vacuum-return operator already forces its vacuum coefficient into \(3S\). Mixed-weight cancellation and other compensator choices remain outside this theorem.
+
+The same saturation note proves that any actual mode path from \(\omega\) to \(\omega\), with labels in \(A\) or one label in \(C\), has source in \(3S\) when it crosses the vacuum. It also strengthens the coordinate exclusion: every pair \(v,w\in\mathcal B_c\) with \(Pv=0\), \(Pw=-Dv\) has \(\mathcal E(v)\in3S\), with no condition on the final compensator. This follows from the actual Cartier trace coefficients, not just from universal Verma identities.
+
+The [low-grade vacuum lattice theorem](../work/low-grade-vacuum-lattice.md), with its [symbolic certificate](../work/low-grade-vacuum-lattice.py), determines the actual projection on the branch \(3\nmid n\):
+
+\[
+\mathcal K_m=\pi(A+C)_m=(\mathcal B_c)_m
+\qquad(1\le m\le7).
+\]
+
+At weights two through five and seven the separate projections are the ordinary vacuum PBW lattice. At weight six, \(\pi A_6\) additionally contains \(w_3=L_{-2}^3\mathbf1/6\), whose norm is a unit, while \(\pi C_6\) remains the ordinary PBW lattice. These equalities use actual adjoint-mode row bounds and scaled Gram units, not a choice of a split vacuum model. In particular, a nonzero-source secondary-kernel witness cannot have both \(v,w\) supported through weight seven, regardless of its final compensator.
+
+At weight eight let \(\Lambda_8\) be the displayed PBW lattice with \(L_{-2}^4\mathbf1\) replaced by its divided fourth power. Its scaled Gram form splits into a unit block and one line:
+
+\[
+\Lambda_8=\Lambda_8^0\perp Sz,\qquad
+B(z,z)=\kappa(40n+1)u_8,\quad u_8\in S^\times.
+\]
+
+Every possible projected enlargement is then
+
+\[
+\mathcal K_8=\Lambda_8^0\perp\varpi^{-r}Sz,\qquad
+\max\!\left(0,\left\lceil\frac{t-e}{2}\right\rceil\right)\le r\le t,
+\quad t=v_\varpi(40n+1),\ e=v_\varpi(3).
+\]
+
+Thus \(n\equiv1\pmod3\) gives no enlargement of \(\Lambda_8\), while \(n\equiv2\pmod9\) forces one. In the resonant case the theorem does not identify \((\mathcal B_c)_8\) with \(\Lambda_8\), so this is not automatically nonconformal glue.
+
+The [vacuum–Verma compression](../work/vacuum-verma-compression.md) makes the remaining trace issue explicit. The actual compressed traces \(R_j(a)=\operatorname{Tr}_{\mathcal W_{2+j}}o(a)\), \(j=0,1,2\), are integral on all of \(\mathcal K\), in every label weight. Their comparison with the highest-weight-two Verma traces uses two unit Gram matrices differing by the central entry. For an actual secondary triple \(Pv=0\), \(Pw=-Dv\), \(Pk=-Gv-Dw\), write \(\delta_j=R_j-T_j(2)\). Then
+
+\[
+\mathcal E(v)=R_2(v)+R_1(w)+R_0(k)
+-\bigl(\delta_2(v)+\delta_1(w)+\delta_0(k)\bigr).
+\]
+
+The bracketed combination is integral; source cancellation requires it to equal \(R_2(v)+R_1(w)+R_0(k)\) modulo \(3S\), which is unproved. Although the returning-vacuum part has a factor three, the inverse-Gram correction also contains the Verma polynomial evaluated on the potentially fractional projected state. That term cannot be discarded merely because its matrix coefficient contains \(\kappa\). The full mixed-weight secondary source theorem remains the central ternary question.
+
 ## Continuation
 
-The full Lin–Pei objective remains unresolved. Priority at three is the actual secondary-kernel source theorem for the full three-character family, followed by its compatible higher-order conditions. The native route now has an actual current-action contraction, a denominator-scaled old collision filler, and an operator-bar filling mechanism; it still needs the state-product comparison and a normalized trace retaining free color and the full Tor source. At two the general state-matrix calculation retains the selected quadratic phase in the fused face and energy shift, so an additional native relation is required. The coordinate route still needs eventual Frobenius-tail vanishing with controlled positive-coordinate boundary corrections. The structural route has an eventual current-pattern theorem and a conditional full endpoint divisibility theorem; existence of its local current factor, or vanishing of the specified CM stress residue, remains additional. The [research status](../work/status.md) records the detailed priorities. The completed scalar continuation and completion CFT theorem need no unchanged re-audit.
+The full Lin–Pei objective remains unresolved. At three, priority is the mixed-weight secondary source theorem, now beyond the coordinate-pair and homogeneous exclusions and with a single possible weight-eight enlargement direction. Its compressed-trace formula identifies the integral comparison still needed. The native route has explicit endpoint and stress reductions and an original-period relative cochain; it still needs compatible action fillers and a cyclic comparison preserving free color and the full Tor source. At two, the torus counterterm has the required arithmetic primitive only after admitting quarter-valued old coefficients, whose placement in the original source is unproved. The coordinate route can pursue actual \(p\)-adic spectral finiteness separately from a uniform recursion producing the infinitely many required \(C_2\)-relations. The structural route must use noncurrent products beyond the universal permutation current pattern, or construct a residue-preserving filtered stress section on the full supersingular neighborhood. The [research status](../work/status.md) records the detailed priorities. The completed scalar continuation and completion CFT theorem need no unchanged re-audit.
