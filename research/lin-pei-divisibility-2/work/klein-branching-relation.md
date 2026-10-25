@@ -148,3 +148,5 @@ The same relation module persists after adjoining a fixed Lagrangian support \(K
 ## Research boundary
 
 This is a complete finite relation calculation for a supplied split rank-six pointed base at the two primes relevant to Lin–Pei. It strengthens the local ruling identity by proving integral saturation at the relevant prime and by controlling every prime-power reduction. It does not construct such a base inside an arbitrary target, determine the other endpoint values, or prove a critical dimension congruence without those inputs. The universal divisibility statement remains unresolved.
+
+The subsequent [branching discriminant calculation](branching-discriminant.md) determines the quotient between these exact relations and the necessary congruence vectors left by constant modular deformations. It isolates a whole-ruling prime-square direction and its actual cyclic-orbifold expression. Those necessary possibilities are not additional divisibility laws.

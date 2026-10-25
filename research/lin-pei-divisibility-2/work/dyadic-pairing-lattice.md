@@ -1,5 +1,7 @@
 # Dyadic pairing lattice
 
+Continuation: [paired character spectral integrality](paired-character-spectral-integrality.md) constructs joint pointwise character/elliptic lattices, and [paired character order](paired-character-order.md) supplies a canonical arithmetic normalization with an exact finite certificate-descent defect. These replace bare lattice existence as a missing premise; useful residual blocks and the selected arithmetic compatibility remain necessary for the congruences below.
+
 Research date: 2026-10-25. The [entry](../ENTRY.md) was read in full. This note supplies two new modulus-four relations among pairing extensions over an already supplied actual conformal base. The first uses every regular summand of the residual elliptic representation and requires no classification of the remaining integral lattice. The second gives a smaller rectangular relation when that lattice has a specified stable decomposition into character lines and augmentation ideals. Both retain the ideal \(4R\), including at a ramified prime above two. Neither constructs a common base for an arbitrary VOA, produces the required integral character lattice, or controls the other endpoint values.
 
 ## Actual base and arithmetic premise

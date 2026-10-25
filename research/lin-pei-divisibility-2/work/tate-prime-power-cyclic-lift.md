@@ -1,5 +1,7 @@
 # Tate prime-power cyclic lift
 
+Continuation: [the selected coefficient Bockstein](selected-tate-bockstein.md) proves that the separately constructed prime-power cycles below are not an automatic coefficient-compatible tower. For the prescribed nodes at orders two, three and four, a compatible closed lift to the squared coefficient order exists exactly when the selected scalar phase is zero. The existence and normalization statements here remain at each stated coefficient order.
+
 Research date: 2026-10-25. The [entry](../ENTRY.md) was read in full. This note constructs a constant-coefficient scalar Tate deck cycle of every prime-power order, including order four. It uses the actual power-substituted Tate function \(Z(z^m,Q^m)\), rather than a polynomial in the original zeta generator. The construction includes normalized negative cyclic chains, an integral deck homotopy, and strict nodal branch normalization. It retains the unit residue; it does not cancel the selected Lin–Pei phase or identify the scalar diagram with the native chiral object.
 
 The initial power construction changes the quarter-order nodal class. An explicit integral elliptic correction removes that change, after which the full nodal cycle is homotopic in the strict branch kernel to the earlier cycle with interpolation coefficient \(e^4\).
