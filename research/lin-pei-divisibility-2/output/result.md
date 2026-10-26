@@ -1,8 +1,8 @@
 # Lin–Pei divisibility: research result
 
-Checkpoint: 2026-10-27, after the forty-first research batch. **The specified universal proposition remains unresolved.** The complete charged defect is now a difference of two actual fused-state traces at one physical grade, and both original contractions have singular-return formulas. Exact necklace conductors and finite seed operators separate ambient denominators from selected cancellations; their full comparison remains open. An attained global index selector and a finite charge-normalization certificate improve the model route, but wild rational denominators give a precise remaining obstruction. Actual root bars and an annular root period extend the finite source construction. Higher-layer return identities, finite coordinate realizations, selected positive coupons and a nonunitary nuclear state completion give further concrete interfaces without supplying the missing universal cancellation. No counterexample satisfying the complete Lin–Pei hypotheses has been constructed. These author results have not received an independent proof review.
+Checkpoint: 2026-10-27, after the forty-second research batch. **The specified universal proposition remains unresolved.** The complete charged defect now has integral exterior and primitive-necklace operator expressions, with its exact Ward endpoint located in an actual inserted modular representation. The complete ternary covariance source cancels in the critical residue classes, while the outgoing return and original Casimir remain. A finite pinned lattice model has a unique unrestricted global optimum with infinite full special-fiber \(C_2\)-quotient, ruling out universal cofiniteness from that selector alone. A unit-normalized permutation-circle return and actual nuclear word-source determinants supply further positive mechanisms. Their remaining relation-space and selected integral comparisons are explicit. No counterexample satisfying the complete Lin–Pei hypotheses has been constructed. These author results have not received an independent proof review.
 
-Owner resumed exploration on 2026-10-27. The goal is active; the earlier quota pause is historical. The latest derivations and remaining conditions are collected in [the selected-return and model-selection result](#selected-return-and-model-selection) and the [research status](../work/status.md).
+Owner resumed exploration on 2026-10-27. The goal is active; the earlier quota pause is historical. The latest derivations and remaining conditions are collected in [the inserted-return and actual-source result](#inserted-return-and-actual-source) and the [research status](../work/status.md).
 
 ## Exact target
 
@@ -4188,6 +4188,393 @@ The [nonunitary analytic construction](../work/nonunitary-nuclear-index.md) supp
 
 The trace/index comparison is still additional. A concrete bilinear-compatible Hilbert completion has trace-class annuli but makes the actual translation field unbounded after every positive-width annulus; it even excludes an explicit state of the Wightman domain. This shows failure of an automatic comparison, not failure of every possible completion. The selected Fredholm determinant has a critical zero whose twelfth-root monodromy is the original eta defect. Its OPE-compatible trivialization or root remains unconstructed. Existing scalar all-genus sewing, nuclearity of the state space and an ordinary Fredholm representative do not separately cancel that integral class.
 
+## Inserted return and actual source
+
+The forty-second batch connects the complete charged convolution, its Ward endpoint, and an actual inserted modular representation. It also cancels the complete ternary covariance source, constructs a noncofinite unrestricted global model optimum, and supplies actual nuclear word-source returns with integral determinant coefficients. The new results use the original field operations and retain their stated lattice premises. They do not establish the universal divisibility assertion.
+
+### Complete charged norm
+
+The [exterior return](../work/charged-exterior-norm-return.md) uses the actual one-dual mode operator on \(H\otimes\bigoplus_aU_a\), where \(H=P^+_h\), \(h=nm\), and \(N=2h\):
+
+\[
+(K_{a,i})_{jk}=(-1)^h(v^j)_{N-a+i-1}(u_k)_{a-i-1},
+\qquad
+\mathcal C=\operatorname{Tr}_{U}K,
+\quad
+\mathcal R=\operatorname{Tr}_{U}(rK).
+\]
+
+Its path is \(U_a\to P^+_{h+i}\to U_a\). No neutral inverse Gram matrix occurs. An integral partial interchange on the exterior quotient gives a mixed partial-trace identity for the entire polynomial \(K(x,y)\), including both original coefficient extractions. On the canonical necklace lattice, let \(f\) select reflection-fixed necklaces and \(e\) select one member of each exchanged pair. The integral operator
+
+\[
+\mathcal B_r=\mathfrak d(re)+\mathfrak d(f)\mathfrak d(e)+\bigwedge^2f
+\]
+
+satisfies
+
+\[
+\boxed{\mathfrak d(r)=\mathcal B_r+(\wedge^2r)\mathcal B_r(\wedge^2r).}
+\]
+
+These are basis projections, without a half-projector or an orthogonality premise. Applying this norm identity to the complete extraction proves
+
+\[
+\boxed{\frac{E_0}{m}=\mathcal P+\mathcal O+2\Psi.}
+\]
+
+Here \(\mathcal P\) is the actual neutral partial-trace square, retaining every pair \(i+(N-i)=N\); \(\Psi\) is the exterior norm return; and \(\mathcal O\) evaluates the full difference \(\wedge^2(rKr)-\wedge^2K\). Its linear and quadratic reflection-commutator terms both remain. This is a formula for the original mixed convolution, not only its central term.
+
+The [marked-square comparison](../work/charged-marked-square-return.md) constructs one operator whose two partial traces are \(\mathcal R_{h,h}-\mathcal R_{N,0}\) and \(T_{\rm sel}+J_{\rm vac}\). It retains both physical paths \(U_h\to P^+_N\to U_h\) and \(P^-_h\to U_N\to P^-_h\). An unmarked quadratic comparison has an exterior factor two; its marked version has an exterior derivation, which need not be even. The second endpoint mark stays on the intermediate \(U_N\) and has a literal charged-top return. Its transposed form reverses the product order rather than commuting the factors.
+
+The complete secondary matching is
+
+\[
+\boxed{
+\mathcal Q_{\rm sel}+\Xi+V^2+2\mathcal B_{\rm rel}
+=\mathcal P+\mathcal O+2\Psi,
+\qquad
+\mathcal B_{\rm rel}=\Omega+e_2(T_{\rm sel})+Vq,
+}
+\]
+
+with \(V\in2\mathbb Z\), \(q=\operatorname{Tr}T_{\rm sel}\). Thus changing the quadratic trace also changes its accompanying elementary-symmetric term.
+
+There is a second complete operator construction in [the relative norm return](../work/charged-relative-norm-return.md). The primitive lattice \(A_a=(1-r)(U_R)_a\) has integral inclusion and quotient maps satisfying \(1-r=\iota(2\alpha-\beta)\), \(\alpha\iota=1\), and \(\beta\iota=0\). Hence
+
+\[
+\Xi=(-1)^h\bigl(2\operatorname{Tr}\mathsf A^{\rm rel}
+-\operatorname{Tr}\mathsf C^{\rm rel}\bigr).
+\]
+
+The quotient return \(\mathsf C^{\rm rel}\) includes both complete extractions. Its operator reciprocity gives the same odd palindromic and Lucas reduction as the earlier marked scalar, with its second endpoint retained. Under the literal selected mode premise, put
+
+\[
+\mathsf M_c=(cT_{\rm sel})^2\oplus
+\bigl(-(-1)^hc^2\mathsf C^{\rm rel}\bigr),
+\qquad
+\mathsf S_c=c^2\Omega+e_2(cT_{\rm sel})
++(-1)^h\operatorname{Tr}(c^2\mathsf A^{\rm rel}).
+\]
+
+Both are integral, and
+
+\[
+\boxed{c^2E_0/m\equiv\operatorname{Tr}\mathsf M_c+2\mathsf S_c\pmod{4R}.}
+\]
+
+These constructions obtain their normalization directly from actual maps on the specified canonical necklace lattice. They never divide the original Gram-cleared Tate class. A bound only on the traced \(\mathcal C,\mathcal R\) matrices is weaker; an unrelated full magnetic model requires a lattice comparison before its conductor can be used here. Neither the parity of the combined trace nor a uniform selected conductor is proved.
+
+### Integral Casimir and Ward endpoint
+
+The [integral Casimir normal form](../work/charged-integral-casimir-normal-form.md) follows from skew symmetry of the full original top coevaluation. For \(w=z^2/(1+z)\), the neutral and two same-charge selector series have the integral decomposition
+
+\[
+H_J(z)=\mathcal J(w),\qquad
+H_+(z)=\mathcal A(w)+z\mathcal B(w),\qquad
+H_-(z)=\mathcal A(w)+(w-z)\mathcal B(w).
+\]
+
+The coefficient change \(R[[z]]=R[[w]]\oplus zR[[w]]\) and its inverse use no division by two. Writing their coefficients as \(j_a,a_a,b_a\), the full defect is
+
+\[
+\boxed{
+\frac{E_0}{m}
+=\sum_{a=0}^{N-1}\binom{2N-a-1}{a}(j_a-a_a)
+-\sum_{a=0}^{N-1}\binom{2N-a-1}{a+1}b_a.
+}
+\]
+
+The first coefficient family has the established Fibonacci parity sparsity. The second has upper coefficient one. Its endpoint cannot therefore be discarded by the neutral parity argument.
+
+The [finite Ward calculation](../work/charged-zero-mode-ward-return.md) identifies that endpoint exactly:
+
+\[
+\boxed{
+b_{N-1}=S_0-S_2
+=\sum_{b=0}^{N}\operatorname{Tr}\bigl(\mathsf P(b)\mathcal R_{N-b}\bigr)
+-\sum_{b=0}^{h-1}\operatorname{Tr}\bigl(\mathcal T_b\mathsf Q(b)\bigr).
+}
+\]
+
+Here \(\mathcal C_b=\mathsf P(b)+\mathcal T_b\) and \(\mathsf Q(b)=\mathcal R_b-\mathcal R_{N-b}\) are the actual singular-return identities. The threshold term cancels because \(\mathsf Q(h)=0\). The surviving charge-two returns pass through weights strictly greater than \(h\). This cancellation removes neither \(\mathcal T_h\) from the full defect nor the other charge-two returns. Integer finite-difference recovery shows that a common neutral-composite conductor \(\delta\) already gives \(\pi^{2\delta}b_{N-1}\in R\), without asserting integral charge-two state action.
+
+Specializing the exterior norm to the Ward extraction connects the two presentations:
+
+\[
+\boxed{
+b_{N-1}=P_W+2\Psi_W+\operatorname{Ob}_W
+-\sum_{b=0}^{h}\operatorname{Tr}(\mathcal T_b\mathcal R_b).
+}
+\]
+
+Thus the selector-odd endpoint includes a physical square, the secondary norm term, the exterior reflection boundary and a same-charge return. It is not just the exterior boundary. This equality uses the actual selected mode carrier; its stronger map premise remains distinct from the scalar conductor statement above.
+
+The [four-top crossing](../work/charged-four-top-crossing.md) supplies a genuine mixed-channel identity. For the degree-preserving product \(a\star b=a_{h-1}b\), with \(a,d\in P^+_h\) and \(b,c\in P^-_h\),
+
+\[
+\boxed{
+B((a\star b)\star c,d)
+=(-1)^hB(b\star c,a\star d)
++\sum_{j=0}^{h-1}(-1)^j\binom{h-1}{j}B(a_jc,b_jd).
+}
+\]
+
+All neutral correction weights \(h,\ldots,2h-1\) remain. Its original coevaluation contraction identifies the lowest same-charge Casimir state as \(c_{Q,h}=(-1)^h\mathbf1\otimes\kappa_+\). It vanishes as a state for odd \(h\). Under the full magnetic model, its literal vacuum contraction saves one charged-top dual cost: \(c\,B(\kappa_-,\kappa_+)\) is integral, though the separate neutral terms are only known at \(c^2\). This local improvement does not reduce the normalization of the complete defect or remove the Ward endpoint.
+
+### Actual inserted modular carrier
+
+The [inserted modular transform](../work/charged-inserted-modular-transform.md) proves
+
+\[
+\boxed{
+\Phi_{b,Q}(\tau;t)
+=\operatorname{Tr}_{M_b\otimes A^R}
+o\bigl(\mathcal C_Q(t)+r\mathcal C_Q(t)\bigr)q^{L_0-N}.
+}
+\]
+
+This is an ordinary module one-point function of an actual invariant state. The nonzero magnetic charges make its untwined trace vanish and cancel the two halves in the trace calculation. The state itself is an integral sum. Thus the original selected trace and its conductor transfer without dividing by two. The common dihedral fixed-algebra projection would kill this insertion and cannot replace the new carrier.
+
+Its Zhu-homogeneous components lie in an explicit \(3m^2\)-dimensional modular representation. The reflection factor acts on \((x,y,z)\) and becomes the three-coordinate permutation action on \((2x,y+z,y-z)\). Over a dyadic DVR, the original trace lattice and its stable enlargement are
+
+\[
+L_0=\{(A,B,C):A\in2R,\ B-C\in2R\}
+\subset
+D=\{(A,B,C):A+B+C\in2R\},
+\]
+
+with \(D/L_0\cong R/2R\) and \(R^3/D\cong R/2R\). The stable sublattice inside \(L_0\) is \(2R^3\). The first cyclic-module matrices are integral at two and three. These matrix statements do not supply the actual twisted-module lattices or a joint Fourier-coefficient conductor for \(y,z\).
+
+The Ward endpoint is the original component
+
+\[
+\boxed{b_{N-1}=[q^0]\Phi_{1,Q}(\tau;0),}
+\]
+
+of odd Zhu weight \(2N-1\), in the first cyclic factor's charge-conjugation anti-invariant part. The selector difference has coefficient \(2b_{N-1}\). Its nonzero Fourier-transform coefficients \(\zeta_m^{-d}-\zeta_m^d\) are units at two and three, so no extra factor is available from a sine notation. The general parameter transforms as \(t\mapsto t/\tau\); specializing at \(t=N\) is not a homogeneous modular form. Integer-valued binomial dependence also cannot be replaced by integral monomial coefficients without retaining factorial costs. No vanishing of this inserted component is yet established.
+
+### All-grade source cycle
+
+The [graded-return ladder](../work/charged-graded-return-ladder.md) uses actual grade-shifted trace cyclicity. Its complete source equations are
+
+\[
+F_c=Z_{0,c}+t^NH_{c+1},\qquad
+H_c=Z_{2,c}+t^NF_{c+1}.
+\]
+
+For odd \(m\), these form one \(2m\)-cycle. With \(J_j\) its alternating neutral and same-charge inserted sources,
+
+\[
+\boxed{
+\mathscr E(t)=F_0(t)-H_1(t)
+=\frac{\sum_{j=0}^{2m-1}t^{jN}(J_j-J_{j+1})}{1-t^{2mN}},
+\qquad E_0/m=[t^N]\mathscr E(t).
+}
+\]
+
+The change between all source and return coefficients is integral and invertible on every finite horizon. It preserves a supplied common conductor on the entire orbit; it supplies neither that premise nor a congruence between the original two source coefficients. Zero-shift resonance leaves a return undetermined. All internal seed grades and the moving seed projector remain in the corresponding full seed trace.
+
+The [stress-excursion theorem](../work/stress-excursion-carrier.md) delineates the finite-carrier option on actual seed modes. The unscaled moments of \(L_m/m+L_{-m}/m\) have Hankel determinant \(\prod_{k=0}^{r}k!(2nm)_k\ne0\), forcing dimension at least \(r+1\) through length \(2r\). Modulo \(p^s\), ordinary ladder words do have an exact rank-\(p^s\) quotient, uniform in length. Full divided excursions can return by units at arbitrarily high levels, so that quotient does not automatically carry them. Repeated actual stress coevaluations have the displayed growing termwise trace conductor. These facts constrain a termwise argument; the combined charged coefficients can still cancel those contributions.
+
+### Charge initial replacement
+
+For an actual free abelian charge grading and a charge-graded seed order \(H\), the [charge initial order](../work/charge-initial-order.md) replaces any competitor \(A\supseteq H\) by its leading-charge lattice inside the original state space. Addition of charges preserves every mode and every supplied coordinate distribution. The original vacuum and conformal state remain. In each conformal grade,
+
+\[
+\boxed{
+\operatorname{length}(\operatorname{in}(A)_h/H_h)
+=\operatorname{length}(A_h/H_h),
+\qquad
+\operatorname{in}(A^\#)=\operatorname{in}(A)^\#.
+}
+\]
+
+The second equality uses opposite-charge orthogonality and equal lattice covolumes. Consequently every largest pairing Smith exponent can only decrease, total discriminant length stays equal, and the original unprojected ideal satisfies \(\mathfrak i(\operatorname{in}(A))\subseteq\mathfrak i(A)\). The unrestricted and charge-graded classes therefore have exactly the same achievable complete index profiles and the same finite-horizon and all-height conductor infima, also within a fixed profile. No integral charge projector or full neutral containment was assumed. A seed that mixes charges is outside this preservation statement.
+
+For the pinned lattice examples, [finite paired-seed projection](../work/finite-paired-seed-charge-projection.md) proves the stronger assertion that every competitor already splits by charge. Frobenius-scale neutral states generated by finitely many opposite exponentials act as binomial charge digits on any prescribed finite block. Unit-resultant polynomial interpolation makes their charge projectors exact over the DVR. The resulting pure exponential costs obey \(f_B(\gamma)\ge\lceil\lambda(\gamma)\rceil\). Positive oscillator degree still requires its own argument. The [concrete oscillator test](../work/frobenius-oscillator-coordinate-obstruction.md) exhibits a candidate invisible to ordinary positive currents and ground top tests, but a supplied divided positive coordinate sends it to a state with half-integral ground eigenvalue and a finite negative-valuation vacuum return. That individual exclusion is not an oscillator classification.
+
+### Unrestricted wild optimum
+
+The [unrestricted wild-selector theorem](../work/unrestricted-wild-global-selector.md) resolves the remaining oscillator question for the pinned rational lattice example. It proves the exact neutral full quotient
+
+\[
+\mathcal M/\mathcal C_2(\mathcal M)
+\cong\bigotimes_i\Gamma_R(x_i).
+\]
+
+The proof retains the regular contraction corrections between Fock multiplication and the actual \((-1)\)-product; their equality is asserted in the full quotient. Lower-state products in weight \(m\) have residual annihilator zero unless \(m=p^r\), when it is spanned by the current powers \(\alpha_i(-1)^m\mathbf1\). An attempted pole in that annihilator has a nonintegral zero-mode eigenvalue on an actual exponential ground, contradicting lattice stability.
+
+For a nonzero charge \(\gamma\), the [finite-weight return](../work/finite-weight-charge-return.md) sends every primitive oscillator state back to its ground by a unit. Its explicit inverse Li transport of the full invariant-form vacuum return uses only neutral labels of weight at most the oscillator weight, strictly below the input's total weight. It therefore applies at the first differing grade without assuming full neutral containment.
+
+Together with the finite paired charge projectors, these facts prove that every competitor \(B\ne A_\lambda\) has a first differing grade \(m\) satisfying
+
+\[
+\boxed{B_i=(A_\lambda)_i\ (i<m),\qquad B_m\subsetneq(A_\lambda)_m.}
+\]
+
+Thus \(A_\lambda\) is the unique unrestricted lexicographic optimum as an actual order, not just an attained numerical profile. This does not assert containment of every competitor in every later grade.
+
+Take the actual lattice VOA for \(E_8^{\oplus3}\), with rational slope \(\lambda=\ell/p\), at either \(p=2\) or \(p=3\). The allowed finite starting hull has the paired exponential pins and sufficiently scaled generic generators. Its unique optimum has conductor one but its full special-fiber \(C_2\)-quotient surjects onto \(\Gamma_k(x)\), hence is infinite. A self-dual competitor above that hull would contradict the grade-index optimum through the determinant-index identity. The minimum uniform conductor is therefore one, and minimizing conductor before maximizing the profile still selects the same bad order.
+
+This is a counterexample to universal cofiniteness from the stated selector above every allowed finite hull. It is not a counterexample to Lin–Pei divisibility or to existence of other good models of this generic lattice VOA. A positive model route must choose or normalize its starting hull with additional information, or use a different actual relation mechanism.
+
+### Coordinate presentation and actual detector
+
+The [finite-presentation obstruction](../work/finite-presentation-model.md) acts on the actual binomial source \(B=\operatorname{LC}(\mathbb Z_p,k)\). Every finite list of actual relation vectors in a finite binomial spanning module depends on only finitely many digits. Physical vacuum augmentation then splits off \(\operatorname{LC}(p^L\mathbb Z_p,k)\) from their quotient. A finite mixed state-product table still admits this algebra quotient. Thus every nonzero finitely presented \(B\)-module or unital \(B\)-algebra is infinite-dimensional over \(k\); a finite special coordinate quotient requires infinitely generated source relations. Flatness and finite ramification do not remove the surviving cylinder. This does not exclude finite vertex generation, whose varying modes can produce infinitely many relations, or the existing uniform whole-series certificate.
+
+The [actual pairing-carrier calculation](../work/pairing-layer-coordinate-carrier.md) shows why ordinary zero modes on the returned weight-eight copies do not supply that certificate. A literal generalized circle has complete two-image compression
+
+\[
+\begin{pmatrix}I&I\\ I&2I\end{pmatrix},
+\]
+
+including a unit return to the retained bottom. Killing it in a compatible quotient or strict chain action loses that bottom. The coordinate state \(q_2\) likewise differs from the divided grading operator there. Conversely, the genuine old-weight-two bottom is a full-state presentation module. Transporting its action to both returned copies gives the exact coordinate series \((1+t)^2I\), distinct from their physical grade-eight action. Together with the vacuum it detects exactly \(\{0,2\}\); joint faithfulness on the full coordinate spectrum and finite divided-action closure remain open.
+
+The [centered-primary calculation](../work/centered-primary-coordinate-obstruction.md) rules out an exact state realization of the coordinate vacuum by a finite sum of same-radius centered primary pairs, even with arbitrary scalar Laurent coefficients. Its exact Ward-operator vacuum moment is
+
+\[
+e^{-cz/8}(2-e^{-2z})^{-3c/16},
+\]
+
+which has no constant-coefficient polynomial differential equation and hence no finite eigenvector realization of that form. The calculation uses a faithful universal vacuum sector. The required congruence modulo the full circle module and the residue prime is outside this obstruction; its actual unit relation remains a viable target.
+
+The [integral permutation-circle return](../work/permutation-circle-return.md) supplies a concrete positive relation mechanism. For a unit \(m\), let \(f_m(z)=(1+z)^{1/m}-1\), and retain the actual coordinate automorphism \(D_m=\Delta_m(1)\). The single algebraic kernel
+
+\[
+\mathcal K_m(z,t)
+=\frac1{m(1+z)^{(m-1)/m}f_m(z)(f_m(z)-t)}
+\]
+
+defines an actual residue family \(\mathcal H_m(u,v;t)\) whose coordinate return is
+
+\[
+\boxed{
+D_m\mathcal H_m(u,v;t)
+=\sum_{q\ge0}t^q\sum_d
+\mathsf C_q((D_mu)_d,D_mv)
+\in O^{\mathrm{pres}}_0(A)[[t]].
+}
+\]
+
+This is one uniform full-circle witness retaining every nonprimary output. At \(t=0\), an explicit complete permutation Fourier-circle combination gives exactly this kernel, using only the unit inverse of \(m\). The next concrete task is to represent the entire relevant charged remainder in that actual tensor-circle family. Charge balance or a trace Ward identity alone does not prove such membership. This is a level-zero coordinate relation; applying it directly to the higher-Zhu class carrying \(V_n\) would erase the selected block.
+
+### Complete higher-layer covariance
+
+The [original trace comparison](../work/layer-original-trace-comparison.md) uses the actual hypothetical-failure premise \(\omega\in F^e\), \(e=v_\pi(3)\), and the maximum-depth product bound. Since two is a unit, \(M_2\subseteq F^e\); every mode of every integral weight-two state therefore acts by zero on every lower layer \(G_s\), \(s<e\), in every grade. For any supplied integral filtration-preserving word with a weight-two insertion,
+
+\[
+\boxed{
+\overline{\operatorname{Tr}_{M_h}(a_1O)}
+=\sum_{s\ge e}\operatorname{Tr}_{(G_s)_h}(a_1\bar O).
+}
+\]
+
+Finite filtration trace additivity proves this coefficientwise. It supplies the original-VOA comparison needed for covariance; no individual layer is assigned modularity. Uninserted dimensions retain an additional \(\ell(q^3)\), with vacuum coefficient one. Its critical coefficient is absent, so the original integer equality \(D=\sum_{s\ge e}\dim(G_s)_n\) remains.
+
+The [joint block flux](../work/layer-joint-flux.md) computes the regular counterpart of the Steinberg interface and restores all cross-block and off-diagonal insertions. Their covariance sum is exactly the original unprojected source. The [genus-one calculation](../work/layer-genus-one-root-return.md) evaluates it integrally before reduction. With \(f_a(q)=\operatorname{Tr}_V(a_1q^{L_0})\) and \(\Theta=q\,d/dq\),
+
+\[
+\boxed{
+\sum_{h\ge0}\sum_{s\ge e}
+\langle\Gamma^{\rm full}_{s,h},\bar a\rangle q^h
+=\frac{1-\Theta^2}{1-q^6}\,\bar f_a(q).
+}
+\]
+
+Consequently the complete covariance class vanishes whenever \(h\equiv1,2\pmod3\). Neither its individual compressed terms nor the critical Casimir vanishes by this argument. Self-adjoint inserted traces kill the skew-adjoint current correction in \(a-\tfrac12TL_1a\), so this new comparison and cancellation do not require \(V_1=0\). Earlier statements about the two old-weight-two images retain their own separate hypothesis.
+
+The full second-root insertion is now a finite original one-point functional. If \(\mathcal C_h\) denotes the entire old-grade OPE contraction, with negative indices zero, then
+
+\[
+\mathfrak P_2(h)=
+\begin{cases}
+\displaystyle\sum_{j\ge0}(\mathcal C_{h-6j}+\mathcal C_{h-2-6j}),&h\equiv1,\\[1mm]
+\displaystyle-\sum_{j\ge0}(\mathcal C_{h-4-6j}+\mathcal C_{h-6-6j}),&h\equiv2,\\
+0,&h\equiv0.
+\end{cases}
+\]
+
+These are state-class identities after the complete layer sum. Only \(\mathcal C_n=\bar\kappa_n\) is the original critical Casimir. Combining the two roots gives \(\mathfrak R_1(h)=\mathfrak P_2(h)+\mathfrak P_2(h-3)\) in residue one and the corresponding \(h+3\) relation in residue two. At the critical grade the remaining full equation is
+
+\[
+\boxed{
+\mathcal F(n+6)-\mathcal F(n)
++\nu\bigl(\mathfrak P_1(n)+\mathfrak P_2(n^\ast)\bigr)
+=\bigl(\lfloor n/3\rfloor+2\bigr)\bar\kappa_n,
+}
+\]
+
+where \(\nu=n\bmod3\), and \(n^\ast=n-3\) or \(n+3\) in residues one or two. The outgoing return \(\mathcal F\), its endpoints, and all displayed contractions remain.
+
+The full divided return also has an explicit integer-valued differential formula in the original inserted trace and character. Its integrality holds for arbitrary integral input series, so it adds no character congruence by itself. A finite mode-word recursion handles compressed traces but does not make its rational kernels modular. The genuine modular combination remains \(Z_a-(B(\omega,a)/12)\chi\), including the uninserted correction. A formal modular pole test has a nonzero outgoing coefficient despite zero critical coefficient; it tests that implication and is not a realized VOA counterexample. The next requirement is an additional actual state-product relation on the remaining inserted data, beyond another substitution of the same Ward identities.
+
+### Actual root-node and cyclic source
+
+The [paired-root attachment](../work/paired-root-node-attachment.md) computes the actual scalar branch difference before taking moving residues: \((\widehat K\widehat L)_0-(\widehat K\widehat L)_\infty=-L_*\). The Cauchy function \(\alpha=t/(t-\rho)\), with branch values one and zero, repairs the mismatch by \(\widetilde K=\widehat K+\alpha\). The actual parent and its source change together:
+
+\[
+\widetilde{\mathscr R}=\widehat{\mathscr R}+\alpha\mathscr S_\rho,
+\qquad
+\widetilde T=T_{\rm old}+\alpha T_{\rm flat},
+\qquad
+b\widetilde{\mathscr R}=d\widehat{\mathcal Q}-\widetilde T.
+\]
+
+The additional unary cycle gives \(\widetilde\Omega=\Omega+\mathsf u_3(\alpha\mathscr S_\rho)\), with annular value one. It is retained as a comparison cycle, without asserting that it is a boundary. The simultaneous moving-node bubble has its computed residue one and the opposite branch sign. The full root-path source also changes by \(D_w^\dagger=D_w+\alpha K_w\), including its first and second Hasse corrections and the background product rule. The previously nonzero fused state returns remain.
+
+The [actual cyclic face calculation](../work/native-root-cyclic-source.md) shows that re-rooting introduces an ordinary moving vacuum outside the native scalar lattice. Rotation of the old coefficient forces the free map \(w\mapsto dK_w\); descent across \(C\to U\) therefore requires
+
+\[
+\partial L_c=dK_c.
+\]
+
+An actual old-current residue detector sends \(K_v\) to one. Under the original single-pole and glued-node conditions it proves that \(d^2K_v\) has no current-only filler, including relative to the original ordinary current source. This detector is not defined on arbitrary moving-diagonal collision chains or on the prescribed ordinary-to-second-distribution comparison cone. That latter cone already has the explicit retained source lift
+
+\[
+\boxed{\partial(0,dK_c)=(dK_c,0).}
+\]
+
+The next task is compatibility of this lift with the actual root bars, cyclic faces, moving collisions and the original \(z\)-term. Its shifted source entry cannot be dropped. The ordered constant source and its zero alternating-current image also remain distinct.
+
+The regular scalar coefficient ring is \(R_t+\alpha(\alpha-1)R_t[\alpha]\), with matching branch values. The larger punctured ring allows a typed right-field Ward parent whose input-vacuum/output-vacuum annular value is \(-1\). Its regular plumbing current, however, is \((Q^2L_{-2},-L_2)\); the unscaled punctured mode is not a regular node section. This test has not been attached to the three moving labels of the earlier degree-four carrier and is not a boundary of \(\Omega\). Both Tor layers, free labels, total distribution and \(\partial c=du-z\) remain throughout.
+
+### Word-source density and annular return
+
+The [word-source cap and cup](../work/word-source-cap-cup.md) proves actual finite mode-algebra density using the vacuum projector:
+
+\[
+T_uP_0T_v^t=uB(v,\cdot).
+\]
+
+For the canonical unmarked word evaluation \(A:P\to H\), however, its cap–cup density map has Gram \((AA^t)\otimes(AA^t)\). Whole-source cap–cup closure produces polynomials in \(AA^t\) with zero constant term; exterior contractions and scalar Virasoro excursions retain its generalized zero-spectral component. This does not assert that the actual Gram is singular. It shows why density alone does not select the required nondegenerate source. Actual OPE operations within source slots remain an option, together with the separate original reflection-positivity premise.
+
+The [annular Wightman construction](../work/annular-wightman-trace.md) proves that the actual nuclear completion \(E\) supports continuous holomorphic annuli \(T_q=\sum_mq^mP_m\), with geometric finite-rank approximation on bounded sets. Fejér convergence makes its energy coordinates faithful and the extended invariant bilinear form nondegenerate. For each actual vacuum-word map \(Q_w\), \(T_qQ_w\) has an explicit nuclear expansion obtained by clearing the fixed locality denominator. Its controlling seminorm depends on the word.
+
+There is a genuine source return. Let \(J(x)=B(x,-)\), and let \(H_\rho^{\rm op}\) be the explicit Poisson regularizer with the opposite orientation on the parameter circles. Then
+
+\[
+\boxed{
+N_{w,v}=T_qQ_wH_\rho^{\rm op}Q_v'J:E\longrightarrow E
+}
+\]
+
+is nuclear and has a unique cyclic trace. Its explicit \(\ell^2\) factorization gives a trace-class operator and a field-dependent Fredholm determinant. For integral labels in a supplied integral model, with no perfect-pairing premise, that determinant has the coefficientwise finite minor formula
+
+\[
+\boxed{
+\det(1-zN_{w,v})
+=\sum_{I\text{ finite}}(-z)^{|I|}
+\rho^{\sum_{a\in I}|a|}q^{\sum_{a\in I}m(a)}
+\det\bigl(B(u_b,v_a)\bigr)_{a,b\in I}.
+}
+\]
+
+The displayed determinant denotes the trace-class factorization of the actual endomorphism; it is independent of a source factorization of that same operator. Its coefficients lie in \(R[[q,\rho,z]]\), and its products retain all middle OPE contractions. This is an actual integral analytic operation, not merely a determinant assigned to a character.
+
+A separate graded annular trace ideal carries the full modes, their actual products and the finite selected projection \(P_n\). Absolute genus-one coefficient convergence gives its cyclic trace and preserves \(\operatorname{Tr}(nP_n)=n\dim V_n\). The original Chern chains map to its complex relative cyclic complex without a change of that value. Neither this complex map nor the word-source determinant produces an integral primitive or a twelfth root.
+
+The full annulus is not a Grothendieck nuclear endomorphism on this particular Wightman topology: a complemented locally convex direct sum makes its infinite diagonal action an obstruction. This rules out a global continuous inverse cap realizing that annulus on this topology, while leaving the constructed word-source returns and graded trace ideal intact. The remaining arithmetic requirement is an actual integral comparison of the source return with the selected coevaluation, or an OPE-compatible trivialization of the original eta obstruction. Replacing the returned Gram sum by the identity would erase this requirement.
+
 ## Continuation
 
-The full Lin–Pei objective remains unresolved and active. The most direct new charged target is the common physical-grade comparison of the actual neutral and same-charge Casimir insertions, together with the marked necklace residue and its secondary modulo-four term. The all-level seed transfer offers a second exact expression for those selected returns, retaining internal grades and seed denominators. The model route has an attained global selector and a finite normalization mechanism under a full neutral premise; it still needs an actual universal multiplication or finite-realization argument. The source route must add the genuine root-node and cyclic/source faces to its specified annular carrier. The higher-layer route must control the inserted lower returns, covariance correction and outgoing endpoint without losing either block of the critical rank. The positive and analytic routes retain their stated selection, positivity and trace-comparison premises. The [research status](../work/status.md) records the next steps. Completed and unchanged results require no repeated audit.
+The full Lin–Pei objective remains unresolved and active. The charged target is now a concrete comparison of the complete exterior or quotient-return operator, the Ward endpoint and its inserted modular component, with every modulo-four correction and original normalization retained. The uniform permutation-circle return gives a new relation-space target for a unit mixed coordinate certificate. The unrestricted wild example rules out universal cofiniteness from global index selection above arbitrary finite pins, so a positive model route needs additional starting-hull or multiplication information. The complete ternary covariance has been canceled; its outgoing and projector-inserted state products remain. The source route must make its existing unary-source lift compatible with the actual root, cyclic, collision and original-source faces. The positive and analytic constructions now have actual word-source maps, but their selected range, original positivity and integral twelfth-root comparison remain open. The [research status](../work/status.md) records the precise next steps. Completed and unchanged results require no repeated audit.
