@@ -1,0 +1,256 @@
+# Dual product and one return channel
+
+Research date: 2026-10-27. The [entry](../ENTRY.md) was read in full. This note continues beyond the [maximal-order construction](maximal-coordinate-overorder.md), without assuming its missing residual bottom bound. The actual bilinear product span of the full graded dual has an exact dichotomy: either its denominators have one uniform bound, or that product span is already the entire generic VOA. Iterated closure is unnecessary for the second conclusion.
+
+One fixed positive-weight return channel detects the same dichotomy. At three, a supplied unit-norm coordinate state makes its scalar coefficient ideal exactly equal to the ideal of all dual pairings. At either prime, the original stress state gives a bound with one explicit fixed loss. These are reductions of the uniformity problem, not a proof that its bounded alternative holds for every maximal order. Input weights in the selected channel remain unrestricted.
+
+## Actual dual and product span
+
+Let \(R\) be the supplied characteristic-zero DVR, with uniformizer \(\pi\), fraction field \(F\), and normalized valuation \(v_\pi(\pi)=1\). Let \(A\subset V_F\) be an actual normalized fully coordinate-stable vertex order of the target, and let \(B\) be the normalized invariant form. Put
+
+\[
+U=A^\#,
+\qquad
+\mathcal P=\operatorname{span}_R\{u_m v:u,v\in U,\ m\in\mathbb Z\},
+\qquad
+\mathfrak i=\operatorname{span}_R\{B(u,v):u,v\in U\}\subset F.
+\tag{1}
+\]
+
+Homogeneous inputs suffice in both spans. All products in \(\mathcal P\) are actual products of the original generic VOA. Neither \(\mathcal P\) nor \(U\) is assumed to be a vertex order. In particular, the first span in (1) is not an iterated vertex closure.
+
+The accepted adjoint identities make \(U\) an \(A\)-module, stable under the supplied coordinate distributions. Skew symmetry and Hasse-translation stability also give
+
+\[
+Y(U,z)A\subset U((z)).
+\tag{2}
+\]
+
+The commutator formula proves that \(\mathcal P\) is an actual \(A\)-module. For \(a\in A\),
+
+\[
+a_r(u_m v)
+=u_m(a_r v)+\sum_{j\ge0}\binom rj(a_j u)_{r+m-j}v.
+\tag{3}
+\]
+
+Every input on the right belongs to \(U\), and the sums are finite on the indicated states. The vacuum gives \(U\subset\mathcal P\).
+
+For any actual product \(x=u_m v\) and \(a\in A\), invariance gives
+
+\[
+B(x,a)=B\bigl(v,(u_m)^\dagger a\bigr)\in\mathfrak i.
+\tag{4}
+\]
+
+Indeed the adjoint is an integral finite sum of modes of positive divided-coordinate transforms of \(u\); these labels lie in \(U\), and (2) puts their values on \(a\) in \(U\). Thus
+
+\[
+B(\mathcal P,A)\subseteq\mathfrak i.
+\tag{5}
+\]
+
+No rational projection onto a conformal summand occurs in (3)–(5).
+
+## Exact vacuum coefficient ideal
+
+For homogeneous \(x,y\in U_h\), the actual finite annihilation expression from the maximal-order theorem is
+
+\[
+q_x=(-1)^h\sum_{j\ge0}
+\left(L_1^{[j]}x\right)_{2h-j-1},
+\qquad
+q_xy=B(x,y)\mathbf1.
+\tag{6}
+\]
+
+All its labels belong to \(U\). Hence (6) lies in the single bilinear span \(\mathcal P_0\), and proves \(\mathfrak i\mathbf1\subseteq\mathcal P_0\). Conversely, (5) tested against \(\mathbf1\in A_0\) proves the reverse inclusion. Therefore
+
+\[
+\boxed{\mathcal P_0=\mathfrak i\mathbf1.}
+\tag{7}
+\]
+
+Since \(U_0=R\mathbf1\), the scalar module \(\mathfrak i\) contains \(R\). Every \(R\)-submodule of \(F\) containing \(R\) is either \(\pi^{-\delta}R\) for some integer \(\delta\ge0\), or all of \(F\). For the latter assertion, unbounded negative valuations give an element generating \(\pi^{-d}R\) for every \(d\); the union of these ideals is \(F\).
+
+The bounded alternative is exactly the uniform pairing conductor:
+
+\[
+\boxed{
+\mathfrak i=\pi^{-\delta}R
+\quad\Longleftrightarrow\quad
+\delta=\min\{d\ge0:\pi^dU\subseteq A\}.
+}
+\tag{8}
+\]
+
+Here the equivalence concerns the optimal exponent. In each finite grade, \(U_h^\#=A_h\), so \(B(\pi^dU,U)\subseteq R\) is equivalent to \(\pi^dU\subseteq A\). Thus the possible failure of (8) is unboundedness of the actual grade-wise Smith exponents, not a failure of grade-wise biduality.
+
+## Bilinear collapse dichotomy
+
+If \(\mathfrak i=\pi^{-\delta}R\), equation (5) gives
+
+\[
+\boxed{
+U\subseteq\mathcal P\subseteq\pi^{-\delta}U.
+}
+\tag{9}
+\]
+
+Every grade of \(\mathcal P\) is consequently a finite free full lattice. The exponent \(\delta\) is the optimal uniform all-mode conductor relative to \(U\): equation (7) already forces this exponent in grade zero.
+
+If instead \(\mathfrak i=F\), equation (7) gives \(F\mathbf1\subseteq\mathcal P\). The \(A\)-module identity (3) then gives
+
+\[
+\lambda a=a_{-1}(\lambda\mathbf1)\in\mathcal P
+\qquad(a\in A,\ \lambda\in F).
+\tag{10}
+\]
+
+Since \(FA=V_F\), this proves
+
+\[
+\boxed{
+\begin{aligned}
+\sup_h\min\{d:\pi^dU_h\subseteq A_h\}<\infty
+&\Longrightarrow\mathcal P\text{ has finite free grades as in (9)};\\
+\sup_h\min\{d:\pi^dU_h\subseteq A_h\}=\infty
+&\Longrightarrow\mathcal P=V_F.
+\end{aligned}}
+\tag{11}
+\]
+
+The second line is stronger than saying that the vertex algebra generated by \(U\) is \(V_F\). It says that every rational state is an integral linear combination of single actual products of two dual states. Equation (3) is what moves the unbounded vacuum coefficients to every output grade without leaving that bilinear span.
+
+Conversely, \(\mathcal P=V_F\) is incompatible with (9), because the nonzero finite-dimensional vector space \((V_F)_h\) is not a finite \(R\)-module. Thus (11) is an exact dichotomy. In particular, for any fixed \(d\) with \((V_F)_d\ne0\),
+
+\[
+\boxed{
+\mathcal P_d\text{ is finite over }R
+\quad\Longleftrightarrow\quad
+A^\#/A\text{ has a uniform conductor}.
+}
+\tag{12}
+\]
+
+Finite dimension of \((V_F)_d\) over \(F\) alone does not prove the left side. An unbounded \(R\)-submodule of that space is the precise excluded alternative.
+
+## One scalar return channel
+
+Fix homogeneous \(a,b\in A_d\) with
+
+\[
+\mu=B(a,b)\ne0,
+\qquad s=v_\pi(\mu)\ge0.
+\tag{13}
+\]
+
+Such a pair exists in every nonzero grade because \(A_d\) is full and the generic pairing is nondegenerate. Define the scalar coefficient module
+
+\[
+\mathfrak j_b
+=\operatorname{span}_R
+\left\{B\bigl(b,u_m v\bigr):u,v\in U\text{ homogeneous},
+\ \mathrm{wt}(u)+\mathrm{wt}(v)-m-1=d\right\}.
+\tag{14}
+\]
+
+Equation (5) gives \(\mathfrak j_b\subseteq\mathfrak i\). Equations (3) and (7) give \(\mathfrak i a\subseteq\mathcal P_d\); pairing this inclusion with \(b\) proves the converse up to the fixed factor \(\mu\):
+
+\[
+\boxed{\mu\mathfrak i\subseteq\mathfrak j_b\subseteq\mathfrak i.}
+\tag{15}
+\]
+
+For an explicit full-state expression behind the first inclusion, apply \(a_{-1}\) to (6) and commute it through each mode. With \(x_j=L_1^{[j]}x\) and \(m_j=2h-j-1\), this gives
+
+\[
+B(x,y)a
+=(-1)^h\sum_{j\ge0}
+\left(
+(x_j)_{m_j}(a_{-1}y)
++\sum_{i\ge0}(-1)^i(a_i x_j)_{m_j-1-i}y
+\right).
+\tag{16}
+\]
+
+Every input belongs to \(U\), every displayed product has output weight \(d\), and both sums are finite. Formula (16) retains all complementary output states; only after forming the equality is its actual invariant pairing with \(b\) taken.
+
+Consequently the following are equivalent:
+
+* \(A^\#/A\) has a uniform conductor.
+* The actual return module \(\mathfrak j_b\) is a finitely generated fractional ideal.
+* The valuations of the single channel (14) are bounded below, uniformly in its two input weights and mode index.
+
+If these conditions hold, write
+
+\[
+d_b=\max\{0,-\min v_\pi(\mathfrak j_b\setminus\{0\})\}.
+\tag{17}
+\]
+
+Equations (8) and (15) give the effective fixed-loss estimate
+
+\[
+\boxed{d_b\le\delta\le d_b+s.}
+\tag{18}
+\]
+
+When \(\mu\) is a unit, there is no loss at all:
+
+\[
+\boxed{\mathfrak j_b=\mathfrak i,\qquad d_b=\delta.}
+\tag{19}
+\]
+
+A sufficient finite input is therefore a certified finite spanning list for (14), or a certified finite spanning table for \(\mathcal P_d\). In the latter case at most \(\dim_F(V_F)_d\) actual products are needed once finiteness is known, by the usual finite-subfamily and Nakayama argument. A temporary stabilization while enumerating high-input returns does not certify such a table. The theorem bounds the required output carrier, not the input heights or the proof needed to reduce them.
+
+## Stress anchor and exact ternary anchor
+
+At either residue prime choose \(a=b=\omega\). Then \(d=2\),
+
+\[
+\mu=B(\omega,\omega)=12n,
+\qquad
+\mathfrak j_\omega
+=\operatorname{span}_R\{B(\omega,u_m v):u,v\in U,\ \mathrm{wt}(u_m v)=2\}.
+\tag{20}
+\]
+
+Thus a uniform bound on this single actual stress return channel gives a uniform pairing conductor with loss at most \(v_\pi(12n)\). The functional in (20) is an actual integral pairing functional on \(A_2\). It does not assert that the rational projection onto the vacuum Virasoro algebra preserves any lattice.
+
+At three there is an exact positive-weight anchor for every target. Choose once and for all \(r\) such that \(3^r>3n-1\), and let
+
+\[
+a=b=v_{3^r}=\frac{L_{-2}^{3^r}\mathbf1}{(3^r)!}\in A_{2\cdot3^r}.
+\tag{21}
+\]
+
+The actual coordinate flow and the [accepted norm calculation](coordinate-digit-overorder.md#the-actual-ternary-digit-representative) give
+
+\[
+B(v_{3^r},v_{3^r})
+=4^{3^r}\binom{3n+3^r-1}{3^r}\in R^\times.
+\tag{22}
+\]
+
+This state belongs to every fully coordinate-stable order with the original conformal vector. Substitution in (19) proves
+
+\[
+\boxed{
+\operatorname{span}_R B(U,U)
+=\operatorname{span}_R
+\{B(v_{3^r},u_m v):u,v\in U,\ \mathrm{wt}(u_m v)=2\cdot3^r\}.
+}
+\tag{23}
+\]
+
+Hence one fixed positive-weight channel measures the entire pairing conductor exactly at three, including the unbounded alternative. The existence of unit-paired states alone does not bound that channel: (23) still has arbitrary dual input weights. This is consistent with the [mixed-primary boundary](mixed-primary-coordinate-boundary.md#unit-paired-primary-support-does-not-bound-the-full-span).
+
+## Remaining maximal-order step
+
+All statements above apply before maximalization and to maximal orders. They do not make \(U\) a normalized overorder. If \(\delta>0\), even the bounded product span has \(\mathcal P_0=\pi^{-\delta}R\mathbf1\), so it fails vacuum normalization. Its use cannot contradict maximality. In the unbounded case the entire bilinear collapse is likewise compatible with the statement that no individual missing dual state has admissible vertex closure.
+
+The new sufficient target is boundedness, or a certified finite reduction, of the actual channel (20), and at three the exact channel (23). It asks for a certificate in only one channel; the theorem then transfers that bound to all dual products and makes the unbounded alternative explicit. Neither generic rationality nor generic \(C_2\)-cofiniteness has yet supplied that finite reduction. A uniform pairing conductor would recover the selected pairing-denominator controls, but does not by itself prove the residual absolute-bottom hypothesis, finite ordinary strong generation, or the selected Lin–Pei trace congruence. The separate [formal-coordinate certificate](formal-coordinate-bottom-certificate.md) gives a sufficient finite identity for the stronger bottom bound, while [overorder interpolation](maximal-return-compactness.md) explains why finite-block maximality tests alone do not constrain the dual.
+
+The latter note also gives an independent sufficient uniformity: a common bound \(D\) on the number of missing-seed occurrences needed in every negative vacuum-return certificate forces \(\pi^{D-1}U\subseteq A\). It does not require a common bound on path length or intermediate weights. A finite residual bottom bound supplies such a common seed-degree bound at maximal orders over finite-residue DVRs. These implications identify two possible routes to the bounded branch of (11), while retaining the stronger requirements needed for residual reconstruction and cofiniteness.
