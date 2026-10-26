@@ -56,7 +56,7 @@ Write \(\overline a=\sum_{j=1}^m a^{(j)}\in U_2\). The two copies of \(\overline
 
 \[
 \mathcal P_r=T^{[r-2]}(\overline P\otimes\mathbf1
-\mathbf1\otimes\overline P),
+\oplus\mathbf1\otimes\overline P),
 \qquad T^{[k]}=L_{-1}^k/k!.
 \tag{6}
 \]

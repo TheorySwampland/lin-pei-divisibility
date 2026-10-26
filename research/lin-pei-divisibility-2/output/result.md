@@ -1,6 +1,6 @@
 # Lin–Pei divisibility: research result
 
-Checkpoint: 2026-10-27, after the thirty-seventh research batch. **The specified universal proposition remains unresolved.** The ternary witness now has a full simultaneous lift of its nine inputs to the original integral lattice, with its exact source retained. This excludes arbitrary projected stress corrections through order two; one explicit complementary class remains in the original problem. Signed two-stress descent has an actual second-distribution repair with a computed normalization change and Tor. A weaker bounded-bottom hypothesis gives finite lattice reconstruction and exact overorder saturation; canonical high ternary coordinate digits have a uniform unit-norm obstruction to division. The charged weight-two primary row has an even dyadic selected trace after its pairing conductor is retained. No counterexample satisfying the complete Lin–Pei hypotheses has been constructed. These author results have not received an independent proof review.
+Checkpoint: 2026-10-27, after the thirty-eighth research batch. **The specified universal proposition remains unresolved.** For every target with \(n\equiv2\pmod3\), a selected actual integral model now carries an original stress kernel witness of exact source order three, excluding ordinary stress Ward lifts through order two for that model. Every target has Virasoro primaries at all sufficiently large weights; integral eigenvalues then force integer-valued Zhu polynomials on actual vacuum-Virasoro lattice intersections and rule out every Virasoro-only representative repair for dividing coordinate classes. Independent distribution bars attach to actual ordered collisions, with a new comparison cycle of exact order two in the specified attachment through three fields. The entire charged operator has an explicit quasiprimary-row formula with integer numerator coefficients and its actual Gram factors retained. No counterexample satisfying the complete Lin–Pei hypotheses has been constructed. These author results have not received an independent proof review.
 
 Owner resumed exploration on 2026-10-27. The goal is active; the earlier quota pause is historical. The latest derivations and remaining conditions are collected in [the original-input and model refinement](#original-input-and-model-refinement) and the [research status](../work/status.md).
 
@@ -2999,7 +2999,7 @@ The original unprojected output condition remains different. If \(c\in C_8\) lif
 \qquad \varpi^s\mathfrak o=0.
 \]
 
-There are no unknown complementary input-lift terms. A full original correction must evaluate this class to \(-\alpha(v)\), forcing its exact annihilator to be \(\varpi^sS\). A smaller annihilator would instead give an original nonzero-source certificate. Neither alternative is proved.
+There are no unknown complementary input-lift terms. A full original correction must evaluate this class to \(-\alpha(v)\), forcing its exact annihilator to be \(\varpi^sS\). A smaller annihilator would instead give an original nonzero-source certificate. For an already fixed model, neither alternative is proved. The [selected-model construction](../work/split-vacuum-model-obstruction.md) below makes this class literally zero while retaining full source order, after a different allowed model choice.
 
 The underlying complementary state quotient now has the additional exact relations \(\mathsf F_{3j+2}\delta=0\). Its next divided layer survives: \(L_2^{[3]}\mathsf F_3\delta=u\delta\), with \(u=32(n+3)(3n+10)(3n+8)\) a unit. Thus \(\tau=\mathsf F_3\delta\) has the same annihilator as \(\delta\), and the remaining three-component representative is \(((1+\mathsf F_3/20)\tau,L_{-2}\tau/4,-\mathsf F_3\tau/20)\). These state-module relations do not determine its image in the further complementary cokernel.
 
@@ -3039,7 +3039,7 @@ Kernel insertion has the full return
 [H_N,m_F]=m_{\delta_2F}+m_{DF}N.
 \]
 
-For the actual old function \(F=X^4\), one has \(DF=0\pmod4\) but \(\delta_2F=2X^4\), whose class has exact order two in \(A/(DA+4A)\). Thus ordinary unary compatibility of a multiplier does not imply compatibility with the repair. These formulas construct the non-scalar unary and marked part of the comparison; full collision, cyclic and native-root attachment remain additional.
+For the actual old function \(F=X^4\), one has \(DF=0\pmod4\) but \(\delta_2F=2X^4\), whose class has exact order two in \(A/(DA+4A)\). Thus ordinary unary compatibility of a multiplier does not imply compatibility with the repair. These formulas construct the non-scalar unary and marked part of the comparison. The [finite collision attachment](../work/second-distribution-collision-attachment.md) below extends it through the specified three-input diagram; higher collision, cyclic and full native-root comparison remain additional.
 
 ### Finite reconstruction from a bottom bound
 
@@ -3103,6 +3103,171 @@ These rows are orthogonal to the previously evaluated total stress and current r
 
 The new bound removes a specified nonvacuum row from the uncontrolled complement under the stated conductor conditions. It leaves the stress/complement trace cancellation, the full affine sector and the other primary descendants unresolved.
 
+## Selected model and complete charged reduction
+
+### Literal original stress obstruction
+
+The [split vacuum model theorem](../work/split-vacuum-model-obstruction.md) closes the complementary output gap for a selected model of **every** target with \(n\equiv2\pmod3\). Let \(M\) be a supplied fully coordinate-stable normalized vertex order, \(\mathcal B_c\) its actual coordinate vacuum algebra, and \(p\) the rational vacuum-Virasoro projection. For sufficiently large finite \(a\), the actual order
+
+\[
+A^{(a)}=\mathcal B_c+\pi_R^aM
+\]
+
+has \(p(A^{(a)}_h)=(\mathcal B_c)_h\) in the two specified grades \(h=2,8\). It remains mode closed, fully coordinate stable, full rank in every grade, and normalized with integral pairing. These two projections are literal lattice splittings; no global integral vacuum projection is asserted.
+
+After the canonical quadratic ramification, write \(e=v_\varpi(3)\), \(t=v_\varpi(40n+1)\). The weight-eight vacuum lattice is the accepted orthogonal sum \(\Lambda_8^0\perp Sz\). Sums and intersections preserve its split from the ambient complement, so the canonical midpoint and relation row have
+
+\[
+C_8\cap\mathcal W_8
+=\Lambda_8^0\perp\varpi^{-r}Sz,
+\qquad r=\min\{t,(e+t)/2\}.
+\]
+
+For \(n\equiv2\pmod3\), \(t\ge e\), hence \(r\ge e\). The relation lift is literally \(y=z/\varpi^e\in C_8\cap\mathcal W_8\). Thus
+
+\[
+\delta=0,\qquad \mathfrak o=0.
+\]
+
+The grade-two splitting gives \(B(\omega,A_2)=12nS\subset3S\), so \(\omega\in I=A\cap3U\) and all ordinary Virasoro images lie in \(I\). These are the actual radical premises needed for the nine-input syzygy. The argument therefore requires no conformal-line hypothesis on \(V_2\). Its original source has
+
+\[
+e_2=\frac{2n^2J_z}{R_z\varpi^e}\bmod S\ne0,
+\qquad \operatorname{Ann}_S(e_2)=3S.
+\]
+
+The three literal outputs lie in \(A+C\), and the only auxiliary fillers used are \(Ht_i\) with actual \(t_i\in U\). Ordinary stress Ward equations already require each coefficient functional to kill \(H=T+L_0\). Pairing the three outputs with \((\ell_2,\ell_1,\ell_0)\) telescopes to \(e_2\), while their relation membership makes the same value zero. This excludes even an ordinary stress Ward lift through \(Q^2\), without imposing the additional divided-translation normalization.
+
+The quantifier is existence of the constructed obstructed model for each such target. It does not obstruct every compatible model, decide the complementary class of a previously fixed model, or give a counterexample to Lin–Pei divisibility. A proof depending on a different model selection would need to establish that selection and its required properties.
+
+### Actual collision attachment
+
+The [independent collision construction](../work/second-distribution-collision-attachment.md) supplies the missing finite attachment of the non-scalar unary repair. For an ordered collision integrating the first field into the second, the actual integral residue satisfies
+
+\[
+\mathcal R N_1=\mathcal R H_1=0,\qquad
+\mathcal R N_2=N_{\mathrm{out}}\mathcal R,\qquad
+\mathcal R H_2=H_{\mathrm{out}}\mathcal R.
+\]
+
+Thus its map on independent distribution algebras is \(\mathscr D_2\otimes\mathscr D_2\xrightarrow{\varepsilon\otimes1}\mathscr D_2\). The Hasse residue identity establishes this before reduction, without canceling two on torsion coefficients. Its tensor bar map retains every fused state, scalar vacuum return and kernel derivative. All paths through the existing three-input residue diagram induce the same algebra map, so its actual collision identity lifts to an integral higher cell.
+
+For an arbitrary, possibly nonhorizontal section \(a\), the ordinary-to-second-distribution comparison cone has the literal chains
+
+\[
+\begin{aligned}
+\mathsf u_i(a)&=(a[\mathsf h_i],-H_i a),\\
+\mathsf k_i(a)&=(a[\mathsf d_i|\mathsf d_i],
+((1-N_i)a)[\mathsf d_i]),\\
+\partial_{\mathrm u}\mathsf u_i(a)&=0,\qquad
+\partial_{\mathrm u}\mathsf k_i(a)=-2\mathsf u_i(a).
+\end{aligned}
+\]
+
+Collisions augmenting field \(i\) kill both components by the actual residue identity. Collisions retaining it transport both chains to that output field. This keeps the nonconstant root-kernel returns, rather than treating those kernels as horizontal.
+
+Apply this to the full scalar root relation \(b_{\mathrm{col}}\mathscr R=d\mathcal Q-iT_{\mathrm{old}}\), with \(d\in2R\). Mark its original integrated free dual field. The old face removes that field, hence augments its distribution factor, while the original relation itself retains \(T_{\mathrm{old}}\). In the resulting total comparison cone,
+
+\[
+\Omega=\mathsf u_3(\mathscr R)+\frac d2\mathsf k_2(\mathcal Q),
+\qquad
+\partial\Omega=0,\qquad
+\partial\mathsf k_3(\mathscr R)=2\Omega.
+\]
+
+In the specified attachment through three fields, an actual iterated residue and remaining Laurent constant term evaluate the root kernel to one at every sewing order. Combined with the augmentation derivation detecting \(\mathsf h_3\) modulo two, this gives
+
+\[
+\Phi(\Omega)=1\bmod2,\qquad
+\operatorname{Ann}_S[\Omega]=2S,\qquad
+\Phi(Q^a\Omega)=Q^a\bmod2.
+\]
+
+This functional has not been extended across arbitrary four-field collision chains. Actual state fusion can transfer a unary marker from an ordinary allowed field into a dual-valued product, so a projection onto permanently dual-colored markers is not a global chain map. Higher collision and cyclic faces must address the displayed finite period. The original source correction fiber still has \(\partial c=du-z\), with its retained nonzero \(z\) in the stated scalar model. The original root class, original root Tor and unary-comparison Tor remain.
+
+### Eventual primary support and actual lattice
+
+The [eventual-primary theorem](../work/eventual-primary-virasoro-lattice.md) proves a new constraint for every target, with no VOA unitarity premise. Let \(b_h\) be the dimension of its Virasoro-primary space of weight \(h\). The accepted Virasoro decomposition gives
+
+\[
+\sum_{h\ge1}b_hq^h
+=q^n\phi(q)P(j(q))-(1-q),
+\qquad \phi(q)=\prod_{r\ge1}(1-q^r).
+\]
+
+The monic top term is \(E_4^{3n}/\phi^{24n-1}\). A direct colored-partition estimate shows that its coefficients have strictly larger exponential rate than every lower \(j\)-power. Consequently
+
+\[
+b_h>0\quad\text{for every sufficiently large integer }h,
+\qquad
+\log b_h=\pi\sqrt{\frac{2(24n-1)h}{3}}+o(\sqrt h).
+\]
+
+For any actual graded vertex lattice \(A\), put \(J_A=A\cap\mathcal W\). The ordinary Virasoro Zhu polynomial \(P_a(X)\) of \(a\in J_A\) acts on each nonzero primary space of weight \(h\) as \(P_a(h)\). Its zero mode preserves the entire finite lattice \(A_h\), so its characteristic polynomial makes \(P_a(h)\in R\). No integral primary projector is needed. Newton interpolation on a sufficiently long consecutive interval gives
+
+\[
+P(J_A)\subseteq\operatorname{Bin}_R(X)
+=\bigoplus_{j\ge0}R\binom Xj,
+\]
+
+with equality when \(A\) contains the actual coordinate vacuum hull.
+
+For weight \(2m\), the leading PBW functional \(\lambda_m=m![L_{-2}^m\mathbf1]\) is therefore integral on \((J_A)_{2m}\). It kills \(C_2(\mathcal W)_{2m}\) and takes the signed coordinate state \(q_m\) to \(1\). When \(A\) contains the coordinate hull, the resulting algebra map splits the coordinate divided-power algebra:
+
+\[
+\Gamma_R(x)\hookrightarrow J_A/C_2(J_A)
+\twoheadrightarrow\Gamma_R(x).
+\]
+
+In particular, at every residue prime and every index,
+
+\[
+\frac{q_m+c}{\pi}\notin A
+\qquad
+\bigl(c\in C_2(\mathcal W)_{2m}\text{ rational}\bigr).
+\]
+
+This excludes all Virasoro-only representative changes, even ones canceling a norm. It concerns the actual intersection, not a dual or projected lattice. Mixed nonconformal products can have a vacuum-Virasoro output outside \(C_2(\mathcal W)\), so no corresponding assertion about \(A/C_2(A)\) follows. Such products remain the necessary input for improving the full quotient. Eventual Virasoro primaries are also not automatically bottom vectors for the full residual mode algebra.
+
+### Entire charged operator
+
+The [Möbius row theorem](../work/charged-mobius-row-contraction.md), with its [exact coefficient certificate](../work/charged-mobius-row-contraction.py), now reduces every row of the charged operator. Put \(Q_h=\ker L_1\cap B_h\), let \(\mathsf C_h=(1\otimes r)\operatorname{coev}(Q_h)=\sum a\otimes b\), and define
+
+\[
+t_h(s)=\binom{s+h-1}{2h-1},\qquad
+r_h=\operatorname{Tr}_{Q_h}r,\qquad
+W_{h,\ell}=\sum a_\ell b,\qquad
+Z_h=\sum o(a)o(b).
+\]
+
+The actual characteristic-zero orthogonal decomposition is \(B_s=\bigoplus_{h=1}^sT^{[s-h]}Q_h\). A divided \(\mathfrak{sl}_2\) commutation identity gives explicit **integer** coefficients \(w_{h,j}(N)\), \(A_{h,\ell}(N)\), with full row actions
+
+\[
+\begin{aligned}
+\mathsf K_h
+&=r_hI+\frac{(-1)^h}{t_h(N)}
+\left(w_{h,0}(N)Z_h+
+\sum_{\ell=0}^{2h-2}A_{h,\ell}(N)o(W_{h,\ell})\right),
+\qquad h\le N,\\
+\mathsf D_h
+&=\frac{(-1)^h\binom{2N-1}{h-1}^2}{t_h(2N)}Z_h,
+\qquad h\le2N.
+\end{aligned}
+\]
+
+Thus the complete selected defect is
+
+\[
+\frac{E_0}{m}
+=\operatorname{Tr}_{\mathcal M_N}
+J\left(\sum_{h=1}^N\mathsf K_h-
+\sum_{h=1}^{2N}\mathsf D_h\right).
+\]
+
+The first contraction's pure vacuum OPE return sums to the integer \(D\sum_{h\le N}r_h=D\operatorname{Tr}_{B_N}r\). Every nonvacuum return and the full second contraction remain. This is an expression for the entire earlier complement, with its actual multiplication data retained.
+
+The coefficient certificate passed 42 exact comparisons against a separate rational quasiprimary-descendant decomposition and recovered the two known low rows. The all-weight proof is the divided commutation identity. No separate coordinate factorial denominator remains in the coefficients, but the actual quasiprimary coevaluations, their integral projection conductors, and the displayed derivative Gram factors remain. The formula alone does not cancel the stress quarter-residue or prove the selected trace congruence.
+
 ## Continuation
 
-The full Lin–Pei objective remains unresolved and active. The ternary route now has actual original inputs; its next target is the explicit complementary cokernel class, rather than another projected polynomial-character correction. The signed-stress repair must be compared with the original source while retaining its factor-two unary change, comparison Tor, original root Tor and free lift relation. Model construction can aim at the weaker residual bottom bound; a maximal overorder does not yet supply cofiniteness, and dividing canonical high ternary digits is excluded by their unit norms. In the charged trace, the current and weight-two primary rows are controlled with their actual conductors, leaving the stress/complement combination as the selected arithmetic target. The [research status](../work/status.md) records the precise next steps. The completed scalar continuation and completion CFT theorem need no unchanged re-audit.
+The full Lin–Pei objective remains unresolved and active. The selected-model obstruction rules out ordinary stress Ward lifting as a construction for arbitrary supplied models on the \(n\equiv2\pmod3\) branch. The model route must use actual nonconformal products: all Virasoro-only representative repairs are excluded, while the weaker residual bottom bound remains a possible sufficient condition. The complete charged-row formula makes the remaining trace a finite sum of specified OPE and quadratic returns with actual Gram conductors. The signed-stress repair now attaches through three fields with a detected order-two comparison cycle; its four-field and cyclic extension must preserve the original source, free lift relation, marker transfers and both kinds of Tor. The [research status](../work/status.md) records the precise next steps. The completed scalar continuation and completion CFT theorem need no unchanged re-audit.
