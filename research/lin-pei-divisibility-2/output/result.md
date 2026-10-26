@@ -1,8 +1,8 @@
 # Lin–Pei divisibility: research result
 
-Checkpoint: 2026-10-27, after the thirty-ninth research batch. **The specified universal proposition remains unresolved.** Actual maximal coordinate orders exist, and uniform nonlinear vacuum-return degree would bound their pairing conductor; a primitive whole-series coordinate identity would supply the stronger residual bottom bound. The complete charged trace now has an unsplit relative-return criterion, an exact matrix-convolution bridge to the harmonic cover, and restricted dyadic symmetry gains with actual conductors retained. The collision route separates a corrected pointed nodal detector from the root, marker and resolution data still required for cyclic extension. The ternary residue has a restricted affine structure, and multiplicative positivity has a finite but non-effective formulation; neither supplies the missing universal implication. No counterexample satisfying the complete Lin–Pei hypotheses has been constructed. These author results have not received an independent proof review.
+Checkpoint: 2026-10-27, after the fortieth research batch. **The specified universal proposition remains unresolved.** A new actual maximal-model counterexample has pairing conductor one but unbounded residual bottoms and return degree, infinite full \(C_2\), and good maximal approximants agreeing on every prescribed finite block. This changes the model route from arbitrary maximality to an additional selection problem. A full binomial-algebra action now exists on the actual linear Zhu presentation at two and three, with exact finite-spectrum criteria for whole-series relations. The complete charged trace has a relative Frobenius decomposition and one top conductor controlling all grades; a self-dual coordinate seed supplies zero cost uniformly in the auxiliary prime. Actual higher-layer deflations, finite source transport and a conditional positive-character construction supply further interfaces. A new spectator-diagonal parent disproves the previous arbitrary-kernel closure assertion; that assertion has been withdrawn and replaced by explicitly finite conclusions. No counterexample satisfying the complete Lin–Pei hypotheses has been constructed. These author results have not received an independent proof review.
 
-Owner resumed exploration on 2026-10-27. The goal is active; the earlier quota pause is historical. The latest derivations and remaining conditions are collected in [the finite-return and charged-symmetry result](#finite-return-and-charged-symmetry) and the [research status](../work/status.md).
+Owner resumed exploration on 2026-10-27. The goal is active; the earlier quota pause is historical. The latest derivations and remaining conditions are collected in [the maximal-model and charged-return result](#maximal-model-boundary-and-charged-return) and the [research status](../work/status.md).
 
 ## Exact target
 
@@ -3502,7 +3502,7 @@ The [four-field transfer](../work/four-field-marker-transfer.md) supplies an act
 \overline{\zeta(t,0)}=\frac{t^2}{(t-1)^4}.
 \]
 
-The [full-state correction](../work/full-state-marker-correction.md) gives a positive construction on a specified smaller attachment. Keep two scalar spectators, put the distinguished moving field last, include arbitrary full marked and coefficient states with exactly one dual color, and specialize to the nodal value \(Q=0\). The actual correlation
+The [full-state correction](../work/full-state-marker-correction.md) gives a positive construction on a specified **finite** attachment. Its earlier arbitrary-kernel assertion was too broad: the batch-40 [spectator-diagonal countertest](../work/root-inclusive-state-correlation.md#the-spectator-diagonal-countertest) supplies an omitted unit residue. The corrected carrier contains the displayed root diagram and the particular conformal parent \(\mathcal A\), with its last-field marker, their literal faces, distinguished-field unary operations and the original coefficient resolution. It does not contain arbitrary marked or coefficient-state replacements or arbitrary four-field kernels. At \(Q=0\), the actual correlation
 
 \[
 \Theta(c;m,a;z)
@@ -3516,7 +3516,7 @@ defines the coefficient part of a pointed unary-comparison cochain after reducti
 \boxed{\operatorname{Ann}_{R_t}[\Omega|_{Q=0}]=2R_t}
 \]
 
-in this **pointed ordinary-unary comparison cone**. This is not an additional cone on the original root old-source inclusion, and the cochain is not asserted to vanish on that entire old source. It does not detect positive sewing powers in the enlarged attachment. An explicit unary homotopy also replaces the positive-weight fused remainder by its actual Witt coefficient while retaining its collision and ordinary-source terms.
+in this **corrected finite pointed ordinary-unary carrier**. This is not an additional cone on the original root old-source inclusion, and the cochain is not asserted to vanish on that entire old source. It does not detect positive sewing powers in the enlarged attachment. An explicit unary homotopy also replaces the positive-weight fused remainder by its actual Witt coefficient while retaining its collision and ordinary-source terms. The original broader annihilator claim is withdrawn; only this restricted conclusion and the separately specified finite extension below are retained.
 
 On the same four-field section with the marker placed on the earlier dual input, the corrected formula instead evaluates its boundary to \(-t^2/(t-1)^4\) modulo two. That orientation is outside the proved pointing. Thus neither assigning this correlation to every moving marker nor forgetting the marker position gives a full extension.
 
@@ -3546,6 +3546,343 @@ The [finite conjugation theorem](../work/finite-conjugation-positivity.md) retur
 
 This is non-effective and does not prove existence of a real point or a positive component. Continuous deformation within the solution set, and conjugation by a VOA automorphism, cannot change any grade signature. A selected sufficient criterion tests asymptotic positive semidefiniteness of creation-mode Gram matrices for the finitely many quasiprimary spaces through \(N_V\); their leading matrices are the actual vacuum OPE pairings. For an ordinary holomorphic module the lower terms vanish exactly, so induction reproduces the unknown vacuum pairing. A twisted version retains genuine additional ground-state returns but requires its own compatible pairing and positivity. No universal positive construction or universal arithmetic conclusion is inferred.
 
+## Maximal model boundary and charged return
+
+The fortieth batch retains the original universal target while resolving several proposed intermediate implications. The maximal-model result below is an actual counterexample to those implications, inside an eligible VOA that also has good integral models. The coordinate and charged results supply positive relation-level operations. None makes the missing model selection, arithmetic cancellation or positivity premise automatic.
+
+### Actual maximal countermodel
+
+Fix \(R=\mathbb Z_{(p)}\), \(p=2\) or \(3\), and the standard self-dual coordinate order \(L=\bigoplus_\gamma L_\gamma\) in the actual holomorphic lattice VOA \(V_{E_8^{\oplus3}}\). For a primitive integral charge functional \(\ell\), put \(\lambda(\gamma)=\sqrt2\ell(\gamma)\). The [irrational-charge construction](../work/irrational-charge-maximal-order.md) proves that
+
+\[
+\boxed{
+A_\lambda=\bigoplus_\gamma
+\pi^{\lceil\lambda(\gamma)\rceil}L_\gamma,
+\qquad
+A_\lambda^\#=\bigoplus_\gamma
+\pi^{\lfloor\lambda(\gamma)\rfloor}L_\gamma,
+\qquad
+\pi A_\lambda^\#\subseteq A_\lambda
+}
+\]
+
+is a normalized fully coordinate-stable **maximal** vertex order with exact pairing conductor one. The irrational number chooses ordinary integer exponents; it is not a VOA coefficient. Maximality allows arbitrary proposed charge mixing. Actual integral neutral modes make the residual Fock sectors simple and pairwise nonisomorphic, forcing any overorder to include a pure missing exponential. Repeated actual leading products then give a negative-valuation vacuum return.
+
+The minimum number of occurrences of such a seed in any failed return tree is exactly
+
+\[
+\boxed{
+\nu_{A_\lambda}
+\bigl(\pi^{\lfloor\lambda(\gamma)\rfloor}e^\gamma\bigr)
+=\left\lceil\frac1{\{\lambda(\gamma)\}}\right\rceil,
+\qquad \ell(\gamma)\ne0.
+}
+\]
+
+The upper bound uses the actual old state of charge \(-r\gamma\); charge conservation and the ceiling inequality prove the matching lower bound for every mode tree, including arbitrary old inputs and coordinate operations. The fractional parts approach zero in this one fixed DVR and VOA, so these exact degrees are unbounded. Ceiling deficits also show that no finite set vertex-generates \(A_\lambda\), even with all supplied coordinates. Its full reduced negative-product quotient is infinite-dimensional.
+
+The [residual filtration](../work/irrational-charge-residual-bottom.md) is in the exact category used by the earlier bottom theorem. Filtering \(A_\lambda^\#/A_\lambda\) by the fractional charge gives actual subquotients \(G_r\) with, for a root-coordinate choice,
+
+\[
+\boxed{
+\operatorname{bot}G_r=\left\lceil\frac{r^2}{4}\right\rceil
+\quad(r\ne0),\qquad
+\dim_k\bigl((A_\lambda/C_2(A_\lambda))\otimes k\bigr)=\infty.
+}
+\]
+
+All actual state modes and coordinates preserve that filtration. These absolute bottoms are unbounded, not shifted copies of a bounded family. The coordinate digit classes give an infinite actual level-zero span. With the new coordinate action below, its closed spectrum contains \(1+p\mathbb Z_p\) at **both** primes. Thus this maximal model admits no primitive whole-series coordinate relation of the earlier certificate type.
+
+The same target has the standard good maximal order \(L\), and both orders can contain the same permitted finite-seed coordinate hull. The [rational approximation](../work/rational-charge-model-approximation.md) strengthens the comparison: for every finite weight cutoff, a rational slope \(a/q\), \(p\nmid q\), gives a cofinite maximal order \(A_{a/q}\) agreeing with \(A_\lambda\) through that cutoff and above the same prescribed seed hull. Its positive proof is an actual finite integral sum of lattice-coset modules over a character-rescaled sublattice order. Nevertheless its required bottom bound can be at least \(\lceil(q-1)^2/16\rceil\). These good models can all have the same pairing conductor one.
+
+The rootless Leech specialization also fits the earlier successive grade-index maximizing existence construction: its weight-one block is already self-dual, so selecting the entire bad maximal order at the first stage is allowed and freezes subsequent overorders. This addresses that construction's unrestricted choices, not every possible additional selection rule. The new result therefore rules out deriving finite generation, a residual bottom bound or bounded return degree from arbitrary maximality, bounded pairing conductor and finite-block data. It does not refute existence of a suitable good model for every target, and it is not a Lin–Pei counterexample.
+
+### Full coordinate action and finite spectrum
+
+Let \(Q_A=A/O^{\mathrm{pres}}_0(A)\) be the actual linear generalized-circle presentation. The [coordinate-stabilizer theorem](../work/coordinate-stabilizer-zhu.md) proves, coefficientwise over integral nilpotent parameter rings, that every negative coordinate fixing \(-1\) satisfies
+
+\[
+\boxed{
+U(g)O^{\mathrm{pres}}_0(A)=O^{\mathrm{pres}}_0(A),\qquad
+[U(g)a]=[U(g)\mathbf1*a]=[a*U(g)\mathbf1].
+}
+\]
+
+The proof transforms each actual circle into a finite sum of actual circles. Explicit integral commutator identities also make the relation space a two-sided ideal for the bilinear state product. Fixed-point coordinate operators commute with every left state multiplier. Their universal binomial relations hold on the vacuum and hence on every class \([a]=L_a[\mathbf1]\). Consequently the coordinate image acts faithfully on the entire linear presentation at two and three, without full native target associativity.
+
+For \(f_t(z)=z+t(z^{-1}+z^{-2})\), put \(Z(t)=U(f_t)\mathbf1=\sum_mE_mt^m\). Its actual reduced coordinate image has the description
+
+\[
+C_p\cong\operatorname{LC}(S_A,k),
+\qquad S_A\subseteq\mathbb Z_p\text{ closed},
+\qquad 0\in S_A,
+\qquad Z(t)|_\lambda=(1+t)^\lambda.
+\]
+
+This is the image inside \(Q_A/\pi Q_A\), not an assumed reduction of a saturated integral image. On the selected hull for which a finite binomial-module span was already supplied, that span is now a genuine module statement at two as well as three.
+
+The [formal spectrum theorem](../work/formal-coordinate-spectrum.md) gives exact existence criteria:
+
+* A primitive coefficientwise relation \(F(t,Z(t))\in O^{\mathrm{pres}}_0(A)[[t]]+\pi A[[t]]\), with \(\overline F\ne0\), exists if and only if \(S_A\) is finite and rational.
+* A finite **polynomial** matrix closure containing the literal vacuum exists if and only if those rational spectral points are nonnegative.
+* Allowing parameter denominators that are units at zero, in particular powers of \(1+t\), removes the nonnegativity restriction. Clearing them costs no power of \(\pi\).
+
+For \(\lambda=a/b\) in lowest terms, its scalar relation is \(Y^b-(1+t)^a\), with the parameter denominator cleared when \(a<0\). The product over the spectrum generates the whole polynomial relation ideal. The minimal matrix size is \(\sum_\lambda b_\lambda\); in the polynomial case the optimal maximal entry degree is \(\max_\lambda\lceil\lambda\rceil\). For a rational matrix, let \(\rho\) be the maximum directed-cycle mean of the entry degrees at infinity. Every actual integer bottom then obeys
+
+\[
+\boxed{h\le\lfloor\rho\rfloor.}
+\]
+
+The bound is invariant under integral formal-unit rescaling of the state families. It follows by comparing the degrees at infinity in the characteristic polynomial, with the full state multiplier acting on the actual presentation. A finite effective certificate still needs uniform actual circle witnesses for its coefficientwise relations; separate witnesses at every coefficient do not supply that finite data.
+
+The [primary companion](../work/primary-coordinate-zhu-return.md) retains arbitrary primary weight and \(V_1=0\). For a homogeneous state \(v\) of weight \(r\), an arbitrary negative coordinate has the actual first-jet formula
+
+\[
+[U(g)v]=(-g(-1))^{-r}
+[Q(1-g'(-1))*v],
+\qquad Q(s)=U(z+s/z)\mathbf1.
+\]
+
+For an actual primary \(a\) of weight \(h\), its full field image is
+
+\[
+[Y(a,z)U(g)\mathbf1]
+=\left(\frac{g'(z)}{g(z)-g(-1)}\right)^h
+[U(g)\mathbf1*a].
+\]
+
+The accompanying leading mode return is division-free:
+\(a_{j+h-1}q_j=(-1)^{j+h}T^{[j-h]}a\) for \(j\ge h\). These are full-state identities. The primary-first circle kernels vanish by their Laurent shape and impose no additional relation on the vacuum series. Actual mixed products and a suitable model selection remain necessary; the maximal counterexample proves that the required finite spectrum cannot hold for every maximal order.
+
+### Finite detection and projection cost
+
+The [finite operator theorem](../work/finite-seed-operator-detection.md) gives a useful bounded calculation once an actual finite block and operator family are supplied. For full lattices \(L\subseteq N\), let \(\ell=\operatorname{length}_R(N/L)\), and iterate \(M_{r+1}=M_r+\sum_iT_iM_r\) from \(M_0=L\). Either all iterates stay inside \(N\), or the first escape occurs within \(\ell+1\) steps. Applied to one-seed operators on a vertex-order block, the escaping word and an actual old-label annihilator give a negative-valuation vacuum return with that many seed occurrences. A nonintegral zero-mode eigenvalue forces escape without choosing an integral primary eigenbasis.
+
+This supplies a uniform finite test for all Virasoro-only corrections of a coordinate state at a fixed index, using a finite interval of actual primary support. It does not compress arbitrary mode trees into that block. In the inherited actual conformal-line target, ramification gives the sharp stress-seed degree
+
+\[
+\nu_A(\omega/\pi^s)
+=\left\lfloor\frac{v_\pi(3)}s\right\rfloor+1.
+\]
+
+Thus generic rational finiteness data cannot omit integral valuation data. The fixed-DVR irrational order above gives a separate obstruction even when the pairing conductor is already bounded.
+
+The [quasiprimary return calculation](../work/quasiprimary-return-conductor.md) excludes a different proposed compression. In one fixed standard maximal self-dual lattice model, a specified weight-\(p^s\) projected state has exact denominator ideal \(p^{s-1}R\), although the original pairing conductor is zero. An actual projected scalar return has a first-order recurrence with integral polynomial coefficients and an initial value integral at three, yet
+
+\[
+v_3(f_{3^r})=-r.
+\]
+
+Its complementary full-state component has the opposite return; their unsplit sum is zero. The actual anchor identity transports this cancellation to the fixed weight-six dual-product channel, whose original conductor is zero. The projected inputs lie outside the original dual lattice. Neither rational row decomposition nor a holonomic recurrence therefore bounds the original channel without retaining all projection costs and cancellations.
+
+### Charged reflection and complete contraction
+
+Retain \(h=nm\), \(N=2h\), the neutral algebra \(U=(V^{\otimes m})^{C_m}\), the opposite charged modules and their fixed top \(H\cong V_n\). The [reflection-lift theorem](../work/charged-reflection-lift.md) constructs an actual VOA lift of the physical neutral reflection after a finite scalar extension. Every such lift is involutive because its square is a grading character equal to its own inverse and \(m\) is odd. The original intertwiner therefore gives a symmetric nondegenerate bilinear form \(B(u,fv)\) on the top. This is not a Hermitian positivity assertion; preserving a previously chosen lattice remains a separate premise.
+
+The [positive-level theorem](../work/charged-positive-level-reciprocity.md) rewrites every original matrix entry as an ordinary or reflected trace of two actual charged modes on \(U_a\). Their mode commutator gives an exact reciprocal identity in the charged level, retaining all singular OPE states. The resulting palindromic polynomial has an integral basis with coefficients \(A^\epsilon_{a,k}\), where \(\epsilon=0,1\) retains the physical reflection. The complete contractions become
+
+\[
+\boxed{
+\frac{F_0}{m}
+=\sum_{\substack{a+b=N\\0\le k\le a,\ 0\le l\le b\\k+l<N}}
+\binom{2N-k-l-1}{k+l}
+\operatorname{Tr}_H(A^0_{a,k}A^1_{b,l}),
+\qquad
+\frac{G_{\mathrm{sh}}}{m}
+=\sum_{a+b=2N}\operatorname{Tr}_H(A^0_{a,a}A^1_{b,b}).
+}
+\]
+
+Every surviving first-contraction term contains a singular opposite-charge return: two regular indices would have \(k,l\ge h\), contrary to \(k+l<N\). Its scalar binomial weights form a Fibonacci polynomial; modulo two, only \(k+l\) divisible by \(2^{v_2(N)+1}\) can survive. This sparsity retains actual matrix products. It does not identify the two different total neutral grades in the displayed formula.
+
+On a supplied actual dihedrally stable charged model, let \(\delta_{\rm top}(m)\) be the largest inverse Smith exponent of the paired opposite top lattices. Each matrix entry contains one top basis state and one top dual, so its two-mode trace gives
+
+\[
+\boxed{
+\pi^{\delta_{\rm top}(m)}\mathcal C_{a,i},\quad
+\pi^{\delta_{\rm top}(m)}\mathcal R_{a,i}
+\in\operatorname{End}_R(L_+)
+\quad\text{for all }a,i,
+\qquad
+\pi^{2\delta_{\rm top}(m)}E_0/m\in R.
+}
+\]
+
+Thus arbitrarily high neutral inverse Gram matrices introduce no additional cost in these complete contractions. A fixed model exists for each \(m\) by the accepted model construction and finite intersection. The theorem is uniform in the two grading indices; it does not bound \(\delta_{\rm top}(m)\) as \(m\) varies. The proof actually requires only neutral creation and opposite-charge annihilation in three sectors, not the products of two states of the same charge.
+
+The [reflected crossing theorem](../work/charged-reflected-crossing.md) separately reaches the original reflected central factor. Its matrix function satisfies \(\mathcal R(t)=t^{-2h}\mathcal R(1/t)\). In the invariant coordinate \(w=(1-t)^2/t\), it has the finite form \(t^h\mathcal R(t)=\sum_{j=-\lfloor h/2\rfloor}^{h}\mathcal B_jw^j\), with \(\mathcal B_h=I_H\). Therefore
+
+\[
+\boxed{
+\mathcal R_{2h}
+=I_H+\sum_{r=1}^{\lfloor h/2\rfloor}
+\binom{h+r-1}{2r-1}\mathcal B_{-r}.
+}
+\]
+
+These are actual singular same-charge return matrices. The coordinate change preserves the exact finite coefficient conductor, without division by two. Modulo two, the coefficient is odd precisely when \((2r-1)\mathbin{\&}(h-r)=0\); every surviving index has \(v_2(r)=v_2(n)\), with further binary restrictions retained. This replaces the original central reflected factor, while every noncentral term and the first contraction remain.
+
+### Uniform top and selected discriminant return
+
+The [permutation-top construction](../work/permutation-top-lattice.md) supplies a positive case of auxiliary-prime uniformity. A self-dual fully coordinate-stable seed order \(S\subset V\) gives the canonical twisted lattice \(M^+_{h+i}=S_{n+mi}\), with fixed top \(S_n\), and its literal contragredient dual \(M^-\). The neutral lattice \(U_R=(S^{\otimes m})^{C_m}\) is self-dual because the cyclic average is an integral self-adjoint idempotent. Actual skew symmetry gives integral creation; actual adjointness and neutral self-duality give integral annihilation. Hence all original \(\mathcal C_{a,i},\mathcal R_{a,i}\) are integral on \(S_n\) for every \(m\). No full magnetic vertex order is needed for this three-sector conclusion. Integral divided negative coordinates are a retained premise, not a consequence of the tame positive coordinate alone.
+
+For a nonperfect seed, the annihilation argument instead lands in
+
+\[
+U_R^\#=((S^\#)^{\otimes m})^{C_m}.
+\]
+
+The exact missing map is
+
+\[
+\boxed{
+\varepsilon^{(m)}_{a,i}(v,u):
+(U_R)_a\xrightarrow{u_s}M^+_{h+i}
+\xrightarrow{v_r}(U_R^\#)_a
+\longrightarrow(U_R^\#/U_R)_a,
+}
+\]
+
+with the original mode indices and literal dual top states. A common annihilator of its selected images controls the matrices. If a seed dual state has exact denominator \(d\) in grade \(j\), its invariant tensor power has exact neutral denominator \(md\) in grade \(mj\). This can already be in the finite range of the original trace. The selected images have not been proved to meet those directions, so ambient linear growth is not a lower bound on their required conductor. Uniformity must control the selected return or its trace cancellation, rather than the entire tensor dual.
+
+A full extension with a prescribed embedded top \(L\) has an additional finite test. The coefficients of the actual \(m\)-top vacuum function, after clearing its collision poles, generate a fractional ideal \(\mathfrak p_m(L)\). Every normalized full vertex order containing \(L\) requires \(\mathfrak p_m(L)\subseteq R\). Rescaling \(L\) by \(\pi^s\) changes the valuation by \(ms\); rescaling intermediate sectors cannot change this necessary condition. The associated seed cover has genus \((m-1)(m-2)/2\). No negative valuation is asserted. Existing integral orbifold gluing theorems require an already supplied compatible orbifold form and do not establish the missing construction from the seed alone.
+
+### Relative Frobenius class
+
+The [relative Frobenius theorem](../work/charged-relative-frobenius.md) works before every quasiprimary projection. Write \(\mathcal D=\mathcal C-\mathcal R\) for the full matrix series and \(\mathfrak e_N=[x^Ny^N]-[x^{2N}y^0]\). With
+
+\[
+\tau_{\rm rel}
+=\operatorname{Tr}_H\mathcal R_{h,h}
+-\operatorname{Tr}_H\mathcal R_{N,0},
+\qquad
+\Xi=\mathfrak e_N\operatorname{Tr}_H(\mathcal D\mathcal R),
+\]
+
+pairing the two orders of each convolution term gives the exact identity
+
+\[
+\boxed{E_0/m=\tau_{\rm rel}^2+\Xi+2\Omega.}
+\]
+
+The recorded \(\Omega\) includes all off-diagonal pairs, both second elementary symmetric polynomials and the remaining relative trace product. Under the stated finite integral mode-word premise, a common original tensor-product coevaluation conductor \(\delta\) clears every displayed term. In particular,
+
+\[
+\pi^\delta E_0/m
+\equiv\pi^\delta(\tau_{\rm rel}^2+\Xi)\pmod{2R}.
+\]
+
+No quasiprimary or invariant-projector cost is added. The sharper fixed-top bound can also be used when it supplies the needed integral matrix products.
+
+Let \(\Gamma_a\) be the original coevaluation of a reflection-stable neutral lattice \(\Lambda_a\), with exact conductor \(\delta_a\), and put \(I=1-r_0\). The cleared symmetric tensor
+
+\[
+\eta_a=\pi^{\delta_a}(1\otimes I)\Gamma_a
+\]
+
+has the actual class
+
+\[
+\boxed{
+\mathfrak w_a\in
+\frac{(\Lambda_a\otimes\Lambda_a)^{\rm swap}}
+{(1+\rm swap)(\Lambda_a\otimes\Lambda_a)}
+\cong F^*(\Lambda_a/2\Lambda_a).
+}
+\]
+
+The same \(\mathfrak w_a\) controls the reflection contribution in both original grades, evaluated by their different actual mode kernels. Integral norm preimages \(\eta_a=(1+\rm swap)\theta_a\) make that contribution literally twice an integral scalar. The square and the explicit secondary residue then give the separate tests for factors two and four. A perfect source form alone does not force this class to vanish. Cancellation of the weighted class evaluations is weaker than individual vanishing and remains a possible route.
+
+There is also an original-lattice quotient statement. For the actual divided translation \(D=T^{[N]}:L_N\to L_{2N}\), its zero-mode coefficient is \(\binom{2N-1}{N}\), which is even because the actual odd auxiliary prime divides \(N\). Polarization shows that the full second quadratic kernel modulo four factors through \(L_{2N}/D(L_N)\), without saturation or a projector. The first kernel has not been identified with this relative representative. The actual stress-square term remains, including the cancellation between the square and \(e_2\) terms; parity alone cannot discard it.
+
+### Actual higher pairing layer
+
+Under hypothetical ternary failure, the actual pairing layers retain
+\(D=\dim V_n=\sum_{s\ge v_\pi(3)}\dim_k(G_s)_n\). The [divided-curvature construction](../work/layer-divided-curvature.md) now acts on these layers themselves. The operators \(B_\pm=L_{\pm2}^3/3\) are integral before reduction and preserve the pairing filtration. The root-two Casimir projector \(P_2\) gives a secondary restricted action whose Cartan is
+
+\[
+\binom{-L_0}{3}-n
++\epsilon_1(1-P_2)+\epsilon_2P_2.
+\]
+
+The correction retains the ordinary radical action. A finite stable radical filtration of the restricted root algebra gives full divided actions on its highest multiplicities. Both length-two regular and length-three Steinberg strings occur in the exact critical-rank reconstruction, at neighboring secondary grades. None is removed by replacing the layers with the form-radical quotient.
+
+The [Möbius construction](../work/layer-mobius-euler.md) uses the separate root-one projector \(P_1\). It gives an actual finite filtered Euler carrier of the full critical rank, with the surviving boundary retained. Both its Steinberg and regular boundary terms have full divided Möbius deflations; their new weights are respectively integers and half-integers. The regular block retains a square-zero Casimir. The Euler carrier is not acyclic at its last term.
+
+The [root interface](../work/pairing-layer-root-interface.md) proves that these two decompositions cannot simply be identified. On the actual depth-\(e\) layer, with \(v=L_{-2}^2\mathbf1\),
+
+\[
+\boxed{
+P_1\bar\omega=\bar\omega,\quad
+P_1\bar v=0,\quad
+L_{-2}\bar\omega=\bar v,\quad
+L_2\bar v=2\bar\omega,\quad
+P_2\bar\omega=0.
+}
+\]
+
+An ordinary root-two mode therefore passes through the root-one regular complement and returns by a unit. For old grade \(h=3a+r\), \(r=1,2\), compressing the secondary commutator to \(S_h=(P_1G_s)_h\) gives the exact finite trace identity
+
+\[
+u_s(h+6)-u_s(h)+v_s^+(h)-v_s^-(h)
+=(n+a+\delta_{r,2})\dim S_h
++r\operatorname{Tr}_{G_{s,h}}(P_1P_2).
+\]
+
+Here \(u_s\) retains intermediate Steinberg states and \(v_s^\pm\) retain intermediate regular states. The ordinary witness does not evaluate these divided return traces. The outgoing grade \(h+6\) term is not zero by trace cyclicity. Lonergan's distribution splitting is non-toral, and the separate characteristic-zero affine/Virasoro character correspondence supplies no integral transport of these pairing layers. A common grading-compatible full action or an actual cancellation of these retained returns remains missing.
+
+### Root and spectator correction
+
+The [new root-state calculation](../work/root-inclusive-state-correlation.md) supplies a correction to the prior record, not merely a further condition. For the actual parent
+
+\[
+\mathcal A_*=(e,e,\epsilon u_\omega,\omega;
+H(y)L(y,w)H(w)Y(z)),
+\]
+
+the unmarked active variable has a spectator diagonal omitted by the former Ward argument. Both the old one-mark formula and its first marked-contour extension give boundary value \(-\eta(t)\), where
+
+\[
+\eta(t)=\frac{t^2(9t^3+39t^2+29t+3)}{(t-1)^7}
+\equiv\frac{t^2}{(t-1)^4}\pmod2.
+\]
+
+This is a unit. The previous arbitrary-kernel closure theorem and its broad annihilator consequence are withdrawn in [their original note](../work/full-state-marker-correction.md) and in the preceding integrated section. The smaller finite pointed carrier retains its proved order-two result.
+
+The replacement keeps the actual coefficient-state correlation \(\Theta\) and sums both marked contours in two variables:
+
+\[
+\Lambda_\partial(F;c;m,a)
+=\operatorname{CT}_x
+(\operatorname{Res}_{y=1}+\operatorname{Res}_{y=t})
+(\operatorname{Res}_{z=1}+\operatorname{Res}_{z=t})
+F\Theta(c;m,a;z)\,\frac{dz}{z}\frac{dy}{y}.
+\]
+
+With the specified iterated expansion and moving-unary augmentation \(\chi_\Sigma\), the cochain \(\Psi(a[\xi])=\Lambda_\partial(a)\chi_\Sigma(\xi)\) preserves \(\Psi(\Omega)=1\) and kills both marker orientations of the listed parents \(\mathcal A,\mathcal A_*,\mathcal B_k\). Their literal faces, moving-unary orbits and stated coefficient-position/source terms form the explicit finite carrier on which
+
+\[
+\boxed{\operatorname{Ann}_{R_t}[\Omega]=2R_t.}
+\]
+
+The new cochain changes other old scalar and pointed values. The countertest excludes the former formula and any strict extension of all its values; it does not exclude every \(\Omega\)-normalized cochain or an extension of the now-restricted smaller carrier.
+
+The [native source attachment](../work/native-root-source-attachment.md) realizes coefficient-position transport by actual Cauchy currents with path resolution
+
+\[
+C\oplus U_{\rm path}\longrightarrow
+U_{\rm main}\oplus U_{\rm aux},
+\qquad(c,u)\longmapsto(\iota c-u,u).
+\]
+
+It retains the source correction for \(C\)-labels, the ordinary unit-position defect, and the full three-state fused return of \(\mathcal B_k\). The original \(\partial c=du-z\), root Tor class and unary-comparison Tor class remain. No total-distribution direction is quotiented away. Independent coefficient-root unary bars, native cyclic rotation, arbitrary kernels, non-scalar spectators, the original-root relative normalization and full forward sewing remain separate unproved extensions. Exact order in this finite nodal carrier does not establish the selected arithmetic vanishing.
+
+### Conditional positive character
+
+The [reflection-positive character theorem](../work/reflection-positive-character-realization.md) supplies a different sufficient route. Augment the actual OPE tensors by finite lifting tensors for strong-generation identities, full \(C_2\) nilpotence and Zhu relations. If their invariant contraction functional is nonnegative on every Reynolds-averaged real square, real invariant theory supplies compatible positive tensor realizations. Compactness across the graded blocks gives a unitary VOA with the same graded dimensions. The finite lifting tensors preserve the required generation and quotient identities through this reconstruction; the cited rationality theorem then gives a strongly rational holomorphic realization with the original character.
+
+This conclusion concerns a same-character VOA, without claiming an isomorphism to the original one or a closed original complex orbit. Its positivity assumption includes the auxiliary lifting tensors and is a strong unproved premise. Bilinear reflected crossing gives neither that positivity nor a real descent solution. The finite conjugation cutoff and signature-preserving deformations do not supply it. Any application to the existing net-transfer route retains that route's additional hypotheses; no universal arithmetic conclusion follows yet.
+
 ## Continuation
 
-The full Lin–Pei objective remains unresolved and active. The new model targets are a primitive uniform whole-state coordinate identity, a bounded nonlinear return degree, or a finite spanning certificate for the fixed dual-product channel; their implications and different strengths are now explicit. The charged target can be studied through the unsplit relative-return criterion or the complete matrix convolution, with its two retained harmonic matrix pairings and actual conductors. The collision extension must retain the original source relation, all marker positions, root distribution and both Tor contributions. The ternary affine structure and finite positivity formulation provide additional routes only with their stated missing inputs. The [research status](../work/status.md) records the precise handoff. The completed scalar continuation and completion CFT theorem need no unchanged re-audit.
+The full Lin–Pei objective remains unresolved and active. The strongest immediate charged targets are the selected discriminant returns \(\varepsilon^{(m)}_{a,i}\) and the relation between the actual square, reflection classes and secondary terms in \(E_0/m\). The model route must choose a good model by additional multiplication or finiteness data; arbitrary maximality, conductor one and any fixed finite block are now insufficient. The full coordinate action makes rational-parameter matrix closures usable at both primes, but their finite uniform witnesses remain to be constructed. The source route must extend its explicitly finite carrier through independent root bars and the original source comparison, preserving all Tor and total-distribution data. The higher-layer route must control the actual returns between distinct root blocks. The positive-character route retains its stated positivity premise. The [research status](../work/status.md) records the precise next steps. Completed and unchanged results require no repeated audit.
