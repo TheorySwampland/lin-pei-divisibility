@@ -1,8 +1,8 @@
 # Lin–Pei divisibility: research result
 
-Checkpoint: 2026-10-27, after the forty-fourth research batch. **The specified universal proposition remains unresolved.** The complete primitive magnetic defect now has literal integer circle witnesses and an opposite-charge state reconstruction retaining its two original duals. Canonical tensor reconstruction reduces its normalization to explicit finite numerator divisibilities. The full common transfer has a finite neutral state lift on every seed deck bottom, but its second-endpoint circle substitution still requires a completion and descent argument. Actual spectral constraints, conditional coordinate-model certificates, nonstress ternary products, higher source coherence and finite positive-source extensions advance the other routes. The infinite Witt correction now has an actual nuclear word-source realization, with exactly the original coevaluation conductor. A full-handle Ward relation identifies the original arithmetic obstruction as a corrected first trace without proving its integrality. No counterexample satisfying the complete Lin–Pei hypotheses has been constructed. These author results have not received an independent proof review.
+Checkpoint: 2026-10-27, after the forty-fifth research batch. **The specified universal proposition remains unresolved.** An actual finite-seed model in the target category disproves the proposed automatic residual certificate, while a good containing model still exists. The complete charged state tuple, its primitive canonical numerator, full lower-deck return and finite physical endpoint residual are now explicit. The complete transfer's first placement has a literal finite physical-circle witness; its second placement and original normalization remain. The full primary lift exposes two inverse-Gram costs against one factor of three. Actual correlator, cyclic-field and finite Virasoro constructions identify their remaining source terms without proving arithmetic cancellation. No counterexample satisfying the complete Lin–Pei hypotheses has been constructed. These author results have not received an independent proof review.
 
-Owner resumed exploration on 2026-10-27. The goal is active; the earlier quota pause is historical. The latest derivations and remaining conditions are collected in [the actual-source and finite-boundary result](#actual-source-reconstruction-and-finite-boundary) and the [research status](../work/status.md).
+Owner resumed exploration on 2026-10-27. The goal remains active under the later instruction to work until weekly quota is about 1%, finish the current natural batch, then pause and check every subagent. The latest derivations and remaining conditions are collected in [the complete-source and finite-seed result](#complete-source-and-finite-seed-obstruction) and the [research status](../work/status.md).
 
 ## Exact target
 
@@ -5199,8 +5199,257 @@ This is a rational first-trace value with precisely the original obstruction. It
 
 The damped tail can be made integral at the relevant prime, while the unchanged selected coefficient retains the target. A successful comparison must control the full original source, including its deeper primary pairing sectors, rather than infer that control from smoothing or a change of coordinate.
 
+## Complete source and finite-seed obstruction
+
+The forty-fifth batch starts from synchronized commit `3e3b2d6`. Its strongest model conclusion changes a proposed proof route: finite ordinary integral \(C_2\) does not force the needed residual certificate for the given model, even in the specified target category. Its strongest source conclusions are actual complete finite identities with correlated residuals and original denominators retained. Neither conclusion decides the universal proposition.
+
+### Actual finite-seed obstruction
+
+The [ramified finite-seed construction](../work/ramified-finite-seed-coordinate-obstruction.md) uses the actual target \(V_{E_8^3}\), its standard self-dual integral lattice \(L\), and a DVR with \(\varpi^6=3\). From finitely many ordinary \(C_2\) generators, it builds an actual strongly generated model \(M\) containing the conformal vector and the appropriately rescaled generator of each weight. This model is stable under the full divided positive-coordinate operations and Hasse translations, and its ordinary integral \(C_2\) quotient is finite.
+
+Let \(H\) be its least full-coordinate hull. The good containing lattice has actual divided powers
+
+\[
+\eta_N=\frac{L_{-2}^N\mathbf1}{N!}\in L,
+\qquad N=3^s,
+\]
+
+whose high-weight \(C_2(L)\) witnesses can be multiplied by \(N!\). The estimate \(v_\varpi(N!)=3N-3\) clears the finite strong-word rescaling and produces a coefficient-one relation \(\omega^{(-1)N}\in C_2(M)\). Together with the rescaled generator relations, this proves finiteness of \(M/C_2(M)\). In contrast, the special fiber of \(H/C_2(H)\) has the entire divided-power algebra \(\Gamma_k(x)\) as a split quotient and is infinite. The construction concerns finite original input; it supersedes the earlier obstruction that required an infinitely prescribed hull.
+
+The [exact charge calculation](../work/ramified-charge-source-growth.md) retains the old pairing. For a root \(\alpha\) and every positive integer \(k\),
+
+\[
+M_{k^2,\pm k\alpha}=H_{k^2,\pm k\alpha}
+=\varpi^kR e^{\pm k\alpha}.
+\]
+
+Thus the corresponding original dual pairing has a pole of order \(2k\), and the canonical coevaluation block has exactly that clearing cost. The raw pairing ideals of both models are the fraction field. Taking the coordinate hull does not repair this source.
+
+The [residual construction](../work/model-residual-bottom-counterexample.md) makes the failure of the earlier certificate explicit. With the original dual lattice, set
+
+\[
+J_r=\operatorname{im}\bigl(\varpi^rH^\#\cap M\longrightarrow M/\varpi M\bigr).
+\]
+
+These are nonzero residual submodules stable under the retained operations, including Hasse translation, and
+
+\[
+\boxed{\qquad
+\lceil r/2\rceil
+\leq\operatorname{bottom}(J_r)
+\leq\lceil r/2\rceil^2.
+\qquad}
+\]
+
+The lower estimate follows from the degree rescaling and its dual; the exact charge grounds supply the upper estimate. The unbounded bottoms exclude a finite residual composition certificate. The [Ising example at seven](../work/model-ising-residual-obstruction.md) is a separate nonholomorphic auxiliary calculation in the original positive-coordinate category; it is not needed to place the main obstruction inside the target category.
+
+A good self-dual containing lattice \(L\) still exists in the main example. The result therefore does not exclude constructing a better model, and it does not refute Lin–Pei. Boundedness of \(H/M\) also remains unresolved. The [finite ramification criterion](../work/model-ramification-degree-certificate.md) bounds the degree needed for feasible finite rescaling constraints by integer minors, but a uniform all-height certificate must apply to the same newly selected model. The [conformal orbit recurrence](../work/primitive-conformal-orbit-recurrence.md) supplies finite correction rows and an actual stable Frobenius quotient: divided \(L_{\pm2}\) operations on ordinary conformal powers alone cannot produce the missing primitive ternary digit relations. Nonconformal information is needed for that proposed repair.
+
+### Complete physical tuple and canonical primitive source
+
+The [paired source construction](../work/charged-paired-source-tuple.md) supplies the complete physical state tuple with its original two coevaluations. It retains both extraction placements, both physical squares, the primitive Ward state, every positive and exterior partner, the secondary scalar, and the vacuum and raised-state returns. The state range reaches \(16h\). A supplied state-map clearing \(\Gamma^2\) controls that tuple; a selected matrix clearing by itself is a weaker premise.
+
+The [six-row comparison](../work/charged-physical-ward-comparison.md) gives the actual unimodular comparison and every canonical correction numerator. It keeps the physical marks at their original positions, with internal neutral range through \(6h\) and charged paths through \(7h\). The anchored physical square has vacuum value \(D_h^2\), while the other square and the primitive sources have their different stated vacuum values. Those rows cannot be identified merely because their selected return agrees.
+
+The [current-boundary construction](../work/charged-diagonal-current-boundary.md) now has literal Fourier-circle labels and a current-marked primitive boundary. The first return and its secondary half cancel together with the full raised source. This does not supply an unmarked relation: the actual current insertion is not an invertible scalar. The exterior-current, mixed-source and two-dual costs remain distinct.
+
+For the primitive contraction alone, put
+
+\[
+\mathfrak S_h=F_h-X_h-Y_h.
+\]
+
+The [contracted carrier](../work/charged-contracted-fractional-carrier.md) combines every neutral associator row before estimating it. An integer Bézout identity for the truncated binomial kernel proves a triangular cancellation, including its vacuum-right contribution. Consequently the actual state satisfies
+
+\[
+\boxed{\mathfrak S_h\in\bigoplus_{d=2h+1}^{10h}U_d.}
+\]
+
+This is state cancellation through weight \(2h\), stronger than vanishing on a selected bottom. Internal vacuum, stress and other low-weight rows remain in its construction.
+
+The [canonical endpoint reconstruction](../work/charged-primitive-endpoint-residual.md) subtracts the entire opposite-only quartic numerator before any valuation. With internal neutral Gram depth \(L_*\), output depth \(D_{d,\Lambda}\), and the resulting complete integral numerator \(Z^{\mathrm{prim}}_{d,\Lambda}\),
+
+\[
+\mathfrak S_h
+=\sum_{d=2h+1}^{10h}\sum_\Lambda
+\pi^{-L_*-D_{d,\Lambda}}
+Z^{\mathrm{prim}}_{d,\Lambda}f_{d,\Lambda}.
+\]
+
+For the original top clearing \(c=\pi^\delta\), the raw canonical condition remains exactly
+
+\[
+v_\pi(Z^{\mathrm{prim}}_{d,\Lambda})
+\geq L_*+D_{d,\Lambda}-2\delta.
+\]
+
+Both neutral inverse-Gram factors are retained. The output gap does not prove these inequalities at the surviving weights.
+
+A literal integer endpoint bridge now converts every single-slot physical endpoint circle to its lifted seed \(D/E\) state plus an explicit higher-circle sum. Its inverse is a unimodular scalar coefficient matrix, not an inverse state pairing. A fixed actual tensor reduction therefore gives
+
+\[
+\boxed{
+\mathfrak S_h-\iota_m(b_{\mathrm{prim}})-R_{\mathrm{prim}}
+=H_{\mathrm{prim}},
+}
+\]
+
+where \(H_{\mathrm{prim}}\) is a specified finite physical higher-circle source and \(R_{\mathrm{prim}}\) retains every endpoint with a multiple-slot second label. All coefficients are correlated through the complete numerator. This endpoint construction uses seed operations through \(10h+2n\), an explicit enlargement from the original output range. Neither remaining term is declared a relation. The complete physical-square and secondary comparison is still needed to use this primitive identity for the actual defect.
+
+### Full fractional return and relative prime gain
+
+The [contracted star calculation](../work/charged-contracted-fractional-star-return.md) evaluates the entire prescribed primitive source on every genuine lower deck. Its finite scalar kernel collapses to
+
+\[
+W_h(x)=\binom{h+x}{h}\binom{h-x}{h}
+\]
+
+on the retained paths. On a deck \(V_s\), the compact exact return is
+
+\[
+o(\mathfrak S_h)
+=P_s^2+P_so(Z_s)+o(Z_s)P_s-P_{X,s}-P_{Y,s}+o(R_s).
+\]
+
+Here the \(P\)'s are the complete original contracted paths, the \(Z\)'s are literal neutral singular states, and \(R_s=Z_s*_hZ_s-Z_{X,s}-Z_{Y,s}\). The expanded version retains the ordered quartic paths, a combined neutral commutator coefficient, both charged singular cross terms and their pair. Actual bottom tests remove only the displayed absent paths. All scalar coefficients lie in \(\mathbb Z[1/m]\); this supplies no automatic fractional-mode lattice bound.
+
+For the fixed common circle shift \(Q\geq0\), the complete contracted family has three fractional branches and an essential rational Taylor return. After a scalar unit normalization it takes the form
+
+\[
+x^{-K}u_s(x)^{-1}
+\bigl(C_0(x)+C_1(x)f+C_2(x)f^2+C_3(x)f^3\bigr),
+\qquad f=(1+x)^{-(n-s)/m},\quad K\leq10h.
+\]
+
+The [joint extractor](../work/joint-fractional-source-carrier.md) supplies a unit-minor left inverse over \(\mathbb Z[1/m]\). The first at most \(10h(m-1)+(n-s)+1\) coefficients span exactly the whole retained coefficient module, including its rational Taylor part and any actual source augmentation. It preserves an already supplied clearing simultaneously at two and three. This is a result about the whole shifted family; its conductor need not equal the conductor of the isolated original coefficient \(Q=0\).
+
+The [prime-power kernel](../work/charged-prime-power-product.md) gives a complementary relative gain. For an admissible prime power \(Q=p^r\) with \(h<Q\leq2h+1\), the complete higher-product kernel is its simplified kernel plus \(p\) times an integer kernel. The original complete state becomes
+
+\[
+F_h-X_h=Y_0+pY_1+p^2Y_2+p^3Y_3.
+\]
+
+This is an actual two-dual identity, and the same relative factor passes to the full canonical correction numerators. It does not bound \(Y_0\) at the required absolute valuation.
+
+The [Higman construction](../work/charged-bottom-higman-source.md) realizes integral raised paths and actual matrix-unit states with both original duals. Its higher source is the prescribed trace source plus a literal circle part and an explicit residual. The [complete vacuum calculation](../work/charged-vacuum-complete-source.md) retains the common singular kernel for every raised input, computes exact endpoint valuations and reduces the dyadic path sum to at most one congruent path. The entire singular contribution and commutator correction survive that reduction. A surviving unit scalar and integrality of this fractional evaluation at the original clearing remain unproved.
+
+### Complete transfer and the second endpoint
+
+The [finite second-endpoint analysis](../work/charged-second-endpoint-boundary.md) separates the complete transfer \(\mathfrak e_m\) into its first placement, its original finite second placement and a finite first-placement circle correction. The [neutral product compiler](../work/charged-neutral-circle-product.md) now replaces every left product, right product and product of two circles in that correction by literal single physical circles. All coefficients are integers; actual state operations stay through weight \(2N-1\), with \(N=2h\), and no new coevaluation or pairing is introduced. Thus
+
+\[
+\mathfrak e_m
+=\mathscr E_{\mathrm{first}}
+-\sum_{a+b=2N}\mathcal B^0_{a,0}*\mathcal B^1_{b,0}
+-\mathscr J_{\mathrm{first}}
+\]
+
+is an actual finite state identity with a fully compiled physical-circle term \(\mathscr J_{\mathrm{first}}\). The original finite second sum remains.
+
+Replacing that sum by separate infinite exterior tails fails in the displayed actual weight-two stress channel: its tail increments have a nonzero polynomial boundary. The [weight-completion calculation](../work/circle-completion-return-boundary.md) likewise gives finite vacuum-circle approximants tending to a state while their retained bottom return disagrees with a continuous circle-annihilating extension. These are concrete restrictions on the proposed completion argument.
+
+The [deck-weight comparison](../work/charged-deck-weight-comparison.md) supplies the complete energy correction in the generic Zhu algebra,
+
+\[
+\kappa_N=[\mathfrak e_m]
++\sum_{j=1}^{N}(-1)^j
+\binom{4(h-\omega)}{j}[H_{N-j}],
+\]
+
+with the original second placement retained. The displayed finite correction has cost at most \(\Delta_N+v_\pi(N!)\) under its stated integral assumptions. This is not yet the full integral labelled certificate. A detector for its generating family also does not prove nonvanishing of the complete extracted defect.
+
+### Full primary source and critical insertion
+
+The [filtered primary lift](../work/layer-filtered-primary-lift.md) restores the complete original primary coevaluation by a finite depth telescope. Every deeper-sector tail, vacuum/stress contact and current correction is specified. Its full source identity is
+
+\[
+(\mathcal A_P\otimes1)\mathfrak c_P=\sigma_n\mathfrak c_P,
+\qquad
+\overline\sigma_n=\frac{2(n+1)}n.
+\]
+
+The residual scalar is a unit in the indicated ternary case \(n\equiv1\pmod3\). This does not itself make the critical insertion integral.
+
+The [critical-source calculation](../work/layer-critical-primary-source.md) writes that insertion using the unchanged original \(\Omega_n\). Its actual map lands in the dual of the weight-two model; its blocks have coefficients \(\pi^{-s-u}\). The lift's exact factor of three meets two inverse-Gram inputs. Already for \(s=u=e\), with \(3=\varepsilon\pi^e\), the retained coefficient is \(\varepsilon\pi^{-e}\). All off-depth and deeper terms remain. The missing step is additional correlated divisibility or trace cancellation, not reconstruction of the full source.
+
+The [product coherence](../work/layer-primary-product-coherence.md) eliminates the complete quadratic multi-correction combination together with its opposite-block passage. Return-square, Jacobi-commutator Gram and outgoing terms remain with their original costs. The [global cyclic construction](../work/global-primary-cyclic-euler-return.md) gives a finite cyclic boundary and actual \(L_2\) Euler carrier with every lower-grade trace correction. Its first-root commutator is nonzero on the actual critical translation tower, so the uncorrected carrier cannot be used as a Möbius-commutant insertion. These exact formulas leave the original first-trace integrality unresolved.
+
+### Physical correlator and native source
+
+The [selected-correlator calculation](../work/source-selected-correlator-descent.md) uses the full original coevaluation and actual nonvacuum states. All three old-return vacuum residues vanish. The ordered product period, however, is
+
+\[
+\mathscr A_n(t)
+=\frac{\lambda}{12}
+\operatorname{Tr}_{V_n}\bigl(B_t^\dagger C_GA_t\bigr).
+\]
+
+The main and fused returns give the corrected full product-boundary value
+
+\[
+\Phi(\kappa)=\mathscr A_n(t),
+\qquad
+\Phi(\partial G_{\mathrm{prod}})=\mathscr A_n(t).
+\]
+
+Thus the preliminary cancellation of this physical defect does not hold. The required comparison with the arithmetic normalization must have
+
+\[
+\delta(\kappa)=\mu-\mathscr A_n(t),
+\qquad
+\delta(\sigma)=\mu,
+\qquad
+(d\delta)(G_{\mathrm{prod}})=-\mathscr A_n(t).
+\]
+
+Old-return vanishing is compatible with this requirement but does not construct it. Parameter jets and the Hasse endpoint values require the actual source-bar and repair periods as well.
+
+The [unit plumbing comparison](../work/native-unit-plumbing-comparison.md) performs the balanced regular plumbing with all positive-degree nonvacuum terms, scalar derivatives, Tor returns and the original repair cost. Under its explicit premises that \(\tau\) is primitive and \(d\tau\in N\), the specified repaired ambient cone satisfies
+
+\[
+\operatorname{Ann}_R[\Gamma_A^\dagger]=dR.
+\]
+
+This excludes an unscaled filler for that same normalized source inside that cone and its stated flat regular base changes. The half-map takes relation labels into the ambient source space and does not add a new relation there. The result neither proves \(\mu\ne0\) nor provides arithmetic-correlator descent; it identifies the additional comparison that is still needed.
+
+### Finite Virasoro reduction and original field chain
+
+The [Virasoro source construction](../work/positive-virasoro-source-reduction.md) uses actual PBW words, the original form and universal scalar Shapovalov matrices for \(c>1\). It constructs complementary finite projectors \(\mathsf C_N,\mathsf R_N\), with explicit \(C_2\) witnesses for every PBW direction except pure \(L_{-2}\) powers in each primary module. Every odd relative level is covered; each even relative level retains one direction per primary multiplicity. Its retained state \(\mathcal T_{r,k}q\) has class \([\omega]^k[q]\) and exact nonzero Schur-complement norm.
+
+For an original source \(A\) and required actual output \(F\), the source extension
+
+\[
+\widehat A=[A,(I-2\mathsf C_N)A,\mathsf C_NF]
+\]
+
+has literal \(C_2\) witnesses. Under the original full OPE reflection-positivity premise,
+
+\[
+\varepsilon_{\widehat A}(F)
+=\varepsilon_{\mathsf R_NA}(\mathsf R_NF),
+\qquad
+\Delta_{\widehat A}(F)
+=2^{s_{\mathrm{ret}}}e_{s_{\mathrm{rel}}}(M_{\mathrm{rel}})
+\Delta_{\mathsf R_NA}(\mathsf R_NF).
+\]
+
+This is a finite source reduction, not a new positivity theorem. All universal full and restricted Gram determinants, Schur ratios, conversion factorials and selected exterior costs remain. The [primitive stress channel](../work/source-primitive-stress-channel.md) also has actual stress and stress-square kernels, excluding strict positivity on all quasiprimary inputs; its inverse return does not preserve \(C_2\). The retained primary OPE relation and positivity problems remain.
+
+The [original-field annular chain](../work/annular-original-field-chain.md) computes the full raised-state return of actual zero-mode words and realizes it by a typed two-object cyclic chain. Projective nuclear convergence is established for its actual maps. The outer original \(\Omega_n\) occurs exactly once, every primary-handle component is retained, and the normal-order vacuum channel is separate. This supplies a genuine chain with the original source cost, not a replacement scalar trace.
+
+The [actual circle-topology calculation](../work/annular-circle-tail-topology.md) proves that the fixed-conductor vacuum-circle tails are unbounded in the actual Wightman completion. Damping restores convergence but changes their return by
+
+\[
+o_W(\rho^{L_0}C_0(a,\mathbf1))
+=d\rho^d(1-\rho)o_W(a),\qquad d=\operatorname{wt}a.
+\]
+
+Consequently the discarded endpoint cannot be recovered by the proposed continuous limit with unchanged source data. The analytic chain still needs an arithmetic comparison for the complete original first trace.
+
+Finally, the [reflection kernel](../work/charged-inserted-reflection-kernel.md) has an actual dyadic tail obstruction in positive ground degree, while the [pairing transpose](../work/charged-inserted-pairing-transpose.md) reduces the complete Ward contraction to at most two unknown self-adjoint matrices and an explicit diagonal moment. The Ward projector removes the leading term that forced the tail obstruction. Its remaining diagonal moment retains the original inverse-Gram factors and remains uncontrolled; neither the tail obstruction nor the two-matrix reduction settles the original coefficient.
+
 ## Continuation
 
-The full Lin–Pei objective remains unresolved and active. The charged route now has literal magnetic circle witnesses, actual opposite-only state formulas, complete tensor numerators and finite output extractors. Its next task is a relation for the complete prescribed output tuple at the original conductor, including the physical squares, orientation correction, fractional lower-deck returns and secondary scalar. The missing canonical numerator divisibility and the second-endpoint completion/descent are concrete alternatives for that work; neither follows from agreement on deck bottoms.
+The universal Lin–Pei objective remains unresolved. The complete charged tuple, grouped primitive numerator and finite endpoint residual make a source relation at the original conductor the leading concrete task. The relative prime-power improvement needs an absolute main-term estimate or a complete physical relation. The complete transfer has finished its finite first-placement witness; its retained second placement and energy correction remain the relevant alternatives. Lower-deck actions, vacuum detectors and full shifted-family conductors are kept distinct.
 
-The full-handle comparison and nonstress ternary Gram identity give a second focused interface: compare the finite exact-depth primary source with the full original inverse Gram, retaining deeper sectors and current returns. The model route now has explicit residual composition and divided-product criteria; it must derive suitable certificates from an actual finite-seed construction. The inserted modular route must control the reflection-twisted second factor and the complete Ward moment, while the source route must establish native arithmetic descent and a stronger relation than its current \(d\mu\) filler. Positive finite vanishing remains conditional; the analytic normalization is now realized but preserves the original source conductor. The [research status](../work/status.md) records the next tasks. Completed and unchanged results require no repeated audit.
+The actual finite-seed counterexample rules out deriving the residual certificate from finite ordinary integral \(C_2\) for an arbitrary initial model. A good containing model still exists there, leaving constructive reoptimization and weaker original-source control available. The full ternary source now exposes the precise double inverse-Gram insertion, while the global cyclic and original-field carriers retain their correction terms. Native arithmetic descent requires the displayed source-bar compensation; positivity requires actual OPE relations on the retained pure-stress primary channels or the original full positivity premise. The [research status](../work/status.md) records these next tasks and Owner's conditional quota pause. Completed unchanged results require no repeated audit.
