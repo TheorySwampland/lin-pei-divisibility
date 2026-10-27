@@ -1,8 +1,8 @@
 # Lin–Pei divisibility: research result
 
-Checkpoint: 2026-10-27, after the forty-third research batch. **The specified universal proposition remains unresolved.** The complete ordinary-circle family now has a literal finite state decomposition with an explicit higher-circle remainder and no added conductor. Actual Borcherds products identify the marked charged corrections and their secondary mode cocycle, but do not cancel the complete selected defect. An all-cusp integral modular vector excludes a deduction from modular covariance and that Fourier lattice alone. Finite ramification repairs the pinned rational model examples after changing the order, while the original source cost and a universal conformal obstruction remain. Two-state ternary returns, coherent finite root-source fillers, and selected analytic normalization sharpen the other routes. No counterexample satisfying the complete Lin–Pei hypotheses has been constructed. These author results have not received an independent proof review.
+Checkpoint: 2026-10-27, after the forty-fourth research batch. **The specified universal proposition remains unresolved.** The complete primitive magnetic defect now has literal integer circle witnesses and an opposite-charge state reconstruction retaining its two original duals. Canonical tensor reconstruction reduces its normalization to explicit finite numerator divisibilities. The full common transfer has a finite neutral state lift on every seed deck bottom, but its second-endpoint circle substitution still requires a completion and descent argument. Actual spectral constraints, conditional coordinate-model certificates, nonstress ternary products, higher source coherence and finite positive-source extensions advance the other routes. The infinite Witt correction now has an actual nuclear word-source realization, with exactly the original coevaluation conductor. A full-handle Ward relation identifies the original arithmetic obstruction as a corrected first trace without proving its integrality. No counterexample satisfying the complete Lin–Pei hypotheses has been constructed. These author results have not received an independent proof review.
 
-Owner resumed exploration on 2026-10-27. The goal is active; the earlier quota pause is historical. The latest derivations and remaining conditions are collected in [the relative-state and normalization result](#relative-state-witness-and-retained-normalization) and the [research status](../work/status.md).
+Owner resumed exploration on 2026-10-27. The goal is active; the earlier quota pause is historical. The latest derivations and remaining conditions are collected in [the actual-source and finite-boundary result](#actual-source-reconstruction-and-finite-boundary) and the [research status](../work/status.md).
 
 ## Exact target
 
@@ -4895,8 +4895,312 @@ Regluing several actual blocks by permutations gives the cycle traces and hence 
 
 The full weight-two handle is \(K_h+R_h\), with \(R_h\) the actual nonstress complement. Its exterior coefficients contain the explicit mixed terms and could cancel denominators. No integrality of the full handle or separate mapping-class invariance of the stress piece is asserted. The inverse-Gram source is also different from the integral paired-word source in the annular construction. A viable global comparison must control these actual complementary returns or a relative first-trace correction; full integral power operations on the isolated stress handle are unavailable.
 
+## Actual source reconstruction and finite boundary
+
+The forty-fourth batch develops the actual sources left by the preceding relative-state calculation. It closes several finite state-construction gaps and makes the remaining arithmetic conditions explicit. The constructions retain the original coevaluations, full nonprimary products and both selected coefficient placements. None proves the required factor of twelve.
+
+### Literal magnetic relation and physical square
+
+The [higher associator witness](../work/charged-higher-associator-source.md) and [wrapped commutator witness](../work/charged-higher-commutator-source.md) express the full primitive state
+
+\[
+\mathfrak S_h=F_h-X_h-Y_h
+\]
+
+as a finite integer combination of actual magnetic generalized circles, with explicit transport through the outer higher products. The coefficient of the whole source is one. All homogeneous nonprimary inputs and their charge labels remain; the associator expansion includes charge \(\pm2\) labels. A displayed top-fusion coefficient is divisible by six, but neither every coefficient nor the complete selected source acquires the desired prime factor from that observation.
+
+There is a different state-level construction of the entire quartic term. The [four-top opposite reduction](../work/charged-four-top-opposite-reduction.md) rewrites every same-charge four-top word as a finite sum of opposite-charge products, neutral actions and divided translations on the final neutral output. It proves an actual equality \(Y_h=Y_h^{\rm opp}\), retaining exactly two original top duals. Under its explicit finite three-sector state-map premise, with charged weights through \(7h\) and neutral weights through \(10h\), the original clearing scalar \(c\) gives
+
+\[
+c^2Y_h\in L_0,
+\qquad c^2(F_h-X_h-Y_h)\in L_0.
+\]
+
+No charge-two Gram inverse is introduced. The enlarged state-map range is necessary; an earlier bound on selected matrices, traces or a smaller set of raised inputs does not supply it. The integer circle expansion and the opposite-only expansion are different presentations of the same state. Integrality of the latter does not separately integralize every charged label in the former, or place a magnetic circle in the physical tensor-circle module.
+
+The [selected physical square](../work/charged-selected-square-state.md) also has exact neutral state representatives. Finite Borcherds crossing eliminates the charged reflection labels while preserving the two original symmetric coevaluations. This keeps both physical squares, every positive-level partner, \(\Xi\), \(\Omega\), and \(e_2\). A concrete lower-grade action distinguishes the physical square from the primitive Ward square. Agreement on the selected top is therefore insufficient to replace the former by the latter in a higher-Zhu quotient.
+
+The [reflection source](../work/charged-reflection-circle-source.md) supplies actual neutral states for every original two-mode block on the full required cutoff, with output weight at most \(10h\). Reversing a Fourier circle has the whole-series form
+
+\[
+r_0\mathcal B_r(a,b;t)
+=(1+t)^{\delta_r}\mathcal B_{m-r}(r_0a,r_0b;t)+J_r(t),
+\qquad \delta_r=2r/m-1.
+\]
+
+Every term of \(J_r\) is a retained nonnegative-mode OPE output. The correction need not vanish, and \(\delta_r\) is a unit at two. The complete exterior expression includes its cross terms and quadratic return. Reflection supplies no automatic extra factor of two.
+
+The [changed-charge nonvacuum crossing](../work/charged-nonvacuum-crossing.md) gives a specified companion half rather than repeating the preceding vacuum crossing. Its exact folded return is \(\operatorname{Tr}(G_2Z)=\mathfrak K_2(Z)-\mathfrak H_2(Z)\), with a separate contraction \(\mathfrak N_2(Z)=2\mathfrak H_2(Z)\). Summing the actual current root coefficients further gives
+
+\[
+G_2=D_m+H_m+H_m^*,
+\qquad
+\operatorname{Tr}(G_2Z)
+=\operatorname{Tr}(D_mZ)+2\operatorname{Tr}(H_mZ)
+\quad(Z=Z^*).
+\]
+
+The first term contains only diagonal current-mode returns; the mixed return moves to the secondary scalar. Its original exterior-current conductor remains separate from the selected matrix conductor. Neither the explicit half nor this decomposition proves parity of the complete first trace.
+
+### Canonical neutral numerator
+
+The [neutral state transpose](../work/permutation-neutral-state-transpose.md) reconstructs the complete opposite-top product in the canonical order \(L=(S^{\otimes m})^{C_m}\). Contracting the prescribed top coevaluation first turns its matrix coefficient into a trace. In paired necklace Smith coordinates, the contracted state has the form
+
+\[
+P_a=(-1)^a\sum_{a_O=a}
+\pi^{-D_O}\operatorname{Tr}_{V_n}\Phi_{m,a}(e_O)\,u_O.
+\]
+
+The root-action map \(\Phi_{m,a}\) is the actual finite integral seed action, including every intermediate grade. The top Gram inverse cancels inside this contraction. The output tensor dual \(\pi^{-D_O}u_O\) remains. Applying the literal orientation and occupied-slot construction gives a finite integral correction matrix; all its singular outputs enter the combined numerator before valuations are taken.
+
+The [complete source reconstruction](../work/charged-neutral-source-reconstruction.md) applies this to the actual four-top state, rather than to a representative sharing its selected action. There is one internal neutral dual, at weights \(h\) through \(4h\), and one output neutral dual, at weights \(h\) through \(10h\). Its complete coefficients are
+
+\[
+(F_h-X_h)_{[d]}
+=\sum_\Lambda
+\pi^{-L_*-D_{d\Lambda}}Z_{d\Lambda}\,f_{d\Lambda},
+\qquad Z_{d\Lambda}\in R.
+\]
+
+The explicit numerator subtracts the full \(X_h\) contraction from the full \(F_h\) contraction before collecting internal weights or estimating denominators. Consequently
+
+\[
+\boxed{
+c^2(F_h-X_h)\in L
+\iff
+v_\pi(Z_{d\Lambda})\ge L_*+D_{d\Lambda}-2\delta
+\text{ for all }d,\Lambda,
+\quad c=\pi^\delta.
+}
+\]
+
+This is an exact finite condition for the raw state in the prescribed canonical order. A weaker condition modulo full circles needs an actual additional circle witness. At its lowest weight,
+
+\[
+(F_h-X_h)_{[h]}
+=\sum_i(v^i)_{h-1}(\mathcal T_hu_i),
+\]
+
+where \(\mathcal T_h\) is the original charge-two top-loop matrix, with its insertion and conductor intact. Replacing that matrix by its trace loses the state numerator. Applying the complete integral reflection/reduction matrix to the combined \(Z_{d\Lambda}\) gives an equally explicit numerator test for the returned state. No uniform gain in these valuations has been proved.
+
+### Complete transfer and the second endpoint
+
+The [complete transfer state](../work/charged-complete-transfer-state.md) gives a finite actual neutral-state compilation of the entire common seed transfer. The basic exterior polynomial is
+
+\[
+\mathfrak P(c,d;v)
+=\operatorname{Res}_w
+\frac{(1+w)^{\operatorname{wt}c}}{w(1-vw)}Y(c,w)d.
+\]
+
+Its constant coefficient is the ordinary Zhu product; its positive coefficients are actual singular OPE outputs. On each seed deck bottom \(V_s\), \(s<m\), these states realize the raising-and-returning branch as well as the zero-level action. The resulting finite states \(\mathfrak t_m,\mathfrak e_m\) retain both original placements and satisfy
+
+\[
+\tau_{\rm rel}=\operatorname{Tr}_{V_n}o_m(\mathfrak t_m),
+\qquad E_0/m=\operatorname{Tr}_{V_n}o_m(\mathfrak e_m).
+\]
+
+Their products retain the actual \(V_n\) composition junction. These bottom identities do not identify the compiled state with the actual magnetic \(F_h-X_h\) above or assert equality of their fields on higher seed grades.
+
+The vacuum components are explicit:
+
+\[
+\varepsilon_U(\mathfrak t_m)=\operatorname{Tr}_{U_h}r_0,
+\qquad
+\varepsilon_U(\mathfrak e_m)
+=\operatorname{Tr}_{(U\otimes U)_{2h}}(1\otimes r_0)=\beta_{2h}.
+\]
+
+The selected scalar \((\dim V_n)\beta_{2h}\) is not the already even square correction \(V^2\). Its compensation remains in the positive-state trace. This ordinary vacuum calculation does not exclude the coordinate-normalized Fourier-circle source: nonfixed twisted circles and the inverse permutation coordinate can mix positive states with the vacuum.
+
+There is also a literal circle split,
+
+\[
+(1+\xi)^{\operatorname{wt}c}Y(c,\xi)d
+=\mathfrak P(c,d;\xi^{-1})+\xi\mathcal C_0(c,d;\xi).
+\]
+
+Its finite principal part may be substituted at \(\xi=(1-y)/y\). The separately expanded circle tail cannot: already \([y^0]\xi^{q+1}=(-1)^{q+1}\) for every \(q\ge0\). Thus infinitely many circle indices reach the original second endpoint. A completion and descent argument, or a finite cancellation in the complete paired source, is still required. An identity of formal series at \(\xi=0\) does not supply that argument at \(y=0\).
+
+### Finite fractional boundary
+
+The [fractional circle return](../work/charged-fractional-circle-return.md) evaluates every magnetic generalized circle on the whole actual twisted cutoff. For a nonzero mode phase \(\alpha\), its level-\(h\) return is a fixed set of \(2h\) fractional two-mode paths plus a finite explicit neutral singular state, uniformly in the circle index. The scalar coefficients are tame binomial series. At phase zero the entire return vanishes, recovering the ordinary higher-circle statement.
+
+The actual lower seed decks sharpen the path range without erasing its singular state. Charge \(\pm2\) leaves at most one path, present exactly when the specified seed grade \(V_{n-3t}\), \(t=n-s\), is occupied. Charge \(\pm1\) generally leaves \(O(h)\) paths because its intermediate electric sector starts at weight one or two. The narrow physical window of the external seed decks does not give a uniformly narrow intermediate window. Fractional-mode lattice bounds remain additional data.
+
+For the reflection correction, the [fractional tail](../work/fractional-circle-tail.md) proves an exact finite extraction. Write \(\delta=a_0/m_0\) in lowest terms, with \(p\nmid m_0\), and suppose the singular outputs vanish above index \(N\). Then
+
+\[
+\boxed{
+\operatorname{span}_R\{[t^q]J(t):q\ge0\}
+=\operatorname{span}_R\{[t^q]J(t):0\le q<(m_0-1)N+|a_0|\}
+=\operatorname{span}_R\{a'_jb':0\le j\le N\}.
+}
+\]
+
+A unit minor of the scalar binomial table gives the coefficient extractor. The statement preserves the exact conductor and applies to complete contracted tuples with their retained source rows. The same tails have a primitive contractive recurrence with scalar circle-preserving edges; its boundary consists precisely of these finite actual outputs. An actual integral lattice source has a unit vacuum among them, even though its constant correction has no vacuum component. This excludes discarding that individual whole correction, not cancellation in the original complete coevaluation sum or the Lin–Pei proposition.
+
+### Actual inserted spectral constraint
+
+The [electric-ground kernel](../work/charged-inserted-ground-kernel.md) adds actual spectral and OPE information to the modular carrier. The nontrivial magnetic twisted column has electric ground \(E_j\cong V_\ell\), where \(\ell=1\) if \(V_1\ne0\) and \(\ell=2\) otherwise. Consecutive spectral zeros and the actual twisted lowest-space Zhu relation determine the entire first-factor fused kernel, including all regular coefficients:
+
+\[
+A_j(z)=(1+z)^{1-\ell-j/m+\nu_{m-j}}Q_j(z),
+\qquad
+\deg Q_j\le2\ell+\chi_j-1\le4,
+\qquad Q_j(0)=(\dim V_\ell)I.
+\]
+
+At most five actual threshold-return matrices determine it, with no new scalar prime denominator. Their contraction with the original reflection-twisted second factor gives a concrete polar coefficient of the original transformed Ward function. Its finite trace-conductor premise still includes the action on the twisted ground; the original magnetic lattice alone does not provide it.
+
+The [fractional moment](../work/charged-inserted-fractional-moment.md) supplies the complementary complete interpolation back to the original constant \(b_{N-1}\). Subtracting the entire prescribed vacuum-character polynomial and using the actual neutral weight-one state vanishing reduces the reconstruction to \(7h-2\) samples. The regular product, sharp dyadic projector cost, half-grid cost, square-bracket conversion and actual twisted-product conductor are all retained separately. Neither this moment nor the five-matrix first factor yet controls the complete second-factor contraction at the original normalization. The preceding formal all-cusp Eisenstein vector remains an obstruction to a purely modular-lattice proof; it is not an actual VOA realization.
+
+### Conditional full-coordinate model
+
+The [coordinate vacuum factorization](../work/coordinate-vacuum-mode-factorization.md) identifies the full coordinate hull of an ordinary positive-coordinate-stable order \(M\). If \(W\) is the actual negative-coordinate vacuum orbit, then
+
+\[
+\boxed{N=\operatorname{Dist}(G)M=\sum_{r\ge1}M_{-r}W.}
+\]
+
+For a mode-closed candidate containing \(M\), containing \(N\) is therefore equivalent to containing \(W\). This reduces the missing coordinate closure to a specified vacuum source, but supplies no uniform bound on its infinite tail.
+
+The [residual saturation certificate](../work/model-residual-saturation-certificate.md) gives a sufficient finite residual input. Start with an ordinary positive-coordinate-stable cofinite model whose reduction has a supplied finite composition series for all actual modes, positive coordinate operators and absolute grade projectors. The largest bottom \(b\) of its composition factors gives the finite pairing bound
+
+\[
+c=\max_{h\le b}\delta_h(M).
+\]
+
+The full coordinate hull and its dual then satisfy \(\pi^cN,\pi^cN^\#\subseteq M\); division-free mode spanning proves full \(C_2\)-cofiniteness of \(N\). No further coefficient extension is needed. The finite residual composition certificate is not derived here from characteristic-zero rationality or ordinary \(C_2\)-cofiniteness alone.
+
+A weaker exact criterion is given by the [residual divided-product quotient](../work/residual-divided-product-quotient.md). For a supplied bounded overorder \(\pi^dH\subseteq M\), put \(I=\pi^dH/\pi^dM\). After the old negative products and all positive Hasse terms are removed, retain also the actual divided products of two new states. With the note's quotient \(Q(I)\) and divided-product span \(\Delta(I)\),
+
+\[
+H/(M+C_2(H))\simeq Q(I)/\Delta(I).
+\]
+
+If \(M/C_2(M)\) is finite, this is an exact cofiniteness criterion for \(H\). Uniform boundedness remains an input, and the original pairing and coevaluation remain unchanged.
+
+The [uniform-tail obstruction](../work/model-uniform-tail-obstruction.md) shows why a scalar torsion bound cannot replace these inputs. An actual irrational lattice order has its full high-degree quotient killed by one fixed residue prime above a fixed cutoff, yet has no cofinite containing order after any finite extension. It is an infinitely prescribed hull; every finite subset remains repairable. Thus it does not refute the revised finite-seed model problem.
+
+The [source Bockstein certificate](../work/ramified-source-bockstein-certificate.md) gives a constructive way to cancel a model-repair factor when additional actual relations are supplied. For a finite relation map \(d:P\to E\),
+
+\[
+\frac{\ker\bar d}{\operatorname{im}(\ker d\to\bar P)}
+\simeq(\operatorname{coker}d)[\pi].
+\]
+
+If \(dw=\pi^Nh\) and the residue cycle \(\bar w\) lifts to an exact integral syzygy \(k\), then \(w_1=(w-k)/\pi\) is an actual source and \(dw_1=\pi^{N-1}h\). All old-dual, marked and secondary rows must be included in the augmented relation map before this step. The reflected-circle extraction above supplies one concrete finite uniform output carrier. Its required syzygy lifts and its identification with the complete magnetic source remain unproved. A nonunit tail relation alone supplies neither.
+
+### Nonstress ternary multiplication
+
+The [fused-copy coherence](../work/layer-fused-copy-coherence.md) uses the actual two orthogonal copies of the old-weight-two quasiprimary source in old weight eight. Their linear compressions retain the current correction until the final quasiprimary projection. Combining the full divided-root invariant with actual multiplication gives the nonstress Gram-return identity
+
+\[
+\boxed{
+\tfrac12(\Lambda_a^\dagger\Lambda_b+\Lambda_b^\dagger\Lambda_a)
++\zeta_a^\dagger\zeta_b+\zeta_b^\dagger\zeta_a
+=(n+1)(\eta_a^\dagger\eta_b+\eta_b^\dagger\eta_a).
+}
+\]
+
+The targets are respectively the actual complement of both copies in grade eight, grade six, and the current space in grade one. For arbitrary inputs the explicit current-corrected \(\widehat\eta_a\) replaces \(\eta_a\). The stress line has zero symmetric contribution and can be removed from this source by the actual depth-\(e\) primary projection. No positivity or separate vanishing of these bilinear returns is inferred.
+
+The [associator coherence](../work/layer-associator-coherence.md) supplies a genuine third-input constraint:
+
+\[
+\operatorname{Tr}_{R_k}(Z\Theta_c)=0
+\]
+
+for every retained ordinary Möbius commutant word \(Z\). Its cubic transfer still contains products of multiple \(\Theta\)'s, both switching blocks and outgoing grades. The [commutant product](../work/layer-commutant-product.md) gives the full weighted collision and exchange identities, with an explicit Jacobi correction and the intermediate current block. The state identity \(t(Px)=\varepsilon_{\rm vac}(P)t(x)\) is not an identity for \(\operatorname{Tr}(P\,o(x))\).
+
+The perfect exact-depth source is now matched to its ordinary-primary interpretation, but not to the full original inverse Gram. Each exact-depth dual is \(\pi^e\) times the original dual in that sector; two such contractions carry \(\pi^{2e}\). Deeper sectors, the full original critical rank and the low-depth \(q^3\)-term remain. The new multiplicative constraints do not yet control the complete critical return.
+
+### Higher root and original selected source
+
+The [higher root coherence](../work/source-higher-root-coherence.md) extends the same chosen lift through the next actual root parent and its main \(C\)-resolution. Its nonvacuum fused face contains all mixed Hasse derivatives of the two kernels, every normal and singular state product, and a nonzero auxiliary source correction. These terms cannot be obtained by multiplying the preceding collapsed face by the new kernel.
+
+On the standing dyadic relation branch, \(C\subset dU\subset2U\) gives the actual free half-map \(h_C:C\to U\), \(2h_C(c)=c\). It supplies unscaled primitives for the specified relation-label rotation corners and a compatible refinement of the higher lift. It is not division by two on arbitrary states or a statement that \(h_C(c)\in C\).
+
+The [native selected rotation](../work/native-selected-source-rotation.md) treats the original \(LH\) parent with the retained source relation \(d\tau\in N\). Its native parent leaves two explicit Tor returns. The same corrected map has exact images satisfying
+
+\[
+\partial\mathcal T(c_{\rm sel})
+=d\,\mathcal T(\Gamma)-\mathcal T(z),
+\qquad
+\mathcal T(z)=\partial\mathsf k_1V_P(c/2).
+\]
+
+The last primitive lies in the ambient moving-unit chart. Its regular-node repair changes the original selected source by the explicitly retained \(\alpha Q\) term. The original source projection still evaluates \(\mathcal T(\Gamma)\) as \(\mu\) and \(\mathcal T(z)\) as zero. Native arithmetic-correlator descent through this comparison remains unproved; even such descent plus the displayed filler would yield only \(d\mu=0\), not \(\mu=0\).
+
+### Finite positive source and completed circle range
+
+Under the original reflection-positivity premise, the [Möbius source completion](../work/positive-mobius-source-completion.md) adds actual output-changing mode states with explicit \(C_2\) derivative witnesses. Its finite quasiprimary projector \(\Pi\) gives an enlarged source \(B\) with
+
+\[
+\varepsilon_B(F)=\varepsilon_{\Pi A}(\Pi F)\le\varepsilon_A(F).
+\]
+
+This removes the descendant part of the range defect. Its projector denominators, primitive quasiprimary exterior defect and nonunit factor in the ordered Gram source remain. A finite Zhu normal form also has explicit vacuum-circle witnesses, but is not asserted to preserve \(C_2\) or the adjoint source.
+
+The [circle output return](../work/source-circle-output-return.md) computes exact Möbius circle preservation and the additional star term in its adjoint return. Under positivity alone, the complete circle-source residual tends to zero as \(O(1/\log H)\). Every finite vacuum-circle residual in the displayed family remains strictly positive. Hilbert density therefore cannot replace the required finite zero. Original reflection positivity and vanishing of the remaining finite scalar defects are still missing universal inputs.
+
+### Actual nuclear normalization
+
+The [annular translation construction](../work/annular-translation-sewing.md) realizes the previous infinite Witt inverse by an actual integral nuclear stress-word source. It also amplifies the original selected space \(P=V_n\) directly. Put \(I_m=D^{[m]}|_P\), \(T_m=P_nL_1^{[m]}\), and \(K_m=T_mI_m\). The complete contractions are \(T_mI_l=\delta_{ml}K_m\). After an explicit rational damping clears the actual polynomial coefficients of \(K_m^{-1}\),
+
+\[
+\Phi_q(A)=\sum_{m\ge0}q^mI_mAK_m^{-1}T_m,
+\qquad
+\Phi_q(A)\Phi_r(B)=\Phi_{qr}(AB).
+\]
+
+These are actual nuclear word-source maps with a trace-class factor and all middle products retained. Their specified source conductor is exactly that of the original \((A\otimes1)\Omega_P\), since the level-zero coefficient is unchanged. Integral operator action and integral Fredholm coefficients do not make this inverse-Gram source integral.
+
+The two nuclear ladder directions satisfy
+
+\[
+t[U_t(A),V_t]
+=(1-t^2)\Phi_{t^2}(A)-AP_n.
+\]
+
+The selected endpoint remains, and the finite-cutoff formula has its explicit upper endpoint. Arbitrary original field insertions keep the full matrices between different translation levels. The exact mode identity \(a_kD^{[m]}=\sum_{j=0}^m\binom kjD^{[m-j]}a_{k-j}\) exhibits the additional higher-state terms. Physical energy also differs from the transported selected mark. Thus this supplies an actual infinite normalization and sewing law, without supplying a twelfth root or removing the original arithmetic source cost.
+
+### Full-handle first trace
+
+The [full handle coordinate transfer](../work/global-full-handle-coordinate.md) transports both the complete weight-two state space and its pairing to the cylinder coordinate. The triangular map sends \(\omega\) to \(\omega-n\mathbf1\), fixes ordinary primaries and sends \(Ta\) to \(Ta+a\). Using the transported pairing, rather than the old pairing on these new inhomogeneous states, gives the full operator identity
+
+\[
+\boxed{
+C_{h,2}-C_{h,2}[\ ]-\tfrac12C_{h,1}
+=\left(\frac h6-\frac n{12}\right)I.
+}
+\]
+
+All primary and current inverse-Gram sources are retained. At \(h=n\), the cylinder handle is exactly the full ordinary-primary paired return. Its critical trace need not vanish. The current correction is also explicit; omitting it changes the arithmetic value.
+
+The actual global Zhu relation for the complete cylinder handle vanishes at \(\rho=e^{2\pi i/3}\). Therefore the corrected ordinary handle satisfies
+
+\[
+\boxed{
+\mathcal O_V(\rho)-\tfrac12\mathcal J_V(\rho)
+=\frac n{12}P_V(0)
+\equiv\frac{n\dim V_n}{12}\pmod{\mathbb Z}.
+}
+\]
+
+This is a rational first-trace value with precisely the original obstruction. Its integrality at two and three is unproved. The cylinder handle itself has polar coefficient \(n/12\), so complete Fourier integrality is unavailable as an automatic stronger premise. Composing with the actual translation carrier gives
+
+\[
+(1-q)\operatorname{Tr}(\mathcal A\Phi_q(I))
+=\frac{n\dim V_n}{12}
++\frac{q\dim V_n}{6(1-q)}.
+\]
+
+The damped tail can be made integral at the relevant prime, while the unchanged selected coefficient retains the target. A successful comparison must control the full original source, including its deeper primary pairing sectors, rather than infer that control from smoothing or a change of coordinate.
+
 ## Continuation
 
-The full Lin–Pei objective remains unresolved and active. The clearest new interface is the literal finite relative circle decomposition and its selected higher-level tensor witness. The next charged step is to match the complete magnetic source to this actual tensor carrier, retaining the finite endpoint returns, marked mode cocycles, original coevaluation and every secondary modulo-four term. The whole neutral tail interpolation is available, but its marked state transport needs the displayed raised-source corrections.
+The full Lin–Pei objective remains unresolved and active. The charged route now has literal magnetic circle witnesses, actual opposite-only state formulas, complete tensor numerators and finite output extractors. Its next task is a relation for the complete prescribed output tuple at the original conductor, including the physical squares, orientation correction, fractional lower-deck returns and secondary scalar. The missing canonical numerator divisibility and the second-endpoint completion/descent are concrete alternatives for that work; neither follows from agreement on deck bottoms.
 
-All-cusp Fourier integrality alone has now been excluded as the missing modular input. Finite ramification and controlled changes of finite hull remain viable model tools, with nonzero conformal pairing depth and fixed-source comparison retained. The two-state ternary identities need an additional constraint on their regular and outgoing products. The source construction has the first coherent overlapping fillers; its higher cyclic and original-source extension remains. Positive and analytic routes retain their original positivity, real-range and OPE-compatible normalization requirements. The [research status](../work/status.md) records these next steps. Completed and unchanged results require no repeated audit.
+The full-handle comparison and nonstress ternary Gram identity give a second focused interface: compare the finite exact-depth primary source with the full original inverse Gram, retaining deeper sectors and current returns. The model route now has explicit residual composition and divided-product criteria; it must derive suitable certificates from an actual finite-seed construction. The inserted modular route must control the reflection-twisted second factor and the complete Ward moment, while the source route must establish native arithmetic descent and a stronger relation than its current \(d\mu\) filler. Positive finite vanishing remains conditional; the analytic normalization is now realized but preserves the original source conductor. The [research status](../work/status.md) records the next tasks. Completed and unchanged results require no repeated audit.
