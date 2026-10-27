@@ -2,6 +2,8 @@
 
 Updated 2026-10-27, after the forty-fifth batch. The entry was reread in full and the synchronized starting worktree at commit `3e3b2d6` inspected; the preceding batch was progress. An actual finite-seed model in the target class disproves the proposed implication from finite ordinary integral \(C_2\) to a finite residual composition certificate, while retaining a good containing model. The complete charged state tuple, its canonical primitive numerator and its finite endpoint residual are now explicit. The complete transfer has a literal finite first-placement physical-circle witness; its second placement remains. The full primary source, physical correlator defect, actual field-chain correction and finite Virasoro source reduction are also constructed with their original costs. **The universal Lin–Pei proposition remains unresolved:** no proof for the complete specified VOA class and no counterexample satisfying all its hypotheses have been obtained.
 
+The forty-sixth batch was interrupted at the weekly usage limit; its nineteen unintegrated notes are listed in the [handoff](handoff-20261027.md).
+
 ## Task and authority
 
 The [entry](../ENTRY.md) was read in full at the start of this unit. The [pinned problem](../input/01-lin-pei-divisibility.md) asks whether every strongly rational holomorphic complex VOA of central charge \(24n\) satisfies
