@@ -200,6 +200,42 @@ B_{n,n}(1,j)=1.
 
 The coefficient unit is not a normalized scalar vector of norm one. The map \(j\Lambda_{n,n}\) is an integral rank-one projector, but its adjoint is \(1\cdot\epsilon_0\), generally a different projector. Replacing either by the other changes the actual coefficient operation. The perfect pairing (15) is therefore useful positive structure, but it does not identify the selected scalar polarization with the primal vacuum normalization.
 
+## A marked dyadic coefficient plane
+
+The minimal Frobenius pairing also gives a concrete quadratic carrier on the remaining dyadic branch. Work at two, assume \(D\) is even, and let \(U=R\cdot1\oplus Rj\subset A_n\), with \(j=q^n\). Its actual Gram matrix for (15) is
+
+\[
+C=\begin{pmatrix}D&1\\1&0\end{pmatrix}.
+\tag{18a}
+\]
+
+It is a unimodular direct summand. Give this same lattice the even form \(2B_{n,n}\). Its discriminant is \((\tfrac12U)/U\), with
+
+\[
+Q_U([x/2])=\frac{B_{n,n}(x,x)}4\pmod R,
+\qquad Q_U([1/2])=\frac D4\pmod R.
+\tag{18b}
+\]
+
+The marked vector is the actual Frobenius unit, not the scalar pushout basis \(u\). If \(n\) is odd and \(D=2r\), then
+
+\[
+\frac{n^2D^2}{24}-\frac D4
+=\frac{n^2r^2-3r}{6}\in R,
+\tag{18c}
+\]
+
+because the numerator is even. Thus this unit mark carries the same residual dyadic quadratic value as the selected physical source.
+
+There is an integral isotropic basis vector \(v=1-(D/2)j\), with \(B_{n,n}(v,j)=1\). The unmarked form is consequently hyperbolic, while its original unit remains
+
+\[
+[1/2]=[v/2]+\frac D2[j/2].
+\tag{18d}
+\]
+
+Its quadratic value retains exactly the parity of \(D/2\). This is an actual marked coefficient-plane realization; its unmarked hyperbolic presentation does not provide a null-bordism or imply isotropy of the Frobenius unit. The physical rank-one construction in [selected-extension-linking.md](selected-extension-linking.md) retains the separate original OPE source for the same selected quadratic value.
+
 ## The actual dual current map
 
 Let \(\mathsf C_N(S)\) be the actual derived current source, and retain its accepted primal evaluator
