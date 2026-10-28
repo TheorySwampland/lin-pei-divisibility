@@ -1,0 +1,19 @@
+{
+  "command": "uv run python research/lin-pei-divisibility-3/work/virasoro_mode_kernel.py",
+  "critical_grade": 12,
+  "electric_dimension": 345,
+  "neutral_rank_on_primary_lower_bound": 24,
+  "neutral_target_dimension": 185,
+  "positive_mode_rank": 292,
+  "primary_dimension": 53,
+  "prime": 1000003,
+  "scope": "Exact finite-field lower bound for a universal characteristic-zero Virasoro mode map; no reduction of an actual VOA is asserted.",
+  "seed_central_charge": 72,
+  "stacked_rank": 316,
+  "weight_four_coefficient_check": {
+    "computed_mod_prime": 924531,
+    "expected_mod_prime": 924531,
+    "formula": "(44-c)/(5c+11)",
+    "passed": true
+  }
+}

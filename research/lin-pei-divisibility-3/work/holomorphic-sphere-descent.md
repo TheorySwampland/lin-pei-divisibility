@@ -162,7 +162,7 @@ For an original state \(a\in S\), define
 
 The numerator is integral coefficientwise and \(P\) is an integral unit. Thus \(\pi_q(\mathbf1)=1\).
 
-The separate Tate-current construction in the nonunitary branch proves that the actual residue relations are annihilated by this return. On a finite jet \(A_N=R[q]/(q^{N+1})\), let \(H_N\) denote the resulting actual residue-coinvariant module, and assume its characteristic-zero smoothing identification with the usual vacuum coinvariants. Holomorphicity gives
+The [integral Tate-current construction](integral-chiral-evaluation.md#holomorphicity-determines-the-torsionfree-vacuum-quotient) proves that the actual residue relations are annihilated by this return, with its node frames and finite-jet comparison retained. On a finite jet \(A_N=R[q]/(q^{N+1})\), let \(H_N\) denote that actual residue-coinvariant module. Its characteristic-zero identification and holomorphicity give
 
 \[
 (H_N)_K\simeq K[q]/(q^{N+1}),

@@ -260,7 +260,7 @@ Consider the free two-term carrier
 
 \[
 C_\alpha=[Rh\xrightarrow{\ d\ }Rx],
-\qquad |h|=1,\quad |x|=0,\quad dh=\alpha x.
+\qquad |h|=1,\qquad |x|=0,\qquad dh=\alpha x.
 \tag{24}
 \]
 

@@ -1,0 +1,30 @@
+{
+  "prime": 1000003,
+  "seed_central_charge": 72,
+  "source_dimension": 345,
+  "positive_rank": 292,
+  "primary_dimension": 53,
+  "with_b_rank": 298,
+  "with_b_and_independent_primary_rank": 304,
+  "b_rank_on_primary_mod_prime": 6,
+  "new_primary_gain_mod_prime": 6,
+  "target_dimension_unprojected": 13,
+  "descendant_identity_passed": true,
+  "coordinate_a_j": [
+    500001,
+    250001,
+    62500,
+    833336,
+    942711,
+    167709,
+    417449,
+    570519,
+    162398,
+    367412,
+    857215,
+    37911
+  ],
+  "combined_rank_on_primary_lower_bound": 12,
+  "new_action_on_old_kernel_lower_bound": 5,
+  "diagonal_commutator_rank_on_old_kernel_lower_bound": 5
+}
