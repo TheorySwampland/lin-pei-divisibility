@@ -1,6 +1,6 @@
 # Lin–Pei divisibility research result
 
-Updated 2026-10-28, after the eighth research batch. **The specified universal proposition remains unresolved.** No counterexample satisfying all its VOA hypotheses has been constructed. An actual integral-current operation now proves \(12\mid mD\) for an integral-charge current of norm \(2m\), and yields Lin–Pei invariance along actual inner order-two and order-three neighbor edges in the stated orbifold scope. The differential carrier has an intrinsic global operator relation, a strict reduced-current source, and actual divided-power transport; its marked value remains unproved. New physical graded, exterior, adjoint, genus-two and good-CM sources retain the required contacts. The stronger pre-evaluation lift remains order-dependent, and universal whole-series dual and higher-genus Fourier integrality remain unavailable. The new mathematical arguments are author derivations awaiting independent review.
+Updated 2026-10-28, after the ninth research batch. **The specified universal proposition remains unresolved.** No counterexample satisfying all its VOA hypotheses has been constructed. Toral forward orbifold positivity is now supplied, while the exact inverse-current obstruction shows that the proposed bilateral norm shortcut adds no arithmetic in the residual case. Its actual commutant extension retains the missing residue in a specified cross-term. New physical characteristic, mixed CM, two-marked and central Bockstein constructions evaluate additional source relations while preserving their remaining dual contacts and higher Tor. A conformal \(p\)-center quotient supplies a cofinite source modulo \(p\) with the original evaluator; it is not a cofinite integral seed or a divisibility proof. The new mathematical arguments are author derivations awaiting independent review.
 
 ## Target and source boundary
 
@@ -52,6 +52,20 @@ The construction chooses finitely many quasiprimary strong generators, keeps \(\
 No prime is inverted. Localizing at any prime above two or three gives precisely the conformal DVR seed used in the trace-discriminant construction. The pairing may be nonperfect, the reduction may be nonsimple, and the integral Zhu algebra may have the unavoidable torsion described above. The construction supplies the arithmetic source, not its desired cancellation.
 
 The [cofinite-model refinement](../work/cofinite-integral-model.md) makes the full quotient \(S/\langle u_{-r}v:r\ge2\rangle\) finite over \(\mathcal O_K[\omega]\), with every nonconformal generator nilpotent. One scalar annihilates all sufficiently high grades; locally, multiplication by \([\omega]\) eventually identifies each parity tail with a finite torsion module. Full cofiniteness is equivalent to nilpotence of \([\omega]\) modulo the maximal ideal and remains unproved. The strict \((-2)\) quotient is kept separate at two and three.
+
+The new [restricted conformal construction](../work/restricted-conformal-tail.md) gives a different, actual cofinite source after reduction modulo \(p\), including the nonreduced coefficient ring after ramification. In characteristics two and three, respectively,
+\[
+c_2=(L_{-2}^2-L_{-4})\mathbf1,
+\qquad c_3=L_{-2}^3\mathbf1
+\]
+are central in the entire residual VOA and primary under the full coordinate group. For every \(M\), the ideal \(I_M=(c_p^M)\) is coordinate-stable, begins in weight \(2pM\), and satisfies
+\[
+Q(\overline S/I_M)=Q(\overline S)/(z^{pM}),
+\qquad
+\#\text{ module generators}\le pM\prod_iN_i.
+\]
+Here \(\overline S=S/pS\), \(Q\) is the full \(C_2\) quotient, \(z=[\omega]\), and the \(N_i\) are the nonconformal generator nilpotence exponents; over a residue field the same bound applies to dimension.
+The [original-evaluator comparison](../work/derived-current-bockstein.md#a-cofinite-residual-source-with-the-original-evaluator) proves that the original trace kills the **entire** ideal, so the quotient carries the original current action and vacuum character while preserving any prescribed lower weight window. This is a cofinite reduced-coefficient insertion source. It is not a cofinite integral order, a simple or holomorphic quotient, or permission to replace the original trace by the quotient's graded character or propagator.
 
 The [full coordinate theorem](../work/integral-coordinate-action.md) strengthens this to an honest action of
 \[
@@ -159,7 +173,9 @@ For an actual current exponential \(g=\exp(2\pi ih_0/p)\), the integral-current 
 \[
 12\mid nD\quad\Longrightarrow\quad12\mid nD'.
 \]
-The ordinary Li-twisted-module and cyclic-orbifold positivity hypotheses are retained. For order three, writing \(m=3s\) gives the sharper unconditional residue \(D'\equiv sD\pmod3\).
+For order three, writing \(m=3s\) gives the sharper unconditional residue \(D'\equiv sD\pmod3\), within the actual cyclic extension scope.
+
+The [toral positivity theorem](../work/inner-twist-positivity.md) now supplies the previously missing forward eligibility. In the actual holomorphic decomposition \(V=\bigoplus_{a\in L^*/L}C^a\otimes V_{a+L}\), rational Li shifts remove the lattice momentum and force every commutant weight to be nonnegative. The native ribbon equivalence supplies dimension one and the positive vacuum \(S\)-row needed by the established zero-weight simple-current exclusion. Hence every nontrivial finite-order toral twist is strictly positive. The [independent prime-order proof](../work/inner-zero-weight-module.md) establishes the exact order-two and order-three norm-\(p^2\) case directly from actual Li simple currents, evenness and the degree-zero contragredient product, without the inherited exclusion. Neither proof assumes unitarity. A hypothetical zero state would have to lie in the exact old-grade/charge slice \(V_{q(h)/p^2}\) with \(h_0\)-charge \(-2q(h)/p\), which the proofs exclude.
 
 [Möller–Rayhaun, arXiv:2410.18166v2, Proposition 8.6 and §8.3](https://arxiv.org/html/2410.18166v2) supplies the current presentations on both endpoints of actual inner prime-neighbor pairs. Therefore Lin–Pei is invariant along these inner two-neighbor and three-neighbor edges and finite chains of them. No factorization of arbitrary composite actions, connectivity of the whole holomorphic class, or current presentation for every inner automorphism is assumed.
 
@@ -173,7 +189,20 @@ p=2:&2\mid D,D',\qquad
 \]
 The inverse current action is essential to the conclusions about the original \(D\).
 
-For a full integral-charge lattice of rank at least three, [finite-field isotropy](../work/undoubled-residue-transfer.md#lattice-isotropy-and-the-missing-realization) supplies a primitive current of norm index divisible by nine when every index is divisible by three, and one divisible by four when every index is even. A smaller charge lattice requires prime saturation to infer the automorphism's exact order. These lattice facts do not prove positivity or existence of an eligible two-way orbifold. That realization remains an additional VOA condition, so no universal rank-at-least-three conclusion follows.
+For a full integral-charge lattice of rank at least three, [finite-field isotropy](../work/undoubled-residue-transfer.md#lattice-isotropy-and-the-missing-realization) supplies a primitive current of norm index divisible by nine when every index is divisible by three, and one divisible by four when every index is even. A smaller charge lattice requires prime saturation to infer the automorphism's exact order. Forward positivity and an eligible type-zero endpoint now follow, but the [exact inverse-current criterion](../work/inner-neighbor-inverse-current.md) changes the proposed use of this construction. The full integral-charge lattice is the associated lattice \(L\). For \(\delta=h/p\), the inverse quantum symmetry is a current exponential **if and only if** \(\delta\notin L^*\). When \(q(L)\subset p\mathbb Z\), polarization forces every candidate into \(L^*\setminus L\), and zero-Heisenberg-charge twisted sectors exclude any semisimple current-exponential inverse, even if the endpoint rank increases.
+
+Conversely, when that inverse is current-defined, an original lattice current already has norm index prime to \(p\), and the integral-current theorem already gives the required same-prime divisor. Thus the correct conditional two-way theorem above remains valid, but it adds no arithmetic in the only residual norm-divisible case. Rank at least three does not close that case.
+
+The [actual IIb construction](../work/inner-neighbor-realization.md) instead enlarges the commutant and the inherited lattice along \(J=\langle\delta+L\rangle\). With \(f_a\) and \(g_a\) the original commutant and lattice characters, the first nontrivial sector has critical dimension
+\[
+t=\operatorname{CT}\sum_{a\in J^\perp}f_a g_{a+\delta},
+\qquad
+D\equiv t\pmod3\ (p=3),\qquad
+D\equiv t\pmod4\ (p=2).
+\]
+The inverse is the actual difference of the two extension gradings on the conformal pair. Its current-refined twining character has an additional root-of-unity factor in its elliptic translation law. That phase and the off-diagonal contraction cannot be recovered from the separate ungraded extension characters. The residual target is now \(3\mid nt\) or \(4\mid nt\), not an unavailable inverse-current argument.
+
+The [residual spectrum construction](../work/residual-current-spectrum.md) and [anisotropic embedding calculation](../work/anisotropic-current-embedding.md) provide a separate route through actual gluing orbits. An anisotropic norm \(q(h)=3s\), with \(3\nmid s\), produces eligible reflection endpoints with unchanged lattice and commutant and residue \(D_\sigma\equiv\chi_3(\sigma)D\pmod3\). An actual ordinary-character stabilizer with negative spinor character would force \(3\mid D\); its existence is not proved. For the precise rank-one lattice \(\langle12\rangle\), the endpoint difference is the actual commutant character difference \(2(\operatorname{ch}C_1-\operatorname{ch}C_5)\). Conditional on such an actual source, the stated Moonshine padding permits a formal perturbation retaining nonnegative spectra and precritical data while changing the residue; it is not a VOA construction. Thus this calculation identifies the missing graded branching information without claiming a universal cancellation.
 
 The [fixed permutation–lattice probe](../work/permutation-lattice-residue-probe.md) constructs an actual coupled order-three orbifold with an integral index-one current. Its refined character operation is nevertheless an integral index-one Jacobi form for every formal input in \(\mathbb Z[j]\). Its output divisibility therefore holds without detecting the seed residue. This rules out that probe as a way to extract the missing ternary condition; it is not a restriction on every actual orbifold or mixed OPE construction.
 
@@ -253,6 +282,13 @@ The [critical Ward construction](../work/critical-genus-two-pairing.md) now supp
 The trace uses the displayed factorization through the free rank-one scalar module, so it requires neither a perfect physical Gram matrix nor finite rank of the entire source. At \(r=1\) it represents \(12\mathcal T_2\). The corresponding global evaluated obstruction is \(nf_V^2\nu\); its vanishing is equivalent to integrality of \(\mathcal T_2\), and remains unproved.
 
 The [adjoint-compatible differential refinement](../work/genus-two-ward-duality.md) preserves the two original elliptic marks and their contacts. Coefficient self-adjointness for the one-\(P\) pairing does not identify the physical \(H^0/H^1\) linking marks; two raw critical legs instead have reflection center \(2n\). Neither the numerator construction nor this refinement supplies division by twelve.
+
+The [new two-marked construction](../work/two-marked-critical-saturation.md) identifies a canonical physical cap line. For the actual insertion module \(M_D=S+D L_e\), and with \(n\) a local unit, its cap ideal is
+\[
+J_D=R+\frac{D^2}{12}R,
+\qquad H_D/\operatorname{tors}_R(H_D)\cong J_D.
+\]
+The complete sphere-current relation is \(12[\tau_n\otimes\tau_n]=nD^2[\mathbf1\otimes\mathbf1]\). Thus the desired selected integrality is exactly primitivity of the actual vacuum in this cap line. The [derived two-input product](../work/two-marked-stress-cap.md) retains its mixed extension, fourth-pole contact and both collision endpoints; the entire extension is nonsplit when \(n\notin12R\). These are actual source constructions, but the physical cap remains valued in \(J_D\), and no integral cap or two-torus comparison has proved the required primitivity.
 
 ## An actual genus-three Fourier moment
 
@@ -408,8 +444,20 @@ e_2(C+R_0)-e_2(C)
 \]
 Trace-zero evaluation therefore does not by itself make the characteristic operation descend; the extra differential evaluation rows require the same normalized test.
 
+The [characteristic Ward theorem](../work/characteristic-ward-descent.md) now proves this cancellation on a substantial actual subsource. Every balanced ordinary integral Virasoro word containing a nonzero mode has even trace at central charge \(24n\). Hence all ordinary Virasoro current rows and their cross terms pass the characteristic test modulo two. The [differential row theorem](../work/differential-characteristic-row.md) includes every two-sided \(G(\nabla_{\mathrm{raw}})\)-row on that source and the twelve-rows. The stated even-weight primary paired returns also pass the test. Odd-primary residues, positive-Virasoro corrections for quasiprimaries, and general mixed strong-generator cross loops remain; additional divided vectors in the rational Virasoro span are not included automatically. The physical factor \(12n\) is retained.
+
+The [holomorphic coherence construction](../work/physical-coherence-evaluation.md) uses the literal cleared state witness to produce an explicit bar-three transgression, with every endpoint and descendant. Its corrected Ward-column observation is \(\alpha\operatorname{Tr}([C,L_1]T)\), and this particular observation is even. The companion [Virasoro detector](../work/virasoro-physical-coherence.md) takes value one on the universal coherence, showing why extra holomorphic state rows are needed. Neither the transgression nor its even observation cancels the full characteristic defect or permits division by \(\alpha\).
+
+The [labelled exterior transfer](../work/exterior-return-parity.md) gives an even characteristic defect for the complete holomorphic paired row on the even-\(D\) branch, again retaining \(\alpha\). Merging repeated labels into physical grade blocks leaves a finite four-mode return, with only pairs of odd shifts surviving modulo two. The [quadratic exterior correction](../work/exterior-paired-return.md) includes every shared-grade cross term, but its descent through chiral relations remains unproved. For \(V_1=0\), every literal integral circle witness has even \(\alpha\); its square therefore cannot detect the residual parity without a new divided comparison.
+
+The same labelled calculation proves that the complete half-contact for integral quasiprimary inputs lies in \(2R\), including after ramification, and is zero when their weights have even sum. This removes a specified linear contact; it does not eliminate the remaining quadratic four-mode return.
+
 The [physical adjoint realization](../work/physical-critical-adjoint.md) gives a finite two-marked source for
 \(\Theta^\dagger=n-\Theta-\Theta P/P\), including both stress endpoints. The [differential duality calculation](../work/differential-quadratic-duality.md) retains both ternary cusp-torsion partners in an adjoint-stable cover. Its dyadic symmetrizer changes the adjoint to \(q\mapsto-q\), requiring the actual product \(P(q)P(-q)\) in a physical comparison. Coefficient duality does not remove the factor \(12n\), identify the two scalar Euler weights, or supply the missing one-marked quadratic descent.
+
+The [physical half-rotation](../work/physical-half-rotation-duality.md) now realizes \(\mathcal R=1+2\nabla_{\mathrm{raw}}\) as an actual \(q\mapsto-q\) semilinear chain involution modulo four, with \(\mathcal R\mathbf1=\mathbf1+2\omega\). Its physical anti-isometry defect is nonzero: on the original dual stress/vacuum endpoint it is \(2n\bmod4\), and on the selected \(D\omega/12\) endpoint it is \(2nD\). The integral half-norm has a curvature satisfying \(Q(Q-2)=0\), not an idempotence relation. The [node half-rotation comparison](../work/half-rotation-sewing-source.md) is local; its complete divided endpoint correction has zero mode \(-L_0/27\). Thus the chain involution and its local Cartan comparison retain a nonzero physical endpoint, and do not prove the needed quadratic isometry.
+
+The [critical OPE transfer](../work/critical-ope-higher-relation.md), with its [explicit homotopy](../work/critical-ope-transfer.md), constructs actual vacuum-return Lie operations and a residue lift of the critical product. Its original Casimir normalization gives \(\operatorname{Tr}\mathcal C_P^2=D(D-1)^2/4\), integral for even \(D\) exactly when \(4\mid D\). An explicit exterior translation boundary has nonzero selected trace for every odd \(n\ge3\). The new operations therefore expose the required source correction while retaining its arithmetic cost.
 
 ## A bounded marked discriminant class
 
@@ -420,6 +468,8 @@ The global integral model just constructed supplies conformal DVR seeds for an a
 \]
 
 Thus the image has bounded \(12\)-torsion even when the original Gram conductor is unbounded. The local target is \(nt=0\), not the stronger condition \(t=0\).
+
+The [actual multiplicative mode-path calculation](../work/mixed-characteristic-cusp-relation.md) shows that closing the finite physical order \(\Gamma\) under all original mode compositions does not saturate its vacuum-factorized ideal \(J=\Gamma p_0\Gamma\). The annihilator of \(p_n+J\) remains exactly the inverse-Gram conductor. Complete state extraction has a specified multiplicativity defect \((\lambda^2-n\lambda)\omega\), with \(\lambda=nD/12\). The [corrected physical linking](../work/holomorphic-zhu-multiplicative-boundary.md) retains its \(L_1\)-term and actual associator; its selected value above three is \(n^3D^2/12\bmod R\). Neither balance nor its vanishing is proved. This finite physical image is not substituted for the full current complex and its module channels.
 
 The [quadratic construction](../work/discriminant-quadratic.md) makes grade two even by replacing an existing seed \(S\) with \((S\cap\operatorname{Vir}(\omega))+2S\). The resulting finite quadratic module has
 
@@ -518,6 +568,12 @@ The [paired local residue calculation](../work/elliptic-local-duality.md) cancel
 
 The [good-CM multipoint theorem](../work/wild-evaluated-obstruction.md) extends the actual integral primal one-point evaluator to every finite primal correlator on a fixed good elliptic curve, with its allowed collision pole divisor retained. Integral translation coordinates and the actual OPE give all principal parts and one regular coefficient; the relative Mittag–Leffler sequence fixes the resulting meromorphic section. This supplies integral evaluations of finite primal current and collision faces. Coalescing polar divisors must still be handled collectively, and literal physical-dual caps are outside this primal theorem.
 
+The [new mixed CM theorem](../work/cm-mixed-period-saturation.md) evaluates one such dual channel completely. A true weight-four primary paired with any current, including an original Gram-dual current, has identically zero full meromorphic two-point block at the equianharmonic curve. Every positional, Hasse and polar face of that block therefore vanishes before Gram inversion. An explicit integral projection onto the three current-descendant families has determinant \(16(12n+1)(24n-1)\), a unit at three, leaving a CM-zero complement. Their sphere-current slots have actual integral primitives with all endpoints. Multiplication by a nonconstant global polar kernel still requires the corresponding residue commutators.
+
+The [complete mixed block](../work/mixed-chiral-collision-evaluation.md) retains the remaining descendant contact: the \(L_{-3}\)-current cap is \(-2a\varphi(x)/\beta\), the \(L_{-2}T\)-current cap is integral, and the \(T^{[3]}\)-current slot is zero. Its specified unscaled Bockstein projections lie in the \(\beta\)-layer, so this normalized block cannot cancel a unit residual \(nD/4\). That statement is not transported through the remaining nonunit frame or polar coefficients. The [original-dual contraction](../work/mixed-cm-dual-contraction.md) proves exact cancellation of complete adjoint endpoint rows, while its selected cap remains \(\operatorname{Tr}(G^{-1}F_{\mathrm{sel}})\bmod R\). The [primary critical comparison](../work/cm-critical-primary-cap.md) identifies the divided-descendant CM value with the actual critical trace modulo three on primal inputs; its physical self-cap remains outside that domain.
+
+The [resonant three-sheet calculation](../work/ternary-resonant-return.md), with the [full mode-return formula](../work/ternary-resonant-mode-return.md), proves integrality of the common-position derivative of the complete mixed CM orbit; equal inputs supply an additional factor of three. Its complete zero jet still contains \((\prod u_i+\prod w_i)/\beta\), with the actual descendant functionals \(u_i,w_i\). The original factor \(1/27\), legwise frame scales, point-dependent cap, node comparison and cleared \(\alpha^3\) remain. No identification of the Tate \(\mu_3\) source with the CM orbit is asserted. Integral differentiated faces are therefore not promoted to vanishing of the original marked scalar.
+
 The [CM descendant calculation](../work/cm-primary-evaluation-ideal.md) supplies a concrete non-Virasoro channel. For an actual integral weight-four primary \(b\), write its normalized one-point form as \(F_b=c_4G\), and let \(G_0\) be the good-CM value of \(G\). With every Ward and good-coordinate correction retained,
 \[
 \ell(L_{-2}^2b)=256(3n+5)G_0,\qquad
@@ -539,7 +595,7 @@ This retains all module channels until holomorphicity is used; it is stronger th
 \[
 \pi_N(\tau_n)=\frac D{12}\frac{qP'(q)}{P(q)}.
 \]
-The note constructs its actual finite fractional module of values from the original Gram matrix and mode traces. Extension to this dual insertion and to its logarithmic or quadratic contact remains unproved.
+The note constructs its actual finite fractional module of values from the original Gram matrix and mode traces. An integral extension to this dual insertion and to its logarithmic or quadratic contact remains unproved.
 
 The [marked determinant comparison](../work/marked-determinant-sewing.md) also constructs an actual coordinate subgroup in the global arithmetic discriminant:
 \[
@@ -620,6 +676,18 @@ The [evaluated stress construction](../work/evaluated-stress-descent.md) now giv
 
 The [complete overlap law](../work/stress-operator-overlap.md) retains the Weierstrass scalar contact, Hodge gauge and changing differential symbol. Its potentially primitive ternary contact cancels against the prescribed scalar counterterm. The regular correction still contains \(nP_V(0)b_2\Delta^n\), and applying \(L_2\) to it gives a nonzero central return rather than another kernel relation. These actual corrections do not impose a new congruence on \(P_V(0)\).
 
+The [squared-stress construction](../work/squared-stress-obstruction.md), with its [literal primary source](../work/squared-stress-primary-source.md), now produces an integral weight-four primary in \(V\otimes V\), with norm
+\[
+(12n)^2(120n+11)(60n+11).
+\]
+Its complete modular trace has terminal coefficient \(n^2a_n^2-69120n a_na_{n-1}\) and satisfies
+\[
+(F_{\mathrm p}/c_4)\nu=n^2f_V^2\nu.
+\]
+This is an actual state detecting the squared obstruction, with the extra factor \(n\) retained; cancellation of \(c_4\), division by the physical norm, or replacement by \(nf_V^2\nu\) outside the local-unit scope is not justified. The literal holomorphic witness lifts to \(\omega\otimes\omega\) with one clearing scalar \(\alpha\), and a genuine partial-energy operation gives an integral divisibility statement for its completed square trace. The accompanying primal state still requires division of its selected trace by twenty-four to recover \(\mathcal T_2\). None supplies the missing integral physical cap.
+
+The [bounded central-cube comparison](../work/squared-stress-obstruction.md#the-central-cube-contact) tests this primary against the actual residual conformal ideal. Its divided CM value is \((n-1)G_0\bmod3\), whereas the isolated fourth descendant gives \(nG_0\); the complete correction retains \(-G_0\), with \(G_0\equiv n^2P_V(0)^2\pmod3\). Thus this genuine source intersection does not add a congruence by dropping the ideal term or isolating one descendant. The [complete divided Virasoro trace](../work/restricted-conformal-tail.md) is automatically integral for every formal integral spectrum once all Ward contacts are included.
+
 ## A finite differential carrier
 
 The [logarithmic Ward construction](../work/cofinite-selected-evaluation.md#an-integral-logarithmic-ward-operator) supplies an actual integral operator on the full derived current source over \(A=R[[q]]\):
@@ -669,6 +737,8 @@ An explicit local Ore presentation constructs the global derived ordinary reduce
 U(\mathcal T_{\log})\otimes^{\mathbf L}_{U(\mathfrak e)}M_0.
 \]
 Its quotient by \(\mathcal P_4\) has coherent zeroth homology and the original selected evaluator. For the primal insertion, the integral derived reduction maps canonically to this ordinary source with the same zeroth homology; a possible higher Tor cone remains. No flatness of the full current enveloping algebra, or global differential action on that cone, is inferred.
+
+The [central Koszul–Čech comparison](../work/derived-current-bockstein.md), with its [explicit homotopy](../work/central-koszul-homotopy.md), now keeps that obstruction on the source. If \(d\epsilon=12\) and the local stress transition is \(\delta\omega_i=12n r_{ij}v\), the total cochain \(\omega-n\epsilon rv\) is closed. Its actual evaluated Bockstein is \(nf_V\nu\); keeping a second vacuum factor gives \(nf_V^2\nu\). Derived reduction retains \(U_R[12]\), and the central quotient retains \(\operatorname{Ann}_U(z)\). Passing to ordinary tangent transport requires the stated derived factorization and evaluator compatibility. The explicit central homotopy does not erase the vacuum Bockstein or identify all higher terms with the ordinary reduced-current source.
 
 The [smoothing transport](../work/smoothing-cartier-evaluation.md), with its [derived construction](../work/smoothing-pd-source.md), gives actual divided-power Taylor transport
 \(\sum_r\gamma_r(t)(\nabla_{\mathrm{raw}})_r\) for \(q\mapsto q(1+t)\), with the multiplicative cocycle and full current/node compatibility. On the selected modulo-twelve carrier it truncates after order three. This is divided-power transport; ordinary smoothing Hasse transport remains additional information.
@@ -752,15 +822,18 @@ The [seventh-batch record](../work/batch-7.md) links the arithmetic cofiniteness
 
 The [eighth-batch record](../work/batch-8.md) links the integral-current theorem, inner-neighbor transfer, global differential source, divided-power transport, physical characteristic operation and good-CM multipoint evaluation. Their new source relations and limits are retained without promoting any carrier, flatness statement or partial trace identity to universal divisibility.
 
+The [ninth-batch record](../work/batch-9.md) links forward toral positivity, the exact outer-inverse obstruction and residual branching, actual mixed CM projections, characteristic-row cancellations, physical half-rotation, the tensor primary and two-marked cap, central Bockstein comparison, and the cofinite residual conformal quotient with its original evaluator. All new derivations await independent review.
+
 ## Research direction
 
-The central task remains vanishing of the evaluated class \(nf_V\nu\), or its equivalent selected value, by an actual full-source relation. The eighth batch narrows the next work to four concrete problems:
+The central task remains vanishing of the evaluated class \(nf_V\nu\), or its equivalent selected value, by an actual full-source relation. The ninth batch changes the next work in five concrete ways:
 
-* Resolve the current-free and three-divisible actual toral-norm branches left by the integral-current theorem. For the latter, the new norm consequence makes eligible two-way inner-neighbor realization a specific possible route; its positivity and inverse-current hypotheses must be supplied.
-* Evaluate the mixed OPE and physical-dual faces of the finite ternary return with the original normalization. The good-CM multipoint theorem covers its primal faces; the polar collision and dual endpoints still carry the missing information.
-* Descend the characteristic operation of the actual \(\Omega\)/Ward column at two, including its explicit trace-zero row defect, the added differential evaluation rows and the physical factor \(12n\).
-* Pursue the weaker evaluated target \(nf_V^2\nu=0\), equivalently integrality of \(\mathcal T_2\), where the two-marked source can be controlled first. That would settle the ternary part and the dyadic branch \(n\equiv2\pmod4\), leaving a precise parity problem for odd \(n\).
+* In the norm-divisible current branch, work with the actual IIb cross-term \(t\), its extension grading and elliptic phase, or with an actual stabilizer of the anisotropic gluing orbit. Forward positivity is supplied. The only residual isotropic case has an outer inverse, so rank-at-least-three isotropy and the bilateral current criterion no longer provide an arithmetic shortcut. The current-free branch still needs a new completed operation or conformal embedding.
+* Use the actual central conformal ideal to work with a cofinite source modulo \(p\) carrying the original evaluator and low-grade marks, including after ramification. The remaining step must control the selected class without replacing the character, physical dual, or higher derived source by those of the quotient.
+* Extend the now evaluated mixed CM primary/current and descendant relations to the higher physical-dual grades and the complete zero-jet cap. The integral differentiated orbit and the \(\beta\)-layer calculation do not remove the original \(1/27\), legwise frame scales, polar residue commutators, wild contact or node normalization.
+* Extend characteristic descent from ordinary Virasoro rows and the stated even-primary returns to the full mixed strong-generator relations. Retain the holomorphic clearing, shared-grade four-mode loops, half-rotation curvature and physical factor \(12n\).
+* Pursue the weaker evaluated target \(nf_V^2\nu=0\), equivalently integrality of \(\mathcal T_2\), through the genuine tensor-primary and two-marked cap source. This now asks for primitivity of a specified physical vacuum line, with the local-unit scope and extra factor in the primary detector retained. A proof of the weaker target would settle the ternary part and the dyadic branch \(n\equiv2\pmod4\), leaving a precise parity problem for odd \(n\).
 
-The global zeroth-homology carrier, strict current algebroid and divided-power transport are usable source constructions. Ordinary Cartan or Cartier flatness, projectivity and normalized pairing data alone have explicit limits and do not make the mark zero. The fixed permutation–lattice probe is formally blind for every input in \(\mathbb Z[j]\), so repeating that type of formal-character test is not a substitute for the remaining VOA operations.
+The global zeroth-homology carrier, central Koszul comparison, strict reduced-current algebroid and original divided-power transport are usable constructions. Their higher Tor, central annihilator and marked Bockstein remain. Ordinary Cartan or Cartier flatness, projectivity, multiplicative closure of finite mode paths and normalized pairing data do not make the mark zero. The fixed permutation–lattice probe and the complete divided Virasoro trace tests have formal arithmetic limits, so repeating scalar integrality tests is not a substitute for the missing full-source relation.
 
 An appropriate full-source comparison may still annihilate the evaluated mark while its stronger pre-evaluation class survives. The augmentation boundary only excludes demanding that stronger lift for every shrink. Perfectness, simple reduction, whole-series dual integrality, full trace-form integrality and full genus-two or genus-three Fourier integrality remain unavailable shortcuts. The [working status](../work/status.md) records the live work and source boundary. The universal goal remains active.
