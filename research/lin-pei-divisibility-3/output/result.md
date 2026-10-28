@@ -1,6 +1,6 @@
 # Lin–Pei divisibility research result
 
-Updated 2026-10-28, after the eleventh research batch. **The specified universal proposition remains unresolved.** No counterexample satisfying all its VOA hypotheses has been constructed. The main new direction is an exact residual genus-two section target for \(\mathcal T_2=nD^2/12\), using all geometric Hodge forms in characteristics two and three. An actual separating family detects its characteristic-three obstruction on a nine-dimensional base, and an integral divided-current column matches that obstruction modulo a genuine evaluator kernel. The scalar genus-two Hodge evaluator is not constructed, and the standard strong-identity smoothing construction fails for the stated cofinite sources. New derived quadratic, undoubled cap, primal-primary, mixed CM and nonlocal intertwiner comparisons retain their original conductor, current and physical-dual obstructions. All new mathematical arguments are author derivations awaiting independent review.
+Updated 2026-10-28, after the twelfth research batch. **The specified universal proposition remains unresolved.** No counterexample satisfying all its VOA hypotheses has been constructed. An actual mixed-characteristic genus-two overlap now fixes the original selected coefficient and matches its physical cap through an explicit integral Hodge comparison. A characteristic-two quaternion family detects both dyadic branches of the square target \(\mathcal T_2=nD^2/12\). The original nodal scalar boundary map, a bounded-dual invariant cycle and concrete current/Tor comparisons are constructed; an integral scalar smoothing evaluator remains missing. The corrected relative quadratic target retains the original half-class, while a complete weight-two collision homotopy reduces its current obstruction to a single-factor period. Complete marked coefficients and an integral Heisenberg Koszul map on the translation-generated source provide further precise comparisons without proving selected vanishing. All new mathematical arguments are author derivations awaiting independent review.
 
 ## Target and source boundary
 
@@ -241,7 +241,17 @@ The two-field operation also has a fixed algebraic de Rham evaluator on \(A=R[t,
 \[
 I(t^{m+1})=\frac{3m+1}{3m+2}I(t^m).
 \]
-This evaluator is integral on the stated coefficient lattice, and lattice dressing gives an integral primal full-charge map in an actual arithmetic VOA realization. Extracting the commutant output still requires the Heisenberg ground projection, beginning with \(-h_{-1}h_1/12\), and the original charged-cap Gram factors. The fixed Hodge conversion \(\omega=3u^{-1}\omega_{\mathrm{good}}\) has the stated valuation \(3/4\). No period is normalized away and no integral selected commutant scalar or residue vanishing is proved.
+This evaluator is integral on the stated coefficient lattice, and lattice dressing gives an integral primal full-charge map in an actual arithmetic VOA realization. The [derived Heisenberg construction](../work/derived-heisenberg-projection.md), with its [charged Koszul comparison](../work/charged-heisenberg-koszul.md), now controls every complete coherent-translation contact in both actual cap directions, retaining \([h_m,h_{-m}]=12m\). After the fixed elliptic evaluator, these contacts are integral against arbitrary integral source multipliers; the complete level-two contact includes and cancels both the repeated-oscillator and even-oscillator costs.
+
+This gives a genuine integral creation-Koszul chain map on
+\[
+\mathcal T(M)=R[h_-]\operatorname{span}_R
+\{L_{-1}^{[k]}b:b\in\Omega_M\},\qquad
+M=R[h_-](S\cap V_\lambda),
+\]
+where \(\Omega_M\) is the original Heisenberg ground module. The literal creation closure retains its conductors and does not require a factor-compatible order or an unscaled current in the seed. The inclusion \(\mathcal T(M)\to M\) has finite-grade torsion cokernel. For an independent \(L_{-2}b\), the canonical comparison is integral exactly when its specified coefficient \(\Psi_2(b)\) lies in \(3M_{\mathrm{out}}\); any integral chain map preserving the ground mark requires \([\Psi_2(b)]=0\) in \(H_0\mathsf K(M_{\mathrm{out}})/3\). This is the actual antipodal OPE coefficient with the original rational kernel and scale, and its nonvanishing is not proved.
+
+Extending across that remaining source and mark is the unresolved extraction step. Target Koszul torsion, charged-cap Gram factors, higher Ward defects and the original quantum elliptic phase remain. The fixed Hodge conversion \(\omega=3u^{-1}\omega_{\mathrm{good}}\) still has valuation \(3/4\). Even an integral extension would require a further comparison with the selected index; an integral chain map alone does not make that index vanish modulo three.
 
 The [fixed permutation–lattice probe](../work/permutation-lattice-residue-probe.md) constructs an actual coupled order-three orbifold with an integral index-one current. Its refined character operation is nevertheless an integral index-one Jacobi form for every formal input in \(\mathbb Z[j]\). Its output divisibility therefore holds without detecting the seed residue. This rules out that probe as a way to extract the missing ternary condition; it is not a restriction on every actual orbifold or mixed OPE construction.
 
@@ -366,7 +376,7 @@ Consequently a section with boundary \(\bar f_V\boxtimes\bar f_V\) exists exactl
 \]
 On the needed branches this is precisely \(\bar a_n=0\): at three when \(3\nmid n\), and at two when \(4\nmid n\). Existence on these active branches would prove \(\mathcal T_2\in\mathbb Z\), supplying the ternary target and the stated dyadic part. No section is demanded on the inactive branches, where other coefficient conditions could be stronger than \(\mathcal T_2\). Thus this residual target avoids the already disproved full integral genus-two hypothesis.
 
-### A finite geometric obstruction and its current representative
+### A finite geometric obstruction and its physical coefficient
 
 In characteristic three the source constructs the actual stable separating family
 \[
@@ -390,9 +400,57 @@ Both \(I=(z)\) and \(A_{\mathrm{geom}}/I\) are trivial \(C_3\)-modules, and the 
 \delta(F_0)=z^2F_0'(\alpha)
 =2n a_n^2\alpha z^2\in H^1(C_3,I)=I.
 \]
-Adding a normal correction does not change it. This nine-dimensional base therefore retains a unit multiple of the original two-marked cap; its scalar Hodge evaluator remains unconstructed.
+Adding a normal correction does not change it. This nine-dimensional characteristic-three base therefore retains a unit multiple of the original two-marked cap.
 
-The [actual divided-current comparison](../work/selected-supersingular-jet.md), with its [complete central contact](../work/selected-jet-central-contact.md), reaches this geometric coefficient without an extra factor of three. It constructs the integral column
+The [mixed-characteristic overlap](../work/lifted-genus-two-overlap.md) now lifts the actual stable family, including its original plumbing \(r_1r_2=s\), coordinate contacts and fixed Hodge frame. Over a characteristic-zero DVR \(R\) above three, with fraction field \(K\) and primitive cube root \(\zeta\), put \(\beta=2\zeta+1\), \(\beta^2=-3\), and \(a=a_n\). Its stable finite base and exact overlap are
+\[
+A_R=R[\xi,z]/(\xi^3,z^3,\xi^2z^2),\qquad
+g\xi=\xi+2\zeta z^2,\quad gz=\zeta z.
+\]
+This base has rank eight; the uncorrected nine-dimensional quotient is not stable in mixed characteristic. In the specified invariant frame, the actual generic vacuum section has the unique jet
+\[
+F_0=a^2\bigl(1-4n\beta\xi+n(1-24n)\xi^2\bigr),\qquad
+F=F_0+\left(8na^2-\frac{4n(1-24n)a^2}{\beta}\xi\right)z^2.
+\]
+Thus its selected coefficient \(j_V=[\xi z^2]F\) satisfies
+\[
+[j_V]=16\beta(1-24n)\left[\frac{nD^2}{12}\right]\quad\text{in }K/R.
+\]
+An integral equivariant scalar extension exists exactly when \(\beta\mid na^2\), equivalent to the ternary selected condition for the ordinary integer character data, including after ramification. The factor \(\beta\) is part of the physical map; it can erase a nonzero linking layer for arbitrary arithmetic marks and is not divided away.
+
+The [finite mixed functional](../work/separating-mixed-functional.md), with its [original cap calculation](../work/separating-critical-cap-jet.md), identifies this coefficient through the actual propagator. For the complete unmarked left elliptic covector and the stated right deformation, the grade-two coevaluation reduces to the conformal line with norm \(12n\); no perfect integral Gram splitting is used. Both actual stress-coordinate contacts and \(s^2=\sqrt{t^2+4}\,z^2\) give
+\[
+H_{\mathrm{cap}}=-na^2+\frac{n(1-24n)a^2}{2\beta}\xi,\qquad
+F=U(F_0+H_{\mathrm{cap}}z^2),\quad
+U=1+\left(9n+\frac{3n\beta}{2}\xi\right)z^2.
+\]
+The net Hodge comparison \(U\) is an explicit integral unit, so the original cap and the fixed scalar have exactly the same relative residue. Partial contraction lands in the original bounded module generated by \(e=\omega/12\), and \(\tau_D-\tau_a=(D-a)\omega/12\in S\) gives an actual source pushout from the physical \(\mathcal T_2\) class. This constructs a relative current evaluator for the selected coefficient. Integral regularity of the canonical scalar remains unproved.
+
+The complementary [characteristic-two overlap](../work/binary-genus-two-overlap.md) constructs an actual stable family and quaternion action on the sixty-four-dimensional base
+\[
+A_{\mathrm{bin}}=k[a,b,s]/(a^2,as,b^8,s^7),\qquad
+F_0=\bar a_n^2\left(1+n b^3+\binom n2b^6\right).
+\]
+Here \(a,b\) are curve parameters, \(k\) contains \(\mathbb F_4\), and the original weight-\(12n\) Hodge frame has trivial multiplier. The exact boundary image without an \(a\)-term is \(k[b^4]/(b^8)\). The first derivative and second Hasse derivative therefore give the exact selected extension criterion \(4\mid n\) or \(\bar a_n=0\), detecting both dyadic branches of \(\mathcal T_2\). This is a genuine finite geometric source, not a mixed-characteristic lift at two. Its scalar VOA Hodge evaluator remains unconstructed; even its existence would leave the odd-\(n\), \(D\equiv2\pmod4\) case of the full target.
+
+### The actual current comparison
+
+The [four-mark current construction](../work/separating-current-jet.md) now supplies the actual source over the nine-dimensional characteristic-three family, with strict cyclic action, invariant vacuum and the original nodal boundary functional. Its global stress row retains the orbit sum and the quadratic smoothing term. The explicit Ward lift and its outgoing-current overlap commute with the geometric action on actual zeroth homology; full \(B_1\) restrictedness gives \(\delta^3=0\) before evaluation. The resulting horizontal columns satisfy
+\[
+(g-1)h_0=-z^2h_1,\qquad
+(g-1)h_1=-z^2h_2,\qquad
+(g-1)h_2=0,
+\]
+with original boundary values \(a_n^2,0,2na_n^2\). The complete boundary expression for \(h_1\) is a specified \(K,\nabla K\) kernel column, retaining its horizontal correction. Thus the normal extension of an actual boundary kernel exposes the selected contact. This is not an identification with a constant boundary source under Taylor transport, a scalar smoothing evaluator, or a flat derived comparison.
+
+The [dyadic current comparison](../work/dyadic-separating-current-jet.md) also reaches both binary geometric coefficients. For odd \(n\), the first displacement is the primal stress column. For \(n\equiv2\pmod4\), the complete column
+\[
+\mathcal C_4=\Delta^2\frac{\nabla_b^2\mathbf1}{2}
++b^2\nabla_b\mathbf1
+\]
+belongs to the original bounded module \(L_e\), with its scalar endpoint retained, and has selected evaluated coefficient \((n/2)a_n^2\). This uses a second Hasse derivative over the whole elliptic family, without division by \(n\), an unproved sixth pointwise state, or a modulo-two-to-modulo-four inference. The missing implication remains scalar smoothing compatibility on the original source.
+
+The [actual divided-current comparison](../work/selected-supersingular-jet.md), with its [complete central contact](../work/selected-jet-central-contact.md), reaches the characteristic-three geometric obstruction without an extra factor of three. It constructs the integral column
 \[
 \Phi=\left.\frac16[\nabla_t^3,(C_3)_{-1}]\mathbf1\right|_{t=0\;(\mathrm{ss})},
 \qquad
@@ -413,11 +471,36 @@ K=f_V(\omega-nb_2\mathbf1)-(D_{\mathrm{Serre}}f_V)\mathbf1,
 \]
 an actual differentiated evaluator-kernel column. This is a source-compatible comparison, not a Ward nullhomotopy or a constructed genus-two scalar section. The ramified CM comparison also retains its infinitesimal first-jet term in the wild norm.
 
-### The actual smoothing boundary
+The [compensated divided-center comparison](../work/separating-divided-center.md), with its [actual node-coordinate contact](../work/separating-coordinate-center-contact.md), now connects both node legs on this finite characteristic-three source. The first-node action on \(d_3\) retains the lower primal column \(\mathcal P_L=-(A+\omega)\otimes\mathbf1\); the opposite meromorphic Ward transport gives \(\mathcal O_{\mathrm{vac}}=\mathbf1\otimes A\). Their difference \(\mathcal O_{\mathrm{vac}}-2\mathcal P_L\) is an explicit combination of the original global evaluator kernel and its Ward derivative, with a full boundary version over \(k[\alpha]/(\alpha^3)\). The original two-input homotopy retains the mixed fourth-pole coefficient \(-nD^2\alpha z^2=2nD^2\alpha z^2\pmod3\), its factor twelve and both target degrees. This matches the geometric coefficient while preserving the actual cyclic norm relation. These kernel comparisons are not outgoing-current boundaries and do not supply scalar equivariance or arithmetic vanishing.
 
-The [global physical-cap comparison](../work/global-selected-cap-comparison.md) shows that the standard whole-source smoothing step is unavailable for these quotients. If the residual cofinite source retains a nonzero \(\omega\) in the normalized form radical, every weight-two transition through the vacuum annihilates it, whereas a strong identity would have to fix it. Thus the strong-identity condition fails. Universal nodal factorization through the full mode-transition bimodule remains valid; this is not a failure of factorization or a disproof of the weaker selected scalar section.
+The [equivariant separating-current construction](../work/equivariant-separating-current.md), with its [derived Artin lifting comparison](../work/equivariant-artin-lifting.md), places the scalar-extension problem on the actual four-mark current complex with invariant vacuum and the original boundary evaluator. On the rank-nine characteristic-three base, let \(M\) be its zeroth current homology and \(\ell_B=[\alpha^2]\). The precise weaker test is
+\[
+\ell_B\epsilon_B\text{ annihilates }
+\ker\!\left((M/zM)_{C_3}\xrightarrow{\ z^2\ }M_{C_3}\right).
+\]
+The invariant vacuum lies in this kernel and has value \(na_n^2\). The full holomorphic witness is coupled to the genuine separating stress row with its clearing scalar and every endpoint correction retained. The required physical trace-annihilation identity remains unproved. The complete derived obstruction keeps the current conormal terms, coefficient corrections and higher Tor; its scalar Frobenius-pairing argument is not transferred to the different rank-eight mixed-characteristic algebra or used to discard the inverse-generator orientation.
 
-The same note constructs a bounded hull retaining all coefficients of the original trace-state map before the critical trace, with its original relative cap and current kernels. The [reflected Gram–Rees module](../work/interlayer-selected-propagator.md) over \(R[t,v]/(tv-\pi)\) retains the original inverse-Gram coevaluation and all maps between layers. For local-unit \(n\), writing \(s=v_\pi(12)\), the selected same-leg cap is a unit times \(D^2(t/v)^s\); its regularity is exactly \(\mathcal T_2\in R\). An individual trace-state lift needs the stronger linear condition. This is a perfect pairing with the reflected module, not a Rees VOA or a full-coordinate smoothing evaluator. The scalar Hodge-section construction, even on the finite base above, remains the new unresolved step.
+### A nodal scalar map and its invariant lift
+
+The [nodal scalar construction](../work/scalar-separating-evaluator.md) now composes the universal transition bimodule with a map balanced by the actual vacuum character, then with the two original elliptic evaluators. This gives a genuine boundary scalar map with value \(\bar f_V\boxtimes\bar f_V\). The [relative trace construction](../work/separating-relative-trace.md), with its [semilinear trace comparison](../work/separating-trace-equivariance.md), gives the actual order-three chain transport \(T=1+z^2\nabla_\alpha\) on the external elliptic current complex, retaining every cyclic return and the original evaluator.
+
+On the active ternary branch, the original divided stress obeys \((G_0-1)e=n\mathbf1\) for the fixed left CM action. Thus the transported bounded-dual source has the exact invariant cycle
+\[
+w=v_L\otimes v_R-\frac{z^2}{n}e_L\otimes\nabla_\alpha v_R,
+\qquad G=G_0T,\quad Gw=w.
+\]
+At \(\alpha=0\), its normal coefficient is the original mixed stress propagator \(\omega\otimes\omega/(12n)\), and the two original critical trace rows give \(\mathcal T_2\). This is a concrete source lift with the correct boundary. It is not yet identified with the invariant vacuum of the actual four-mark genus-two family, and its scalar evaluation is only relative. Its generic action on \(S_n\otimes S_n\) is \((n/12)I\), so integral matrix-trace arguments do not apply.
+
+The remaining scalar extension must retain the added dual column and the coefficient kernel: \(L_{-2}^2\mathbf1\) maps to zero in \(S/3S\to L_e/3L_e\), but its original paired elliptic value is \(-na_n^2\). The [nodal trace contraction](../work/nodal-trace-contraction.md) also excludes replacing the physical CM/first-derivative cap by a primal transition, even at the level of that scalar. The actual coefficient modules \(S+\beta a_nL_e\) and \(S+a_nL_e\) have cap image \(R+(a_n^2/\beta)R\) for local-unit \(n\). Their literal relation \(12t=\beta na_n^2v\), with \(t=[\beta a_ne\otimes a_ne]\) and \(v=[\mathbf1\otimes\mathbf1]\), retains possible \(\beta\)-torsion before passage to the cap image. Constructing a smoothing comparison and integral trace extension across these precise terms remains necessary.
+
+The earlier [whole-source obstruction](../work/global-selected-cap-comparison.md) remains: if nonzero \(\omega\) lies in the residual form radical, every weight-two transition through the vacuum kills it, so the standard strong identity cannot exist. Universal nodal factorization itself remains valid. Likewise the [reflected Gram–Rees propagator](../work/interlayer-selected-propagator.md) retains the original coevaluation and all maps between layers, but supplies a mixed module pairing rather than a Rees VOA or scalar smoothing evaluator. Its selected cap regularity is exactly \(\mathcal T_2\in R\), and an individual trace-state lift needs the stronger linear condition.
+
+The [aggregate interlayer construction](../work/aggregate-interlayer-evaluator.md), with its [paired coordinate return](../work/separating-coordinate-return.md), now gives exact finite mixed-propagator transport, including both opposite returns, cross terms and negative descendants. The first divided-coordinate defects occur in separating degrees four and six, so the selected degree-two jet retains the ordinary \(L_2\) bridge. Its primal lift survives in
+\[
+\operatorname{Tor}_1^R(E_e,R/3R)=E_e[3]\longrightarrow S/3S,
+\qquad [x]\longmapsto3x,\quad E_e=L_e/S.
+\]
+Under the actual Ward transport, the negative bridge produces the positive class \([L_{-2}^2\mathbf1/3]\) from \(-[\omega/3]\), both already in the full-coordinate bounded module \(L_e\). The original relative elliptic evaluator followed by \(\operatorname{num}_3:[b/3]\mapsto b\bmod3R\) gives exactly \(2na_n^2\alpha z^2\) on the residue-field geometric chart. This numerator map is not multiplication inside \(K/R\). Ordinary dual reduction loses the bridge, whereas the coefficient Tor and complete current source retain it. An actual smoothing transgression annihilating this original relative observation remains unconstructed; neither the aggregate coordinate identity nor the undivided holomorphic witness supplies a scalar Hodge evaluator.
 
 ## An actual genus-three Fourier moment
 
@@ -589,7 +672,9 @@ For odd \(n\), the same note gives an actual linear primary realization of the q
 \equiv Q_n(\Xi_H)
 \equiv\binom D2\pmod{2R}.
 \]
-This is a genuine weight-four one-point component, not an assigned scalar full-level modular form. A literal holomorphic witness reaches it with coefficient \(2\alpha_S\) and an additional actual state contact whose complete primal trace is even. Neither division by \(2\alpha_S\) nor removal of the physical \(12n\) and exterior factor two is justified.
+The [complete primary-block comparison](../work/negative-flip-primary-block.md), with its [twisted OPE calculation](../work/twisted-primary-block.md), now gives all four actual transposition blocks, their full modular transformations and both cusps. The negative-flip block is scalar of weight four for \(\Gamma_0(2)\), not for the full modular group. The original cross-sheet central contact forces every eigenvalue of the unscaled primary on a nonzero twisted grade to have normalized dyadic valuation \(-6\), including the canonical spin-positive critical grade. For the canonical spin-positive block \(G_+\), the exact trace comparison is \(16\operatorname{CT}G_+\equiv nD/4\pmod R\), retaining the same half-class and its factor sixteen.
+
+These complete block conditions do not force the selected parity: the formal replacement \(Z_V\mapsto Z_V+2\) preserves the calculated modular, permutation-character and denominator conditions while flipping that parity for odd \(n\). No realizing VOA is claimed. A literal holomorphic witness still reaches the primary with coefficient \(2\alpha_S\); its additional actual state contact has even complete primal trace. The original physical norm, exterior factor two and clearing scalar remain. An additional actual VOA relation is needed beyond this modular block comparison.
 
 The full source with literal original duals behaves differently. The same [actual mixed-boundary calculation](../work/mixed-characteristic-ward-relation.md) gives, when \(D\ge2\), two genuine critical creation rows whose sum has eigenvalues \(1,1,-2\). Its second characteristic coefficient is \(-3\), while its cross trace with the retained \(C\) is even. Thus **uncorrected scalar quadratic invariance on the full mixed sphere source is false**, not merely unproved. The refined primal theorem does not turn those functional duals into primal mode words; the changed conductors and physical Gram factor \(12n\) remain. The mixed construction requires its nonzero coherent edge counterterm and a selected derived comparison.
 
@@ -612,7 +697,17 @@ The [undoubled creator construction](../work/undoubled-creator-comparison.md), w
 z_L=\operatorname{Tr}(L)c_0
 +d_{\mathrm{tot}}\mathsf H(p_L).
 \]
-A trace-zero exterior correction therefore has an integral derived primitive. The symmetric-dual contact makes this lift recover the original half-normalized cap after rational averaging. Preserving the natural higher current map still requires filling specific integral \(H_1\) cycles for the collision and repeated-label merge; creator-only filling does not establish that compatibility.
+A trace-zero exterior correction therefore has an integral derived primitive. The symmetric-dual contact makes this lift recover the original half-normalized cap after rational averaging.
+
+The [literal current homotopy](../work/holomorphic-current-homotopy.md), with its [passive-factor chain maps](../work/flip-period-tensor-source.md), now explicitly reduces the complete collision obstruction for every \(a\in S_2\) and \(b\in S_k\), \(k>0\), including the full \(S_1\) channel:
+\[
+\mathfrak o_\Gamma=dF_{\mathrm{exp}}+
+c(\iota_1-\iota_2)\Theta_{k,a},\qquad
+c=\varphi(T^{[2]}b),\qquad NF_{\mathrm{exp}}=0.
+\]
+Here \(N=1+\mathrm{flip}\), \(\iota_1,\iota_2\) are the factor inclusions, and \(\Theta_{k,a}\) is the original single-factor sphere-current period. The actual anti-diagonal map on \(H_1\) is injective, so the remaining first-filling condition is exactly \(c[\Theta_{k,a}]=0\). The full holomorphic witness acts on that period through an undivided relation retaining its cross-state and elliptic corrections; it has not supplied the general filling.
+
+The [natural-current norm comparison](../work/undoubled-current-norm.md), with its [secondary detector](../work/current-norm-secondary-contact.md), proves that an actual single-factor filling yields a strictly flip-odd tensor filling with zero norm. Thus this stated weight-two collision source has no additional \(H_2\) obstruction after its first filling. For a general retained cycle \(V\), an unconditional generator-and-relation detector vanishes exactly when actual finite chains satisfy \(dF=V\) and \(NF=dG\); this does not assume \(F\) exists. The general first filling and repeated-label source remain open. The complete kernel creator polarization keeps both exterior and shared-vacuum return blocks, whose nonzero Tate class maps to the relative quadratic target with the original \(n/2\) vacuum value.
 
 The [holomorphic counterterm comparison](../work/holomorphic-quadratic-counterterm.md), with its [full exterior edge](../work/holomorphic-exterior-edge.md), applies this lift to the two actual holomorphic paths. Their difference has a trace-zero correction after the stated integral half-source is subtracted. Both paths nevertheless retain the same \(-\alpha^2n^2I\) on \(\Lambda^2S_n\), and the natural-current comparison retains its explicit sphere \(H_1\) class. No cancellation of the clearing scalar or of the selected critical block follows.
 
@@ -645,7 +740,19 @@ H_0=R/(2m),\quad H_1=R/2,\quad H_2=0.
 \]
 The original selected map \(K_2\to K_{12n}\), with coefficients \(nD\) and \(d/3\), acts on \(H_1\) by \((d/3)^2\). The physical stress-cell comparison gives exactly \(n^2D^2/24\bmod R\). Neither survival nor vanishing of that class after the full current map is asserted. A proposed degree-raising operation has an explicit naturality defect through the Gram map; when \(d\) is odd, its nonzero homology class admits no repairing homotopy on that model. This restricts that operation, not all corrected physical comparisons.
 
-The [primal-to-selected comparison](../work/primal-selected-quadratic-comparison.md), with its [creator-square source](../work/creator-selected-quadratic-chain.md), constructs an actual finite marked Gram subcomplex and complete OPE chain map carrying the aggregate mark with the same coefficients \(nD,d/3\). The secondary \(H_1\), exchange-Casimir field and vacuum value \(n/2\) remain. Individual projector OPE adjoints need not lie in \(M_D\): they pair with \(\omega\) to \(n\), while \(B(\omega,M_D)\subset6R\) on this branch. Their actual extension has a linking value \(n^2D/12\bmod R\), matching the residual half-class. Thus the aggregate comparison does not automatically extend through every literal-dual creator column.
+The [primal-to-selected comparison](../work/primal-selected-quadratic-comparison.md), with its [creator-square source](../work/creator-selected-quadratic-chain.md), constructs an actual finite marked Gram subcomplex and complete OPE chain map carrying the aggregate mark with the same coefficients \(nD,d/3\). Individual projector OPE adjoints need not lie in \(M_D\): they pair with \(\omega\) to \(n\), while \(B(\omega,M_D)\subset6R\). Their original linking value is \(n^2D/12\bmod R\), matching the residual half-class.
+
+The [creator linking extension](../work/creator-linking-extension.md) now includes every such endpoint in its actual bounded physical-dual module \(N\). On the residual branch \(n,d\) odd, a canonical homotopy pushout of the complete Gram source and the selected \(K_2\) source carries both \(e_2/2\) and \(nB/2\), with their nonzero cross pairing. Its explicit discrepancy \(\Delta\) is a quadratic function on the original creator conductor \(\operatorname{End}(S_n)/(\mu(S_n\otimes S_n)+RI)\). The [kernel construction](../work/creator-conductor-quadratic-defect.md) proves that \(\Delta\) cannot be compressed to \(N/M_D\): a primitive actual \(Y\in\ker\Phi\) has polarization \(-\operatorname{Tr}(XY)/2\bmod R\), which a literal matrix unit detects.
+
+That kernel has a literal creator primitive, and the full exterior correction \(\Lambda^2(R_X+Y)-\Lambda^2R_X\), with \(R_X=X-\operatorname{Tr}(X)c_0\) and \(c_0\) the vacuum projector, has an exact composition law. Its block \(-\operatorname{Tr}(X)Y\) on \(\mathbf1\wedge S_n\) remains even though its ordinary trace is zero. Thus the result supplies concrete derived correction data and excludes only the proposed degree-zero compression. Compatibility with the full current and norm homotopies, including the selected secondary \(H_1\), exchange-Casimir field and physical vacuum value \(n/2\), remains the required comparison.
+
+The [relative quadratic evaluator](../work/relative-quadratic-evaluator.md) now retains that vacuum as an actual class. On the refined seed, \(I_{\mathrm v}=2R\mathbf1\oplus S_{>0}\) is a full-mode and full-coordinate ideal, and \(N/I_{\mathrm v}\) carries the original \(nB/2\) in every grade, with genuine order-two vacuum value \(n/2\). A strict map from the suspended original vacuum Tate complex to \(L\Gamma^2[2R\mathbf1\to R\mathbf1]\), together with the original constant raw trace, supplies a full-current vacuum retraction and evaluator. The relative homotopy pushout retains the entire reduced sphere-current Tate complex, including its \(H_1\) cycle and subsequent norm obstruction; the finite OPE pushout maps in with its divided-square cross terms intact.
+
+In this actual target, the difference \(\Omega_D\) between the shifted original creator cap and the selected divided-square stress class has value
+\[
+\operatorname{ev}_{\mathrm v}(\Omega_D)=\frac{n^2D^2}{24}\pmod R.
+\]
+For odd \(d\), it is not a boundary in this existing relative target. The same evaluator carries the kernel creator edge to its required nonzero quadratic correction, with the full shared-vacuum block and composition law retained. This constructs the relative evaluator and locates the surviving half-class; it does not identify the stress and exterior-cap classes. Full exchange-field transport and compatibility with the natural-current \(H_1\) and norm \(H_2\) remain the missing physical comparison. The linear cap coefficient map is kept distinct from quadratic scaling of a state.
 
 The [multiplicative Ward lift](../work/multiplicative-quadratic-ward-source.md) supplies actual collision and merge primitives for a second-order matrix defect. Its creator ordering retains the Steinberg symbol \(\{1+t,1+t\}^{\binom D2}\). The proposed modulo-four detector fails after the permitted coefficient extension adjoining \(i\), while the original marked \(R/2R\) class persists. No universal physical evaluator or vanishing is obtained from that specialization.
 
@@ -813,6 +920,21 @@ The same construction, with its [polar Čech seam](../work/selected-polar-cech-s
 =3\kappa_r^M,
 \]
 where \(\kappa_r^M\) is the trace functional of the original mixed Zhu circle with its finite mark \(M\). The \(\operatorname{Tr}(Mx_0)\) contact cancels, but further inverse-Gram or \(1/27\) operations are not removed. An actual zero-sum witness refinement changes an isolated \(\Xi_\alpha\) detector by the unit \(-4004\); the matching diagonal state and full translation-retaining norm homotopy cancel that presentation change. Thus the isolated detector cannot replace the complete marked expression. The coefficient, translated-dual, absolute vacuum/cylinder, Hasse, node and current-change Tor terms remain in the pre-collision target.
+
+The [original ternary current relation](../work/ternary-marked-current-relation.md), with its [adjoint return](../work/ternary-adjoint-current-return.md), now identifies the actual row \(R_X(\omega,x)=\omega\circ x\) without an elliptic tail. Its full singular coefficient uses only the specified \(L_{-m}x\) returns through \(m=9\); the self-adjoint state part consists of the actual higher circles \(\omega\circ_jx\), \(0\le j\le3\), together with the retained \(Tx+x\) Hasse row. On the actual finite separating target, the complete unmarked left covector kills these labelled Virasoro-current descendants before Gram inversion. The adjoint calculation retains the reflected coefficient/seam defects and the same cleared witness's \(z^3\) cycle; it does not erase an original mark.
+
+The [complete pre-collision comparison](../work/marked-coefficient-current-comparison.md), with its [coefficient-residue calculation](../work/precollision-coefficient-residue.md), carries this zero through the full finite Laurent coefficient difference in the stated stress/current-descendant collision rows. Its four original endpoints, new poles, Hasse witness and Čech seam are evaluated together. The stress/vacuum pair from actual point relocation of \(Q(w)=w^2\Delta_3X(1+w,q_{\mathrm{Tate}})\) remains
+\[
+\rho\bigl(2Q'\epsilon_L(\omega)+2nQ'''\epsilon_L(\mathbf1)\bigr).
+\]
+The completed paired endpoint is its negative; neither piece is individually set to zero.
+
+The same calculation shows why the unmarked annihilator is not a current quotient. In the original plumbing frame, the grade-one and grade-two projectors are \(p_1=I\), \(p_2=TL_1/2\). For the actual physical-dual mode \(A=(a_\varphi)_{-1}\) and \(x\in S_1\),
+\[
+(Ap_1-p_2A)x=(a_\varphi)_{-1}x-\tfrac12T((a_\varphi)_0x),\qquad
+\epsilon_L^r((Ap_1-p_2A)x)=-\frac{f_L\varphi(x)}{2\beta}.
+\]
+This is leakage into the surviving conformal channel, with the same \(\rho=\varphi(x)\) as the stress pair. Its full operator composition law and physical dual are retained. The finite target is now the constructed relative coefficient \([n(1-24n)a_n^2/(2\beta)]\), with the integral Hodge unit above. The missing step is the actual global map transporting the complete selected marked row to that target and canceling this paired conformal contact. Point and sheet actions, \(\alpha^3\), both \(1/27\) costs, absolute vacuum normalization, and the nonflat-node and current-change Tor remain; no identification of the Tate coefficient with a chosen geometric selector is assumed.
 
 The [CM descendant calculation](../work/cm-primary-evaluation-ideal.md) supplies a concrete non-Virasoro channel. For an actual integral weight-four primary \(b\), write its normalized one-point form as \(F_b=c_4G\), and let \(G_0\) be the good-CM value of \(G\). With every Ward and good-coordinate correction retained,
 \[
@@ -1101,17 +1223,18 @@ The [tenth-batch record](../work/batch-10.md) links all sixteen research branche
 
 The [eleventh-batch record](../work/batch-11.md) links fourteen resumed research branches and the two fresh quadratic and genus-two branches. It records the exact residual geometric target, actual divided-column/kernel match, derived quadratic and undoubled cap comparisons, primal-primary realization, genuine reduced Jantzen counterexample, divided-coordinate contacts, complete fused CM cancellations, and nonlocal intertwiner costs. Provider interruptions were handled by preserving completed sources and bounded record recovery; they do not strengthen any mathematical claim.
 
+The [twelfth-batch record](../work/batch-12.md) links the sixteen completed research branches: actual ternary and binary separating geometry; the physical coefficient and integral Hodge comparison; nodal scalar, invariant-cycle and full-current constructions; interlayer Tor; the corrected relative quadratic source and single-factor period; full primary modular blocks; complete marked coefficient/endpoint transport; and derived Heisenberg extraction. Each construction retains its original normalization and its missing scalar or current implication.
+
 ## Research direction
 
-The full target remains vanishing of the evaluated class \(nf_V\nu\), or an equivalent original selected value. The eleventh batch gives a new precise route to its weaker square \(\mathcal T_2=nD^2/12\), while retaining the odd-\(n\) dyadic half-class.
+The full target remains vanishing of the evaluated class \(nf_V\nu\), or an equivalent original selected value. The twelfth batch constructs finite geometric and physical sources for its weaker square \(\mathcal T_2\), and a corrected relative source retaining the odd-\(n\) dyadic half-class.
 
-* Construct the selected scalar genus-two Hodge evaluator with boundary \(\bar f_V\boxtimes\bar f_V\) only on the active branches \(3\nmid n\) at three and \(4\nmid n\) at two. The all-geometric restriction theorem makes that existence exactly the required residual condition there. At three, the actual nine-dimensional family already detects \(2n a_n^2\alpha z^2\), and the divided-current representative matches it modulo a genuine evaluator kernel. That comparison is not yet a scalar Hodge section. The standard strong-identity smoothing theorem cannot be used for the stated residual quotients; the desired selected scalar construction is weaker than the failed whole-source identity.
-* Retain the actual conormal actions, multiplication syzygies and higher Tor when passing to the cofinite source or enlarging the insertion carrier. The original trace-state map may require more coefficients than its aggregate \(\tau_n\). Lower-grade returns cannot all be deleted, and nonzero divided contacts cannot be promoted to ideal-nonpreservation assertions without a separate argument.
-* Complete the undoubled selected quadratic comparison with its higher current map. Its derived \(C_2\) cap lift and trace-zero primitive are now explicit, but integral \(H_1\) contact cycles, individual dual conductors and the common \(-\alpha^2n^2\) critical block remain. The actual \(L\Gamma^2\) source retains a secondary class with conductor action \((d/3)^2\); the displayed naturality defect prevents declaring a model-wise degree-raising operation natural. The primal quadratic mark has an actual negative-flip primary one-point carrier, but its physical \(12n\), exterior factor two and holomorphic clearing cannot be divided away.
-* Use the original Gram modules with their actual coordinate and interlayer data. Full reduced-flag preservation fails at two by the grade-nine calculation; the earlier integral-depth tests alone would not have shown this. The corrected coordinate flag changes the mode filtration, and the reflected Rees module restores the original selected pole rather than a Rees VOA. A perfect layer pairing or reflected module therefore does not provide the missing scalar Hodge evaluator.
-* Work with the complete pre-collision marked CM expression. The full common fused weight-four and weight-five diagonal-minus-norm columns now cancel, including every common fractional cap and frame factor. The actual aggregate grade-five cap also cancels on its complete scalar-marked subrows before division by three. Distinct coefficient-action maps, translated duals, marks, Čech/Hasse faces, node normalization and \(\alpha^3\) remain. Uncorrected full mixed scalar invariance and blanket mixed-cap integrality remain false; the target is their complete coherent selected correction.
-* In the construction branch, retain the actual graded commutant coefficient or anisotropic character difference. Nonlocal Möbius completions and the fixed algebraic two-field evaluator are now available, but they retain their index, lower-primary product defect, Heisenberg projection and original cap costs. Neither a categorical orbit isomorphism nor a normalized contour may replace the residue selector. The current-free branch remains part of the full task.
+* Construct the integral scalar genus-two evaluator with the original boundary on the active branches \(3\nmid n\) at three and \(4\nmid n\) at two. The ternary rank-eight overlap now fixes the actual coefficient, its original cap and an integral Hodge comparison; the binary quaternion overlap detects both square-target branches. The nodal scalar map and bounded-dual invariant cycle still need an actual smoothing comparison and trace extension across the added column and coefficient kernel. The physical \(\beta\) pushout, distinct CM/derivative marks and their possible torsion must remain.
+* Use the actual four-mark current deformation to prove the needed trace annihilation. Its horizontal carrier exposes the normal extension of a complete boundary kernel, and the original interlayer Tor contact has the exact geometric value under \(\operatorname{num}_3\). The trace-annihilator criterion is explicit, but no physical identity kills its selected kernel. Preserve the conormal action, multiplication syzygy, node correction and higher Tor; neither aggregate coordinate equivariance nor an invariant source cycle supplies a scalar extension by itself.
+* Complete the dyadic relative quadratic/current comparison. The actual vacuum cell, creator-conductor correction and \(\Omega_D\) retain the physical \(n/2\) normalization and selected half-value. For the stated weight-two collision, an explicit norm-zero partial filling leaves exactly the original single-factor period \(c[\Theta]\); a filling of that period gives the next norm coherence. The general first filling, repeated-label source and full exchange-field transport remain. The primary modular blocks alone cannot supply the missing parity, and the original \(12n\), exterior factor two, dual conductors and holomorphic clearing remain.
+* Transport the full pre-collision marked expression to the constructed finite relative scalar target. The complete unmarked current-descendant rows cancel, but the actual marked endpoint leaves that annihilator and produces the retained conformal contact. Its stress/vacuum residue and paired endpoint must cancel in the complete selected map, with point and sheet actions, translated duals, Hasse/Čech faces, \(\alpha^3\), both \(1/27\) costs and node Tor preserved. A quotient by the unmarked zero submodule would lose the relevant physical value.
+* Extend the integral Heisenberg Koszul map from the actual translation-generated source across its finite-grade torsion quotient. The independent \(L_{-2}\) ground relation gives a concrete antipodal coefficient class that must vanish in target ground homology modulo three; its vanishing and nonvanishing are both unproved. Even an integral extension must still be compared with the original selected index, retaining the charge phase, cap Gram factors, Hodge scale and higher Ward terms. The actual graded commutant coefficient, anisotropic character difference and current-free branch remain part of the full task.
 
-Existence of the required residual genus-two sections would prove \(\mathcal T_2\), settling the ternary target and the dyadic branch \(n\equiv2\pmod4\). For odd \(n\), it would leave precisely the already identified case \(D\equiv2\pmod4\); the derived quadratic and undoubled comparisons address that remaining class without yet killing it.
+Existence of the required scalar genus-two evaluators would prove \(\mathcal T_2\), settling the ternary target and the dyadic branch \(n\equiv2\pmod4\). For odd \(n\), it would leave precisely \(D\equiv2\pmod4\); the relative quadratic and undoubled current constructions retain that class without annihilating it.
 
-The universal proposition and the existence of an eligible violating VOA both remain open. The new residual geometric target is weaker than full integral genus-two Fourier descent, which remains disproved for actual examples. The earlier mixed-boundary, mixed-cap, augmentation and perfect-order limits are retained. The [working status](../work/status.md) records the live work and source boundary. All new derivations await independent review, and the universal goal remains active.
+The universal proposition and the existence of an eligible violating VOA both remain open. The selected finite scalar target does not require the full integral genus-two Fourier descent already disproved for actual examples. The earlier mixed-boundary, mixed-cap, augmentation and perfect-order limits remain. The [working status](../work/status.md) records the source boundary and remaining work. All new derivations await independent review, and the universal goal remains active.

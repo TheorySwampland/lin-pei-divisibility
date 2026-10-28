@@ -254,3 +254,126 @@ s\,\operatorname{Tr}_{W_{n-s}}\rho(K_{i,s}).
 \]
 
 Every lower-grade term therefore contributes at the selected power \(q^n\). The Rees construction retains the original coefficient; it supplies no cancellation of the reversed-loop sum or of a nonunit \(\bar\alpha\).
+
+## The relative quotient and its exact trace obstruction
+
+Let \(\mathcal D\) be the full subcategory on objects \(0,\ldots,n-1\), and first take \(N=n\). The inclusion of its Hochschild mixed complex is split on each chain module by the object indices. The relative cone consequently has degree-zero homology
+
+\[
+\operatorname{Tr}(\mathcal C_n,\mathcal D)
+=
+\frac{C_0(\mathcal C_n)}
+{bC_1(\mathcal C_n)+C_0(\mathcal D)}.
+\tag{22}
+\]
+
+The same formula holds for the Rees complex with \(b_q\). These quotients are finite presented by the argument after (9). No assertion about excision or higher absolute Hochschild homology is needed.
+
+Equation (20) becomes a relative boundary for \(\bar\alpha x_n\). But the original cyclic trace does not descend to this relative quotient: already \(\operatorname{tr}_q(1_0)=1\). Quotienting its coefficient target by the image of the deleted subcategory would give the zero module. In particular, this relative boundary cannot be evaluated by the original nonzero scalar trace.
+
+Trying instead to retain only the critical trace has an exact noncentral condition. For \(r,s\), define the original return-trace ideal
+
+\[
+I_{rs}
+=
+\left\langle
+\operatorname{Tr}_{W_r}\rho(uv):
+u:s\to r,\ v:r\to s
+\right\rangle_A.
+\tag{23}
+\]
+
+Rectangular trace cyclicity gives \(I_{rs}=I_{sr}\). Each ideal is finitely generated, since \(A\) is Noetherian; its generators are actual retained return traces.
+
+For weights \(w_0,\ldots,w_N\in A\), define
+
+\[
+\ell_w((a_m)_m)=\sum_m w_m\operatorname{Tr}_{W_m}\rho_m(a_m).
+\]
+
+Its exact boundary is
+
+\[
+\ell_w b(u\otimes v)
+=(w_r-w_s)\operatorname{Tr}_{W_r}\rho(uv).
+\]
+
+Therefore
+
+\[
+\boxed{
+\ell_w\text{ is categorical cyclic}
+\quad\Longleftrightarrow\quad
+(w_r-w_s)I_{rs}=0\text{ for every }r,s.
+}
+\tag{24}
+\]
+
+The same criterion holds for Rees-weighted functionals
+\(\sum_m w_mq^m\operatorname{Tr}_{W_m}\), after scalar extension: their boundary acquires only the common factor \(q^{\max(r,s)}\), which cannot annihilate a nonzero coefficient.
+
+For \(N=n\), the isolated critical row has \(w_n=1\), \(w_m=0\) for \(m<n\). Thus its relative cyclic descent requires
+
+\[
+\boxed{I_{nr}=0\qquad(0\leq r<n).}
+\tag{25}
+\]
+
+Equivalently, the ordinary relative trace space (22) is
+
+\[
+\frac{A_n(B)}
+{[A_n(B),A_n(B)]
++\sum_{r<n}\mathsf A_{n,r}(B)\mathsf A_{r,n}(B)},
+\tag{26}
+\]
+
+and the original critical trace descends exactly when it annihilates every displayed return ideal. Equation (25) is stronger than cancellation of the particular weighted sum in (21).
+
+This also explains why extracting a \(q^n\) coefficient does not repair the relative argument. The genuine functional \([q^n]\operatorname{tr}_q\) sees the lower component \(q^sK_{i,s}\) in (20), since \(s+(n-s)=n\). Deleting that component removes its exact selected contribution.
+
+## An actual return excludes blanket relative descent
+
+There is a uniform original mode calculation for the return through grade \(m-1\). Put
+
+\[
+T_m=\operatorname{Tr}_{S_m}(L_{-1}L_1).
+\]
+
+Rectangular trace and \([L_1,L_{-1}]=2L_0\) give
+
+\[
+T_m=T_{m-1}+2(m-1)\dim V_{m-1},
+\]
+
+hence
+
+\[
+\boxed{T_m=2\sum_{j=0}^{m-1}j\,\dim V_j.}
+\tag{27}
+\]
+
+This uses the complete original matrices; no pairing or projection of intermediate modes is inserted.
+
+The already accepted eligible central-charge-forty-eight example has \(\dim V_1=248\), as recorded in [the original boundary calculation](cofinite-selected-evaluation.md#one-actual-boundary-against-a-stronger-conclusion). At its critical grade \(n=2\),
+
+\[
+T_2=496\equiv1\pmod3.
+\tag{28}
+\]
+
+Thus the actual ideal \(I_{2,1}\) contains a unit after reduction at three. The isolated critical trace cannot descend through a relative quotient deleting grade one. In the Rees source the corresponding boundary is
+
+\[
+(L_{-1}L_1)_2-q(L_1L_{-1})_1.
+\]
+
+Its genuine trace is zero, while its two summands each contribute \(496q^2\). This accepted example is used only to exclude the stronger trace-descent premise; no family divisibility scan or new audit is performed.
+
+## The selected relation still needed
+
+The positive construction is the finite degree-zero cyclic source (6)–(9), its actual Hattori–Stallings mark (8), and the Rees mixed complex (10)–(15). They retain all residual channels and the original character coefficients without inverting \(q\).
+
+The finite holomorphic chain (18) supplies the exact relation (20), including every reversed return. An arithmetic advance would need an additional actual source relation whose remainder has zero original trace on the selected coefficient, with primitive coefficient on the mark. Deleting all lower returns is unavailable by (28), and the existing relation retains the possibly nonunit coefficient \(\bar\alpha\).
+
+No ordinary inner Euler homotopy, abstract Morita trace, or quotient character is substituted for this requirement. The construction makes the noncentral trace comparison finite and explicit; it does not prove that the selected value vanishes.
