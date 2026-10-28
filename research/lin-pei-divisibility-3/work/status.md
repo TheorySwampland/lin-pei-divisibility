@@ -49,7 +49,7 @@ A focused follow-up proves [global conformal integral model existence](conformal
 
 The [Jacobi theorem](jacobi-extraction.md) identifies the evaluation image as \((j,12/\gcd(12,m))\). Thus an integral index-\(n\) Jacobi refinement with specialization \(Z_V\) is exactly equivalent to the target. A universal rational refinement has integral negative-\(q\) coefficients while its two \(q^0\) charged coefficients retain the obstruction. Actual refinement constructions are being tested jointly with the twist branch.
 
-The focused \(C_4\) test is complete: the surviving scalar collision still detects \(4\mid D\) through its nonlinear constant coefficient. Its required odd-charge \(q^0\) sum has an explicit finite return formula, and already retains genuine Griess multiplication at weight four through the original \(V_2\) coevaluation. No selected integrality follows from the gap or rank alone. The complementary \(C_3\) construction produces a scalar complex index-\(8n\) Jacobi function; its collision \(C_nP_V(0)Z_V^3\) detects the ternary obstruction after an arithmetic cubic normalization and selected 3-integrality, neither yet established.
+The focused \(C_4\) test is complete: the surviving scalar collision still detects \(4\mid D\) through its nonlinear constant coefficient. Its required odd-charge \(q^0\) sum has an explicit finite return formula, and already retains genuine Griess multiplication at weight four through the original \(V_2\) coevaluation. No selected integrality follows from the gap or rank alone. The complementary \(C_3\) construction produces a scalar complex index-\(8n\) Jacobi function; its collision \(C_nP_V(0)Z_V^3\) detects the ternary obstruction after an arithmetic cubic normalization and selected 3-integrality. Both were open at the third-batch checkpoint; the fourth batch resolves the normalization in its specified geometric convention, while selected 3-integrality remains open.
 
 The [cover theorem](cover-descent.md) supplies an actual two-hyperelliptic-branch fourth-jet moment \(\mathcal K_n=-n^2\beta^2E/144\), again equivalent to the target, with original normalization \(n/8\). Its complete finite operator source is in [twist-cubic-operation.md](twist-cubic-operation.md).
 
@@ -61,9 +61,27 @@ Actual screening operators and a finite BRST homotopy repair are recorded in [br
 
 All branches have returned their final records. The third batch and its focused arithmetic/Jacobi follow-ups are integrated; the universal proposition is still unresolved. The new proofs remain author derivations awaiting independent review.
 
+The third batch was committed and synchronized as `933155c`.
+
+## Fourth batch
+
+The [fourth-batch record](batch-4.md) integrates fourteen direct branches and their permitted final-level children. All parent branches have returned their final records. Provider-capacity errors were handled by revalidating agent status and saved files; running child work was not restarted, and parents preserved completed child notes after terminal errors.
+
+The full [integral formal-coordinate action](integral-coordinate-action.md) is now constructed. It supplies a state sheaf on smooth relative curves, integral formal OPE and Hasse-translation stratification, with the original stress cocycle and Hodge exponent. This does not give integral vacuum sections or perfect sewing. In positive characteristic, the full divided-translation structure must not be replaced silently by the ordinary connection cokernel.
+
+The [finite holomorphic recursion](holomorphic-trace-source.md) and [integral nodal source](integral-nodal-source.md) give actual chain-level data for the marked class. They retain the possibly nonunit clearing scalar of a Zhu primitive, all original coevaluations, and the Ward commutator restoring critical energy. The [sphere homotopy](holomorphic-vacuum-nullhomotopy.md) constructs a genuine integral quadratic source, whose marked evaluation retains a secondary obstruction.
+
+The [marked holomorphic relation](marked-holomorphic-relation.md) identifies the discriminant mark as the conformal column of the actual two-point trace map. The [quadratic relation](marked-quadratic-relation.md) leaves a specified weight-four primary remainder in odd critical degree. Equality with the order-four carrier's marked value retains its genus-two premise; no integral comparison or marked null-homotopy is supplied.
+
+The [ternary normalization](ternary-cover-normalization.md) fixes \(C_n=3^{-6n}\) in its precise geometric marking. The [ternary source](ternary-jacobi-source.md) resums the finite charged kernel to an actual critical trace and its stress contact. The [dyadic source](dyadic-jacobi-source.md) gives an actual parity carrier and the local collision state; evenness remains unproved.
+
+The Tate, marked Gauss, BRST, ghost-supersymmetry and minimum-zero branches supply additional concrete source comparisons and limitations, linked in the batch record. Fourth-batch integration is complete, including the marked Ward note and the focused vacuum-extension follow-up. The universal proposition remains unresolved, and the new derivations await independent review.
+
+The limited documentation check passed for 29 changed or untracked unit Markdown files and 243 local links, including anchors, after correcting obvious math-formatting defects and final blank lines. Delimiters, control characters and whitespace were checked; this was not a mathematical review.
+
 ## Next decision
 
-Prioritize a holomorphic source relation for the now-realized bounded trace-state discriminant class, the explicit \(C_4\) odd-charge Griess-return cancellation, or arithmetic normalization and selected 3-integrality of the \(C_3\) triple. The character-preserving number-field realization and global conformal integral seed preserve the universal scope. Universal perfect critical seed construction, simple good reduction, flat Zhu reduction and full genus-three Fourier integrality all have actual counterexamples as intermediate claims. Do not substitute them for the original target. Do not identify a separately chosen seed pairing with the inherited magnetic top pairing.
+Prioritize the marked evaluation of the actual holomorphic recursion, retaining its nonunit \(\alpha\) and Ward correction, or integrality of the normalized complete Jacobi traces. The latter includes the \(C_4\) odd-charge Griess-return parity and selected 3-integrality of the \(C_3\) triple. The arithmetic normalization \(C_n=3^{-6n}\) is resolved in the specified geometric convention and is no longer a pending step. The character-preserving number-field realization and global conformal integral seed preserve the universal scope. Universal perfect critical seed construction, simple good reduction, flat Zhu reduction and full genus-three Fourier integrality all have actual counterexamples as intermediate claims. Do not substitute them for the original target. Do not identify a separately chosen seed pairing with the inherited magnetic top pairing.
 
 The genus-two criterion and the integral first trace leave the same potential residual branch as higher tensor powers: \(n\) odd and \(v_2(D)=1\). On that branch the second operator trace is a half-integer. A mechanism proving the parity of twice that complete trace is sufficient; merely re-expressing it is not a proof.
 
