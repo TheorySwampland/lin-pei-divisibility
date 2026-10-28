@@ -1,0 +1,349 @@
+# Current transport of the quadratic exchange field
+
+Research date: 2026-10-28. Author derivation awaiting review. The actual product of the enlarged coefficient modules has an integral three-point current map in every bar degree, including its product nullhomotopy. The original creator-to-input map needs the full OPE coefficient family: its weight-two projection alone has an explicit current defect, and retaining the original creator forces the original critical physical dual into the target.
+
+The fourth-pole vacuum projection has a separate exact defect. A specified stress current gives the coefficient \(2B(\tau,\tau)\), with the opposite endpoint \(\omega\) retained. Its weighted quarter is the original half-class. The product current map therefore does not by itself justify an equivariant vacuum projection or fill the selected single-factor period.
+
+The full [ENTRY.md](../ENTRY.md) was reread. The previous actual endpoint extension, relative quadratic pushout, creator-kernel primitive, and original conductors are inputs. The companion [full OPE/current transport](exchange-casimir-current-transport.md) derives the incoming original-dual formula. No unchanged result is audited, and no uncorrected mixed scalar invariance is asserted.
+
+## The fixed source and current defect
+
+Use the original arithmetic conformal seed with \(c=24n\), the physical form \(B\), and the full mode/Hasse action. On the residual branch put
+\[
+D=2d,\qquad n\text{ odd},\qquad
+\tau=\frac D{12}\omega,\qquad
+M_D=S+DL_e.
+\]
+The coefficient module \(N\) contains \(M_D\) and every original OPE adjoint
+\[
+a_{ij}=\Phi(E_{ij}),\qquad
+B(\Phi X,b)=\operatorname{Tr}_{V_n}(Xb_1)
+\quad(b\in S_2).
+\]
+The original map has not been replaced by a scalar trace.
+
+For a literal sphere current generator
+\[
+q=[a;m;\varphi;u],
+\]
+let \(a_m:S_s\to S_t\), and let \(\varphi\) be the original functional on \(S_t\). Its two degree-zero endpoints are
+\[
+dq=\varphi\otimes a_mu-(\varphi\circ a_m)\otimes u.
+\]
+Define the degree-two adjoint separately on each original endpoint grade. For \(b\in S_2\), its exact defect is
+\[
+\boxed{
+B(\Theta_0dq,b)
+=\varphi([b_1,a_m]u)
+=\varphi\bigl((b_0a)_{m+1}u+(b_1a)_mu\bigr).
+}
+\tag{1}
+\]
+This is the actual Borcherds commutator with \(\binom1j\); there are no discarded higher terms. It shows why the fixed \(\Phi_2\) projection is not already a full-current map.
+
+For a general output weight \(h\), the same calculation uses
+\[
+\ell=h+s-t+\operatorname{wt}(a)-m-2
+\]
+and gives
+\[
+\varphi([b_\ell,a_m]u)
+=\sum_{j\ge0}\binom{\ell}{j}
+\varphi((b_ja)_{\ell+m-j}u).
+\tag{2}
+\]
+Every specified input gives a finite sum. The full current action couples output weights; projection to weight two must retain this coupling.
+
+If an actual one-cycle has \(dq=0\), (1) is zero but determines no degree-one image of \(q\). In particular the zero endpoint row of a selected period does not justify assigning that period zero in a secondary target.
+
+## The full original OPE coefficient family
+
+For homogeneous \(u\in V_r\), \(v\in V_s\), define the actual physical adjoint coefficient by
+\[
+B(\Psi_h(u,v),a)
+=B(a_{r+h-s-1}u,v),\qquad a\in V_h.
+\]
+The complete formula is
+\[
+\boxed{
+\Psi_h(u,v)=
+(-1)^{h-s}\sum_{j,k\ge0}(-1)^j
+(L_1^{[k]}u)_{r+s-h-j-k-1}L_1^{[j]}v.
+}
+\tag{3}
+\]
+Its generating field is
+\[
+\boxed{
+\Psi(u,v;z)
+=(-1)^r z^{r+s}
+Y(e^{-z^{-1}L_1}u,-z)e^{z^{-1}L_1}v.
+}
+\tag{4}
+\]
+The sums in the two exponentials are finite on the specified inputs. For \(r=s=n\), the weight-two coefficient is exactly the accepted \(\Phi\). The odd output weights retain the sign in (3); they are not obtained by dropping it from the weight-two formula.
+
+All coefficients arise from the original critical dual. If \(\kappa P^\#\subset S_n\), then every coefficient of (4), with one primal critical input and one original dual input, lies in \(\kappa^{-1}S\). Thus each selected coefficient and current transport is finite, with one fixed original Gram conductor. No infinite state of unbounded conformal support is substituted at a fixed coefficient.
+
+The full creator includes pairs \((\varphi_i,\mathbf1)\), with \(\varphi_i=B(u^i,-)\). The exact coefficient formula gives
+\[
+\Psi_h(\mathbf1,u^i)=L_1^{[n-h]}u^i\quad(0\le h\le n),
+\qquad
+\boxed{\Psi_n(\mathbf1,u^i)=u^i.}
+\tag{5}
+\]
+Therefore a full creator/fusion map landing in \(N\) requires \(P^\#\subset N\). This inclusion is not supplied by the definition of \(N\) from weight-two OPE adjoints.
+
+The canonical actual enlargement is
+\[
+N_{\mathrm{full}}=S+U_{\mathrm{modes}}(S)P^\#,
+\tag{6}
+\]
+with its original Hasse/coordinate closure. For an ordinary mode-generated target, the exact initial requirement is \(\sum_{j=0}^nL_1^{[j]}P^\#\subset N\); it reduces to \(P^\#\subset N\) only if the inherited divided-\(L_1\) action is retained. The target (6) includes these operations explicitly. It contains \(N\), remains inside \(S^\#\cap\kappa^{-1}S\), and contains every coefficient in (4). This is the module generated by the original dual states, not an arbitrary quadratic completion. No finite generation or higher-homology vanishing is inferred.
+
+The companion gives the exact incoming three-point transport. For \(c\in S_k\), set \(c^{(\ell)}=L_1^{[\ell]}c\), \(p_\ell=2k-m-\ell-2\), and \(d=k-m-1\). On an original pair \(q=\varphi\otimes u\), put
+\[
+\mathcal T_{c,m}q=(-1)^k\sum_{\ell,i\ge0}(-1)^i\binom{p_\ell}{i}
+\bigl[(\varphi c^{(\ell)}_{p_\ell-i})\otimes u
+-(-1)^{p_\ell}\varphi\otimes c^{(\ell)}_iu\bigr].
+\]
+Then
+\[
+\boxed{c_m\Psi_h(q)=\Psi_{h+d}(\mathcal T_{c,m}q).}
+\tag{6a}
+\]
+Every displayed term is finite on the original graded input. This uses the actual kernel \((t-1)^{p_\ell}\), including its possible pole at the added point \(1\), and both original dual transitions. It is a three-point statement, not an integral propagation theorem removing that point.
+
+## A nonzero creator kernel has a higher coefficient
+
+The primitive \(Y\in\ker\Phi_2\) from the previous batch is not killed by the full OPE family. The higher Zhu algebra acts irreducibly on \(V_n\), and its zero-mode product is represented by an actual state product. Consequently the zero-mode image over the characteristic-zero field is all of \(\operatorname{End}(V_n)\). These are the results of [Dong–Li–Mason, Theorem 3.2 and Proposition 3.4](https://arxiv.org/pdf/q-alg/9612010).
+
+After base change from the arithmetic representative to \(\mathbb C\), the same full matrix image holds; faithful dimension descent gives it over \(K\). Thus for nonzero \(Y\) there is a finite state \(a\) with
+\[
+\operatorname{Tr}(Y\,o(a))\ne0.
+\]
+Some homogeneous component detects \(Y\), so
+\[
+\boxed{\Psi_h(Y)\ne0\quad\text{for some finite }h.}
+\tag{7}
+\]
+For the chosen physical-skew kernel, the weights zero, one, and two vanish: its trace is zero, it is orthogonal to the weight-one zero modes, and \(\Phi_2Y=0\). Hence one can take \(h\ge3\).
+
+Clearing this detecting state into the arithmetic seed can introduce a nonunit. Equation (7) is a source-separation statement, not a unit-normalized parity conclusion and not a cancellation of the original holomorphic scalar \(\alpha\).
+
+## The actual product is a full-current map
+
+Let \(L\) be the actual bounded module generated by \(L_e\) and all coefficients of
+\[
+Y(N_{\mathrm{full}},z)N_{\mathrm{full}}.
+\]
+The original denominators bound these products. Keep all singular and regular coefficients.
+
+For an actual current mode \(a_m\), put
+\[
+\Delta_z(a_m)(u\otimes v)
+=\sum_{j\ge0}\binom mj z^{m-j}a_ju\otimes v
++u\otimes a_mv.
+\tag{8}
+\]
+This is the original expansion of the current at the two distinct insertion points, with its opposite output action. On a fixed input the displayed action is finite. The exact module commutator gives
+\[
+\boxed{
+a_mY(u,z)v
+=Y(u,z)a_mv+
+\sum_{j\ge0}\binom mjz^{m-j}Y(a_ju,z)v.
+}
+\tag{9}
+\]
+Thus \(Y\) is an equivariant map for this actual three-point current representation. The global current relation includes the outgoing point and both incoming points.
+
+The map extends to rational currents singular at the moving input. Work over
+\[
+R[z,z^{-1},t,t^{-1},(t-z)^{-1}].
+\]
+For a rational coefficient \(f(t)\), let \(\mathcal A_\infty(f)\) be its mode expansion in the output region \(|t|>|z|\), and let \(\mathcal A_0(f)\), \(\mathcal A_z(f)\) be the expansions at the two inputs. The exact identity is
+\[
+\boxed{
+\mathcal A_\infty(f)Y(u,z)v
+=Y(\mathcal A_z(f)u,z)v+Y(u,z)\mathcal A_0(f)v.
+}
+\tag{9a}
+\]
+For \(f=t^m\), this is (9). For \(f=(t-z)^{-r}\), it is the Borcherds iterate identity defining \(Y(a_{-r}u,z)\). For example, \(r=1\) gives both original normal-product sums
+\[
+Y(a_{-1}u,z)v
+=\sum_{j\ge0}z^j a_{-j-1}Y(u,z)v
++\sum_{j\ge0}z^{-j-1}Y(u,z)a_jv.
+\]
+Partial fractions give every stated rational coefficient without nonunit integer division.
+
+The output-region expansion is a homomorphism into the completed two-ended current algebra. Apply it to each current slot and \(Y\) to the coefficient slot. Equation (9a) makes this an explicit chain map in every bar degree. Each selected \(z\)-jet uses finitely many original Laurent coefficients and states. The equivariant coefficient map also induces the natural map under the actual derived current functor; no PBW flatness or identification of an underived Chevalley complex with all derived groups is asserted.
+
+There is an important source qualification: this uses the displayed separated inputs, retained outgoing point, and formal output-region expansion. It is not a vertex algebra homomorphism \(V\otimes V\to V\). Passing from the original tensor-VOA creator source to these separated inputs must retain the actual diagonal collision and higher current terms. No integral point-removal or higher-homology isomorphism is inferred.
+
+## Product and nullhomotopy with the original denominators
+
+Use the actual coefficient product complexes
+\[
+[S\to N_{\mathrm{full}}]^{\otimes2},
+\qquad
+U_L=[L/4S\xrightarrow{12}L/24S].
+\tag{10}
+\]
+The denominator modules in the target are the original primal modules \(4S,24S\). They are not replaced by \(4L,24L\).
+
+The original product gives
+\[
+F_0(u\otimes v)=12Y(u,z)v,\qquad
+F_1(s\otimes v,u\otimes t)=Y(s,z)v+Y(u,z)t,\qquad F_2=0.
+\tag{11}
+\]
+There is an actual nullhomotopy
+\[
+K_0(u\otimes v)=Y(u,z)v,\qquad K_1=0.
+\tag{12}
+\]
+The two tensor differential terms cancel in degree two, and
+\[
+F=dK+Kd
+\]
+holds with the original multiplication by twelve.
+
+Equations (9)–(12) commute with the full three-point current action. Hence both the product map and this nullhomotopy extend through every bar-current degree of that source. This is a positive current transport result after the actual input modules have been included. It does not assert that the original creator map into their fixed weight-two pieces is already current equivariant.
+
+The original exchange field is transported at the same time. With
+\[
+b_{ij}(X)=\Phi((Xu_j)\otimes\varphi_i),\qquad
+\mathscr C_X(z)=\sum_{i,j}Y(b_{ij}(X),z)b_{ji}(X),
+\]
+its exact outgoing current is
+\[
+\boxed{
+\begin{aligned}
+a_m\mathscr C_X(z)
+={}&\sum_{i,j}Y(b_{ij}(X),z)a_mb_{ji}(X)\\
+&+\sum_{i,j,s\ge0}\binom ms z^{m-s}
+Y(a_sb_{ij}(X),z)b_{ji}(X).
+\end{aligned}}
+\tag{13}
+\]
+The incoming terms \(a_sb_{ij}\) are their complete original-dual transport columns. They are not replaced by \(\Phi_2\) of a critical commutator. The companion gives their explicit three-point kernel formula.
+
+The full incoming map also has a vacuum-critical term that the earlier equal-grade projection omitted. Set
+\[
+r_i=\Psi_2(\varphi_0,u_i),\qquad
+s_i=\Psi_2(\varphi_i,\mathbf1)=L_1^{[n-2]}u^i,
+\]
+with negative divided orders interpreted as zero. For the specified creator operator
+\[
+G=(f+D)I_{\mathbf1\wedge P}-I_{\Lambda^2P},
+\]
+its full image includes \(-(f+D)\sum_i r_i\otimes s_i\). The exact contraction is
+\[
+\boxed{
+\sum_i B(r_i,a)B(s_i,b)
+=\binom{n+1}{3}B(a,(1+TL_1)b).
+}
+\tag{13a}
+\]
+Thus the complete tensor image retains
+\[
+\frac12\left(\sum_{i,j}b_{ij}(I)\otimes b_{ji}(I)-\tau\otimes\tau\right)
+-(f+D)\sum_i r_i\otimes s_i.
+\]
+The companion proves this from the original divided-dual descendants, keeping the \(TV_1\) contribution.
+
+Its particular vacuum cap is explicitly
+\[
+\sum_i B(r_i,s_i)
+=\binom{n+1}{3}\bigl(\dim V_2+2\dim V_1\bigr)\in4R
+\quad(n\text{ odd}).
+\]
+This is a calculation of that original cap, not cancellation of an inverse Gram denominator or vanishing of the full field. The tensor and all its current contacts remain in the transport.
+
+## A finite stress current detects the projection defect
+
+The coefficient product map is not yet an equivariant vacuum projection. This can be measured on the actual selected field
+\[
+t(z)=Y(\tau,z)\tau,\qquad
+s=B(\tau,\tau)=\frac{nD^2}{12}.
+\]
+Its singular terms retain the original stress normalization:
+\[
+t(z)=s\,\mathbf1\,z^{-4}
++\frac{D^2}{72}\omega\,z^{-2}
++\frac{D^2}{144}T\omega\,z^{-1}
++\text{regular terms}.
+\tag{14}
+\]
+Since \(L_2\omega=12n\,\mathbf1\), the actual current with coefficient \(z^{-2}\omega_3=z^{-2}L_2\) satisfies
+\[
+\boxed{
+[z^{-4}]\,\epsilon_0\bigl(z^{-2}L_2t(z)\bigr)
+=2s=2B(\tau,\tau).
+}
+\tag{15}
+\]
+Here \(\epsilon_0\) is the original vacuum coefficient. This is a finite mode calculation; no residue-field Frobenius is involved.
+
+The opposite current endpoint is \(L_{-2}\mathbf1=\omega\), with the original physical adjoint. In the full three-point current chain, (15) is paired with that stress endpoint and the two incoming actions in (9). Dropping the opposite endpoint would turn a valid current identity into a false equivariance assertion for the bare vacuum projection.
+
+The retained weighted quarter of (15) is
+\[
+\boxed{
+\frac n4\cdot2s=\frac n2B(\tau,\tau)
+=\frac{n^2D^2}{24}\pmod R.
+}
+\tag{16}
+\]
+Thus this omitted-endpoint contact has exactly the selected normalization. It is not proved zero. In particular a projection that is a chain map of the two-term coefficient complex (10) is not automatically a current-equivariant map on its transported three-point source.
+
+The current in (15) is the literal rational stress current with local coefficient \(z^{-2}w^3\) in the output coordinate \(w\). Its degree-one Ward generator retains all its point residues. The output contribution is the specified opposite stress state, not a scalar boundary introduced for cancellation.
+
+## The two-ended physical cap cancels the actual current edge
+
+The outgoing defect has an actual source correction. Let \(\Lambda=L_0\), and embed the left primal module \(S\) in \(\operatorname{Hom}(L,\Lambda)\) by the original physical form. The inclusion \(B(S,L)\subset\Lambda\) follows by expressing the pairing as the vacuum coefficient of the full opposite field and using closure of \(L\) under original modes.
+
+Use the actual two-ended sphere complexes
+\[
+\mathsf C_{\mathrm{sp}}(S,L/4S)
+\xrightarrow{12}
+\mathsf C_{\mathrm{sp}}(S,L/24S).
+\tag{16a}
+\]
+The original cap \(B\) is a full-current chain map to
+\[
+U_\Lambda=[\Lambda/4R\xrightarrow{12}\Lambda/24R].
+\]
+The opposite action on the left endpoint remains, so this does not substitute a non-equivariant state projection for the cap.
+
+The stress correction is the literal current generator
+\[
+z^{-2}[\omega;3;\mathbf1;t(z)],
+\]
+whose boundary is
+\[
+\boxed{
+z^{-2}\bigl(\mathbf1\otimes L_2t(z)-\omega\otimes t(z)\bigr).
+}
+\tag{16b}
+\]
+The selected coefficient of both cap terms is \(2s\). Thus the current edge cancels with its actual opposite endpoint under the full cap, while the weighted half-value of either term remains (16). Neither term is separately set to zero.
+
+The same construction fixes the vacuum normalization without an artificial monomial. Use the actual opposite field
+\[
+t^\dagger(z)=
+Y(e^{zL_1}(-z^{-2})^{L_0}\tau,z^{-1})\tau
+=z^{-4}t(z^{-1}).
+\]
+Then \([z^0]B(\mathbf1,t^\dagger)=s\). For the original vacuum, the opposite field is \(\mathbf1\) and the constant cap is one, retaining the physical quadratic value \(n/2\). The full Möbius action, original \(12n\), and primal modules in (16a) are unchanged.
+
+## The secondary target and the unfilled comparison
+
+The [secondary physical comparison](secondary-physical-quadratic-comparison.md) now constructs a strict, basis-free map from \(L\Gamma^2[M_D\xrightarrow{2}M_D]\) to the actual two-ended physical relative product cone. It uses the full original opposite fields, not just \(s\), and its diagonal Tor observation is \(nB(v,v)/2\). The primal coefficient subcomplex \([4S\xrightarrow{12}24S]\) retains the original \(2R/4R\) vacuum class even when the output vacuum lattice is fractional. The actual current \(h(z)\), including its opposite endpoint and all descendants, compares product, Gram cap and vacuum secondary cycles. This is a constructed output-stage comparison, not a boundary for the selected class in the previous target.
+
+That construction now supplies a strict map on the entire actual divided-square source \(L\Gamma^2K_2(M_D)\) into the two-ended relative product cone, with the original vacuum value \(n/2\) and selected value \(n^2D^2/24\). Its scope is the actual \(M_D\) source; it does not put the individual original-dual creator endpoints into that module.
+
+Equations (9)–(13) supply the full rational-current product transport on the separated-input side of this strict comparison, and (16a)–(16b) supply its outgoing cap/current correction. The one unfilled input map is from the corrected original tensor-creator/collision source into this actual comparison span. It must carry the fixed-weight projection and point-removal faces, original dual conductors, the additional tensor (13a), and the five-residue two-current corrections. The full \(\Psi\) current map is not interchangeable with the fixed \(\Phi_2\) projection. In particular the original selected single-factor period has not thereby been filled.
+
+The actual creator-kernel primitive \(h_Y\), the full exterior correction including its shared-vacuum block, and the exchange-Casimir field remain in the source. Nonfactorization through \(N/M_D\) is unchanged and is not treated as an impossibility for a larger derived comparison. The original \(\alpha\), physical \(12n\), vacuum value \(n/2\), both factors \(P(q)P(-q)\), opposite stress endpoints, and higher Tor are retained. No selected parity vanishing is inferred.
