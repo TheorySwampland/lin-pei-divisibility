@@ -1,6 +1,6 @@
 # Lin–Pei divisibility research result
 
-Updated 2026-10-28. **The specified universal proposition remains unresolved.** No counterexample satisfying all its VOA hypotheses has been constructed. The first research batch establishes an exact genus-two arithmetic criterion and disproves a proposed universal self-dual-order shortcut using actual eligible VOAs. It also identifies why several general constructions fail to supply the missing arithmetic. The new mathematical arguments are author derivations awaiting independent review.
+Updated 2026-10-28. **The specified universal proposition remains unresolved.** No counterexample satisfying all its VOA hypotheses has been constructed. Two research batches identify an actual finite genus-three Fourier moment whose integrality is exactly equivalent to the target, establish an exact genus-two criterion, and disprove two stronger proposed shortcuts using actual eligible VOAs. The new mathematical arguments are author derivations awaiting independent review.
 
 ## Target and source boundary
 
@@ -75,7 +75,53 @@ The loss is sharp even with both boundary factorizations: for every odd \(n\), t
 
 The missing arithmetic hypothesis is substantial. Carpi–Codogni's all-genus theorem provides complex Hodge sections and analytic sewing. It does not establish integral Fourier coefficients at two or three. Sewing uses inverse invariant Gram matrices; mode integrality alone does not make their contractions integral. The same paper rules out replacing every partition function by a stable Siegel modular form, so a universal appeal to the stable theta-series theorem is unavailable.
 
-## One scalar retains the full arithmetic
+## An actual genus-three Fourier moment
+
+The [genus-three theorem](../work/genus-three-arithmetic.md) combines Carpi–Codogni's normalized vacuum section with the even-weight genus-three Teichmüller–Siegel correspondence. Every target VOA therefore supplies a canonical complex form
+
+\[
+F_{V,3}\in M_{12n}(\operatorname{Sp}_6(\mathbb Z))_{\mathbb C},
+\qquad F_{V,3}|_{\mathrm{diag}}=f_V\otimes f_V\otimes f_V.
+\]
+
+Put \(w_{ij}=2\pi iz_{ij}\), where \(z_{ij}\) are the off-diagonal period entries, and let
+
+\[
+C_V=[w_{12}w_{13}w_{23}]F_{V,3},\qquad
+\mathcal B_V=\operatorname{CT}(E_2Z_V)
+=D-24\sum_{r=1}^{n}\sigma_1(r)\dim V_{n-r}.
+\]
+
+A block-\(\operatorname{SL}_2\) chain rule and the residue theorem for weight-two elliptic forms give
+
+\[
+\boxed{
+\mathcal I_n(V):=
+\operatorname{CT}_{q_1,q_2,q_3}
+\frac{nC_V}{2(\Delta_1\Delta_2\Delta_3)^n}
+=\frac{n^2\mathcal B_V^3}{144},
+\qquad
+\mathcal I_n(V)\in\mathbb Z
+\Longleftrightarrow12\mid nD.
+}
+\]
+
+This is a functional of the actual normalized genus-three form. Its [explicit Fourier sum](../work/genus-three-arithmetic.md#finite-fourier-expression) only uses indices \(T\ge0\) with \(0\le T_{ii}\le n\). Sign-change orbits replace its factor \(n/2\) by \(2n\) in the orbit sum. No arbitrary integral lattice, infinite denominator estimate, or assumed VOA unitarity enters its definition.
+
+Full Fourier integrality would imply the stronger condition \(n\mathcal B_V^3/288\in\mathbb Z\), and this is false for an actual VOA. Gemünden–Keller's central-charge-72 example has \(\dim V_1=0\), \(\dim V_2=12\), and \(D=200\). It gives \(\mathcal B_V=-184\) and
+
+\[
+\operatorname{CT}\frac{C_V}{(\Delta_1\Delta_2\Delta_3)^3}
+=-\frac{778688}{3},
+\qquad
+\mathcal I_3(V)=-389344.
+\]
+
+Thus no integral genus-three form can have even the same total diagonal restriction as this VOA's form. This disproves universal coefficientwise integral descent; it does not contradict Lin–Pei. Conversely, the formal odd-\(n\) countermodels \(j^n+6\) that pass the integral genus-two test have no integral genus-three lift. The selected normalization is essential: requiring every Fourier coefficient to be integral would reject an actual VOA as well.
+
+The remaining assertion is integrality of \(\mathcal I_n(V)\) for every eligible \(V\). Its explicit evaluation and exact equivalence do not prove that assertion.
+
+## Comparison with the critical trace
 
 The inherited complete trace state \(\tau_n\in V_2\), characterized by
 
@@ -101,7 +147,33 @@ This is an exact reformulation, not a proof that the scalar is integral. It avoi
 
 There is a useful precise interface with genus two. If \(\mathcal T_2\in\mathbb Z\), then \(\mathcal T_3\in\tfrac12\mathbb Z\). It is nonintegral exactly when \(n\) is odd and \(v_2(D)=1\). Indeed \(v_2(n)+2v_2(D)\ge2\) leaves only that case with \(2v_2(n)+3v_2(D)<4\); the three-primary denominator is already removed. Thus the remaining obstruction is the parity of \(2\mathcal T_3\). In the formal genus-two countermodel \(D\equiv6\pmod{24}\), this scalar is a half-integer.
 
-Identifying the contraction with a selected genus-three sewing coefficient could expose the relevant identity, but would still require control of its arithmetic normalization. Neither its graph shape nor a complex sewing theorem supplies that control.
+The [complete triangle comparison](../work/triangle-sewing.md) gives an exact scalar identity with actual VOA states. Put
+
+\[
+S=\sum_{r=1}^n\sigma_1(r)\dim V_{n-r},\qquad
+\widetilde\tau_n=\tau_n-2S\omega=\frac{\mathcal B_V}{12}\omega.
+\]
+
+The identities \(\omega_1\omega=2\omega\) and \(B(\omega,\omega)=12n\) give
+
+\[
+\mathcal I_n(V)=\frac n2
+B\!\left(\widetilde\tau_n,(\widetilde\tau_n)_1\widetilde\tau_n\right),
+\qquad
+\mathcal T_3=\frac n2B(\tau_n,(\tau_n)_1\tau_n).
+\]
+
+These equalities compare complete scalars; they do not identify individual period coefficients with uncorrected sewing terms. Their difference retains the exact contact contribution
+
+\[
+\mathcal T_3-\mathcal I_n
+=n^2\left(\frac{SD^2}{2}-12DS^2+96S^3\right)
+\equiv\frac{n^2DS}{2}\pmod{\mathbb Z}.
+\]
+
+The difference need not be integral before further arithmetic is proved. It is integral under the weaker condition \(\mathcal T_2\in\mathbb Z\), so on that branch the geometric and critical-state scalars detect the same remaining parity. The complete cubic only uses OPE data in grades through \(\max(n,2)\) and the original grade-\(n\) coevaluations.
+
+The same note realizes \(S\) by finite Heisenberg mode traces and isolates \(n^2DS/2\) as a graded-swap contact. Removing that contact leaves the integer \(n^2[\binom D2S-12DS^2+96S^3]\). An explicit auxiliary Koszul Ward identity changes the presentation of \(S\), but does not make it vanish. Universal integrality of either complete cubic remains the unresolved assertion.
 
 ## Boundary of other general mechanisms
 
@@ -116,4 +188,4 @@ Identifying the contraction with a selected genus-three sewing coefficient could
 
 The useful unresolved question is arithmetic control of a complete scalar sewing contraction, retaining the actual OPE tensor and all descendant terms. A universal perfect critical seed, ordinary tensor stabilization, the bare swap correlator, and the standard shifted BRST denominator are no longer viable substitutes for that question under the stated premises.
 
-The next concrete geometric task is to determine whether integral genus-three factorization retains the missing odd-\(n\) dyadic bit, or whether the formal genus-two countermodel extends through that test as well. A positive modular result would still leave the separate task of deriving the required integrality from the VOA axioms. The [working status](../work/status.md) records the live work and source boundary. The goal remains active.
+The next concrete task is an arithmetic identity for the selected finite Fourier sum \(\mathcal I_n(V)\), or a complete comparison with an integral scalar obtained from actual VOA products. The stronger full genus-three integrality premise is disproved, just as the universal perfect critical order is disproved. The [working status](../work/status.md) records the live work and source boundary. The goal remains active.
