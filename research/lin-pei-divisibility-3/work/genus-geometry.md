@@ -4,6 +4,8 @@ The integral image of the genus-two Witt operator contains exactly the integers 
 
 The universal VOA proposition remains unresolved. The derivation below concerns arbitrary characters symbolically; it is not a scan of VOA families. The new argument has not received an independent proof review.
 
+**Seventh-batch update.** Universal Fourier integrality of the actual normalized genus-two vacuum form is now disproved by [the exact low-order period moment](genus-two-selected-integrality.md#full-genus-two-fourier-integrality-is-false). In the existing eligible permutation-orbifold construction, that moment is \(41712+48m+44640/m\), with denominators at two and three. The integral Witt-image theorem and its exact conditional lifting criterion below are unchanged. Integrality of the separate critical contraction \(\mathcal T_2=nD^2/12\) remains an unresolved, weaker question; it does not follow from the new counterexample or from an independently chosen integral form with the same elliptic boundary.
+
 ## Geometric input and its arithmetic boundary
 
 Let \(V\) satisfy the specified hypotheses, let \(c=24n\), and write
