@@ -1,6 +1,6 @@
 # Lin–Pei divisibility research result
 
-Updated 2026-10-28. **The specified universal proposition remains unresolved.** No counterexample satisfying all its VOA hypotheses has been constructed. Two research batches identify an actual finite genus-three Fourier moment whose integrality is exactly equivalent to the target, establish an exact genus-two criterion, and disprove two stronger proposed shortcuts using actual eligible VOAs. The new mathematical arguments are author derivations awaiting independent review.
+Updated 2026-10-28, after the third research batch. **The specified universal proposition remains unresolved.** No counterexample satisfying all its VOA hypotheses has been constructed. The principal new reduction realizes every eligible complex VOA's entire character by an eligible number-field VOA with a global conformal integral model. It makes the finite marked quadratic obstruction available without an extra model-existence hypothesis. The genus-three moment, a Jacobi refinement, and a selected cover jet give further exact arithmetic interfaces. The new mathematical arguments are author derivations awaiting independent review.
 
 ## Target and source boundary
 
@@ -20,6 +20,70 @@ D\equiv P_V(0)\pmod{24}.
 \]
 
 The exploration concentrates on general realizability constraints. The symbolic orbifold construction below is necessary to disprove a proposed intermediate theorem; it is not another divisibility survey.
+
+## Character-preserving arithmetic specialization
+
+The [arithmetic specialization theorem](../work/arithmetic-finite-presentation.md) proves that, for every target \(V\), there is a number field \(K\) and a VOA \(W_K\) such that \(W_K\otimes_K\mathbb C\) is strongly rational, holomorphic, and of CFT type, with
+
+\[
+c(W_K)=c(V),\qquad
+\dim_K(W_K)_m=\dim_{\mathbb C}V_m\quad(m\ge0).
+\]
+
+Thus the full Lin–Pei proposition is equivalent to its restriction to number-field-defined VOAs. This is an equivalence for characters, not a claim that the original isomorphism class descends.
+
+The proof uses finite singular OPE coefficients to construct a full model over a finite-type \(\mathbb Q\)-domain. Finitely many \(C_2\) and Zhu witnesses ensure finite \(C_2\)-quotient and \(A(\mathcal V)=R\), with \([\omega]=0\). Every characteristic-zero fiber is simple: a proper ideal's positive lowest grade would make \([\omega]\) act by a nonzero integer. Its normalized invariant form is then nondegenerate. Perfectness on each fiber makes every grade finite projective over the same ring, so specialization preserves every graded dimension. McRae's semisimple-Zhu rationality theorem supplies the remaining rationality hypothesis.
+
+This does not establish good reduction at two or three. The [arithmetic descent theorem](../work/arithmetic-descent.md) strengthens the earlier obstruction: the actual current-level family below forces a residual pairing radical of rank at least \(744\), critical discriminant valuation at least \(744d\), and
+
+\[
+\operatorname{ann}_R[\omega]\subseteq\pi^dR,
+\qquad d=e\bigl(v_p(m)-v_p(60)\bigr)>0.
+\]
+
+These bounds persist after ramification and are unbounded. Thus flat integral Zhu reduction and potentially simple reduction, under the stated divided-coordinate premise, cannot replace the selected scalar problem.
+
+## A global conformal integral model
+
+The [weight-scaling theorem](../work/conformal-dvr-seed.md) supplies a model over the full ring of integers \(\mathcal O_K\) of the arithmetic representative. It contains the original vacuum and conformal vector, is closed under every mode and all \(L_{\pm1}^{[a]}\), has finite projective grades, and has integral normalized invariant form.
+
+The construction chooses finitely many quasiprimary strong generators, keeps \(\omega\) unchanged, and scales each other generator of weight \(h\) by \(A^h\). A single integer \(A\) clears the finite singular OPE coefficients because every such product has a strictly positive scaling gain. Integral Hasse translation, mode commutator/iterate identities, and the quasiprimary Möbius conjugation formula extend closure to every grade. The necessary conformal scalar is \(c/2=12n\), already integral.
+
+No prime is inverted. Localizing at any prime above two or three gives precisely the conformal DVR seed used in the trace-discriminant construction. The pairing may be nonperfect, the reduction may be nonsimple, and the integral Zhu algebra may have the unavoidable torsion described above. The construction supplies the arithmetic source, not its desired cancellation.
+
+## An exact Jacobi refinement
+
+The [Jacobi specialization theorem](../work/jacobi-extraction.md) gives
+
+\[
+\boxed{
+\operatorname{ev}_{z=0}J^{!,\mathbb Z}_{0,m}
+=\left(j,\frac{12}{\gcd(12,m)}\right)\subseteq\mathbb Z[j].
+}
+\]
+
+Here the domain consists of weight-zero, index-\(m\), weakly holomorphic Jacobi forms with integral Fourier coefficients. Taking \(m=n\), the target is therefore equivalent to existence of an integral index-\(n\) Jacobi refinement of \(Z_V\). The refinement can retain its uncharged leading term \(q^{-n}\).
+
+Only a finite charged slice is needed for necessity. If \(\phi=\sum c(a,r)q^a\zeta^r\) specializes to \(Z_V\), then
+
+\[
+n\,\operatorname{CT}(E_2Z_V)=12\sum_{r>0}r^2c(0,r).
+\]
+
+Thus integrality of the nonzero-charge \(q^0\) coefficients suffices. An explicit rational refinement always exists with every negative power of \(q\) integral, but its two coefficients \(c(0,\pm1)\) retain the fraction \(nP_V(0)/12\). Negative-\(q\) integrality must not be confused with negative-discriminant integrality.
+
+The actual genus-three form also supplies a bounded Fourier–Jacobi principal-part sum for the selected moment. Requiring each coefficient in that sum to be integral is still too strong: the existing \(c=72\) example disproves it. The remaining opportunity is an actual VOA construction of the rank-one refinement, or a cancellation theorem for the original scaled sum.
+
+The [four-cycle construction](../work/twist-cubic-operation.md) preserves a useful dyadic test even though its scalar collision is nonlinear. For odd \(n\), its half-period scalar line has index \(15n\) and collision character \(Z_W\), where \(W\) is a specified two-cycle orbifold of \(V^{\otimes4}\). If \(a=P_V(0)\) and \(C=P_W(0)\), then
+
+\[
+C\equiv\frac{a^4+3a^2}{2}\pmod8,
+\qquad 4\mid C\Longleftrightarrow4\mid a.
+\]
+
+The [exact charged-coefficient formula](../work/jacobi-extraction.md#one-exact-charged-coefficient) identifies the remaining arithmetic source. The first relevant odd-charge return passes through the original \(V_2\) pairing; even when \(V_1=0\), its weight-four term contains the genuine Griess tensor \(B(c,a_1b)\), with the explicit factor \(1/128\) in the stated branch convention. These are actual return maps, not idempotents. The twist gap bounds the finite sum but does not make its terms integral.
+
+For the ternary part, the [symmetric three-twist construction](../work/jacobi-extraction.md#a-complementary-order-three-construction) gives a scalar complex Jacobi function of index \(8n\). Its electric collision is \(C_n aZ_V^3\), with a universal nonzero complex coordinate/anomaly factor \(C_n\). Controlled normalization and selected 3-integrality would imply \(3\mid na^4\), equivalently \(3\mid nD\). The arithmetic normalization of \(C_n\) and the genus-four polar coefficients remain unproved; complex rescaling does not establish either.
 
 ## A universal perfect critical order is impossible
 
@@ -121,6 +185,34 @@ Thus no integral genus-three form can have even the same total diagonal restrict
 
 The remaining assertion is integrality of \(\mathcal I_n(V)\) for every eligible \(V\). Its explicit evaluation and exact equivalence do not prove that assertion.
 
+## A selected cover source
+
+The [cover theorem](../work/cover-descent.md) recovers the triangle from fourth jets on two hyperelliptic branches, with the quadratic contact retained. Let \(A_3,A_4\) be those fixed-diagonal period jets and
+
+\[
+U(q)=\sum_{r\ge0}\sigma_1(2r+1)q^r\in\mathbb Z[[q]]^\times.
+\]
+
+The actual finite cover functional is
+
+\[
+\mathcal K_n(V)=\frac n8\operatorname{CT}
+\frac{q_3^{-1/2}U(q_3)^{-1}(A_3-A_4)}
+{(\Delta_1\Delta_2\Delta_3)^n}
+=-\frac{n^2\beta^2E}{144},
+\]
+
+where \(\beta=\mathcal B_V\), \(S=\sum_{r=1}^n\sigma_1(r)\dim V_{n-r}\), and
+
+\[
+S_{\mathrm{even}}=\sum_{r=1}^{\lfloor n/2\rfloor}\sigma_1(r)\dim V_{n-2r},
+\qquad E=D+24S-48S_{\mathrm{even}}\equiv D\pmod{24}.
+\]
+
+Its integrality is also equivalent to the full target. Eight transposition twists therefore supply enough geometric information, although double covers do not dominate genus-three moduli. The [operator comparison](../work/twist-cubic-operation.md) realizes \(E\) as a finite integer-spectrum odd-oscillator trace on the same auxiliary complex used for \(\beta\).
+
+The unresolved statement is the required factor of eight in this normalized branch difference. The Heisenberg determinant, fixed-period coordinate transport, descendant terms and original coevaluations remain. A complex cover correspondence or a factor in a period-map Jacobian does not establish the required divisibility.
+
 ## Comparison with the critical trace
 
 The inherited complete trace state \(\tau_n\in V_2\), characterized by
@@ -175,6 +267,26 @@ The difference need not be integral before further arithmetic is proved. It is i
 
 The same note realizes \(S\) by finite Heisenberg mode traces and isolates \(n^2DS/2\) as a graded-swap contact. Removing that contact leaves the integer \(n^2[\binom D2S-12DS^2+96S^3]\). An explicit auxiliary Koszul Ward identity changes the presentation of \(S\), but does not make it vanish. Universal integrality of either complete cubic remains the unresolved assertion.
 
+## A bounded marked discriminant class
+
+The global integral model just constructed supplies conformal DVR seeds for an arithmetic representative of every original character. The [complete discriminant trace map](../work/discriminant-trace.md) sends the original grade-\(n\) coevaluation class to \(t=[\tau_n]\) in the grade-two discriminant. Its exact annihilator is
+
+\[
+\operatorname{Ann}_R(t)=\{a\in R:aD/12\in R\}.
+\]
+
+Thus the image has bounded \(12\)-torsion even when the original Gram conductor is unbounded. The local target is \(nt=0\), not the stronger condition \(t=0\).
+
+The [quadratic construction](../work/discriminant-quadratic.md) makes grade two even by replacing an existing seed \(S\) with \((S\cap\operatorname{Vir}(\omega))+2S\). The resulting finite quadratic module has
+
+\[
+nq(t)=\frac{n^2D^2}{24}\pmod R,
+\qquad
+nq(t)=0\Longleftrightarrow nD/12\in R
+\]
+
+at each relevant prime. Under the weaker premise \(\mathcal T_2\in R\), this quadratic value is the fractional part of the full cubic \(\mathcal T_3\). The model-existence hypothesis has now been discharged after character-preserving arithmetic specialization. Neither nonsingularity nor ordinary isotropic gluing proves vanishing of the marked value. A holomorphic OPE relation or marked nullhomotopy is the missing input.
+
 ## Boundary of other general mechanisms
 
 | Mechanism | Established result | Remaining requirement |
@@ -184,8 +296,32 @@ The same note realizes \(S\) by finite Heisenberg mode traces and isolates \(n^2
 | [Tensor operation and indicator](../work/net-topology.md) | The defect satisfies \(\epsilon(V\otimes W)=a(W)\epsilon(V)+a(V)\epsilon(W)\). All higher tensor powers can lose precisely the odd-\(n\), \(D\equiv2\pmod4\) defect. | Lattice stabilization can erase the entire defect. Inserting both Casimir operators in a cyclic trace destroys the finite-order identity behind indicator integrality. |
 | [Nonunitary structure](../work/nonunitary-route.md) | Strong-CFT conformal-vector changes, scalar conjugation, and connected graded locally free deformations preserve the character. Every residue occurs among positive integral formal Virasoro spectra. | A full VOA product or arithmetic constraint is needed; Virasoro positivity does not provide VOA unitarity or divisibility. |
 
+## Holomorphicity and the remaining construction
+
+The [critical OPE countermodel](../work/cubic-ope-identity.md) shows why the full trace-state identity cannot be the only use of holomorphicity. The actual strongly rational affine VOA \(L_{63}(E_8)\) has \(c=168=24\cdot7\), satisfies \(\tau_7=(D_7/12)\omega\), and has
+
+\[
+D_7=14591329587200\equiv8\pmod{12}.
+\]
+
+Its selected cubic has denominator nine. It is nonholomorphic, so it does not refute the target; it rules out deducing the result from generic rationality, Jacobi identities and that trace-state identity alone.
+
+The [effective-central-charge theorem](../work/extension-effective-charge.md) restricts a broad counterexample mechanism. Every full conformal inclusion \(U\subset W\) of strongly rational complex VOAs satisfies
+
+\[
+h_{\min}(U)=h_{\min}(W).
+\]
+
+Thus \(-24h_{\min}\ge0\) is additive under tensor products and unchanged along such inclusions. A negative-minimum seed cannot reach a holomorphic CFT-type VOA through strongly rational tensor stabilization, rational coset pairing or a finite chain of these inclusions. The argument uses full one-point branching and the positive modular \(S\)-column, allowing dependent ordinary characters and degenerate minima. It does not prove unitarity or eliminate minimum-zero nonunitary seeds.
+
+Several other branches now locate narrower gaps. [Integral third jets](../work/selected-jet-descent.md) can still yield a half-integral selected moment. [Mode Morita identities](../work/mode-morita-trace.md) and [modular mode transitions](../work/modular-mode-transition.md) retain actual normalization or Gram costs. [Rank-one holomorphic sewing](../work/holomorphic-constraint.md) requires a common integral structure for both section and functional; separate lattice choices do not cancel denominators. [Boundary indices](../work/boundary-index.md) and the ordinary [all-genus coinvariant theory](../work/stable-sewing.md) forget the relevant graded dimensions.
+
+The [annulus construction](../work/annulus-index.md) gives a genuine determinant line and Fredholm determinant carrying the defect, but their required twelfth-root descent remains unproved. The [screening construction](../work/brst-screening-repair.md) and [finite BRST homotopy](../work/brst-shift-repair.md) repair the centered charge using actual operators; the new differential changes the physical index, so this is not yet a denominator construction for the original character.
+
+The [third-batch record](../work/batch-3.md) identifies all fourteen branches and their delegated work. These results refine possible proof and counterexample constructions; none is promoted to a resolution of the universal assertion.
+
 ## Research direction
 
 The useful unresolved question is arithmetic control of a complete scalar sewing contraction, retaining the actual OPE tensor and all descendant terms. A universal perfect critical seed, ordinary tensor stabilization, the bare swap correlator, and the standard shifted BRST denominator are no longer viable substitutes for that question under the stated premises.
 
-The next concrete task is an arithmetic identity for the selected finite Fourier sum \(\mathcal I_n(V)\), or a complete comparison with an integral scalar obtained from actual VOA products. The stronger full genus-three integrality premise is disproved, just as the universal perfect critical order is disproved. The [working status](../work/status.md) records the live work and source boundary. The goal remains active.
+The next concrete task is a holomorphic relation annihilating the bounded marked discriminant value, an actual integral Jacobi refinement, or an arithmetic identity for the selected Fourier or cover moment. Character-preserving specialization and the global integral model now supply the arithmetic source for every target character. Perfectness, simple reduction and full Fourier integrality remain unavailable shortcuts. The [working status](../work/status.md) records the live work and source boundary. The goal remains active.
