@@ -226,7 +226,7 @@ P_s\in R[j],\qquad \deg P_s\le n-2.
 
 Integrality follows from the triangular leading-term expansion of \(E_4j^r\) and the integral trace coefficients of (15). For \(n=1\), it is a weight-four cusp form and vanishes; the current-free critical grade is already zero.
 
-Modulo two, \(E_4\equiv1\) and \(j\equiv q^{-1}\). The physical-grade restriction (18) therefore proves
+Modulo two, \(E_4\equiv1\) and \(\theta j\equiv j\); the latter retains the higher odd powers of \(q\) in \(j\). The physical-grade restriction (18) gives \(\theta F_{b_4(s)}\equiv(n+1)F_{b_4(s)}\). Applying \(\theta\) to (21) therefore yields \(jP_s'(j)\equiv(n+1)P_s(j)\). Comparing polynomial coefficients, which is valid because substitution of the Laurent series \(j=q^{-1}+O(1)\) is injective on polynomials, proves
 
 \[
 \boxed{

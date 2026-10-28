@@ -1,6 +1,6 @@
 # Lin–Pei divisibility research result
 
-Updated 2026-10-28, after the fourth research batch. **The specified universal proposition remains unresolved.** No counterexample satisfying all its VOA hypotheses has been constructed. Every target character now has an arithmetic realization with a global integral model stable under the full formal-coordinate group. A genuine holomorphic Zhu primitive gives a finite recursion for the original trace source, while the Jacobi calculations reduce the remaining arithmetic to explicit complete traces and a critical parity. The required marked quadratic vanishing is still unproved. The new mathematical arguments are author derivations awaiting independent review.
+Updated 2026-10-28, after the fifth research batch. **The specified universal proposition remains unresolved.** No counterexample satisfying all its VOA hypotheses has been constructed. Every target character has an arithmetic realization with a global integral model stable under the full formal-coordinate group. An integral genus-one vacuum evaluator is now constructed on finite Tate jets, with its torsion kernel determined by holomorphicity. Extending it to the actual dual trace insertion remains the central gap; explicit geometric and cyclic calculations retain the target fraction in its contact terms. The new mathematical arguments are author derivations awaiting independent review.
 
 ## Target and source boundary
 
@@ -103,11 +103,15 @@ The [complete ternary source](../work/ternary-jacobi-source.md) retains all thre
 \]
 where \(S_3=\sum_{r=1}^{3n}\sigma_1(r)\dim(V^{\otimes3})_{3n-r}\). Its three-integrality is exactly the ternary target. The stress contact \(B(\omega_i,\widehat v_2)=8na/3\) remains on each sheet. Good-reduction cover charts and the new integral seed do not establish the required complete trace integrality.
 
+The [integral return construction](../work/ternary-integral-return.md) descends the complete crossed intertwiner through its algebraic cover Ward quotient, with the known nonzero vacuum coefficient fixing all charge components together. The case \(a=0\) already has zero selected scalar. It then preserves the complete bounded kernel in a finite graph-lattice determinant complex. Its selected scalar is \(-p'(0)/p(0)\), with integral \(p\) and the original nonunit constant determinant retained; the required condition is \(p'(0)\in p(0)R\). On the actual stress orbit, the sheet-to-character Fourier comparison has Smith factors \(1,\zeta_3-1,(\zeta_3-1)^2\). Its \(R/3R\) quotient retains exactly the separate-sheet contact. Paired residue transport removes the tangent factors, while this cyclic descent obstruction remains.
+
 For odd \(n\), the [complete dyadic collection](../work/dyadic-jacobi-source.md) identifies an actual involution-negative critical space in the endpoint \(B\), of dimension \(L_n=\frac12\dim B_{4n}\). Its weighted moment is \(5nL_n/2-30nS_H\), with \(S_H\) an explicit integer. Thus the residual assertion is evenness of \(L_n\). The literal collision state is
 \[
 \eta=\frac{5\omega_B-2\Omega_{\mathrm{adj}}-\Omega_{\mathrm{opp}}}{64},
 \]
 with the original current coevaluations retained. Under the stated genus-two integrality premise, the moment's half-class equals \(nq(t)\). Neither universal integrality of \(\eta\) nor a global order-four isometric square root is available; the latter is excluded using an actual VOA from the supplied research record.
+
+The [critical duality construction](../work/dyadic-critical-duality.md) supplies a genuine nonzero skew-adjoint zero mode of the odd-weight magnetic vacuum. It exchanges the two negative sectors. Their unequal critical dimensions force a nonzero radical, and an explicit primary subspace survives the entire Virasoro-descendant zero-mode family. The construction therefore supplies an actual alternating operation, but not a nondegenerate one proving the required parity.
 
 ## A universal perfect critical order is impossible
 
@@ -326,6 +330,10 @@ where \(\mathsf c_m\) is the original invariant-form coevaluation and each trans
 
 The weight-two observation gives a relation for \(\alpha n t_n\). Transport to a lower grade retains an explicit Ward commutator restoring the energy difference; it is not legitimate to drop that term or substitute a conformal-line formula at lower grades. The nonunit \(\alpha\) may have arbitrarily deep valuation, so this relation does not yet prove \(nt_n=0\).
 
+The [finite-window theorem](../work/marked-derived-saturation.md) now gives a necessary scope correction. Every rational VOA, including the actual nonholomorphic affine boundary above, admits a circle sum \(a_N\in O(V)\) with \(o(a_N)=L_0\) on every vacuum grade through an arbitrary finite \(N\). It therefore reproduces this entire finite coevaluation recursion and its Ward correction. The residual state \(\omega-a_N\), invisible in that window, retains the ordinary Zhu action on the other modules. A proof must keep the literal state equality \(\alpha\omega=\sum u_i\circ v_i\), or full other-module channel data, beyond the finite physical trace carrier.
+
+The [saturation calculation](../work/marked-trace-saturation.md) shows that varying literal primitives at a fixed seed changes the linear image only through their clearing ideal. Common seed shrinking cannot improve that ideal. A nonlinear cyclic cube does retain additional periods of actual state-relation cycles; their scope is tied to a fixed clearing and the original Bockstein. Deeper clearing can erase a secondary comparison class while leaving the primary mark unchanged, so such secondary vanishing alone is insufficient.
+
 The [finite nodal carrier](../work/integral-nodal-source.md) supplies the actual complex
 \[
 [S_n\otimes S_n\longrightarrow\operatorname{End}(S_n)]
@@ -335,12 +343,67 @@ with its complete OPE chain map, an explicit relative cycle realizing conductor 
 
 The [sphere construction](../work/holomorphic-vacuum-nullhomotopy.md) also gives a literal integral primitive \(dh_n=c_n-Dc_0\), with a coherent symmetric square and the correction \(h_n\otimes h_n\). Its marked evaluation has primary condition \(6\mid nD\) and secondary condition \(12\mid nD\); the construction does not force either condition. Integral vacuum projectivity holds in its torsion-free exact category, but the attempted marked self-extension is integral only when the target already holds.
 
+The [full fourfold correction](../work/dyadic-sphere-transgression.md) now gives four explicit cyclic chains ending in \(h_n^{\otimes4}\). The endpoint is already a boundary. The selected evaluator extends through three coherence equations, while the fourth retains exactly \(nq(t)\). The [collective elliptic kernel](../work/holomorphic-sphere-descent.md) has integral residue on the finite flat divisor \(\mu_4\), but the constant-\(C_4\) sign extension still carries \(R/2R\). The missing result is a compatible chiral collision evaluator, not ordinary homology vanishing.
+
 For \(V_1=0\), a further [integral primary operation](../work/marked-quadratic-relation.md) exists at two:
 \[
 b_4(s)=2\pi_4(s_{-1}s)\in S_4\cap\mathcal P_4,\qquad
 F_{b_4(s)}\equiv-(\theta+n)F_{s_1s}\pmod2.
 \]
 Its explicit descendant formula uses only odd denominators. The odd-\(n\) modular parity restriction still permits an \(E_4\) constant, so this operation does not annihilate the marked class.
+
+The [higher primary construction](../work/higher-primary-marked-relation.md) gives an integral weight-six primary for odd \(n\), a genuine restricted-square operator through weight eight, and a precise extension to the quasiprimary lattice when currents are present. Actual integral descendant operations carry the permitted \(E_4\) component to \(-E_6/3\) and \(E_4^2/3\). Those dyadic units preserve the residual freedom. These are additional state identities, not a vanishing theorem.
+
+## An elliptic residue source with two marks
+
+The [finite elliptic construction](../work/integral-elliptic-duality.md) uses the actual principal-part complex
+\[
+C_N(Q)=
+[Q\otimes H^0(E,\mathcal O_E(NP))
+\longrightarrow Q\otimes\operatorname{PP}_N].
+\]
+An integral contraction retains constants in degree zero and the simple-pole residue in degree one. Algebraic residue duality is perfect. Replacing the algebraic state dual by the physical invariant pairing leaves its genuine discriminant module in both cohomological degrees; cancellation of their ordinary Euler lengths does not cancel a marked element.
+
+After the coordinate-compatible refinement \(M=R\omega+12S_2\), two actual dual states define
+\[
+e=[\omega/12],\qquad t=[\tau_n]=De,\qquad
+\boxed{b(t,e)=\frac{nD}{12}\pmod R.}
+\]
+The same value is a concrete coordinate contact. At the multiplicative formal group, with invariant differential \(dz/(1+z)\), the generic-fiber logarithm gives
+\[
+U(\log(1+z))\tau_n
+=\tau_n+\frac{nD}{12}\mathbf1.
+\]
+The stress transformation itself is integral; extending the marked transformation remains the required assertion. The logarithm is not an integral formal coordinate at the relevant primes.
+
+The [energy-marked geometric index](../work/elliptic-automorphism-index.md) has determinant \(\lambda^{nD}\), with stabilizer characters \(\zeta_3^{nD}\) and \(i^{nD}\). Cylinder energy moves the mark into the retained vacuum contact and gives the same determinant. Its ordinary finite Lefschetz trace is integral for every \(D\); a source-compatible trivialization of the marked determinant is additional data.
+
+The [paired local residue calculation](../work/elliptic-local-duality.md) cancels the ramified attachment tangent factors exactly when both jet and residue-dual leg are transported. It does not repair the nonperfect physical pairing or identify constant cyclic-group descent with diagonalizable root-stack descent.
+
+The [integral Tate trace construction](../work/integral-chiral-evaluation.md) goes further for original seed insertions. It constructs the actual current quotient \(M_N\) on \(xy=q\) over \(A_N=R[q]/(q^{N+1})\), with complete opposite-mode node frames and Hasse residue relations. Put \(P(q)=\sum_m\dim V_m\,q^m\). The explicit evaluator
+\[
+\pi_N(a)=P(q)^{-1}\sum_{m=0}^{N}
+\operatorname{Tr}_{S_m}o(a)\,q^m
+\]
+annihilates the integral Ward relations and sends the vacuum to one. The canonical characteristic-zero comparison and holomorphic vacuum exhaustion then give
+\[
+\boxed{M_N=A_N[\mathbf1]\oplus\operatorname{tors}_R(M_N).}
+\]
+This retains all module channels until holomorphicity is used; it is stronger than a finite observation on vacuum grades. For the original dual trace state, however,
+\[
+\pi_N(\tau_n)=\frac D{12}\frac{qP'(q)}{P(q)}.
+\]
+The note constructs its actual finite fractional module of values from the original Gram matrix and mode traces. Extension to this dual insertion and to its logarithmic or quadratic contact remains unproved.
+
+The [marked determinant comparison](../work/marked-determinant-sewing.md) also constructs an actual coordinate subgroup in the global arithmetic discriminant:
+\[
+\mathbb Z/12\hookrightarrow F,\quad 1\mapsto[\omega/12],
+\qquad
+\chi_t(k[\omega/12])
+=\det U(\zeta_{12}^{\,k}z)|_{V_n}
+=\zeta_{12}^{\,knD}.
+\]
+Under integral \(\mathcal T_2\), its generator value equals the marked Gaussian phase. Triviality on this subgroup has exactly the target strength; trivializing the entire discriminant character would wrongly require \(12\mid D\).
 
 ## Boundary of other general mechanisms
 
@@ -377,12 +440,18 @@ The fourth batch adds actual Tate sources at [three](../work/ternary-tate-source
 
 The [ghost supersymmetry construction](../work/ghost-supersymmetric-index.md) now has a relative BRST deformation retract preserving each momentum and the required index \(D\). Its quartet preserves the original eta phase; the hidden \(N=2\) completion does not supply the needed weak Jacobi genus. The [physical bracket calculation](../work/screened-physical-bracket.md) proves that the original screened binary bracket fails Jacobi for even \(n\ge4\) with nonabelian \(V_1\). The [odd descendant map](../work/odd-screening-descendant.md) is now explicit on the full critical space, with its nonconstant eigenvalues and arithmetic normalization retained.
 
+The [fifth-batch ghost calculation](../work/relative-ghost-jacobi.md) constructs a meromorphic weight-zero, index-\(n\) theta connection normalized at the origin. For \(n\ge3\), its explicit nonzero poles at nontrivial \((n-1)\)-torsion points survive every nonzero finite picture combination. The actual support and Thom operations retain a pole or change the required quartet multiplicity. Separately, the [affine BRST determinant](../work/affine-brst-determinant.md) supplies a genuine finite BV model with the original relative index. Finite duality and the local quantum master equation leave the global vacuum normalization free; its infinite normalization retains \(\chi_\eta^{nD}\).
+
+The [completion-control theorem](../work/minimum-zero-completion-control.md) rules out another general counterexample mechanism. A tensor product of holomorphic factors totaling central charge \(24n\), with any factor of central charge \(8\) or \(16\bmod24\), has \(P(0)=0\). Every holomorphic extension of the three-copy permutation fixed points of such a factor also retains that zero. Actual mirror extensions can change the host character; the [branching calculation](../work/reverse-host-character-control.md) identifies the finite contraction that would need arithmetic control. No eligible counterexample results.
+
 The [third-batch record](../work/batch-3.md) identifies all fourteen branches and their delegated work. These results refine possible proof and counterexample constructions; none is promoted to a resolution of the universal assertion.
 
 The [fourth-batch record](../work/batch-4.md) links the new constructions and the precise remaining premises. Provider-capacity failures were handled by preserving saved work and checking live child status; they are not mathematical obstructions or evidence of completion.
+
+The [fifth-batch record](../work/batch-5.md) links the elliptic evaluation, marked transport, cyclic correction and independent completion work, including the exact scope of each new obstruction.
 
 ## Research direction
 
 The useful unresolved question is arithmetic control of a complete scalar sewing contraction, retaining the actual OPE tensor and all descendant terms. A universal perfect critical seed, ordinary tensor stabilization, the bare swap correlator, and the standard shifted BRST denominator are no longer viable substitutes for that question under the stated premises.
 
-The next concrete task is a compatible marked quadratic evaluation of the finite holomorphic trace relation, including its nonunit clearing factor and Ward correction, or an integrality argument for the normalized complete Jacobi traces. Character-preserving specialization and full coordinate-compatible integral models now supply the local arithmetic source for every target character. The missing step is global holomorphic cancellation, not existence of a local model. Perfectness, simple reduction and full Fourier integrality remain unavailable shortcuts. The [working status](../work/status.md) records the live work and source boundary. The goal remains active.
+The next concrete task is to extend the constructed integral elliptic vacuum evaluator across the actual dual trace insertion and its logarithmic or cyclic contact. A wild chiral collision map, a normalized determinant-jet saturation theorem, or a full-state relation controlling the nonlinear cycle periods could supply that extension. The source must retain holomorphicity beyond finite vacuum-grade observations, together with the original pairing and vacuum shift. Perfectness, simple reduction and full Fourier integrality remain unavailable shortcuts. The [working status](../work/status.md) records the live work and source boundary. The goal remains active.
