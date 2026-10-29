@@ -1,0 +1,321 @@
+{
+  "precision": {
+    "modulus": 8,
+    "b_degree_max": 4,
+    "normal_degree": 2,
+    "point_degree_max": 5,
+    "source_chart": "a=0 only; full moved target retained"
+  },
+  "effective_b_displacement_s2": [
+    {
+      "s": 0,
+      "b": 0,
+      "q": 0,
+      "zeta": 0,
+      "coefficient": 3
+    },
+    {
+      "s": 0,
+      "b": 3,
+      "q": 0,
+      "zeta": 0,
+      "coefficient": 7
+    }
+  ],
+  "raw_opposite_s1": [
+    {
+      "s": 0,
+      "b": 0,
+      "q": 0,
+      "zeta": 0,
+      "coefficient": 7
+    },
+    {
+      "s": 0,
+      "b": 0,
+      "q": 0,
+      "zeta": 1,
+      "coefficient": 6
+    },
+    {
+      "s": 0,
+      "b": 0,
+      "q": 3,
+      "zeta": 0,
+      "coefficient": 6
+    },
+    {
+      "s": 0,
+      "b": 0,
+      "q": 3,
+      "zeta": 1,
+      "coefficient": 4
+    },
+    {
+      "s": 0,
+      "b": 1,
+      "q": 1,
+      "zeta": 0,
+      "coefficient": 7
+    },
+    {
+      "s": 0,
+      "b": 1,
+      "q": 1,
+      "zeta": 1,
+      "coefficient": 6
+    },
+    {
+      "s": 0,
+      "b": 1,
+      "q": 4,
+      "zeta": 0,
+      "coefficient": 6
+    },
+    {
+      "s": 0,
+      "b": 1,
+      "q": 4,
+      "zeta": 1,
+      "coefficient": 4
+    },
+    {
+      "s": 0,
+      "b": 2,
+      "q": 5,
+      "zeta": 0,
+      "coefficient": 6
+    },
+    {
+      "s": 0,
+      "b": 2,
+      "q": 5,
+      "zeta": 1,
+      "coefficient": 4
+    }
+  ],
+  "raw_opposite_s2": [
+    {
+      "s": 0,
+      "b": 0,
+      "q": -1,
+      "zeta": 0,
+      "coefficient": 1
+    },
+    {
+      "s": 0,
+      "b": 0,
+      "q": 2,
+      "zeta": 0,
+      "coefficient": 4
+    },
+    {
+      "s": 0,
+      "b": 0,
+      "q": 5,
+      "zeta": 0,
+      "coefficient": 7
+    },
+    {
+      "s": 0,
+      "b": 1,
+      "q": 3,
+      "zeta": 0,
+      "coefficient": 2
+    },
+    {
+      "s": 0,
+      "b": 2,
+      "q": 1,
+      "zeta": 0,
+      "coefficient": 6
+    },
+    {
+      "s": 0,
+      "b": 2,
+      "q": 4,
+      "zeta": 0,
+      "coefficient": 6
+    },
+    {
+      "s": 0,
+      "b": 3,
+      "q": 5,
+      "zeta": 0,
+      "coefficient": 2
+    }
+  ],
+  "physical_opposite_s1": [
+    {
+      "s": 0,
+      "b": 0,
+      "q": 0,
+      "zeta": 0,
+      "coefficient": 7
+    },
+    {
+      "s": 0,
+      "b": 0,
+      "q": 0,
+      "zeta": 1,
+      "coefficient": 6
+    },
+    {
+      "s": 0,
+      "b": 0,
+      "q": 3,
+      "zeta": 0,
+      "coefficient": 2
+    },
+    {
+      "s": 0,
+      "b": 0,
+      "q": 3,
+      "zeta": 1,
+      "coefficient": 4
+    },
+    {
+      "s": 0,
+      "b": 1,
+      "q": 1,
+      "zeta": 0,
+      "coefficient": 1
+    },
+    {
+      "s": 0,
+      "b": 1,
+      "q": 1,
+      "zeta": 1,
+      "coefficient": 2
+    },
+    {
+      "s": 0,
+      "b": 1,
+      "q": 4,
+      "zeta": 0,
+      "coefficient": 2
+    },
+    {
+      "s": 0,
+      "b": 1,
+      "q": 4,
+      "zeta": 1,
+      "coefficient": 4
+    },
+    {
+      "s": 0,
+      "b": 2,
+      "q": 5,
+      "zeta": 0,
+      "coefficient": 2
+    },
+    {
+      "s": 0,
+      "b": 2,
+      "q": 5,
+      "zeta": 1,
+      "coefficient": 4
+    }
+  ],
+  "physical_opposite_s2": [
+    {
+      "s": 0,
+      "b": 0,
+      "q": -1,
+      "zeta": 0,
+      "coefficient": 1
+    },
+    {
+      "s": 0,
+      "b": 0,
+      "q": 5,
+      "zeta": 0,
+      "coefficient": 7
+    },
+    {
+      "s": 0,
+      "b": 1,
+      "q": 3,
+      "zeta": 0,
+      "coefficient": 2
+    },
+    {
+      "s": 0,
+      "b": 2,
+      "q": 1,
+      "zeta": 0,
+      "coefficient": 6
+    },
+    {
+      "s": 0,
+      "b": 2,
+      "q": 4,
+      "zeta": 0,
+      "coefficient": 2
+    },
+    {
+      "s": 0,
+      "b": 3,
+      "q": 5,
+      "zeta": 0,
+      "coefficient": 2
+    }
+  ],
+  "point_translation_s2": [
+    {
+      "s": 0,
+      "b": 1,
+      "q": 0,
+      "zeta": 0,
+      "coefficient": 7
+    }
+  ],
+  "right_normalization_unit": [
+    {
+      "s": 0,
+      "b": 0,
+      "q": 0,
+      "zeta": 0,
+      "coefficient": 1
+    },
+    {
+      "s": 1,
+      "b": 1,
+      "q": 0,
+      "zeta": 0,
+      "coefficient": 6
+    },
+    {
+      "s": 1,
+      "b": 1,
+      "q": 0,
+      "zeta": 1,
+      "coefficient": 4
+    },
+    {
+      "s": 2,
+      "b": 2,
+      "q": 0,
+      "zeta": 0,
+      "coefficient": 2
+    }
+  ],
+  "right_normalization_hodge_power_minus_12": [
+    {
+      "s": 0,
+      "b": 0,
+      "q": 0,
+      "zeta": 0,
+      "coefficient": 1
+    }
+  ],
+  "remaining_positive_s2": {},
+  "checks": {
+    "input_coefficients_have_full_modulus_eight": true,
+    "target_node_identity_through_point_degree_five": true,
+    "physical_first_row_is_actual_translation": true,
+    "effective_parameter_has_no_first_normal_term": true,
+    "remaining_positive_germ_vanishes_through_point_degree_five": true,
+    "right_hodge_factor_is_one_modulo_eight": true
+  }
+}
