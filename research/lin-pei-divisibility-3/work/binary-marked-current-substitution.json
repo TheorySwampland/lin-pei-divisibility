@@ -1,0 +1,271 @@
+{
+  "status": "Exact bounded universal Virasoro calculation; no current primitive or scalar vanishing inferred.",
+  "central_charge": "24*n",
+  "q": [
+    {
+      "word": [
+        3
+      ],
+      "coefficient": "-135*b/4"
+    },
+    {
+      "word": [
+        2,
+        2
+      ],
+      "coefficient": "81/4"
+    },
+    {
+      "word": [
+        2
+      ],
+      "coefficient": "F/12"
+    },
+    {
+      "word": [],
+      "coefficient": "G"
+    }
+  ],
+  "D_q": [
+    {
+      "word": [
+        5
+      ],
+      "coefficient": "81/4"
+    },
+    {
+      "word": [
+        4
+      ],
+      "coefficient": "-135*b/2"
+    },
+    {
+      "word": [
+        3,
+        2
+      ],
+      "coefficient": "81/2"
+    },
+    {
+      "word": [
+        3
+      ],
+      "coefficient": "(F + 1215*b**2)/12"
+    },
+    {
+      "word": [
+        2,
+        2
+      ],
+      "coefficient": "-81*b"
+    },
+    {
+      "word": [
+        2
+      ],
+      "coefficient": "-(F*b + 5832*n + 1944)/6"
+    },
+    {
+      "word": [],
+      "coefficient": "2*n*(-F + 162*b**2)"
+    }
+  ],
+  "H_q": [
+    {
+      "word": [
+        6
+      ],
+      "coefficient": "81/2"
+    },
+    {
+      "word": [
+        5
+      ],
+      "coefficient": "-729*b/4"
+    },
+    {
+      "word": [
+        4,
+        2
+      ],
+      "coefficient": "81/2"
+    },
+    {
+      "word": [
+        4
+      ],
+      "coefficient": "(F + 2430*b**2)/12"
+    },
+    {
+      "word": [
+        3,
+        3
+      ],
+      "coefficient": "81/4"
+    },
+    {
+      "word": [
+        3,
+        2
+      ],
+      "coefficient": "-162*b"
+    },
+    {
+      "word": [
+        3
+      ],
+      "coefficient": "-(2*F*b + 1215*b**3 + 11664*n + 6075)/12"
+    },
+    {
+      "word": [
+        2,
+        2
+      ],
+      "coefficient": "243*b**2/2"
+    },
+    {
+      "word": [
+        2
+      ],
+      "coefficient": "b*(F*b + 5832*n + 6804)/12"
+    },
+    {
+      "word": [],
+      "coefficient": "3*n*(-F*b + 162*b**3 + 3888*n - 1620)"
+    }
+  ],
+  "Delta_nabla_q": [
+    {
+      "word": [
+        5
+      ],
+      "coefficient": "1215*b/2"
+    },
+    {
+      "word": [
+        4
+      ],
+      "coefficient": "-2025*b**2/2"
+    },
+    {
+      "word": [
+        3,
+        2
+      ],
+      "coefficient": "3645*b/4"
+    },
+    {
+      "word": [
+        3
+      ],
+      "coefficient": "-27*(180*b**6*n - 135*b**6 - 4860*b**3*n + 3439*b**3 + 5832)/(4*(b - 3)*(b**2 + 3*b + 9))"
+    },
+    {
+      "word": [
+        2,
+        2,
+        2
+      ],
+      "coefficient": "-729/4"
+    },
+    {
+      "word": [
+        2,
+        2
+      ],
+      "coefficient": "81*b**2*(36*b**3*n - 33*b**3 - 972*n + 893)/(4*(b - 3)*(b**2 + 3*b + 9))"
+    },
+    {
+      "word": [
+        2
+      ],
+      "coefficient": "-9*b*(216*b**6*n**2 - 180*b**6*n + 52*b**6 - 5832*b**3*n**2 + 3426*b**3*n - 902*b**3 + 39366*n - 13905)/(2*(b - 3)*(b**2 + 3*b + 9))"
+    },
+    {
+      "word": [],
+      "coefficient": "3*n*(144*b**9*n**2 + 36*b**9*n - 4*b**9 - 3888*b**6*n**2 - 3864*b**6*n + 326*b**6 + 78732*b**3*n + 459*b**3 - 177147)/((b - 3)*(b**2 + 3*b + 9))"
+    }
+  ],
+  "ordered_boundary_left_first": [
+    {
+      "word": [
+        3
+      ],
+      "coefficient": "-945*b**2/4"
+    },
+    {
+      "word": [
+        2,
+        2
+      ],
+      "coefficient": "162*b"
+    },
+    {
+      "word": [
+        2
+      ],
+      "coefficient": "-27*(24*b**6*n - 13*b**6 - 720*b**3*n + 329*b**3 + 1944*n + 648)/(2*(b - 3)*(b**2 + 3*b + 9))"
+    },
+    {
+      "word": [],
+      "coefficient": "6*b**2*n*(24*b**6*n - 2*b**6 - 864*b**3*n - 41*b**3 + 5832*n + 2655)/((b - 3)*(b**2 + 3*b + 9))"
+    }
+  ],
+  "ordered_boundary_left_second": [
+    {
+      "word": [
+        5
+      ],
+      "coefficient": "-2619*b/4"
+    },
+    {
+      "word": [
+        4
+      ],
+      "coefficient": "2565*b**2/2"
+    },
+    {
+      "word": [
+        3,
+        2
+      ],
+      "coefficient": "-2079*b/2"
+    },
+    {
+      "word": [
+        3
+      ],
+      "coefficient": "9*(576*b**6*n + 143*b**6 - 15552*b**3*n - 4714*b**3 + 24057)/(4*(b - 3)*(b**2 + 3*b + 9))"
+    },
+    {
+      "word": [
+        2,
+        2,
+        2
+      ],
+      "coefficient": "162"
+    },
+    {
+      "word": [
+        2,
+        2
+      ],
+      "coefficient": "-18*b**2*(33*b**3*n + 32*b**3 - 891*n - 862)/((b - 3)*(b**2 + 3*b + 9))"
+    },
+    {
+      "word": [
+        2
+      ],
+      "coefficient": "3*b*(960*b**6*n**2 + 736*b**6*n - 585*b**6 - 25920*b**3*n**2 - 59936*b**3*n + 9981*b**3 + 1084752*n + 158598)/(4*(b - 3)*(b**2 + 3*b + 9))"
+    },
+    {
+      "word": [],
+      "coefficient": "-3*n*(96*b**9*n**2 + 16*b**9*n - 2*b**9 - 2592*b**6*n**2 - 11000*b**6*n + 5353*b**6 + 297432*b**3*n - 124866*b**3 - 314928*n - 518319)/((b - 3)*(b**2 + 3*b + 9))"
+    }
+  ],
+  "checked": [
+    "D_q displayed formula",
+    "H_q displayed formula",
+    "ordered boundary-left second row"
+  ]
+}
