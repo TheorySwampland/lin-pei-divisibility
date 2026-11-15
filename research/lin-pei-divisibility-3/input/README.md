@@ -7,6 +7,7 @@
 | [Strongly rational unitary vertex operator algebras and conformal nets](openai/unitary-voa-conformal-nets/main.tex)，2026-09-25 | [openai/math](https://github.com/openai/math/tree/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/Strongly-rational-unitary-vertex-operator-algebras-and-conformal-nets-September-25-2026/build)，提交 `1581d4c` | 次级权威，可直接采用 |
 | 本仓库旧单元的成果入口：[lin-pei-divisibility-2](../../lin-pei-divisibility-2/output/result.md) | 本仓库，提交 `adaae4f` | 研究记录，按其标注的证据状态采用 |
 | research-atlas-cache 中接续旧单元的尝试的成果入口：[20261027-selected-source](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0001-lin-pei-divisibility/attempt/20261027-selected-source/output/result.md) | [ACACIA0047/research-atlas-cache](https://github.com/ACACIA0047/research-atlas-cache/tree/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0001-lin-pei-divisibility/attempt/20261027-selected-source)，提交 `3849a09` | 研究记录，按其标注的证据状态采用 |
+| [*Construction of holomorphic SCFTs with minimal index*](https://arxiv.org/abs/2610.33165v1) | [arXiv:2610.33165v1](https://arxiv.org/abs/2610.33165v1)，Du Pei，2026-10-23 | 参考；近期相关文献，不是本题的解答 |
 
 * 论文的结论在其原始假设、适用对象与量词下直接采用，不另设重证或独立审计任务；它假设 unitarity，而原题没有这项假设。
 * 论文优先读 LaTeX 中的定理、适用条件和证明方法，引用时记录具体版本及所用结论。
@@ -16,3 +17,4 @@
 * 旧单元与 research-atlas-cache 中的尝试的路线、待办与额外限制不构成本单元的要求。
 * 题面只把相对链接改为来源仓库同一提交的链接；论文源码原样复制，许可证见 [LICENSE](openai/LICENSE)。
 * research-atlas-cache 中的尝试晚于本单元在 Atlas Batch 8.4 中的运行，只引用各尝试的入口 `ATTEMPT.md`，其余材料按需读取。research-atlas-cache 为私有仓库，本机副本在 `$HOME/Project/Research/research-atlas-cache/problem/0001-lin-pei-divisibility/attempt/` 下，以提交 `f6d78d1` 为准。
+* 近期相关文献由选题会话于 2026-11-15 检索列入，只给链接，未在本单元保存源码；仅作参考，不必花大量资源复核其论证。
