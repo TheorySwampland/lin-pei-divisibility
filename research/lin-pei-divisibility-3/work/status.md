@@ -4,7 +4,7 @@ Updated 2026-10-28. The root [ENTRY.md](../ENTRY.md) was read in full on startin
 
 ## Baseline
 
-The worktree began at `a35f86e`, with the unit containing its entry and input only. The old unit at `adaae4f` and the research-cache continuation at `3849a09` are read-only research sources. The latter's ninth batch retains an unresolved complete-source normalization problem. Its proposed perfect critical seed is a sufficient condition, not a premise of the original problem.
+The worktree began at `a35f86e`, with the unit containing its entry and input only. The old unit at `adaae4f` and the research-atlas-cache continuation at `3849a09` are read-only research sources. The latter's ninth batch retains an unresolved complete-source normalization problem. Its proposed perfect critical seed is a sufficient condition, not a premise of the original problem.
 
 The supplied VOA–net theorem is adopted under its stated unitary hypotheses. There is no universal unitarity premise in the target, and no VOA-to-TMF assignment is assumed. Old quota, pause, workflow and route instructions were not transferred to this unit.
 

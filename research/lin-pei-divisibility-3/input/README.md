@@ -5,12 +5,12 @@
 | [Physics Atlas #1](01-lin-pei-divisibility.md) | [theoretical-physics-research-atlas](https://github.com/yuriever/theoretical-physics-research-atlas/blob/a5bb99673778f7c67bf9b8126ac7dc0559afe355/research/problems/01-lin-pei-divisibility.md)，提交 `a5bb996` | 最高权威 |
 | [Strongly rational unitary vertex operator algebras and conformal nets](openai/unitary-voa-conformal-nets/main.tex)，2026-09-25 | [openai/math](https://github.com/openai/math/tree/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/Strongly-rational-unitary-vertex-operator-algebras-and-conformal-nets-September-25-2026/build)，提交 `1581d4c` | 次级权威，可直接采用 |
 | 本仓库旧单元的成果入口：[lin-pei-divisibility-2](../../lin-pei-divisibility-2/output/result.md) | 本仓库，提交 `adaae4f` | 研究记录，按其标注的证据状态采用 |
-| research-cache 中接续旧单元的尝试的成果入口：[20261027-selected-source](https://github.com/ACACIA0047/research-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0001-lin-pei-divisibility/attempt/20261027-selected-source/output/result.md) | [ACACIA0047/research-cache](https://github.com/ACACIA0047/research-cache/tree/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0001-lin-pei-divisibility/attempt/20261027-selected-source)，提交 `3849a09` | 研究记录，按其标注的证据状态采用 |
+| research-atlas-cache 中接续旧单元的尝试的成果入口：[20261027-selected-source](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0001-lin-pei-divisibility/attempt/20261027-selected-source/output/result.md) | [ACACIA0047/research-atlas-cache](https://github.com/ACACIA0047/research-atlas-cache/tree/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0001-lin-pei-divisibility/attempt/20261027-selected-source)，提交 `3849a09` | 研究记录，按其标注的证据状态采用 |
 
 * 论文的结论在其原始假设、适用对象与量词下直接采用，不另设重证或独立审计任务；它假设 unitarity，而原题没有这项假设。
 * 论文优先读 LaTeX 中的定理、适用条件和证明方法，引用时记录具体版本及所用结论。
-* research-cache 中的尝试以旧单元提交 `adaae4f` 为起点；只引用其成果入口，其余材料按成果入口的链接需要时读取。research-cache 为私有仓库，本机副本为 `$HOME/Project/Research/research-cache/problem/0001-lin-pei-divisibility/attempt/20261027-selected-source/`，以提交 `3849a09` 为准。
+* research-atlas-cache 中的尝试以旧单元提交 `adaae4f` 为起点；只引用其成果入口，其余材料按成果入口的链接需要时读取。research-atlas-cache 为私有仓库，本机副本为 `$HOME/Project/Research/research-atlas-cache/problem/0001-lin-pei-divisibility/attempt/20261027-selected-source/`，以提交 `3849a09` 为准。
 * 旧单元第 46 批中断时留下的未整合笔记见其[交接说明](../../lin-pei-divisibility-2/work/handoff-20261027.md)；续研尝试从这些笔记接续。
 * 旧单元的输入，包括更早的 Lin–Pei 单元，见其 [input/README.md](../../lin-pei-divisibility-2/input/README.md)。
-* 旧单元与 research-cache 中的尝试的路线、待办与额外限制不构成本单元的要求。
+* 旧单元与 research-atlas-cache 中的尝试的路线、待办与额外限制不构成本单元的要求。
 * 题面只把相对链接改为来源仓库同一提交的链接；论文源码原样复制，许可证见 [LICENSE](openai/LICENSE)。

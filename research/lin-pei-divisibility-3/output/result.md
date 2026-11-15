@@ -12,7 +12,7 @@ For every strongly rational holomorphic complex VOA \(V\) of central charge \(24
 \boxed{12\mid nD,\qquad D=\dim_{\mathbb C}V_n.}
 \]
 
-No unitarity or VOA-to-TMF construction is assumed. The [source hierarchy](../input/README.md) is retained: the pinned problem fixes the target; the supplied September 25, 2026 VOA–net paper is adopted under its unitary hypotheses; the earlier unit and research-cache attempt are research records with their stated limitations. Their additional working restrictions do not govern this unit.
+No unitarity or VOA-to-TMF construction is assumed. The [source hierarchy](../input/README.md) is retained: the pinned problem fixes the target; the supplied September 25, 2026 VOA–net paper is adopted under its unitary hypotheses; the earlier unit and research-atlas-cache attempt are research records with their stated limitations. Their additional working restrictions do not govern this unit.
 
 The inherited character reduction is
 
