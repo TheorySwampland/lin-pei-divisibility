@@ -1,0 +1,1477 @@
+\documentclass[11pt,a4paper]{article}
+\PassOptionsToPackage{no-math}{fontspec}
+\usepackage{fontspec}
+\setmainfont{texgyrepagella}[Extension=.otf,UprightFont=*-regular,ItalicFont=*-italic,BoldFont=*-bold,BoldItalicFont=*-bolditalic]
+\setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,ItalicFont=*-italic,BoldFont=*-bold,BoldItalicFont=*-bolditalic,Scale=0.92]
+\usepackage{amsmath}
+\usepackage{amsthm}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{fact}[theorem]{Fact}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\usepackage{unicode-math}
+\setmathfont{texgyrepagella-math.otf}
+\usepackage[a4paper,hmargin=27mm,top=27mm,bottom=27mm,headheight=16pt,headsep=6mm]{geometry}
+\usepackage{booktabs,enumitem,fancyhdr,needspace,xcolor}
+\usepackage[unicode,bookmarksnumbered]{hyperref}
+\definecolor{ink}{HTML}{18374C}
+\definecolor{link}{HTML}{005B68}
+\hypersetup{colorlinks=true,linkcolor=link,citecolor=link,urlcolor=link,
+  pdftitle={Lin–Pei divisibility for holomorphic extensions of fixed-point-free lattice orbifolds},
+  pdfauthor={},pdfsubject={Vertex operator algebra, orbifold, lattice, character divisibility}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{ink}\nouppercase{\rightmark}}
+\fancyhead[R]{\footnotesize\sffamily\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\sectionmark}[1]{\markright{\thesection\quad #1}}
+\renewcommand{\subsectionmark}[1]{}
+\setlist{leftmargin=*,topsep=0.4em,itemsep=0.25em,parsep=0pt}
+\linespread{1.06}
+\setlength{\parindent}{1.2em}
+\setlength{\emergencystretch}{1.8em}
+\setlength{\jot}{5pt}
+\clubpenalty=7000
+\widowpenalty=7000
+\displaywidowpenalty=5000
+\raggedbottom
+\allowdisplaybreaks[2]
+\numberwithin{equation}{section}
+
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\OO}{\mathcal{O}}
+\newcommand{\Cat}{\mathcal{C}}
+\newcommand{\Dbl}{\mathcal{Z}}
+\newcommand{\vac}{\mathbf{1}}
+\newcommand{\ee}{\mathrm{e}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\half}{\tfrac{1}{2}}
+\newcommand{\QG}{Q_{\mathrm{geom}}}
+\newcommand{\ZZ}{\Z_{(p)}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\DeclareMathOperator{\CT}{CT}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\Irr}{Irr}
+\DeclareMathOperator{\ch}{ch}
+\DeclareMathOperator{\Aut}{Aut}
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\Rep}{Rep}
+\DeclareMathOperator{\Fun}{Fun}
+\DeclareMathOperator{\VectGr}{Vec}
+\DeclareMathOperator{\FPdim}{FPdim}
+\DeclareMathOperator{\SL}{SL}
+\DeclareMathOperator{\im}{im}
+\DeclareMathOperator{\re}{Re}
+\DeclareMathOperator{\tr}{tr}
+
+\begin{document}
+\thispagestyle{plain}
+
+\begin{center}
+  {\LARGE\bfseries\color{ink} Lin--Pei divisibility for holomorphic extensions\\[0.18em]
+  of fixed-point-free lattice orbifolds\par}
+\end{center}
+
+\begin{quotation}
+\small
+\noindent\textbf{Abstract.}
+Let a finite group act on a positive definite even unimodular lattice of rank $24n$ so that every nonidentity element fixes only zero.
+For any group lift to the lattice vertex operator algebra, every strongly rational holomorphic conformal extension $X$ of the fixed algebra satisfies $12\mid n\dim X_n$.
+The proof uses strong rationality of the fixed algebra.
+For solvable groups this follows from Carnahan--Miyamoto.
+The assertion for all finite groups uses a recent preprint of Riesen.
+A congruence at each of the primes two and three removes commuting pairs with nontrivial prime-to-$p$ part even when $p$ divides the group order.
+A quaternion subgroup can still occur at two.
+The sign on the inversion-twisted ground space and a theta identity at the supersingular point $j=0$ settle complementary cases of this obstruction.
+\end{quotation}
+
+\section{The family and the coefficient}\label{sec:intro}
+
+For a vertex operator algebra (VOA) $X$ of central charge $24n$ over $\C$, write
+\begin{equation*}
+ Z_X(\tau)=\Tr_X q^{L_0-n}=\sum_{m\geq 0}(\dim X_m)q^{m-n},
+ \qquad q=\exp(2\pi\ii\tau),\qquad D(X)=[q^0]Z_X=\dim X_n.
+\end{equation*}
+Throughout, $n$ is a positive integer.
+A strongly rational VOA is simple, self-contragredient, rational, $C_2$-cofinite and of CFT type.
+Holomorphic means that the adjoint module is the only irreducible module up to isomorphism.
+In this class the divisibility asked for in Lin and Pei's Conjecture~1 \cite{LP} is
+\begin{equation}\label{eq:target}
+ \frac{24}{\gcd(24,2n)}\mid D(X)
+ \quad\Longleftrightarrow\quad 12\mid nD(X).
+\end{equation}
+This is the formulation of problem~1 in the \emph{Theoretical Physics Research Atlas}.
+Call $n$ the critical grade.
+Modular invariance and integral Fourier coefficients alone allow $j^n+1$, whose constant term is $1$ modulo $24$.
+A proof must use a further constraint on the characters that VOAs realize.
+
+\begin{theorem}\label{thm:main}
+Let $K$ be a positive definite even unimodular lattice of rank $24n$.
+Let $\Gamma\leq\Aut(V_K)$ be finite, preserve the Heisenberg space $\mathfrak{h}=K\otimes_{\Z}\C$ and satisfy
+\begin{equation}\label{eq:free}
+                 \mathfrak{h}^g=0\qquad(1\ne g\in\Gamma).
+\end{equation}
+Suppose $V_K^\Gamma$ is strongly rational.
+Then \eqref{eq:target} holds for every strongly rational holomorphic complex VOA $X$ containing $V_K^\Gamma$ with the same conformal vector.
+\end{theorem}
+
+For solvable $\Gamma$ the assumption on the fixed algebra follows from Carnahan--Miyamoto \cite[Corollary 5.25]{CM} and the equivalence of regularity with rationality and $C_2$-cofiniteness in CFT type \cite[Theorem 4.5]{ABD}.
+For arbitrary finite $\Gamma$ it follows on invoking Riesen \cite[Theorem 1.4]{Rie}.
+This last input is a preprint.
+It is used only for descent of strong rationality.
+It can be omitted whenever strong rationality of the fixed algebra is known separately.
+
+Condition \eqref{eq:free} applies to each nonidentity power of each element.
+The vanishing of the common fixed space, or of the fixed space of a generator alone, would not suffice.
+The lifts may act with phases on lattice states.
+There is no assumption of unitarity, of a lift to topological modular forms, or of triviality of the anomaly of $\Gamma$.
+Whether every strongly rational holomorphic VOA satisfies the divisibility remains a separate question.
+
+\subsection{Where the extra divisibility enters}
+
+Borcherds \cite[Theorem 12.1]{Bor} gives $24\mid D(V_K)$.
+Lin and Pei \cite[\S 3]{LP} discuss this case and checks on specific lattice orbifolds, including constructions of Gemünden and Keller \cite{GK}.
+Lin \cite{Lin} also treats families built from the Monster theory.
+The issue for a general extension is that averaging requires division by the group order and that twisted states can reach the critical grade.
+For example, primitive sixth roots as the full spectrum give twisted ground weight $5n/6$.
+
+Section~\ref{sec:system} extracts a subgroup $G\leq\Gamma$ from the extension and fixes one trivialization of the restricted anomaly.
+It gives compatible extensions $X_P$ for all $P\leq G$, with $X_G=X$ and $X_1=V_K$.
+Earlier unpublished work on this question already established subgroup extraction, trivialization of the restricted anomaly, coprime transfer and the rank-four projection at three.
+It also gave induction to groups with an abelian normal subgroup of prime-to-$p$ order and $p$-group quotient.
+The arguments needed here are included.
+
+The extra step in Section~\ref{sec:local} is to separate the $p$-parts of a commuting pair \emph{before} evaluating its contribution on a modular curve.
+The remaining labels have level prime to $p$.
+Their orbits at a supersingular elliptic curve yield congruences even when $p\mid |G|$.
+Section~\ref{sec:lattice} applies this to \eqref{eq:free}.
+At two, the last case is $Q_8$ with $n\equiv2\bmod 4$.
+For a free reduction of the lattice modulo two, Section~\ref{sec:sign} rules out the required extension by a sign.
+For a nonfree reduction, Sections~\ref{sec:model}--\ref{sec:block} supply an extra factor of two in the lattice character.
+Appendix~\ref{sec:induction} records the more general subgroup reduction obtained by retaining the exceptional orbits.
+
+\subsection{Two constants}
+
+Write $\CT=[q^0]$, $\ee(t)=\exp(2\pi\ii t)$, $\partial=q\,\dd/\dd q$ and use the normalized Eisenstein series $E_k$.
+Let $\Delta=\eta^{24}$ and $j=E_4^3/\Delta=q^{-1}+744+\cdots$.
+For every strongly rational holomorphic $X$ as above, Zhu modularity \cite{Zhu,EMS} gives $Z_X=P_X(j)$ with $P_X\in\Z[t]$.
+Indeed $T$ is trivial and the modular relations then force $S$ to be trivial.
+Subtracting successive leading powers of $j$ proves integrality.
+Two different moduli will enter the proof. In the stated normalization one has
+\begin{equation}\label{eq:ct}
+ D(X)\equiv P_X(0)\pmod{24},
+ \qquad \CT(E_2 Z_X)\equiv P_X(0)\pmod{720}.
+\end{equation}
+For $a>0$, $\partial j^a=-a j^a E_6/E_4$ gives $\CT(j^a E_6/E_4)=0$ in characteristic zero.
+Now $E_6/E_4\equiv 1\bmod 24$ and
+\begin{equation*}
+ E_2-\frac{E_6}{E_4}=3\frac{\partial E_4}{E_4}\in720q\Z[[q]].
+\end{equation*}
+This proves \eqref{eq:ct} and explains the formal character mentioned above.
+The second congruence will be needed before dividing by eight.
+
+\section{A compatible character for every subgroup}\label{sec:system}
+
+Put $V=V_K$ and $B=V^\Gamma$.
+A simple $V^P$-module is called \emph{electric} if it occurs in $V$.
+An extension is called \emph{transverse} if its electric part consists of one copy of $V^P$.
+
+\subsection{The fixed algebra and its modules}
+
+The lattice VOA $V$ is strongly rational and holomorphic \cite{FLM,Mo}.
+An automorphism preserving $\mathfrak{h}$ preserves its form and permutes the simultaneous momentum spaces of the Heisenberg zero modes.
+Their labels form $K$, so the induced map is an isometry of $K$.
+After composing with the inverse of a lattice lift, the automorphism fixes $\mathfrak{h}$ and acts by scalars on the one-dimensional momentum highest lines.
+The product of lattice fields makes these scalars a character in $\Hom(K,\C^\times)$.
+For $g\ne 1$, $1-g$ is invertible over $\Q$ by \eqref{eq:free}.
+It therefore induces a surjection on this character torus, as is seen by taking Smith normal form.
+Thus each such $g$ is conjugate by a torus element to a lift in the lattice extension group.
+Only elementwise conjugacy is used.
+
+\begin{fact}\label{fact:positive}
+Under the hypotheses of Theorem~\ref{thm:main}, every simple $B$-module other than $B$ has strictly positive lowest weight.
+\end{fact}
+\begin{proof}
+For $1\ne g\in\Gamma$ the unique irreducible $g$-twisted module $V(g)$ has positive lowest weight by Möller \cite[Proposition 4.2]{Mo} and the preceding conjugacy.
+For the source of the simple $B$-modules use Dong--Ren--Xu \cite[Theorem 3.3 and Remark 3.4]{DRX}.
+Their assumptions (V1)--(V3) hold since $V$ is simple of CFT type and $B$ is rational and $C_2$-cofinite of CFT type.
+Their remark requires self-duality of $B$, supplied here by strong rationality, and dispenses with (V4) in that theorem.
+Every simple $B$-module thus occurs in some $V(g)$, including $V(1)=V$.
+The only weight-zero line is the untwisted vacuum line, which generates $B$.
+Möller's Proposition~1.3, with its solvability hypothesis, is not needed for this argument.
+\end{proof}
+
+\subsection{The extension and its electric part}
+
+The following construction also works for a strongly rational holomorphic $V$ of charge $24n$ with a faithful finite action, provided $B$ is strongly rational and satisfies Fact~\ref{fact:positive}.
+All restrictions here are finite direct sums.
+Indeed the conformal vector is common, the weight spaces are finite dimensional, and the smaller rational algebra has only finitely many simple modules.
+
+\begin{lemma}\label{lem:family}
+There is a subgroup $G\leq\Gamma$ with a conformal embedding $V^G\hookrightarrow X$ over $B$.
+For every $P\leq G$ there is a transverse strongly rational holomorphic extension $X_P$ of $V^P$, with $X_G=X$ and $X_1=V$ up to the indicated identifications.
+No inclusions of the auxiliary extensions in $X$ are required.
+The ribbon equivalences
+\begin{equation*}
+          \Rep(V^P)\simeq\Dbl(\VectGr_P)
+\end{equation*}
+can be chosen so that $V$ corresponds to $\Fun(P)$ in identity degree and $X_P$ to $\C[P]$ graded by group elements with conjugation action.
+\end{lemma}
+
+\begin{proof}
+Let $\Cat=\Rep(B)$.
+By Dong--Ng--Ren \cite[\S\S 3--6, especially the proof of Theorem 6.1]{DNR}, the categorical dimensions are positive on nonzero objects and equal the Frobenius--Perron dimensions.
+Here regularity follows from \cite[Theorem 4.5]{ABD}, and Fact~\ref{fact:positive} supplies (V3) of \cite{DNR}.
+
+\emph{Extension correspondence.}
+Use Huang--Kirillov--Lepowsky \cite[Theorems 3.2 and 3.4]{HKL} and Creutzig--Kanade--McRae \cite[Proposition 3.50 and Theorem 3.65]{CKM}.
+A conformal extension as here gives a connected commutative algebra object $L$ with trivial twist.
+Connected means $\dim\Hom(\vac,L)=1$.
+Its modules as a VOA are the local modules of $L$ with their braided tensor structure.
+Maps preserving the algebra multiplication and unit preserve the reconstructed vertex operators and vacuum, by \cite[(3.13)]{HKL}.
+For a tower, forgetting the intermediate module action gives restriction.
+The multiplication over the smaller base is the multiplication over the intermediate algebra precomposed with the quotient to the relative tensor product, as in the proof of \cite[Proposition 3.50]{CKM}.
+
+For a simple extension, composition of the product with projection to the unit gives a nondegenerate pairing.
+Its radical is an ideal by associativity, and the pairing is nonzero on the unit.
+The algebra is therefore separable by \cite[Example 3.3(ii)]{DMNO}, using its nonzero dimension.
+Conversely, a connected separable commutative algebra with trivial twist has simple regular module, since that module is semisimple with endomorphism space $\Hom(\vac,L)$.
+The resulting simple VOA has CFT type by connectedness and positivity.
+McRae \cite[Theorem 1.2(1)]{McR} makes it strongly rational since its categorical dimension is nonzero.
+By \cite[Corollary 3.32]{DMNO} the local category has dimension
+\begin{equation*}
+             \frac{\FPdim(\Cat)}{\FPdim(L)^2}.
+\end{equation*}
+Thus holomorphic extensions correspond here to Lagrangian algebras with trivial twist, meaning that the displayed dimension is one.
+
+These facts also apply over $V^J$ for $J\leq\Gamma$.
+Indeed $V^J$ is a simple finite extension of $B$ of CFT type, so the same rationality theorem applies.
+Weights of its simple modules are nonnegative on restriction to $B$.
+A weight-zero vector forces a copy of $B$, hence a nonzero map from the regular $V^J$-module by free-module adjunction.
+Only the vacuum module can receive such a map.
+
+\emph{The marked center.}
+By \cite[Theorems 6.1--6.3 and 7.1]{DNR}, $\Cat$ is a minimal modular extension of its specified electric $\Rep(\Gamma)$ and is equivalent, with this marking, to a twisted center $\Dbl(\VectGr_\Gamma^\alpha)$.
+The algebra $V$ corresponds to $\Fun(\Gamma)$ with left translation.
+The same isomorphism in the proof of \cite[Theorem 6.3]{DNR} identifies every $V^J$ with the algebra $\Fun(\Gamma/J)$ of right $J$-invariant functions, including the inclusions between them.
+
+Here and below the center convention is that of Davydov--Simmons \cite[(4), (10) and Proposition 3.1]{DS}.
+The associator from $U\otimes(W\otimes Y)$ to $(U\otimes W)\otimes Y$ multiplies homogeneous tensors by $\alpha$.
+The braiding on $u_g\otimes w$ sends it to $(g\cdot w)\otimes u_g$.
+To pass from the left half-braidings of \cite[\S 3]{DNR} to this convention, one may apply the marked classification to $\Cat$ with reversed braiding $c_{Y,X}^{-1}$, still a minimal extension of the same symmetric subcategory.
+Reversing both braidings back takes the inverse half-braiding, sending the electric action of $g^{-1}$ to that of $g$.
+In this convention the normalized $3$-cocycle $\alpha$ represents the anomaly in $H^3(\Gamma,\C^\times)$.
+
+\emph{The subgroup selected by $X$.}
+Let $L$ now correspond to $X$.
+Davydov--Simmons \cite[Theorem 2.11, Corollary 2.21 and Remark 2.22]{DS} give, for a subgroup $G\leq\Gamma$ and a normalized $2$-cochain $\gamma$ on $G$,
+\begin{equation}\label{eq:extract}
+ L_1=\Fun(\Gamma/G),\qquad p_G L\simeq\C[G,\gamma],
+ \qquad \dd\gamma=\alpha|_G .
+\end{equation}
+Here $L_1$ is the identity-degree subalgebra, and $p_G$ is the indicator of the identity coset.
+For clarity, the algebra description can be checked directly.
+The pairing above pairs only inverse degrees, so its restriction to $L_1$ is nondegenerate.
+This is an ordinary commutative $\Gamma$-algebra with one-dimensional invariant space.
+The ordinary regular trace on it is a nonzero invariant functional, hence proportional to the unit projection.
+Its trace pairing is therefore nondegenerate.
+This excludes nilpotents and gives the function algebra of a transitive set $\Gamma/G$.
+
+The identity-degree algebra is central and associates ordinarily by normalization.
+If $0\ne u\in(p_G L)_g$, then $u=up_G=(g\cdot p_G)u$, hence $g\in G$.
+Distinct coset summands pair to zero, so the pairing on the fiber is nondegenerate.
+For $u$ as above take $v$ of inverse degree with $vu$ a nonzero multiple of $p_G$.
+Left multiplication by $u$ on the fiber is injective on every degree by twisted associativity.
+In particular each occupied degree has dimension one.
+The fiber dimension is $|\Gamma|/[\Gamma:G]=|G|$, since $\FPdim(L)=|\Gamma|$ and ordinary vector dimension computes $\FPdim$ in the center.
+All degrees of $G$ occur and their products are nonzero.
+Choosing a basis $u_g$ with $u_1=p_G$ gives $u_g u_h=\gamma(g,h)u_{gh}$ and
+\begin{equation*}
+ \gamma(h,k)\gamma(g,hk)
+       =\alpha(g,h,k)\gamma(g,h)\gamma(gh,k).
+\end{equation*}
+
+The subalgebra $L_1\hookrightarrow L$ now gives the required embedding of $V^G$ by the extension correspondence.
+Taking the fiber at $G$ on local $\Fun(\Gamma/G)$-modules is the braided equivalence to the $G$-center of \cite[Theorem 2.11]{DS}.
+It sends $V^P$ to $\Fun(G/P)$ for $P\leq G$, since the fiber of $\Gamma/P\to\Gamma/G$ there is $G/P$.
+Left and right module conventions agree here via the braiding by locality.
+
+Use the cochain from the multiplication of $X$ in \eqref{eq:extract}.
+The identity graded functor from $\VectGr_G^{\alpha|_G}$ to $\VectGr_G$ with tensor map $F(U)\otimes F(W)\to F(U\otimes W)$ given by $\gamma(g,h)^{-1}$ removes both the associator and the product coefficient.
+Its center equivalence leaves the electric marking unchanged.
+Braided commutativity now forces $g\cdot u_h=u_{ghg^{-1}}$.
+Thus $X$ gives the ordinary graded group algebra.
+An unrelated trivialization could leave a $2$-cocycle in its multiplication.
+No trivialization on $\Gamma$ was used.
+
+\emph{The remaining subgroups.}
+For $P\leq G$ take the fiber at $P$ for $\Fun(G/P)$ in this same untwisted model.
+It sends $V$ to $\Fun(P)$.
+In $\Dbl(\VectGr_P)$ the algebra $\C[P]$ with conjugation action is connected, braided commutative and of trivial twist.
+A bimodule section of its multiplication is
+\begin{equation*}
+          u_g\longmapsto\frac{1}{|P|}\sum_{a\in P}u_a\otimes u_{a^{-1}g}.
+\end{equation*}
+It preserves grading and conjugation.
+The algebra has dimension $|P|$ in a category of dimension $|P|^2$, and its identity degree is just one trivial representation.
+The extension correspondence gives the asserted transverse $X_P$.
+Finally, these braided equivalences preserve the ribbon structures.
+Both dimensions are the positive Frobenius--Perron dimensions, so the ratio of the twists, a tensor automorphism of the identity, acts by $1$ on each simple object by comparison of pivotal dimensions.
+\end{proof}
+
+\subsection{Restriction and the modular action}
+
+Write $M^P_{g,\rho}$ for the simple module with representative $g\in P$ and $\rho\in\Irr C_P(g)$.
+Labels related by simultaneous conjugation describe the same module.
+In the graded model the representation $\rho$ is the fiber at $g$.
+For $P\leq J\leq G$ and $g\in P$,
+\begin{equation}\label{eq:restriction}
+ M^P_{g,\rho}\big|_{V^J}
+ \simeq\bigoplus_{\pi\in\Irr C_J(g)}
+       [\pi|_{C_P(g)}:\rho]\, M^J_{g,\pi}.
+\end{equation}
+Indeed the inverse of taking the fiber at $P$ takes a $P$-graded object $U$ to the sum of fibers of $J\times_P U$ over $J/P$.
+At $xP$ the component $U_a$ has degree $xax^{-1}$.
+An equivariant graded map from the simple object for $(g,\pi)$ to this sum is determined by its projection at $P$.
+There it vanishes outside the $P$-class of $g$ and is determined at $g$ by a member of $\Hom_{C_P(g)}(\pi|_{C_P(g)},\rho)$.
+Conversely such a map extends along the $P$-class and by translation to the other fibers.
+Successive fibers for nested subgroups agree with taking the finest fiber directly.
+This proves \eqref{eq:restriction} without a normality assumption.
+
+For $gh=hg$ in $G$ put $\chi_\pi(h)=\Tr\pi(h)$ and
+\begin{equation}\label{eq:F}
+ F(g,h)=\sum_{\pi\in\Irr C_G(g)}\chi_\pi(h)\,\ch M^G_{g,\pi},
+ \qquad \ch M=\Tr_M q^{L_0-n}.
+\end{equation}
+Every coefficient for fixed $g$ is an ordinary character of $C_G(g)$.
+Restriction \eqref{eq:restriction} gives the identical function on replacing $G$ by any $P$ containing $g,h$.
+Projecting to the trivial centralizer representation in each degree of $\C[P]$ gives
+\begin{equation}\label{eq:average}
+ Z_{X_P}
+ =\sum_{[g]_P}\ch M^P_{g,\vac}
+ =\frac{1}{|P|}\sum_{\substack{g,h\in P\\gh=hg}} F(g,h).
+\end{equation}
+In particular $F(1,1)=Z_V$.
+This realizes a single commuting-pair formula of the kind used in \cite[\S 2]{GK} simultaneously for all these actual VOAs.
+
+\begin{lemma}\label{lem:modular}
+The functions \eqref{eq:F} are invariant under simultaneous conjugation and satisfy
+\begin{equation}\label{eq:covariance}
+ F(g,h)|S=F(h,g^{-1}),\qquad F(g,h)|T=F(g,gh),
+\end{equation}
+with weight-zero slash action for $S\tau=-1/\tau$ and $T\tau=\tau+1$.
+\end{lemma}
+
+\begin{proof}
+Conjugation merely transports the labels.
+The twist on a homogeneous component of degree $g$ acts by $g$.
+Thus for $Y=M^G_{g,\pi}$ one has $\pi(g)=\theta_Y I$, where $\theta_Y$ is its twist.
+Since $24\mid c$, this gives the $T$ formula.
+
+Use the matrices on the full space of one-point traces, with insertions from $V^G$, and the Verlinde formula \cite[Theorems 2.1--2.2]{EMS}.
+No linear independence of the specialized ordinary characters is required.
+For a simple object $Y$ the Verlinde theorem gives $S_{Y0}\ne0$, where $0$ denotes the unit object.
+It is positive, since it is the leading coefficient of $\ch Y(\ii t)$ after transformation as $t\downarrow0$, by the unique lowest vacuum.
+The ratios $S_{Y0}/S_{00}$ give the positive fusion dimensions and $S^2$ is duality, so $S_{00}=1/|G|$.
+Expanding $TSTST=S$ and using $S_{YU}S_{WU}=\sum_R N^R_{YW}S_{RU}S_{0U}$ gives
+\begin{equation}\label{eq:Smatrix}
+ S_{YW}
+ =\theta_Y\theta_W\sum_R N^R_{YW}\theta_R^{-1}S_{R0}
+ =\frac{1}{|G|}\Tr_{Y\otimes W}\bigl((c_{W,Y}c_{Y,W})^{-1}\bigr).
+\end{equation}
+Indeed the inner sum over $U$ is $(STS)_{R0}=\theta_R^{-1}S_{R0}$, and the second equality is balancing.
+In the graded model only commuting degrees $(a,b)$ contribute to this trace.
+On them the two factors act by $b^{-1}$ and $a^{-1}$, respectively.
+Summing over $a$ conjugate to $g$ gives
+\begin{equation*}
+ S_{YW}=\frac{1}{|C_G(g)|}\sum_{b\in C_G(g)}
+            \chi_\pi(b^{-1})\Tr_{W_b}(g^{-1}),
+\end{equation*}
+where $W_b$ is the degree-$b$ fiber in the center.
+Multiplying by $\chi_\pi(h)$ and summing over $\pi$, character column orthogonality gives precisely $\Tr_{W_h}(g^{-1})$.
+This is the coefficient of $\ch W$ in $F(h,g^{-1})$.
+\end{proof}
+
+\section{Eliminating mixed orders at two and three}\label{sec:local}
+
+Fix $p\in\{2,3\}$.
+A $p$-element has $p$-power order, possibly one.
+A $p'$-element has order prime to $p$.
+Write $\ZZ$ for the rationals with denominator prime to $p$ and $C_d$ for a cyclic group of order $d$.
+For each $p$-subgroup $P\leq G$ define
+\begin{equation}\label{eq:marks}
+ b_G(P)=1-\sum_{\substack{P<Q\leq G\\Q\ \text{a }p\text{-group}}} b_G(Q),
+ \qquad c_G(P)=\frac{b_G(P)}{[N_G(P):P]} .
+\end{equation}
+The recursion uses \emph{all} strict overgroups of $p$-power order.
+Only after this recursion is it appropriate to pass to conjugacy classes.
+
+\Needspace{16\baselineskip}
+\begin{theorem}\label{thm:local}
+With the functions and extensions of Section~\ref{sec:system}, $c_G(P)\in\ZZ$.
+For a row of the following table, let $A$ range over the nontrivial abelian $p'$-subgroups of $G$ generated by at most two elements.
+If no $N_G(A)/C_G(A)$ contains the indicated action on $A$, then
+\begin{equation}\label{eq:local}
+ D(X_G)\equiv\sum_{[P]_G}c_G(P)D(X_P)\pmod{\ell\ZZ},
+\end{equation}
+where $P$ runs through $G$-classes of $p$-subgroups, including $1$.
+Here $A$ is written additively.
+\begin{center}
+\normalfont
+\begin{tabular}{ccl}
+\toprule
+$p$ & $\ell$ & Action to exclude on the whole of $A$\\
+\midrule
+$3$ & $3$ & $\sigma$ with $1+\sigma+\sigma^2=0$\\
+$2$ & $4$ & $\sigma$ with $\sigma^2=-1$\\
+$2$ & $2$ & $Q_8$ with central involution $-1$ on $A\simeq C_d^2$, $d>1$ odd\\
+$2$ & $8$ & inversion\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{theorem}
+
+Only the first two rows will be needed for Theorem~\ref{thm:main}.
+In particular, the $p$-groups in \eqref{eq:local} need not be normal.
+When $p\nmid |G|$ the only subgroup on the right is $1$, and the strongest applicable row gives $|G|D(X_G)\equiv D(V)\bmod p^{v_p(24)}$.
+
+\subsection{Denominators}
+
+For any finite group $B'$ the same recursion gives
+\begin{equation}\label{eq:brown}
+                   [N_{B'}(P):P]_p\mid b_{B'}(P),\qquad a_p=p^{v_p(a)}.
+\end{equation}
+This is the subgroup-poset divisibility of Brown \cite{Brown} applied to a normalizer quotient.
+Here is the argument in the normalization needed below.
+Expanding \eqref{eq:marks} by chains expresses $b_{B'}(P)$ as one minus the Euler characteristic of the poset of $p$-subgroups strictly above $P$.
+On this poset $Q\mapsto N_Q(P)$ is order preserving, idempotent and pointwise at most the identity.
+The normalizer is strictly larger than $P$ by the normalizer property in a finite $p$-group.
+The map retracts onto the poset of nontrivial $p$-subgroups of $N_{B'}(P)/P$ and preserves Euler characteristic, since comparable order maps give homotopic maps of order complexes.
+
+Let $S_p$ be a Sylow $p$-subgroup of that quotient.
+For $1\ne T'\leq S_p$, the fixed poset under conjugation by $T'$ contracts by $R\leq RT'\geq T'$.
+A fixed chain is fixed term by term.
+Count chains, including the empty chain, with sign $(-1)^{\text{number of vertices}}$.
+The signed count fixed by $T'$ is zero.
+Descending subtraction over the subgroups of $S_p$ shows that the signed count with stabilizer exactly $T'$ is zero for each such $T'$.
+The remaining chains are in free orbits, proving \eqref{eq:brown}.
+
+For a complex representation $U$ of $B'$ with character $\chi$, the recursion consequently gives
+\begin{equation}\label{eq:projection}
+ \frac{1}{|B'|}\sum_{\substack{b\in B'\\b\ \text{a }p\text{-element}}}\chi(b)
+       =\sum_{[P]_{B'}}c_{B'}(P)\dim U^P\in\ZZ.
+\end{equation}
+Indeed, the sum of $b_{B'}(P)$ over $P$ containing a given $p$-element is one.
+Group the terms by conjugacy and project to invariants.
+Two commuting $p$-elements also generate a $p$-group, so the identical count gives
+\begin{equation}\label{eq:pure}
+ \frac{1}{|G|}\sum_{\substack{a,b\in G\ \text{of }p\text{-power order}\\ab=ba}}F(a,b)
+            =\sum_{[P]_G} c_G(P)Z_{X_P}.
+\end{equation}
+
+\subsection{The prime-to-\texorpdfstring{$p$}{p} labels}
+
+For an ordered commuting pair $(u,v)$ of $p'$-elements put $C=C_G(u,v)$ and define
+\begin{equation}\label{eq:mixed}
+ f_{u,v}=\frac{1}{|C|}
+ \sum_{\substack{a,b\in C\ \text{of }p\text{-power order}\\ab=ba}} F(ua,vb).
+\end{equation}
+Write $\lambda=[(u,v)]_G$ for its simultaneous conjugacy class and $f_\lambda=f_{u,v}$.
+Unique decomposition of a commuting pair into its $p'$- and $p$-parts gives
+\begin{equation}\label{eq:decompose}
+                Z_{X_G}=\sum_\lambda f_\lambda .
+\end{equation}
+In particular $f_{1,1}$ is \eqref{eq:pure}.
+The denominator in \eqref{eq:mixed} accounts for the size of the conjugacy class of the \emph{pair}.
+
+Choose $M\geq 3$ prime to $p$ and divisible by the orders of all $p'$-elements of $G$.
+Every coefficient of $f_{u,v}$ is in $\ZZ[\zeta_M]$ for a primitive $M$th root $\zeta_M$.
+First sum over $C$-classes of $a$, replacing the denominator by $|C_C(a)|$.
+For the coefficient representation in \eqref{eq:F} at $g=ua$, the element $v$ commutes with $C_C(a)$ and both lie in $C_G(g)$.
+On a $v$-eigenspace, evaluation at $vb$ is a root of unity times the character of $b$ on that space.
+Formula \eqref{eq:projection} applied to $C_C(a)$ proves the assertion.
+This argument keeps $p$-elements of every order.
+
+By \eqref{eq:covariance} and invertible changes of generators on the commuting $p$-parts,
+\begin{equation}\label{eq:matrix}
+ f_{u,v}\big| \begin{pmatrix}a&b\\ c&d\end{pmatrix}
+        = f_{u^a v^c,u^b v^d}.
+\end{equation}
+In particular the functions have full level $M$ and their expansions at all cusps have coefficients integral at $p$.
+The passage from \eqref{eq:average} to \eqref{eq:mixed} has removed the $p$-part of the level without discarding any terms.
+
+\subsection{Evaluation at good level}
+
+The full-level curve used below parametrizes elliptic curves with a basis of $M$-torsion and a prescribed primitive Weil pairing.
+The complex basis is the column $(\tau/M,1/M)^{\mathsf{t}}$.
+Multiplication by $c\tau+d$ identifies the curve at $\gamma\tau$ with the one at $\tau$, taking this basis to $\gamma$ times the original column for $\gamma=\left(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\right)$.
+Thus \eqref{eq:matrix} acts on the row of labels on the right.
+The same convention will be used for theta functions.
+
+Let $R=W(\overline{\F}_p)$ be the unramified complete discrete valuation ring with algebraically closed residue field $k$.
+Fix the embedding of the prime-to-$p$ roots of unity into $R$.
+The full-level moduli problem is represented by a smooth relative curve over $R$ for $M\geq3$ invertible in $R$ \cite[Chapters 3, 4 and 8--10]{KM}.
+Indeed, the bases form a finite étale cover of the elliptic curve stack, and the level removes stabilizers.
+The simultaneous negative of a basis represents the same moduli point by the isomorphism $[-1]$.
+
+\begin{lemma}\label{lem:integral}
+A weight-zero weakly holomorphic function of full level $M$, with expansions at every cusp in $\ZZ[\zeta_M]((q^{1/M}))$, is regular on the smooth full-level curve over $R$ away from the cusps.
+\end{lemma}
+
+\begin{proof}
+First descend the classical function to $\Q(\zeta_M)$.
+On the compactification in characteristic zero, bound the pole orders at the cusps by one integer.
+The corresponding space of sections is finite dimensional and defined over that field.
+Expansion at the chosen Tate cusp is injective on the component with fixed pairing.
+Finitely many coefficient functionals thus determine a section, giving descent by solving a linear system.
+Now take the monic polynomial whose roots are all translates by $\SL_2(\Z/M)$.
+Its coefficients are level-one weakly holomorphic functions with integral expansions at $p$.
+Removing successive leading powers of $j$ puts them in $R[j]$.
+Hence the original rational function is integral over each local ring off the cusps.
+Smoothness gives normality, which proves regularity.
+\end{proof}
+
+Use the following smooth lifts over $R$ with any lifted full-level basis, giving points $x_*$.
+The bases lift since $M$ is a unit.
+\begin{equation}\label{eq:lifts}
+ \begin{array}{ccll}
+ p & E_* & j(E_*) & U\subseteq\Aut(E_*\otimes k)\\
+ \hline
+ 3 & y^2=x^3-x & 1728 & C_3\\
+ 2 & y^2+y=x^3 & 0 & Q_8
+ \end{array}
+\end{equation}
+The reductions are supersingular.
+At three take $x\mapsto x+1$ with $y$ fixed.
+At two use the eight maps
+\begin{equation}\label{eq:geom}
+  (x,y)\longmapsto (x+a,y+a^2x+b),
+       \quad a\in\F_4,\quad b^2+b=a^3.
+\end{equation}
+For $a\ne0$ the square is $(x,y)\mapsto(x,y+1)$, the inverse map of the elliptic group.
+This gives the quaternion group.
+These automorphisms preserve the Weil pairing and act faithfully on the level, so their change-of-basis matrices form a subgroup of $\SL_2(\Z/M)$.
+Use this matrix group for the action on labels.
+Each of its elements takes $x_*$ to a point with the same reduction.
+
+\begin{lemma}\label{lem:orbit}
+For $R_\lambda$ the stabilizer in $U$ of a simultaneous conjugacy class of labels,
+\begin{equation}\label{eq:orbit}
+                  \sum_{\mu\in\lambda U} f_\mu(x_*)\in [U:R_\lambda]R .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+For an orbit of length $p$ all values agree modulo $pR$ by Lemma~\ref{lem:integral}.
+The remaining issue at two is the factor four.
+The center $\{\pm1\}$ acts trivially on the curve, so put $H=Q_8/\{\pm1\}\simeq C_2^2$.
+For any regular function $f$ near the common special point one has
+\begin{equation}\label{eq:taylor}
+                       \sum_{\gamma\in H} f(\gamma x_*)\in4R .
+\end{equation}
+Choose a parameter $t$ identifying the completed local ring with $R[[t]]$ and satisfying $t(x_*)=0$.
+Then $t(\gamma x_*)\in 2R$.
+The action on the one-dimensional special tangent space is trivial, since $k^\times$ has no nontrivial $2$-torsion.
+Writing the action as a power series shows that
+\begin{equation*}
+ H\longrightarrow(k,+),\qquad
+       \gamma\longmapsto t(\gamma x_*)/2\bmod 2R
+\end{equation*}
+is a homomorphism.
+Indeed, on composition the constant terms add modulo four, as the linear coefficients are one modulo two.
+The sum of the images of all four group elements is zero.
+In the expansion of $f$, the constant term therefore occurs four times, the linear terms sum to zero modulo four, and all higher terms are individually in $4R$.
+This proves \eqref{eq:taylor}.
+An orbit of length four has exactly the center as stabilizer, so its sum is \eqref{eq:taylor} for $f=f_\lambda$.
+One of length eight gives twice that sum.
+A singleton requires no assertion.
+\end{proof}
+
+\subsection{Which labels can survive}
+
+\begin{proof}[Proof of Theorem~\ref{thm:local}]
+By \eqref{eq:ct} and \eqref{eq:lifts}, evaluation at $x_*$ agrees with the constant coefficient modulo $p^{v_p(24)}$ for each $Z_{X_P}$.
+By \eqref{eq:pure} and \eqref{eq:decompose} it suffices to handle the nontrivial labels in \eqref{eq:mixed}.
+No congruence between evaluation and the constant term of an individual $f_\lambda$ is required.
+
+For $\lambda=[(u,v)]_G$ let $A=\langle u,v\rangle\ne1$.
+A stabilizing matrix acts on the quotient $(\Z/M)^2\twoheadrightarrow A$ given by $(u,v)$, since the transformed pair is conjugate to the original pair.
+In particular the kernel is stable, and the resulting automorphism of $A$ belongs to $N_G(A)/C_G(A)$.
+
+At three a nonidentity geometric element $\sigma$ satisfies $\sigma^2+\sigma+1=0$ on the elliptic curve.
+Indeed $(\sigma-1)(\sigma^2+\sigma+1)=0$ and a nonzero elliptic endomorphism is an isogeny.
+The relation descends to $A$, where it precludes any nonzero fixed point since $3$ is invertible.
+Excluding the first row forces orbits of length three.
+
+At two the center acts by inversion on $A$, nontrivially since $|A|$ is odd.
+An element of order four therefore induces an automorphism of order four squaring to inversion.
+Excluding that action leaves orbits of length at least four.
+Excluding inversion itself gives length eight.
+
+For the parity row, a singleton would give a faithful $Q_8$-action on $A$, since every nontrivial subgroup contains the center.
+The matrices $1,i,j,k$ of the geometric group span the entire two-by-two matrix algebra over $\Z/M$.
+In fact the last three have determinant one and square $-1$, hence trace zero by Cayley--Hamilton.
+Their Gram matrix together with $1$ under $(s,t)\mapsto\tr(st)$ is $\operatorname{diag}(2,-2,-2,-2)$, invertible since $M$ is odd.
+The kernel of the displayed quotient is then stable under all matrix units, hence equals $I\oplus I$ for one ideal $I$ of $\Z/M$.
+Consequently $A\simeq C_d^2$ for some odd $d>1$, precisely the excluded possibility.
+Lemma~\ref{lem:orbit} now supplies the required modulus in every row.
+Finally, $\Q\cap \ell R=\ell\ZZ$ for the chosen embedding.
+\end{proof}
+
+\section{Reduction on a lattice}\label{sec:lattice}
+
+Return to $V=V_K$ and the subgroup $G$ selected by $X$.
+The next restriction on element orders applies to $G$.
+The ambient group $\Gamma$ need not have trivial anomaly.
+
+\subsection{Cyclic subgroups and ground weights}
+
+Let $g\in G$ have order $N>1$ and put $P=\langle g\rangle$.
+Recall the cyclic labels $W_g(a,b)$ of van Ekeren--Möller--Scheithauer \cite[Theorems 5.13 and 5.16]{EMS}.
+The first coordinate gives the twisted module $V(g^a)$ and the second the eigenvalue $\ee(b/N)$ of the normalized action of $g$.
+For type $t=N^2\rho_g\bmod N$, with $\rho_g$ the lowest weight of $V(g)$, the weight modulo one is
+\begin{equation}\label{eq:type}
+                 \frac{ab}{N}+\frac{a^2t}{N^2}\pmod{1}
+\end{equation}
+using the representatives $0\leq a,t<N$.
+Projection onto the first coordinate is a homomorphism from the fusion group with kernel the electric axis.
+The support of $X_P$ in Lemma~\ref{lem:family} is a subgroup of order $N$, consisting of the invertible objects $(g^a,\vac)$ of the untwisted center.
+Transversality makes projection an isomorphism on this support.
+The occurrence of an integral-weight label $(1,b)$ forces $t=0$ by \eqref{eq:type}.
+For type zero the labels add componentwise, so the support is exactly $\{(a,0)\}$.
+This argument identifies the support without choosing a generator in the abstract center.
+
+By \eqref{eq:free} all eigenvalues of $g$ on $\mathfrak{h}$ are primitive $N$th roots, since a smaller order would make a nonidentity power fix a vector.
+The action is rational, so the multiplicity of each primitive root is $24n/\varphi(N)$.
+Only zero momentum contributes to an untwisted trace with $g$ inserted.
+For $N=p^e$ the oscillator product and its $S$-transform give
+\begin{align}
+ \Tr_V(gq^{L_0-n})
+   &=\left(\frac{\eta(p^{e-1}\tau)}{\eta(p^e\tau)}\right)^{24n/\varphi(N)},
+     \label{eq:eta}\\
+ \rho_g-n&=\frac{np}{N^2},\qquad t\equiv np\pmod{N} .
+     \label{eq:rho}
+\end{align}
+Indeed $\Phi_{p^e}(x)=(1-x^{p^e})/(1-x^{p^{e-1}})$ gives the first formula.
+By the cyclic $S$-matrix in \cite[Theorem 5.13(iv)]{EMS}, the Fourier transform of the electric row is the character of $V(g)$.
+The leading exponent is $(1/p^{e-1}-1/p^e)n/\varphi(N)$ by the eta transformation.
+For comparison, the same calculation for primitive sixth roots uses
+$\bigl(\eta(2\tau)\eta(3\tau)/(\eta(\tau)\eta(6\tau))\bigr)^{12n}$.
+The transformed leading exponent is $-n/6$, giving the weight $5n/6$ in Section~\ref{sec:intro}.
+
+Two consequences will be used separately.
+First, every $p$-element of $G$ has order dividing $p^{1+v_p(n)}$.
+Second, for every cyclic $p$-subgroup $P$ all nonidentity twisted sectors begin above the critical grade.
+The support description gives
+\begin{equation}\label{eq:critical}
+                    (X_P)_m=(V^P)_m\qquad (0\leq m\leq n).
+\end{equation}
+This equality is not being assumed for $X_G$.
+
+\subsection{The group conditions}
+
+Every abelian subgroup is cyclic.
+A common eigenvector gives a faithful one-dimensional character by \eqref{eq:free}.
+Any involution acts by $-1$ on $\mathfrak{h}$ and this representation is faithful.
+Hence an involution, if present, is unique and central.
+
+Suppose $3\nmid n$.
+A nontrivial $3$-subgroup has exponent three.
+A central element of order three and any element of this subgroup generate a cyclic group of exponent three.
+The subgroup therefore has order three.
+If conjugation on a nontrivial abelian $3'$-subgroup $A$ induced an automorphism of order three, taking the $3$-part of a representative in the normalizer would realize it by some $s$ of order three.
+For an $A$-eigenvector $x\ne0$, the vectors $x,sx,s^2x$ then belong to distinct eigenspaces because their characters are faithful.
+Their sum is a nonzero $s$-fixed vector, contradicting \eqref{eq:free}.
+This excludes the first row of Theorem~\ref{thm:local}.
+
+Suppose $4\nmid n$.
+The $2$-elements have order at most two if $n$ is odd, and at most four otherwise.
+All their squares are central, so no automorphism of order four can be induced by conjugation on an odd order subgroup.
+Indeed the $2$-part of a representative would induce the same automorphism.
+This verifies the exclusion in the second row.
+
+For completeness, if $n\equiv2\bmod4$ the only possibilities for a nontrivial $2$-subgroup $P$ are $C_2,C_4,Q_8$.
+Write $z$ for its unique involution.
+Then $P/\langle z\rangle$ has exponent at most two and is an $\F_2$-space.
+Squaring defines a quadratic form with values in $\langle z\rangle\simeq\F_2$, polarized by the commutator, since commutators are central.
+Every nonzero vector has value one.
+Three independent vectors $u,v,w$ are impossible because the polar form would pair $u$ to one with both $v$ and $w$ and to zero with $v+w$.
+In dimension two the lifts of a basis have squares and commutator all equal to $z$, giving $Q_8$.
+
+\subsection{The cyclic contributions}
+
+The trivial subgroup contributes $D(V)=\CT(\Theta_K/\Delta^n)$, divisible by $24$ by \cite[Theorem 12.1]{Bor}.
+Here $\Theta_K=\sum_{x\in K} q^{(x,x)/2}$.
+For the $2$-groups of orders two and four put
+\begin{equation*}
+ U_\pm(q)=\prod_{l\geq1}(1\pm q^l)^{-1}.
+\end{equation*}
+The relevant traces at grade $n$ for the involution and a fourth-order element are respectively
+\begin{equation}\label{eq:osc}
+ [q^n]U_+(q)^{24n},\qquad [q^n]U_+(q^2)^{12n}.
+\end{equation}
+Both are divisible by $24$.
+Indeed, for $A(q)\in1+q\Z[[q]]$ and $a>0$ integral,
+\begin{equation}\label{eq:derivative}
+       [q^n]A^{an}=a[q^n]\frac{\partial A}{A}A^{an}.
+\end{equation}
+In the second expression of \eqref{eq:osc} the substitution $q\mapsto q^2$ gives a further factor two in the derivative.
+Averaging in \eqref{eq:critical} gives $24/|P|\mid D(X_P)$.
+Order four can occur only for even $n$.
+
+For $P=\langle s\rangle$ of order three, a four-dimensional invariant space gives the missing factor of three without division by the group order.
+Set $\pi=1-s$ on $K$.
+Since $1+s+s^2=0$, one has $\pi^2=-3s$, so $\pi K\not\subset 3K$.
+Choose $x,y\in K$ with $(\pi x,y)$ a unit at three by unimodularity.
+Modulo three, $\pi^*=-\pi$ and $\pi^*\pi=0$.
+Thus the Gram matrix of $x,y,\pi x,\pi y$ has zero lower right block and invertible alternating cross block modulo three.
+Their rational span $S_0$ is $s$-stable of dimension four and the orthogonal projection $R_0$ onto it is integral over $\Z_{(3)}$.
+
+Let $\omega_0$ be the partial Heisenberg conformal vector of $S_0$.
+It is invariant because the subspace and its form are preserved.
+For example, for a basis $e_i$ of Gram matrix $B_0$ it equals
+\begin{equation*}
+           \omega_0=\half\sum_{i,j}(B_0^{-1})_{ij}
+                            e_i(-1)e_j(-1)\vac .
+\end{equation*}
+On momentum $v$ its zero mode has eigenvalues in $(R_0v,R_0v)/2+\Z_{\geq0}$ by the oscillator decomposition.
+These are integral at three, and the zero mode commutes with $s$.
+By \eqref{eq:critical} its trace on $(X_P)_n$ lies in $\Z_{(3)}$.
+On the other hand $\omega_0-\frac{4}{24n}\omega$ is primary of weight two, since the two complementary Heisenberg stress tensors commute and $\omega_0$ has central charge four.
+Its one-point function on $X_P$ has weight two at level one by Zhu modularity.
+Its constant coefficient vanishes by the residue theorem for the associated differential, whose only possible pole is at the cusp.
+Consequently
+\begin{equation*}
+            \Tr_{(X_P)_n} o(\omega_0)=\frac{4}{24}D(X_P).
+\end{equation*}
+This proves $3\mid D(X_P)$.
+Only the quadratic vector $\omega_0$ has to be fixed. The individual currents need not be fixed.
+
+\subsection{The last subgroup}
+
+\begin{lemma}\label{lem:Qtarget}
+Let $Q\simeq Q_8$ be a subgroup of the extracted group $G$ and suppose $n\equiv2\bmod4$.
+Then $D(X_Q)$ is even.
+\end{lemma}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main} assuming Lemma~\ref{lem:Qtarget}]
+For $3\nmid n$ all $3$-subgroups give $D(X_P)\equiv0\bmod3$, so \eqref{eq:local} gives $3\mid D(X_G)$.
+For odd $n$ all $2$-subgroups give multiples of four.
+For $n\equiv2\bmod4$ they give even values by the cyclic contribution and Lemma~\ref{lem:Qtarget}.
+Using \eqref{eq:local} modulo four therefore gives $4\mid nD(X_G)$ whenever $4\nmid n$.
+The omitted factors already divide $n$.
+As $X_G=X$, this proves \eqref{eq:target}.
+\end{proof}
+
+\section{The quaternion sign}\label{sec:sign}
+
+Write $Q=\{\pm1,\pm i,\pm j,\pm k\}$ with $ij=k$ and $z=-1$.
+Set
+\begin{equation*}
+     4r=24n,\qquad H=Q/\langle z\rangle,\qquad M=K/2K,\qquad s=\dim_{\F_2}M^H .
+\end{equation*}
+The involution $z$ acts on $K$ by negation, so $M$ is an $\F_2[H]$-module.
+In this section $n$ is even.
+The twisted ground weights from \eqref{eq:rho} are $3n/2$ for $z$ and $9n/8$ for the order-four elements.
+
+\subsection{A common summand fixes three signs}
+
+For each $\alpha=i,j,k$ let $P_\alpha=\langle\alpha\rangle$.
+Normalize the cyclic labels $W_\alpha(a,b)$ as in \eqref{eq:type}, with type zero.
+Identify all realizations of $V(z)$ by twisted module isomorphisms, unique up to a scalar.
+Let $\widetilde U_\alpha$ be the normalized action of $\alpha$ on all of $V(z)$ furnished by the cyclic theory, and let $U_\alpha$ be its restriction to the integral part $V(z)_{\Z}$.
+This restriction has eigenvalues $+1$ on $W_\alpha(2,0)$ and $-1$ on $W_\alpha(2,2)$, the two summands of $V(z)_{\Z}$.
+This specifies the sign of each lift to the twisted module separately.
+
+\begin{lemma}\label{lem:signnecessary}
+If $Q\leq G$, then $U_iU_jU_k=1$ on $V(z)_{\Z}$ and
+\begin{equation}\label{eq:Qcritical}
+                         D(X_Q)=\dim(V^Q)_n .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The center description supplies one and the same simple $V^Q$-module
+\begin{equation*}
+                              J=M^Q_{z,\vac}.
+\end{equation*}
+For $P=\langle z\rangle$, $M^P_{z,\vac}$ is the nonvacuum summand in the transverse support, namely $V(z)_{\Z}$.
+By \eqref{eq:restriction}, $J$ occurs in it with multiplicity one.
+For $P=P_\alpha$, $M^P_{z,\vac}$ is the unique order-two object of the transverse support.
+The support is the axis $\{(a,0)\}$ in the cyclic labels, so this object is $W_\alpha(2,0)$.
+Again \eqref{eq:restriction} puts $J$ in it.
+Multiplicity one in $V(z)_{\Z}$ makes these three copies the same subspace.
+Thus all three $U_\alpha$ fix that subspace pointwise.
+
+Their product acts on the simple $V^z$-module $V(z)_{\Z}$ as an intertwiner for the identity, since $ijk=z$ acts trivially on $V^z$.
+Schur's lemma and the common copy of $J$ force the product to be one.
+This is the compatibility condition that testing the cyclic types individually would miss.
+
+Finally, every nonelectric constituent $M^Q_{g,\vac}$ of $X_Q$ occurs by \eqref{eq:restriction} in $M^{\langle g\rangle}_{g,\vac}$.
+The latter belongs to a nonidentity twisted sector of the corresponding cyclic extension.
+Its weights exceed $n$ by \eqref{eq:rho}.
+The only remaining summand is $V^Q$, proving \eqref{eq:Qcritical}.
+\end{proof}
+
+\subsection{The trace on the ground space}
+
+Let $T_0=V(z)_{3n/2}$, contained in $V(z)_{\Z}$.
+Put $x(\tau)=(\eta(\tau)/\eta(2\tau))^{24}$.
+In the cyclic normalization write $F_\alpha(a,b)$ for the trace on $V(\alpha^a)$ with $\alpha^b$ inserted.
+The type-zero $S,T$ formulas in \cite[Theorem 5.13]{EMS} give
+\begin{equation}\label{eq:F21}
+ F_\alpha(2,1)
+ =F_\alpha(0,1)\big|\begin{pmatrix}1&0\\2&1\end{pmatrix}
+ =\frac{2^{6n}}{x(\tau+1/2)^{n/2}} .
+\end{equation}
+In fact $F_\alpha(0,1)=x(2\tau)^{n/2}$ by \eqref{eq:eta}.
+Use $2\tau/(2\tau+1)=1-1/(2\tau+1)$, the period one of $x$, and $x(-1/w)=2^{12}/x(w/2)$.
+The first term in \eqref{eq:F21} is $\epsilon 2^r q^{n/2}$, so
+\begin{equation}\label{eq:groundtrace}
+            \Tr_{T_0}U_\alpha=\epsilon 2^r,\qquad
+            \epsilon=(-1)^{n/2}.
+\end{equation}
+
+\begin{lemma}\label{lem:free}
+If $M$ is free over $\F_2[H]$ and $n\equiv 2\bmod4$, the given action of $Q$ cannot occur as a subgroup of $G$.
+\end{lemma}
+
+\begin{proof}
+By one torus conjugation make $z$ the standard lift of negation, carrying along the other operators.
+Let $q_M(v)=(v,v)/2\bmod2$ and $b_M$ be its nondegenerate polar form on $M$.
+In the standard construction of the inversion-twisted lattice module \cite{FLM,AD}, the finite group acting on $T_0$ supplies matrices $E_v$ for $v\in M$, with $E_0=1$ and
+\begin{equation}\label{eq:finite}
+ E_vE_w=\pm E_{v+w},\qquad E_v^2=(-1)^{q_M(v)},\qquad
+ E_vE_w=(-1)^{b_M(v,w)}E_wE_v .
+\end{equation}
+Indeed one divides the central extension of $K$ by the elements $a^{-1}z(a)$, with central sign acting by $-1$.
+The standard inversion lift sends $a$ over $v$ to $(-1)^{(v,v)/2}a^{-1}$.
+These give the square and commutator in \eqref{eq:finite}.
+A symplectic basis for $b_M$ gives $2r$ commuting pairs of anticommuting generators, each pair generating a two-by-two matrix algebra.
+Thus $\dim T_0=2^{2r}$ and the $E_v$ form a basis of $\End T_0$.
+Each $E_v$ for $v\ne0$ has trace zero by conjugation.
+
+The operator $\widetilde U_\alpha$ on $V(z)$ transports the twisted field of a lattice state over $v$ to that of its image under $\alpha$.
+On $T_0$ its leading matrix is proportional to $E_v$, by the twisted lattice field formula.
+Hence $U_\alpha E_v U_\alpha^{-1}=\pm E_{\alpha v}$, where the scalar is a sign by the square relation.
+This argument permits phases on the original lifts.
+
+Put $\mathcal{W}_\alpha=\ker(1+\alpha)$ on $M$.
+It equals $\im(1+\alpha)$ and has dimension $2r$.
+Indeed $(1+\alpha)^2=2\alpha$ on $K$ and $|\det(1+\alpha)|=2^{2r}$, with $2K\subseteq(1+\alpha)K$.
+Also $q_M((1+\alpha)v)=0$ since $(v,\alpha v)=0$ and $K$ is even.
+Thus $\mathcal{W}_\alpha$ is its own orthogonal complement for $b_M$.
+
+For $v\in \mathcal{W}_\alpha$ the conjugation sign must be positive, since otherwise $E_v$ conjugates $U_\alpha$ to $-U_\alpha$, contrary to \eqref{eq:groundtrace}.
+Commuting with these $E_v$ forces the matrix expansion of $U_\alpha$ to be supported on $\mathcal{W}_\alpha$.
+The coefficient of $E_0$ is its trace divided by $\dim T_0$.
+Comparing coefficients in $U_\alpha E_x=\pm E_{\alpha x}U_\alpha$ carries this coefficient up to sign to $(1+\alpha)x$.
+Therefore
+\begin{equation}\label{eq:expandU}
+ U_\alpha|_{T_0}=\epsilon 2^{-r}\sum_{v\in \mathcal{W}_\alpha} d_\alpha(v)E_v,
+ \qquad d_\alpha(0)=1,\qquad d_\alpha(v)\in\{1,-1\}.
+\end{equation}
+
+If $Q\leq G$, Lemma~\ref{lem:signnecessary} and the involution relations give $U_iU_k=U_j$.
+Since $\mathcal{W}_i\cap\mathcal{W}_k=M^H$ and $E_v^2=1$ on the intersection, taking the trace gives
+\begin{equation}\label{eq:sign}
+           \sum_{v\in M^H}d_i(v)d_k(v)=\epsilon 2^r .
+\end{equation}
+A free $\F_2[H]$-module of dimension $4r$ has fixed-space dimension $r$.
+The sum then has exactly $2^r$ terms, one of which, at zero, is positive.
+It cannot equal $-2^r$ when $n\equiv2\bmod4$.
+\end{proof}
+
+\subsection{The constant after projection}
+
+For a general $Q$-action as here, let $D_Q=\dim(V^Q)_n$ and write $Z_V=P_K(j)$.
+One has
+\begin{equation}\label{eq:48}
+                         8D_Q\equiv P_K(0)\pmod{48}.
+\end{equation}
+To see this, the nonzero momenta move freely, while the traces at zero momentum are given by the oscillator products.
+Consequently
+\begin{align*}
+ 8D_Q
+   &=[q^n]\left(U_-^{24n}+U_+^{24n}+6U_+(q^2)^{12n}\right)\\
+   &\quad+\CT\left((\Theta_K-1)\eta^{-24n}\right).
+\end{align*}
+The first line is zero modulo $48$.
+For the first two terms use \eqref{eq:derivative} and $U_-\equiv U_+\bmod2$ after factoring out $24$.
+The last term uses \eqref{eq:osc}.
+In the second line every coefficient of $\Theta_K-1$ is divisible by eight, so inserting $E_2\equiv1\bmod24$ changes the answer by a multiple of $192$.
+Since $\partial \eta^{-24n}=-n E_2\eta^{-24n}$, the constant of $E_2\eta^{-24n}$ vanishes.
+The second congruence of \eqref{eq:ct} proves \eqref{eq:48}.
+
+\begin{theorem}\label{thm:theta}
+Let a quaternion group $Q$ of order eight act by isometries of a positive definite even unimodular lattice $K$ of rank $24n$, with its central involution acting by $-1$.
+If $K/2K$ is not free over $\F_2[Q/\langle z\rangle]$, then $16\mid P_K(0)$.
+\end{theorem}
+
+This lattice assertion requires no lift to the VOA.
+
+\begin{proof}[Proof of Lemma~\ref{lem:Qtarget} assuming Theorem~\ref{thm:theta}]
+Lemma~\ref{lem:free} excludes a free reduction for the extracted subgroup.
+In the other case Theorem~\ref{thm:theta} and \eqref{eq:48} give $16\mid 8D_Q$.
+Now use \eqref{eq:Qcritical}.
+\end{proof}
+
+\section{An equivariant lattice at odd index}\label{sec:model}
+
+The next three sections prove Theorem~\ref{thm:theta}.
+Use the ordered coordinates $1,i,j,k$ in every quaternion copy, with $Q$ acting by left multiplication.
+In eight coordinates put $D_8=\{a\in\Z^8:\sum a_j\in2\Z\}$, $w=(1+i+j+k)/2$, and $w_0=(w,w)$.
+With $e_1$ the first coordinate vector set
+\begin{equation}\label{eq:blocks}
+ D_8^+=D_8\cup(w_0+D_8),\qquad
+ D_8^-=D_8\cup(w_0+e_1+D_8).
+\end{equation}
+Both lattices are $Q$-stable since each generator changes an even number of signs.
+Both are copies of $E_8$ on forgetting the action.
+The signs in \eqref{eq:blocks} refer to the specified coordinates.
+
+\begin{lemma}\label{lem:model}
+In $K\otimes\Q$ there is a $Q$-stable lattice $L$ isometric, with its action, to an orthogonal sum of blocks \eqref{eq:blocks}, such that $K\cap L$ has odd index in both lattices.
+If $M=K/2K$ is nonfree, at least one block has sign $+$.
+\end{lemma}
+
+\begin{proof}
+Let $\mathbb{D}=\Q\{1,i,j,k\}$ be the Hamilton quaternion algebra, with conjugation $x\mapsto\bar{x}$ and norm $N(x)=x\bar{x}$.
+Since $z$ acts by $-1$, $K\otimes\Q$ is a left $\mathbb{D}$-space of dimension $r$.
+For the lattice form $B$ put
+\begin{equation*}
+       h(x,y)=\sum_{u=1,i,j,k} B(x,uy)\,u .
+\end{equation*}
+The isometries give $h(cx,dy)=ch(x,y)\bar{d}$ and $h(y,x)=\overline{h(x,y)}$, with $\re h=B$.
+Over $\Q$ there is an orthonormal quaternion basis.
+Indeed, after orthogonalization every positive rational diagonal entry is a quaternion norm by the four-square theorem, so it can be scaled to one.
+
+\emph{Orders at two.}
+In $\mathbb{D}_2=\mathbb{D}\otimes\Q_2$ use the orders and ideal
+\begin{equation*}
+ \Lambda=\Z_2\{1,i,j,k\},\quad
+ \OO=\Lambda+\Z_2w,\quad
+ \mathfrak{p}=\{x\in\Lambda:\text{the coordinate sum is even}\},\quad \varpi=1+i.
+\end{equation*}
+The algebra is a division algebra.
+After scaling a nonzero quaternion to primitive integral coordinates, its norm is odd, $2$ modulo four, or $4$ modulo eight according as one or three, two, or four coordinates are odd.
+The relation $w^2=w-1$ and multiplication by the basis units give the order $\OO$.
+One has
+\begin{equation}\label{eq:orders}
+ \mathfrak{p}=\varpi\OO=\OO\varpi,\quad \mathfrak{p}^2=2\OO,\quad
+ \OO/\mathfrak{p}=\F_4,\quad\Lambda/\mathfrak{p}=\F_2,\quad
+ \Lambda^\vee=\Lambda,\quad\OO^\vee=\mathfrak{p} .
+\end{equation}
+Indeed the products with $\varpi$ lie in $\mathfrak{p}$ and have index $N(\varpi)^2=4$ in $\OO$.
+The polynomial of $w$ is irreducible modulo two, and $2\OO$ consists of integral coordinates of like parity.
+The duals for $\re(x\bar{y})$ follow by testing against $w$ in addition to the coordinate basis.
+The units of $\Lambda$ are its elements outside $\mathfrak{p}$.
+Elements of $\OO\setminus\Lambda$ have four odd numerators over two and odd norm, so $\OO^\times=\OO\setminus\mathfrak{p}$ as well.
+
+\emph{Splitting off a pair.}
+Write $M_2=K\otimes\Z_2$.
+It is a $\Lambda$-module and $h(M_2,M_2)\subseteq\Lambda$.
+If there are $x,y\in M_2$ with $c=h(x,y)\in\Lambda^\times$, take $S=\Lambda$ and $c_0=1$.
+Otherwise $h(M_2,M_2)\subseteq\mathfrak{p}$, whence $B(\OO M_2,M_2)\subseteq\Z_2$ and $\OO M_2=M_2$ by unimodularity.
+If $M_2\ne0$, some $c=h(x,y)$ then lies in $\mathfrak{p}\setminus 2\OO$.
+Otherwise $\varpi^{-1}M_2$ pairs integrally with $M_2$ and is contained in it, impossible since multiplication by $\varpi^{-1}$ has determinant of negative valuation.
+In this case take $S=\OO$ and $c_0=\varpi$.
+
+Write $h(x,x)=2u$ and $h(y,y)=2v$.
+For $\lambda\in\Lambda$ solve
+\begin{equation}\label{eq:hensel}
+                   u+\re(c\bar{\lambda})+vN(\lambda)=0.
+\end{equation}
+As a function of four binary coordinates, its left side modulo two is affine with coefficients $c_l+v$.
+The number of odd coordinates in $c$ is one, two or three, so some coefficient is nonzero.
+After solving modulo two, lift by Hensel's lemma in a coordinate with $c_l$ odd.
+Its derivative $c_l+2v\lambda_l$ is a unit.
+Thus $x'=x+\lambda y$ is isotropic and $c'=h(x',y)=c+2v\lambda$ is still in the same case.
+Choose $\bar{d}=(c')^{-1}c_0\in S^\times$.
+In the second case this uses $c'=\varpi t$ for $t\in\OO^\times$.
+Since $\re c_0=1$, the vector
+\begin{equation*}
+                  y'=dy-\half h(dy,dy)x'
+\end{equation*}
+is isotropic and $h(x',y')=c_0$.
+The summand $Sx'\oplus Sy'$ is unimodular for $B$, since $S c_0=S^\vee$ by \eqref{eq:orders}.
+It splits orthogonally.
+Its complement is again stable under $S$ since conjugation preserves $S$.
+Induction yields $a/2$ pairs of $\Lambda$-type and $b/2$ pairs of $\OO$-type, where $a+b=r$.
+Each type has the displayed unique pair form.
+
+On $\Lambda/2\Lambda$ the quotient $H$ permutes the four coordinates regularly.
+In $\OO/2\OO$, the kernels of $1-i$ and $1-j$ both equal $\mathfrak{p}/2\OO$, of dimension two, by \eqref{eq:orders}.
+Consequently
+\begin{equation}\label{eq:ab}
+       \dim M^H=a+2b=r+b,\qquad [\OO M_2:M_2]=2^a .
+\end{equation}
+In particular $M$ is free exactly when $b=0$.
+
+To identify the two local models, let $M_\pm=D_8^\pm\otimes\Z_2$.
+Both have index four in $\OO^2$ and contain $\mathfrak{p}\oplus\mathfrak{p}$.
+Modulo this last submodule the integer even-sum lattice spans the diagonal over $\F_4$.
+The image of $w_0$ lies on the diagonal, that of $w_0+e_1$ does not.
+Thus $[\OO^2:\OO M_+]=4$ and $[\OO^2:\OO M_-]=1$.
+Equation \eqref{eq:ab} identifies $D_8^+$ with an $\OO$-pair and $D_8^-$ with a $\Lambda$-pair locally.
+The desired sum of blocks is therefore isometric to $M_2$ at two.
+
+\emph{Rational approximation.}
+Identify both rational spaces with $\mathbb{D}^r$ with the standard form, and let $g_2$ be a quaternion-linear local isometry carrying the block lattice at two to $M_2$.
+For $z'\in\mathbb{D}_2^r$, $d\ne0$ and $d+\bar{d}=h(z',z')$, the map
+\begin{equation*}
+                 x\longmapsto x-h(x,z')d^{-1}z'
+\end{equation*}
+is an isometry by expansion.
+For unit vectors $u,v$, choosing $z'=u-v$ and $d=1-h(u,v)$ takes $u$ to $v$ if $d\ne0$.
+When $d=0$, first take $u$ to $-v$, then $-v$ to $v$.
+Each map fixes the common orthogonal complement.
+Matching orthonormal bases one vector at a time factors $g_2$ into such maps.
+Approximate $z'$ and the imaginary part of $d$ by rational coordinates, setting the real part to $h(z',z')/2$ after approximation.
+This gives rational isometries arbitrarily close to $g_2$.
+The stabilizer of $M_2$ is open, so one of them sends the rational block lattice to a lattice $L$ with $L\otimes\Z_2=M_2$.
+The two indices of the intersection are then odd, as required.
+\end{proof}
+
+\section{Two quaternion actions at \texorpdfstring{$j=0$}{j = 0}}\label{sec:torsion}
+
+\subsection{The odd-index sum}
+
+Choose $L$ by Lemma~\ref{lem:model}, and write $F_0=K\cap L$, $B_0=K/F_0$ and $m=|B_0|$.
+Unimodularity gives $[L:F_0]=m$, which is odd.
+As a lattice without group action, $L$ is a sum of $3n$ copies of $E_8$.
+Its character is $j^n$ since the $E_8$ theta series is the normalized modular form $E_4$ of weight four.
+For $m=1$ this already proves Theorem~\ref{thm:theta}.
+Suppose $m\geq3$.
+
+For $u,v\in B_0$ use the same letters for representatives in $K$ and put
+\begin{equation}\label{eq:torus}
+       T_{u,v}(\tau)=\eta(\tau)^{-4r}
+          \sum_{x\in L+u}\ee((x,v))q^{(x,x)/2}.
+\end{equation}
+Changing a representative by an element of $F_0$ preserves this function.
+Averaging over $v$ requires $x$ to pair integrally with $K$, hence $x\in K$.
+Each such $x$ occurs for exactly one $u$, so
+\begin{equation}\label{eq:oddindex}
+                 P_K(j)=\frac{1}{m}\sum_{u,v\in B_0}T_{u,v}.
+\end{equation}
+Poisson summation on $L=L^\vee$ and translation by one give
+\begin{equation*}
+       T_{u,v}|S=T_{v,-u},\qquad T_{u,v}|T=T_{u,v+u}.
+\end{equation*}
+The constant phases disappear because $(u,v)$ and $(u,u)/2$ are integers.
+The eta multiplier cancels since $4r=24n$.
+These are full-level $m$ functions, integral at two at every cusp by \eqref{eq:torus} and the two transformation laws.
+
+Take $\rho=\exp(2\pi\ii/3)$.
+Identify the elliptic curve at $\rho$ with $E_*:y^2+y=x^3$ over $\C$ and choose a place above two for the algebraic values and torsion coordinates.
+By Lemma~\ref{lem:integral}, $T_{u,v}(\rho)$ is integral there and its reduction is evaluation at the corresponding level structure on the special fiber.
+Here the level structure is algebraic, since the model and its $m$-torsion are algebraic.
+In what follows an overline on a value means reduction into $\overline{\F}_2$.
+
+The lattice group $Q$ acts diagonally on $(u,v)$ and preserves $T_{u,v}$.
+It acts freely away from $(0,0)$ since some power of every nonidentity element acts by inversion on the odd group $B_0$.
+As $T_{0,0}(\rho)=j(\rho)^n=0$, first divide \eqref{eq:oddindex} by eight in characteristic zero, one orbit at a time.
+The quotient is integral at two, and
+\begin{equation}\label{eq:mod2}
+ \overline{P_K(0)/8}=
+          \sum_{[(u,v)]_Q\ne[(0,0)]_Q}\overline{T_{u,v}(\rho)} .
+\end{equation}
+The factor $1/m$ reduces to one.
+
+\subsection{The fixed lattice orbits}
+
+The geometric quaternion group $\QG$ of \eqref{eq:geom} acts by changes of basis on the labels in \eqref{eq:mod2}.
+It commutes with the lattice action, and each orbit has constant reduced value because these basis changes come from automorphisms of the special curve.
+Only lattice orbits fixed by the entire geometric group can contribute to \eqref{eq:mod2}.
+The following description of such an orbit keeps track of the sign convention in \eqref{eq:blocks}.
+
+Choose representatives with $mu,mv\in2\Z^{4r}$ in the coordinates of $L$.
+Indeed $mu,mv\in L$, and adding an element of $mL\subseteq F_0$ to a representative changes its multiple by $m^2 L$.
+Multiplication by $m^2$ is bijective on the finite $2$-group $L/2\Z^{4r}$.
+Two allowed representatives of the same class differ by an element of $L$ whose multiple by $m$ lies in $2\Z^{4r}$, hence by an element of $2\Z^{4r}$.
+Define
+\begin{equation}\label{eq:points}
+       z_l=(u_l\rho+v_l)/2,\qquad
+       P_l=\text{the reduction of }z_l\text{ on }E_*[m].
+\end{equation}
+These are well-defined torsion points.
+Reduction on odd torsion is injective by good reduction.
+The tuple $(P_l)_l$ determines the label, because if all the points vanish then $u,v\in 2\Z^{4r}\cap K\subseteq F_0$.
+
+For a geometric automorphism $\gamma$ write $\gamma\beta=A_\gamma\beta$ on the reduced column basis $\beta$.
+Then $A_{\gamma\delta}=A_\delta A_\gamma$.
+The point in \eqref{eq:points} has row coefficients $(mu_l/2,mv_l/2)$, so applying $\gamma$ sends that row to its product with $A_\gamma$.
+This is the label action of \eqref{eq:matrix}.
+For a fixed nonzero lattice orbit there is consequently a unique $\alpha(\gamma)\in Q$ such that
+\begin{equation}\label{eq:matching}
+                  (\gamma P_l)_l=\alpha(\gamma)(P_l)_l .
+\end{equation}
+The two actions commute and the lattice action is free, so $\alpha$ is an antihomomorphism.
+It is injective, since a nonidentity element of $\QG$ has a power equal to inversion and cannot fix a nonzero point of odd order.
+Thus $\alpha$ is an anti-isomorphism.
+
+In each four-coordinate quaternion copy the points are either all zero or have the form
+\begin{equation}\label{eq:frame}
+                 (P,\gamma_i P,\gamma_j P,\gamma_k P).
+\end{equation}
+Indeed if $\alpha(\gamma)=i$, left multiplication carries position $1$ to position $i$ with positive sign, so \eqref{eq:matching} gives $P_i=\gamma^{-1}P_1$.
+Take $\gamma_i=\gamma^{-1}$, and likewise for $j,k$.
+The three maps are the same in every copy and their three $x$-translations are the distinct elements of $\F_4^\times$.
+The points $P$ themselves may differ between copies.
+The common choice of maps will force cancellation between the two copies in each eight-dimensional block.
+
+\section{The spinor coset and the extra factor of two}\label{sec:block}
+
+It remains to evaluate \eqref{eq:torus} on the labels \eqref{eq:frame}.
+The calculation takes place in an algebraic extension at two.
+Use $v_2(2)=1$ even when the extension is ramified.
+
+\subsection{One block}
+
+Use theta functions with periods $1,\tau$ in the variable $z$.
+To specify the odd theta phase as well as the order of the even ones, write
+\begin{align*}
+ \theta_3(z)&=\sum_{l\in\Z}q^{l^2/2}\ee(lz),
+ &\theta_4(z)&=\sum_{l\in\Z}(-1)^l q^{l^2/2}\ee(lz),\\
+ \theta_2(z)&=\sum_{l\in\Z}q^{(l+1/2)^2/2}\ee((l+1/2)z),
+ &\theta_o(z)&=\sum_{l\in\Z}(-1)^l q^{(l+1/2)^2/2}\ee((l+1/2)z).
+\end{align*}
+Thus $\psi(z)=\theta_o(z)/\eta^3$ has leading term $2\pi\ii z$ at zero.
+For the usual theta identities see \cite[\S\S 20.2, 20.4, 20.5, 20.7 and 23.6]{DLMF}, where the theta argument is $\pi z$ and the nome is $q^{1/2}$.
+
+From now on set $\tau=\rho$ unless a transformation in $\tau$ is specified.
+For a block in \eqref{eq:blocks} of sign $\varepsilon\in\{+1,-1\}$, index its eight coordinates by $l=1,\ldots,8$ and put
+\begin{equation}\label{eq:block}
+ A_{\nu,l}=q^{u_l^2/2}\frac{\theta_\nu(2z_l)}{\eta},\qquad
+ \mathcal{B}_\varepsilon=\half\left(\sum_{\nu=2,3,4}\prod_{l=1}^8 A_{\nu,l}
+                            +\varepsilon\prod_{l=1}^8 A_{o,l}\right).
+\end{equation}
+This is the parity projection for integral coordinates and the indicated spinor coset of half-integral coordinates.
+Expanding $x=x_0+u$ in \eqref{eq:torus} gives $T_{u,v}(\rho)$ as the product of the $\mathcal{B}_\varepsilon$.
+The overall extra phase $\ee((u,v))$ is one. This need not hold separately for each block.
+
+\subsection{Normalization on the elliptic curve}
+
+Let $X(z)=\wp(z)/(2\pi\ii)^2$ and $Y(z)=\wp'(z)/(2\pi\ii)^3$ for the periods $1,\rho$.
+Use the identification in Section~\ref{sec:torsion} with scaling $c=\delta\eta^2$ given by
+\begin{equation}\label{eq:scale}
+ X(z)=c^2x,\qquad Y(z)=c^3(2y+1),\qquad
+ c^6=E_6(\rho)/216,\qquad\delta^{12}=-1/27 .
+\end{equation}
+Indeed $Y^2=4X^3+E_6(\rho)/216$ since $E_4(\rho)=0$, and $E_6(\rho)^2=-1728\eta^{24}$.
+The coordinates $x,y$ satisfy $y^2+y=x^3$.
+At a nonzero odd torsion point both are integral at two, since the reduction stays away from the origin.
+
+For $\nu=2,3,4$ the zeros of $\theta_\nu$ are the respective half-periods
+\begin{equation*}
+      a_2=\half,\qquad a_3=(1+\rho)/2,\qquad a_4=\rho/2
+\end{equation*}
+modulo the lattice of periods.
+Write $e=x(a_\nu)$, so $e^3=-1/4$.
+The identities needed for \eqref{eq:block} are
+\begin{align}
+ \frac{\theta_\nu(2z)}{\eta}
+  &=\frac{\theta_\nu(0)}{\eta}\,c^4\psi(z)^4
+             (x^2-2ex-2e^2), \label{eq:even}\\
+ \frac{\theta_o(2z)}{\eta}
+  &=-\eta^2 c^3\psi(z)^4(2y+1). \label{eq:odd}
+\end{align}
+For \eqref{eq:even}, dividing by $\psi(z)^4$ gives an elliptic function with pole of order four at zero.
+Its zeros are the four preimages of $a_\nu$ under doubling.
+The doubling formula gives
+\begin{equation*}
+      (2y+1)^2\bigl(x(2P)-e\bigr)=(x^2-2ex-2e^2)^2
+\end{equation*}
+at $P=(x,y)$, so the polynomial on the right of \eqref{eq:even} has the required simple zeros.
+Comparison at zero fixes the constant.
+For \eqref{eq:odd}, the quotient has a third-order pole and zeros at the three nonzero points of order two.
+Use $Y(z)\sim -2/(2\pi\ii z)^3$ at zero to obtain the sign.
+
+If $e',e''$ are the other two roots, then
+\begin{equation}\label{eq:constant}
+         -3e^2=(e'-e'')^2=\frac{\theta_\nu(0)^8}{16c^4}.
+\end{equation}
+For the normalization, let $\{\mu,\kappa,\nu\}=\{2,3,4\}$.
+Comparison of divisors and leading terms gives
+\begin{equation*}
+ X(z)-X(a_\mu)=
+          \frac{\theta_\mu(z)^2}{\theta_\mu(0)^2\psi(z)^2}.
+\end{equation*}
+At $z=a_\kappa$ the theta series translate by half a period.
+In the quotient $\theta_\mu(a_\kappa)/\theta_o(a_\kappa)$ this gives $\theta_\nu(0)/\theta_\kappa(0)$ up to a fourth root of unity.
+Squaring the last display thus gives
+\begin{equation*}
+ (X(a_\kappa)-X(a_\mu))^2=
+ \frac{\eta^{12}\theta_\nu(0)^4}{\theta_\mu(0)^4\theta_\kappa(0)^4}
+   =\frac{\theta_\nu(0)^8}{16}
+\end{equation*}
+by $\theta_2(0)\theta_3(0)\theta_4(0)=2\eta^3$.
+This proves \eqref{eq:constant}.
+
+\subsection{Integral factors}
+
+For $P_l\ne0$ remove the common factor
+\begin{equation}\label{eq:factor}
+  B_l=q^{u_l^2/2}\eta^2 c^3\psi(z_l)^4
+     =\delta^3\left.\left(q^{a^2/2}\frac{\theta_o(a\tau+b)}{\eta}\right)^4\right|_{\tau=\rho},
+       \qquad a=u_l/2,\quad b=v_l/2 .
+\end{equation}
+It is an algebraic number integral at two.
+To see this let $f_{a,b}(\tau)$ be the fourth power in \eqref{eq:factor}, before evaluation.
+The theta transformation laws give
+\begin{align*}
+ f_{a,b}|T&=\ee(2a^2+1/3)f_{a,b+a},&
+ f_{a,b}|S&=\ee(-4ab)f_{b,-a},\\
+ f_{a+r',b+s'}&=\ee(-4r'b)f_{a,b} &&(r',s'\in\Z).
+\end{align*}
+For rational $a,b$ there are only finitely many translates, all with algebraic integer Fourier coefficients by the product for $\eta$ and the series above.
+The monic orbit polynomial has coefficients that are level-one functions, hence polynomials in $j$ over algebraic integers by leading-term subtraction.
+Evaluation at $j(\rho)=0$ gives integrality, since $\delta$ is a unit at two.
+There is no need to assert that $B_l$ itself is a unit.
+
+Set $\lambda=2e$ so that $\lambda^3=-2$ and write $x_l,y_l$ for the coordinates of $z_l$ on $E_*$.
+By \eqref{eq:even}--\eqref{eq:factor},
+\begin{align*}
+ \frac{A_{\nu,l}}{B_l}
+   &=C_\nu(1+\lambda x_l^2-\lambda^2x_l),&
+ C_\nu&=\frac{\theta_\nu(0)}{\eta}\delta(-2e^2),\\
+ \frac{A_{o,l}}{B_l}
+   &=-(1+2y_l),&
+ C_\nu^8&=16\delta^{12}(-3e^2)\,2^8 e^{16}=\frac{1}{9} .
+\end{align*}
+In particular $v_2(\theta_\nu(0)/\eta)=1/3$ since $v_2(e)=-2/3$.
+
+If a point $P_l$ is zero, the chosen $u_l,v_l$ are even integers.
+Quasiperiodicity then gives $q^{u_l^2/2}\theta_\nu(2z_l)=\theta_\nu(0)$, and the odd factor vanishes.
+In \eqref{eq:frame} one zero entails at least four zeros in the block.
+Each even product has valuation at least $4/3$, so after division by two the entire block reduces to zero, for either sign.
+
+\subsection{Reduction of a nonzero block}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{thm:theta}]
+If all eight points are nonzero, the block in \eqref{eq:block} equals $\prod_l B_l$ times
+\begin{equation}\label{eq:poly}
+ \frac{1}{2}\left(
+    \frac{1}{9}\sum_{\lambda^3=-2}\prod_{l=1}^8(1+\lambda x_l^2-\lambda^2x_l)
+             +\varepsilon\prod_{l=1}^8(1+2y_l)\right).
+\end{equation}
+The sum over the three roots kills powers whose degrees are not multiples of three.
+Modulo four in the valuation ring, it is
+\begin{equation*}
+  3-6\left(e_3(x_1^2,\ldots,x_8^2)-\sum_{a\ne b}x_a^2x_b\right),
+\end{equation*}
+where $e_3$ is the elementary symmetric polynomial of degree three.
+Indeed the coefficient of $\lambda^3$ comes from three linear terms or from one linear and one quadratic term, and powers $\lambda^{3t}$ for $t\geq2$ are divisible by four in the valuation ring.
+The numerator of \eqref{eq:poly} is divisible by two.
+After division, reduction to the residue field gives, with bars on coordinates suppressed,
+\begin{equation}\label{eq:reducedblock}
+ \mathbf{1}_{\varepsilon=-1}+\sum_l y_l+
+           \sum_{a\ne b}x_a^2x_b+e_3(x_1,\ldots,x_8)^2 .
+\end{equation}
+The constant here is the reduction of $(1/3+\varepsilon)/2$.
+In particular the computation takes place modulo four \emph{before} division by two.
+
+For each four-tuple in \eqref{eq:frame} the reduced $x$-coordinates are $x+a$ for $a\in\F_4$.
+The identity
+\begin{equation*}
+            \prod_{a\in\F_4}(t+x+a)=t^4+t+x^4+x
+\end{equation*}
+gives first and second elementary symmetric functions zero and third one.
+The sum of the cubes is also one.
+Over the two four-tuples the first and third elementary symmetric functions and the sum of cubes are therefore zero.
+In particular $\sum_{a\ne b}x_a^2x_b=(\sum_a x_a^2)(\sum_b x_b)-\sum_a x_a^3=0$.
+By \eqref{eq:geom} the four $y$-coordinates in each tuple sum to $b_i+b_j+b_k$, where $b_i,b_j,b_k$ are the translation constants in the three maps \eqref{eq:frame}.
+The common matching \eqref{eq:matching} makes these constants the same in both tuples, so their sums cancel.
+
+Thus \eqref{eq:reducedblock} equals $\mathbf{1}_{\varepsilon=-1}$.
+All blocks are integral and a positive block reduces to zero, also in the case of zero coordinates.
+Lemma~\ref{lem:model} supplies such a block when the reduction is nonfree.
+Every surviving orbit in \eqref{eq:mod2} therefore contributes zero.
+The rational number $P_K(0)/8$ is integral at two and has zero reduction. Thus $16\mid P_K(0)$, as claimed.
+\end{proof}
+
+This completes the proof of Lemma~\ref{lem:Qtarget} and hence Theorem~\ref{thm:main}.
+The two quaternion arguments use different information.
+In the free case the three required cyclic signs contradict the existence of the transverse extension.
+In the nonfree case the fixed space already has even critical dimension, independently of the choice of lift.
+
+\Needspace{15\baselineskip}
+\appendix
+\section{Retaining the exceptional orbits}\label{sec:induction}
+
+There is a subgroup version of Theorem~\ref{thm:local} even when some indicated action occurs.
+It is independent of the lattice calculation.
+
+\begin{theorem}\label{thm:induction}
+Fix a row $(p,\ell)$ of Theorem~\ref{thm:local} and a compatible family as in Section~\ref{sec:system}.
+Modulo $\ell\ZZ$, $D(X_G)$ is a $\ZZ$-linear combination of $D(X_J)$ for the following subgroups $J\leq G$.
+\begin{itemize}
+ \item All $p$-subgroups, including the trivial group.
+ \item Subgroups with a nontrivial normal abelian $p'$-subgroup $A$ generated by at most two elements and with $J/A$ a $p$-group, such that $J/C_J(A)$ itself contains the action in that row on all of $A$.
+\end{itemize}
+The coefficients can be chosen using the group and the indicated actions alone.
+\end{theorem}
+
+\begin{proof}
+For each possible image $A$ of the prime-to-$p$ pair, including $1$, set
+\begin{equation*}
+ T_G(A)=\frac{1}{|N_G(A)|}
+     \sum_{\langle u,v\rangle=A}
+     \sum_{\substack{a,b\in C_G(A)\ \text{of }p\text{-power order}\\ab=ba}} F(ua,vb).
+\end{equation*}
+This is the sum of \eqref{eq:mixed} over labels generating a conjugate of $A$.
+Thus $Z_{X_G}=\sum_{[A]_G}T_G(A)$.
+A change of basis preserves the image, so each summand is level one and integral at $p$.
+
+Let $N=N_G(A)$ and let $J_R$ be the inverse image of a $p$-subgroup $R$ of $N/A$.
+There is an exact identity
+\begin{equation}\label{eq:induction}
+             T_G(A)=\sum_{[R]_{N/A}} c_{N/A}(R) T_{J_R}(A).
+\end{equation}
+Indeed the images of the commuting $p$-elements $a,b$ generate a $p$-subgroup of $N/A$.
+Sum $b_{N/A}(R)$ over the overgroups of this subgroup, including itself, to get one.
+For each $R$ the inner sum now restricts to $C_{J_R}(A)$ and contributes $|J_R|T_{J_R}(A)$ since $A$ is normal in $J_R$.
+Grouping by conjugacy and dividing by $|N|$ gives \eqref{eq:induction}.
+
+For $A=1$ this is \eqref{eq:pure}.
+Otherwise evaluate \eqref{eq:induction} at $x_*$.
+Terms for which $J_R/C_{J_R}(A)$ lacks the specified action on $A$ vanish modulo $\ell$ by Lemma~\ref{lem:orbit} and the stabilizer calculation.
+For each remaining $J=J_R$, all $p'$-elements of $J$ lie in $A$, so
+\begin{equation*}
+               T_J(A)=Z_{X_J}-\sum_{\substack{[A']_J\\A'<A}}T_J(A').
+\end{equation*}
+Repeat \eqref{eq:induction} in the smaller image terms with $J$ as ambient group.
+Induction on $|A|$ terminates, and \eqref{eq:ct} replaces the values of the characters by their constant coefficients modulo $\ell$.
+\end{proof}
+
+The calculation retains every $p$-group.
+It gives no procedure for representing an arbitrary holomorphic VOA as a conformal extension of a lattice fixed algebra.
+
+\clearpage
+\markright{References}
+\begin{thebibliography}{DMNO}
+\small\raggedright\linespread{1.00}\selectfont
+\setlength{\itemsep}{0.30em}
+\setlength{\parskip}{0pt}
+
+\bibitem[ABD]{ABD}
+T.~Abe, G.~Buhl and C.~Dong.
+\emph{Rationality, regularity, and $C_2$-cofiniteness}.
+\arx{math/0204021v1}.
+
+\bibitem[AD]{AD}
+T.~Abe and C.~Dong.
+\emph{Classification of irreducible modules for the vertex operator algebra $V_L^+$: General case}.
+\arx{math/0210274v1}.
+
+\bibitem[Bor]{Bor}
+R.~E.~Borcherds.
+\href{https://math.berkeley.edu/~reb/papers/on2/on2.pdf}{\emph{Automorphic forms on $O_{s+2,2}(\mathbb{R})$ and infinite products}}.
+Invent. Math. \textbf{120} (1995), 161--213.
+
+\bibitem[Br]{Brown}
+K.~S.~Brown.
+\href{https://pi.math.cornell.edu/~kbrown/scan/1975.0029.pdf}{\emph{Euler characteristics of groups: The $p$-fractional part}}.
+Invent. Math. \textbf{29} (1975), 1--5.
+
+\bibitem[CM]{CM}
+S.~Carnahan and M.~Miyamoto.
+\emph{Regularity of fixed-point vertex operator subalgebras}.
+\arx{1603.05645v4}.
+
+\bibitem[CKM]{CKM}
+T.~Creutzig, S.~Kanade and R.~McRae.
+\emph{Tensor categories for vertex operator superalgebra extensions}.
+\arx{1705.05017v2}.
+
+\bibitem[DMNO]{DMNO}
+A.~Davydov, M.~Müger, D.~Nikshych and V.~Ostrik.
+\emph{The Witt group of non-degenerate braided fusion categories}.
+\arx{1009.2117v2}.
+
+\bibitem[DS]{DS}
+A.~Davydov and D.~Simmons.
+\emph{On Lagrangian algebras in group-theoretical braided fusion categories}.
+\arx{1603.04650v1}.
+
+\bibitem[DNR]{DNR}
+C.~Dong, S.-H.~Ng and L.~Ren.
+\emph{Orbifolds and minimal modular extensions}.
+\arx{2108.05225v2}.
+
+\bibitem[DRX]{DRX}
+C.~Dong, L.~Ren and F.~Xu.
+\emph{On orbifold theory}.
+\arx{1507.03306v2}.
+
+\bibitem[EMS]{EMS}
+J.~van Ekeren, S.~Möller and N.~R.~Scheithauer.
+\emph{Construction and classification of holomorphic vertex operator algebras}.
+\arx{1507.08142v3}.
+
+\bibitem[FLM]{FLM}
+I.~Frenkel, J.~Lepowsky and A.~Meurman.
+\emph{Vertex Operator Algebras and the Monster}.
+Pure and Applied Mathematics \textbf{134}, Academic Press, 1988.
+
+\bibitem[GK]{GK}
+T.~Gemünden and C.~A.~Keller.
+\emph{Non-abelian orbifolds of lattice vertex operator algebras}.
+\arx{1909.09626v1}.
+
+\bibitem[HKL]{HKL}
+Y.-Z.~Huang, A.~Kirillov Jr.\ and J.~Lepowsky.
+\emph{Braided tensor categories and extensions of vertex operator algebras}.
+\arx{1406.3420v1}.
+
+\bibitem[KM]{KM}
+N.~M.~Katz and B.~Mazur.
+\href{https://doi.org/10.1515/9781400881710}{\emph{Arithmetic Moduli of Elliptic Curves}}.
+Annals of Mathematics Studies \textbf{108}, Princeton University Press, 1985.
+
+\bibitem[Lin]{Lin}
+Y.-H.~Lin.
+\emph{Topological modularity of Monstrous Moonshine}.
+\arx{2207.14076v3}.
+
+\bibitem[LP]{LP}
+Y.-H.~Lin and D.~Pei.
+\emph{Holomorphic CFTs and topological modular forms}.
+\arx{2112.10724v2}.
+
+\bibitem[McR]{McR}
+R.~McRae.
+\emph{On semisimplicity of module categories for finite non-zero index vertex operator subalgebras}.
+\arx{2103.07657v2}.
+
+\bibitem[Mö]{Mo}
+S.~Möller.
+\emph{Orbifold vertex operator algebras and the positivity condition}.
+\arx{1803.03702v1}.
+
+\bibitem[DLMF]{DLMF}
+National Institute of Standards and Technology.
+\href{https://dlmf.nist.gov/}{\emph{Digital Library of Mathematical Functions}}.
+Chapters \href{https://dlmf.nist.gov/20}{20} and \href{https://dlmf.nist.gov/23}{23}.
+
+\bibitem[Rie]{Rie}
+A.~Riesen.
+\emph{Associated varieties of finite-group orbifolds}.
+Preprint, 2 November 2026. \arx{2611.03611v1}.
+
+\bibitem[Zhu]{Zhu}
+Y.~Zhu.
+\href{https://doi.org/10.1090/S0894-0347-96-00182-8}{\emph{Modular invariance of characters of vertex operator algebras}}.
+J. Amer. Math. Soc. \textbf{9} (1996), 237--302.
+
+\end{thebibliography}
+\end{document}
