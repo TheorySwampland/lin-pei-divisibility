@@ -1,5 +1,9 @@
 # Editorial record
 
+**Complete for handoff.** [Review index](README.md) · [Manifest](MANIFEST.sha256) · [Source and evidence](evidence.md) · [Reproduction](reproduce.md) · [Permission](LICENSE.md)
+
+Export only the eight files named in the manifest and the manifest itself. The ignore file and this editorial record stay outside the review set.
+
 This file is the working entry for the paper on Atlas problem 1. It is outside the anonymous review set. The English manuscript controls. The Chinese manuscript carries the full argument and its own bibliography.
 
 ## Scope
@@ -27,3 +31,9 @@ Fix a positive definite even unimodular lattice of rank $24n$ with $n$ a positiv
 * The Chinese article is complete (20 pages). Its 81 display environments agree with the English article after translating text in formulas. Both have the same 75 label keys, 134 internal reference uses, 38 citation commands and 22 bibliography entries. The order of three pairs of internal references is reversed for Chinese syntax. The final logs show no unresolved reference, missing character, font substitution or box warning. The common input files through `873b2ec5d64e6086237408b3aba89508eea013c4` are unchanged from the corrected version.
 
 * 2026-12-12 UTC. Clean builds in isolated directories used a blank personal TeX tree, stock TeX Live 2025 and shell escape disabled. The XeTeX output for each paper was byte-identical to the corresponding editorial build. The output filename affects font subset prefixes and the PDF identifier. The final command uses different language-specific filenames even after a paper is copied out of its directory. A separate conversion of the independently generated XeTeX output with the same filenames reproduced each final PDF byte for byte. No layout pass ran in parallel.
+
+## Final check
+
+* The article pair was fixed at `7bf1c44e913151d76b0dbfcdda3ec5757865a663`. The independent file list is the SHA-256 manifest with digest `3a825f0cbd867a2cde1e991f5450141b73b8e828b6bca4d245bfc29f6d3ad42c`. The files in that list and both PDF link sets were checked. The PDF metadata and decompressed streams contain no local path or author identification found by the checks.
+* A final comparison through `327124ee65f4c112000cbfd3df0dd33009f756b3` found no further changes to the proof inputs. The later results with restrictions on the order of a general lattice group have different hypotheses and have not been added to the article.
+* The result remains a paper proof for the specified family. The preprint dependency, limits of machine checking and private-review permission appear in the review set. General problem 1, public distribution and formal acceptance are outside this handoff.
