@@ -1,0 +1,1459 @@
+\documentclass[11pt,a4paper]{article}
+\PassOptionsToPackage{no-math}{fontspec}
+\usepackage{fontspec}
+\usepackage[UTF8,scheme=plain,fontset=none]{ctex}
+\setCJKmainfont{FandolSong-Regular.otf}[Script=Default,BoldFont=FandolSong-Bold.otf,ItalicFont=FandolKai-Regular.otf]
+\setCJKsansfont{FandolHei-Regular.otf}[Script=Default,BoldFont=FandolHei-Bold.otf]
+\setmainfont{texgyrepagella}[Extension=.otf,UprightFont=*-regular,ItalicFont=*-italic,BoldFont=*-bold,BoldItalicFont=*-bolditalic]
+\setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,ItalicFont=*-italic,BoldFont=*-bold,BoldItalicFont=*-bolditalic,Scale=0.92]
+\usepackage{amsmath}
+\usepackage{amsthm}
+\newtheoremstyle{formal}{0.7em}{0.7em}{\normalfont}{}{\bfseries}{\enspace}{0pt}{}
+\theoremstyle{formal}
+\newtheorem{theorem}{定理}[section]
+\newtheorem{lemma}[theorem]{引理}
+\newtheorem{fact}[theorem]{事实}
+\newtheorem{definition}[theorem]{定义}
+\newtheorem{remark}[theorem]{注}
+\renewcommand{\proofname}{证明}
+\renewcommand{\refname}{参考文献}
+\usepackage{unicode-math}
+\setmathfont{texgyrepagella-math.otf}
+\usepackage[a4paper,hmargin=27mm,top=27mm,bottom=27mm,headheight=16pt,headsep=6mm]{geometry}
+\usepackage{booktabs,enumitem,fancyhdr,needspace,xcolor}
+\usepackage[unicode,bookmarksnumbered]{hyperref}
+\definecolor{ink}{HTML}{18374C}
+\definecolor{link}{HTML}{005B68}
+\hypersetup{colorlinks=true,linkcolor=link,citecolor=link,urlcolor=link,
+  pdftitle={格不动代数全纯扩张的 Lin–Pei 整除性},
+  pdfauthor={},pdfsubject={每个非单位元都无非零不动向量的情形}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{ink}\nouppercase{\rightmark}}
+\fancyhead[R]{\footnotesize\sffamily\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\sectionmark}[1]{\markright{\thesection\quad #1}}
+\renewcommand{\subsectionmark}[1]{}
+\setlist{leftmargin=*,topsep=0.4em,itemsep=0.25em,parsep=0pt}
+\linespread{1.155}
+\setlength{\parindent}{2em}
+\setlength{\emergencystretch}{1.8em}
+\setlength{\jot}{5pt}
+\clubpenalty=7000
+\widowpenalty=7000
+\displaywidowpenalty=5000
+\raggedbottom
+\allowdisplaybreaks[2]
+\numberwithin{equation}{section}
+
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\OO}{\mathcal{O}}
+\newcommand{\Cat}{\mathcal{C}}
+\newcommand{\Dbl}{\mathcal{Z}}
+\newcommand{\vac}{\mathbf{1}}
+\newcommand{\ee}{\mathrm{e}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\half}{\tfrac{1}{2}}
+\newcommand{\QG}{Q_{\mathrm{geom}}}
+\newcommand{\ZZ}{\Z_{(p)}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\DeclareMathOperator{\CT}{CT}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\Irr}{Irr}
+\DeclareMathOperator{\ch}{ch}
+\DeclareMathOperator{\Aut}{Aut}
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\Rep}{Rep}
+\DeclareMathOperator{\Fun}{Fun}
+\DeclareMathOperator{\VectGr}{Vec}
+\DeclareMathOperator{\FPdim}{FPdim}
+\DeclareMathOperator{\SL}{SL}
+\DeclareMathOperator{\im}{im}
+\DeclareMathOperator{\re}{Re}
+\DeclareMathOperator{\tr}{tr}
+
+\begin{document}
+\thispagestyle{plain}
+
+\begin{center}
+  {\LARGE\bfseries\color{ink} 格不动代数全纯扩张的 Lin--Pei 整除性\par}
+  \vspace{0.35em}
+  {\large\color{ink} 每个非单位元都无非零不动向量的情形\par}
+\end{center}
+
+\begin{quotation}
+\small
+\noindent\textbf{摘要}\quad
+设有限群作用于秩为 $24n$ 的正定偶幺模格，每个非单位元都只固定零向量。
+任取该群在格顶点算子代数上的群同态提升，不动代数的每个同共形强有理全纯扩张 $X$ 都满足 $12\mid n\dim X_n$。
+证明用到不动代数的强有理性。可解群的情形由 Carnahan 与 Miyamoto 的定理保证，任意有限群的版本另引 Riesen 的近期预印本。
+本文分别在素数 $2$ 和 $3$ 处建立同余式。即使 $p$ 整除群阶，也能在所述作用下消去具有非平凡 $p'$ 部分的交换元对。
+在 $2$ 处还可能留下四元数群。反号扭模基态空间上的符号与超奇异点 $j=0$ 处的 theta 恒等式分别处理两个互补情形。
+\end{quotation}
+
+\section{研究对象与临界系数}\label{sec:intro}
+
+设 $X$ 是中心荷为 $24n$ 的复顶点算子代数（VOA），记
+\begin{equation*}
+ Z_X(\tau)=\Tr_X q^{L_0-n}=\sum_{m\geq 0}(\dim X_m)q^{m-n},
+ \qquad q=\exp(2\pi\ii\tau),\qquad D(X)=[q^0]Z_X=\dim X_n.
+\end{equation*}
+全文设 $n$ 为正整数。
+强有理是指单纯、与自身的反变对偶模同构、有理、$C_2$ 余有限且为 CFT 型。
+全纯是指在同构意义下，伴随模是唯一的不可约模。
+在这个范围内，Lin 与 Pei 的猜想~1 \cite{LP} 要求
+\begin{equation}\label{eq:target}
+ \frac{24}{\gcd(24,2n)}\mid D(X)
+ \quad\Longleftrightarrow\quad 12\mid nD(X).
+\end{equation}
+这正是《Theoretical Physics Research Atlas》第 1 题的表述。
+下文称权 $n$ 所在的分次为临界级。
+形式函数 $j^n+1$ 既有模不变性又有整数 Fourier 系数，常数项却模 $24$ 余一。
+因此还须利用特征标能由 VOA 实现所带来的额外约束。
+
+\begin{theorem}\label{thm:main}
+设 $K$ 为秩 $24n$ 的正定偶幺模格。设有限群 $\Gamma\leq\Aut(V_K)$ 保持 Heisenberg 空间 $\mathfrak{h}=K\otimes_{\Z}\C$，且满足
+\begin{equation}\label{eq:free}
+                 \mathfrak{h}^g=0\qquad(1\ne g\in\Gamma).
+\end{equation}
+若 $V_K^\Gamma$ 强有理，则每个含有 $V_K^\Gamma$ 且与之共用共形向量的强有理全纯复 VOA $X$ 都满足 \eqref{eq:target}。
+\end{theorem}
+
+当 $\Gamma$ 可解时，Carnahan--Miyamoto \cite[推论 5.25]{CM} 与 CFT 型下正则性等价于有理性及 $C_2$ 余有限性的定理 \cite[定理 4.5]{ABD} 给出不动代数的强有理性。
+对任意有限群，可引用 Riesen 的预印本 \cite[定理 1.4]{Rie}。
+本文只在强有理性下降这一步用到该预印本。凡已知不动代数强有理的情形，均可免去这一引用。
+
+条件 \eqref{eq:free} 也约束每个元素的所有非单位幂。
+仅有全群的公共不动空间为零，或仅知某个生成元没有非零不动向量，一般都不足以推出这一条件。
+格态上的提升允许带相位。本文不假定幺正性、到拓扑模形式的提升或 $\Gamma$ 的异常平凡。
+任意强有理全纯 VOA 是否都满足该整除式，仍是另一问题。
+
+\subsection{额外因子的来源}
+
+Borcherds \cite[定理 12.1]{Bor} 已证明 $24\mid D(V_K)$。
+Lin 与 Pei \cite[第 3 节]{LP} 讨论了格本身以及若干格轨形（orbifold）的检验，其中包括 Gemünden 与 Keller \cite{GK} 的构造。
+Lin \cite{Lin} 还研究了由魔群理论构造的族。
+对一般扩张，一方面群平均要除以群阶，另一方面扭模中的态可能进入临界级。
+例如当全部本征值都是本原六次单位根时，扭模的最低权为 $5n/6$。
+
+第~\ref{sec:system} 节从给定的扩张中抽取子群 $G\leq\Gamma$，并确定限制到该子群的异常的一份平凡化。
+由此为所有 $P\leq G$ 得到相容的扩张 $X_P$，其中 $X_G=X$、$X_1=V_K$。
+同题先前的未刊工作已经给出了子群抽取、受限异常的平凡化、群阶与所考察素数互素时的同余传递，以及在 $3$ 处的四维投影。
+先前工作也已将问题归约到含有正规阿贝尔 $p'$ 子群且相应商群为 $p$ 群的子群。
+下文给出本篇所需的论证。
+
+第~\ref{sec:local} 节进一步在模曲线上取值之前，先分离交换元对中的 $p$ 部分。
+剩余标号的水平与 $p$ 互素。即使 $p\mid |G|$，超奇异椭圆曲线上的轨道仍能给出同余。
+第~\ref{sec:lattice} 节将这一方法用于 \eqref{eq:free}。
+在 $2$ 处，最后留下的是 $n\equiv2\bmod4$ 时的 $Q_8$。
+若格模二约化后为自由模，第~\ref{sec:sign} 节用一个符号排除所需扩张。
+若为非自由模，第~\ref{sec:model} 至~\ref{sec:block} 节从格特征标中多取出一个因子二。
+附录~\ref{sec:induction} 保留例外轨道，给出更一般的子群归约。
+
+\subsection{两个常数}
+
+记 $\CT=[q^0]$、$\ee(t)=\exp(2\pi\ii t)$、$\partial=q\,\dd/\dd q$，$E_k$ 表示归一化 Eisenstein 级数。
+令 $\Delta=\eta^{24}$、$j=E_4^3/\Delta=q^{-1}+744+\cdots$。
+对上述强有理全纯 $X$，由 Zhu 模不变性 \cite{Zhu,EMS} 可写 $Z_X=P_X(j)$，其中 $P_X\in\Z[t]$。
+事实上，$T$ 作用平凡，模群关系随即迫使 $S$ 也作用平凡。逐次减去 $j$ 的幂的相应倍数即可得到整系数。
+证明中将分别使用两个模数。在上述归一化下有
+\begin{equation}\label{eq:ct}
+ D(X)\equiv P_X(0)\pmod{24},
+ \qquad \CT(E_2 Z_X)\equiv P_X(0)\pmod{720}.
+\end{equation}
+当 $a>0$ 时，在特征零中由 $\partial j^a=-a j^a E_6/E_4$ 得 $\CT(j^a E_6/E_4)=0$。
+再利用 $E_6/E_4\equiv1\bmod24$ 以及
+\begin{equation*}
+ E_2-\frac{E_6}{E_4}=3\frac{\partial E_4}{E_4}\in720q\Z[[q]].
+\end{equation*}
+即得 \eqref{eq:ct}，也就说明了开头那个形式特征标的常数项同余。
+后文在除以八之前要用到第二个同余式。
+
+\section{各子群共用的特征标公式}\label{sec:system}
+
+置 $V=V_K$、$B=V^\Gamma$。
+称在 $V$ 中出现的简单 $V^P$ 模为\emph{电模}。
+若一个扩张中的电模部分只有一份 $V^P$，就称该扩张与 $V$ \emph{横截}。
+
+\subsection{不动代数及其模}
+
+格 VOA $V$ 强有理且全纯 \cite{FLM,Mo}。
+保持 $\mathfrak{h}$ 的自同构保持其双线性型，并置换 Heisenberg 零模的共同动量空间。
+这些动量的集合为 $K$，所以诱导的映射是 $K$ 的等距。
+复合一个格提升的逆之后，所得自同构逐点固定 $\mathfrak{h}$，并在各动量的一维最高权线上按标量作用。
+由格场的乘积，这些标量组成一个格特征，属于 $\Hom(K,\C^\times)$。
+对 $g\ne1$，由 \eqref{eq:free} 知 $1-g$ 在 $\Q$ 上可逆。
+取 Smith 标准形可见它在上述特征环面上诱导满射。
+故每个这样的 $g$ 都可用环面元素共轭为格中心扩张的提升群中的元素。
+这里只逐个元素作共轭。
+
+\begin{fact}\label{fact:positive}
+在定理~\ref{thm:main} 的假设下，除 $B$ 自身外，每个简单 $B$ 模的最低权均严格为正。
+\end{fact}
+\begin{proof}
+对 $1\ne g\in\Gamma$，由 Möller \cite[命题 4.2]{Mo} 和上述共轭，唯一的不可约 $g$ 扭模 $V(g)$ 具有正最低权。
+简单 $B$ 模的来源则由 Dong--Ren--Xu \cite[定理 3.3、注 3.4]{DRX} 给出。
+其中假设 (V1)--(V3) 成立，因为 $V$ 是单纯 CFT 型 VOA，而 $B$ 是有理、$C_2$ 余有限的 CFT 型 VOA。
+按该注，定理的证明可免去 (V4)，但需要 $B$ 自对偶。这里强有理性已经给出自对偶性。
+因此每个简单 $B$ 模都在某个 $V(g)$ 中出现，包括 $V(1)=V$ 的情形。
+唯一的权零直线是未扭真空线，它生成 $B$。
+Möller 的命题 1.3 以群可解为前提，此处并未借助该命题。
+\end{proof}
+
+\subsection{扩张中的电模部分}
+
+以下构造也适用于中心荷为 $24n$ 的强有理全纯 $V$ 及其上的忠实有限群作用，只要 $B$ 强有理且具有事实~\ref{fact:positive} 的正性。
+下文所有限制均分解为有限直和。原因是共形向量相同、各权空间有限维，且较小的有理代数只有有限种简单模。
+
+\begin{lemma}\label{lem:family}
+存在子群 $G\leq\Gamma$ 和在 $B$ 上恒等的共形嵌入 $V^G\hookrightarrow X$。
+对每个 $P\leq G$，存在 $V^P$ 的横截强有理全纯扩张 $X_P$，适当识别后有 $X_G=X$ 和 $X_1=V$。
+不要求这些辅助扩张都嵌入 $X$。
+可以同时选择如下带状张量范畴等价
+\begin{equation*}
+          \Rep(V^P)\simeq\Dbl(\VectGr_P)
+\end{equation*}
+使 $V$ 对应于集中在单位元次的 $\Fun(P)$，而 $X_P$ 对应于按群元素分次、带共轭作用的 $\C[P]$。
+\end{lemma}
+
+\begin{proof}
+令 $\Cat=\Rep(B)$。
+由 Dong--Ng--Ren \cite[第 3 至 6 节，特别是定理 6.1 的证明]{DNR}，非零对象的范畴维数为正，且等于 Frobenius--Perron 维数。
+这里正则性来自 \cite[定理 4.5]{ABD}，事实~\ref{fact:positive} 给出 \cite{DNR} 的条件 (V3)。
+
+\textbf{扩张对应。}
+使用 Huang--Kirillov--Lepowsky \cite[定理 3.2、3.4]{HKL} 与 Creutzig--Kanade--McRae \cite[命题 3.50、定理 3.65]{CKM}。
+这里的共形扩张给出一个连通交换代数对象 $L$，其扭转为恒等。连通是指 $\dim\Hom(\vac,L)=1$。
+扩张作为 VOA 的模范畴等价于 $L$ 的局部模范畴，且保留编织张量结构。
+根据 \cite[式 (3.13)]{HKL}，保持代数乘法和单位的映射保持重构出的顶点算子与真空。
+在扩张塔中，遗忘中间代数的模作用就是限制。
+在较小基代数上的乘法等于先取到相对张量积的商映射，再作中间代数上的乘法，见 \cite[命题 3.50 的证明]{CKM}。
+
+对单纯扩张，将乘积投影到单位对象所得配对非退化。
+事实上，由结合律其根基为理想，而单位与自身的配对非零。
+因范畴维数非零，可用 \cite[例 3.3(ii)]{DMNO} 得到代数的可分性。
+反之，连通可分交换代数若扭转为恒等，则其正则模为简单模，因为正则模半单，且自同态空间同构于 $\Hom(\vac,L)$。
+由连通性与正性，得到的单纯 VOA 为 CFT 型。
+其范畴维数非零，故由 McRae \cite[定理 1.2(1)]{McR} 得强有理性。
+再由 \cite[推论 3.32]{DMNO}，局部模范畴的维数为
+\begin{equation*}
+             \frac{\FPdim(\Cat)}{\FPdim(L)^2}.
+\end{equation*}
+所以这里的全纯扩张恰对应于扭转为恒等且上式等于一的代数，即扭转平凡的拉格朗日代数。
+
+以上事实也可用于 $V^J$，其中 $J\leq\Gamma$。
+的确，$V^J$ 是 $B$ 的单纯有限扩张，本身为 CFT 型，同一有理性定理仍可适用。
+其简单模限制到 $B$ 后，权都非负。
+若含权零向量，就含一份 $B$，故由自由模伴随得到从 $V^J$ 的正则模出发的非零同态。
+能接收该同态的简单模只能是真空模。
+
+\textbf{带指定电模嵌入的中心。}
+由 \cite[定理 6.1--6.3、7.1]{DNR}，$\Cat$ 是指定的电模子范畴 $\Rep(\Gamma)$ 的极小模张量范畴扩张，且在保留该嵌入的意义下等价于扭中心 $\Dbl(\VectGr_\Gamma^\alpha)$。
+代数 $V$ 对应于带左平移作用的 $\Fun(\Gamma)$。
+由 \cite[定理 6.3 的证明]{DNR} 中同一个同构，每个 $V^J$ 都对应于右 $J$ 不变函数代数 $\Fun(\Gamma/J)$，并且保留各子代数间的包含关系。
+
+本文使用 Davydov--Simmons \cite[式 (4)、(10) 及命题 3.1]{DS} 的中心约定。
+从 $U\otimes(W\otimes Y)$ 到 $(U\otimes W)\otimes Y$ 的结合约束在齐次张量上乘以 $\alpha$。
+编织将 $u_g\otimes w$ 送至 $(g\cdot w)\otimes u_g$。
+为从 \cite[第 3 节]{DNR} 的左半编织过渡到这一约定，可先对带反向编织 $c_{Y,X}^{-1}$ 的 $\Cat$ 应用保留指定嵌入的分类。它仍是同一个对称子范畴的极小模张量范畴扩张。
+再将两侧的编织反转回来，取逆半编织，就把电模上的 $g^{-1}$ 作用变成了 $g$ 作用。
+在这个约定下，规范化三余圈 $\alpha$ 代表 $H^3(\Gamma,\C^\times)$ 中的异常类。
+
+\textbf{由 $X$ 选出的子群。}
+现在让 $L$ 对应于 $X$。
+Davydov--Simmons \cite[定理 2.11、推论 2.21、注 2.22]{DS} 给出子群 $G\leq\Gamma$ 和 $G$ 上的规范化二上链 $\gamma$，满足
+\begin{equation}\label{eq:extract}
+ L_1=\Fun(\Gamma/G),\qquad p_G L\simeq\C[G,\gamma],
+ \qquad \dd\gamma=\alpha|_G .
+\end{equation}
+这里 $L_1$ 是单位元次的子代数，$p_G$ 是单位陪集的示性函数。
+也可直接核对这一代数描述。
+前述配对只在互逆的两个次数之间非零，所以在 $L_1$ 上的限制非退化。
+$L_1$ 是普通交换 $\Gamma$ 代数，其不变子空间为一维。
+它的正则表示迹是非零不变泛函，故与到单位对象的投影成正比。
+因此迹配对非退化。这就排除了非零幂零元，从而得到传递 $\Gamma$ 集 $\Gamma/G$ 上的函数代数。
+
+由规范化条件，单位元次的代数居于中心，且涉及它的结合约束平凡。
+若 $0\ne u\in(p_G L)_g$，则 $u=up_G=(g\cdot p_G)u$，故 $g\in G$。
+不同陪集的分量配对为零，所以纤维上的配对仍非退化。
+对上述 $u$，取逆元次的 $v$ 使 $vu$ 是 $p_G$ 的非零倍数。
+由扭结合律，左乘 $u$ 在纤维的每个次数上均为单射，特别地，每个非零齐次分量都为一维。
+在此中心范畴中，普通向量空间维数给出 $\FPdim$，且 $\FPdim(L)=|\Gamma|$，故纤维维数为 $|\Gamma|/[\Gamma:G]=|G|$。
+于是 $G$ 的每个次数都出现，任意两个齐次基向量的乘积非零。
+选基 $u_g$，取 $u_1=p_G$，便有 $u_g u_h=\gamma(g,h)u_{gh}$，且
+\begin{equation*}
+ \gamma(h,k)\gamma(g,hk)
+       =\alpha(g,h,k)\gamma(g,h)\gamma(gh,k).
+\end{equation*}
+
+由扩张对应，子代数 $L_1\hookrightarrow L$ 给出所需的 $V^G$ 嵌入。
+对局部 $\Fun(\Gamma/G)$ 模取 $G$ 处的纤维，就是 \cite[定理 2.11]{DS} 中到 $G$ 的扭中心的编织等价。
+它把 $P\leq G$ 所对应的 $V^P$ 送至 $\Fun(G/P)$，因为 $\Gamma/P\to\Gamma/G$ 在 $G$ 上方的纤维为 $G/P$。
+由局部性，左右模的约定在此可通过编织互换。
+
+使用 \eqref{eq:extract} 中由 $X$ 的乘法确定的上链。
+从 $\VectGr_G^{\alpha|_G}$ 到 $\VectGr_G$ 的恒等分次函子，在 $(g,h)$ 次上取 $\gamma(g,h)^{-1}$ 为张量同构 $F(U)\otimes F(W)\to F(U\otimes W)$，同时消去结合约束与乘法系数。
+它诱导的中心等价保持指定的电模嵌入。
+此时编织交换律迫使 $g\cdot u_h=u_{ghg^{-1}}$。
+因此 $X$ 给出通常的分次群代数。
+若另选一份平凡化，乘法中可能仍留有二余圈。
+上述论证不需要在 $\Gamma$ 上作平凡化。
+
+\textbf{其余子群。}
+对 $P\leq G$，在这一无扭模型中，对 $\Fun(G/P)$ 的局部模取 $P$ 处的纤维。
+它将 $V$ 送至 $\Fun(P)$。
+在 $\Dbl(\VectGr_P)$ 中，带共轭作用的代数 $\C[P]$ 连通、编织交换，且扭转为恒等。
+乘法有如下双模截面
+\begin{equation*}
+          u_g\longmapsto\frac{1}{|P|}\sum_{a\in P}u_a\otimes u_{a^{-1}g}.
+\end{equation*}
+该截面保持分次与共轭作用。
+此代数在维数 $|P|^2$ 的范畴中具有维数 $|P|$，单位元次恰有一份平凡表示。
+由扩张对应即得所述横截扩张 $X_P$。
+最后，这些编织等价保持带结构。
+两侧范畴维数均等于正的 Frobenius--Perron 维数，而两种扭转之比为恒等函子的张量自同构。
+比较枢轴维数可知这个自同构在每个简单对象上的标量都是一。
+\end{proof}
+
+\subsection{限制与模群作用}
+
+以 $M^P_{g,\rho}$ 记由代表元 $g\in P$ 和 $\rho\in\Irr C_P(g)$ 确定的简单模。
+同时共轭的标号代表同一个模。
+在分次模型中，表示 $\rho$ 就是 $g$ 处的纤维。
+若 $P\leq J\leq G$、$g\in P$，则
+\begin{equation}\label{eq:restriction}
+ M^P_{g,\rho}\big|_{V^J}
+ \simeq\bigoplus_{\pi\in\Irr C_J(g)}
+       [\pi|_{C_P(g)}:\rho]\, M^J_{g,\pi}.
+\end{equation}
+事实上，取 $P$ 处纤维的逆函子将 $P$ 分次对象 $U$ 送至 $J\times_P U$ 在 $J/P$ 上的各纤维直和。
+在 $xP$ 处，分量 $U_a$ 的次数为 $xax^{-1}$。
+从对应于 $(g,\pi)$ 的简单对象到该直和的等变分次映射，由它在 $P$ 处的投影确定。
+该投影在 $g$ 的 $P$ 共轭类之外为零，在 $g$ 处由 $\Hom_{C_P(g)}(\pi|_{C_P(g)},\rho)$ 的一个元素确定。
+反过来，这种映射可以沿 $P$ 共轭类延拓，再平移到其他纤维。
+对子群塔逐次取纤维，与直接在最细的陪集上取纤维相同。
+由此得到 \eqref{eq:restriction}，不需要子群正规。
+
+对 $G$ 中的交换元 $g,h$，记 $\chi_\pi(h)=\Tr\pi(h)$ 并定义
+\begin{equation}\label{eq:F}
+ F(g,h)=\sum_{\pi\in\Irr C_G(g)}\chi_\pi(h)\,\ch M^G_{g,\pi},
+ \qquad \ch M=\Tr_M q^{L_0-n}.
+\end{equation}
+固定 $g$ 后，每个 Fourier 系数都是 $C_G(g)$ 的普通特征标。
+由限制公式 \eqref{eq:restriction}，将 $G$ 换成含有 $g,h$ 的任一 $P$，得到的函数不变。
+在 $\C[P]$ 的每个次数上投影到相应中心化子的平凡表示，得到
+\begin{equation}\label{eq:average}
+ Z_{X_P}
+ =\sum_{[g]_P}\ch M^P_{g,\vac}
+ =\frac{1}{|P|}\sum_{\substack{g,h\in P\\gh=hg}} F(g,h).
+\end{equation}
+特别地，$F(1,1)=Z_V$。
+这样就在所有这些实际的 VOA 上同时实现了 \cite[第 2 节]{GK} 所用的那一类交换元对公式。
+
+\begin{lemma}\label{lem:modular}
+式 \eqref{eq:F} 中的函数在同时共轭下不变，并满足
+\begin{equation}\label{eq:covariance}
+ F(g,h)|S=F(h,g^{-1}),\qquad F(g,h)|T=F(g,gh),
+\end{equation}
+其中取权零的模群右作用，$S\tau=-1/\tau$、$T\tau=\tau+1$。
+\end{lemma}
+
+\begin{proof}
+共轭只使标号相应变换。
+在次数为 $g$ 的齐次分量上，扭转就是 $g$ 的作用。
+所以 $Y=M^G_{g,\pi}$ 满足 $\pi(g)=\theta_Y I$，其中 $\theta_Y$ 是 $Y$ 的扭转。
+由 $24\mid c$ 即得 $T$ 变换公式。
+
+在允许插入 $V^G$ 中各态的完整一点迹空间上使用模变换矩阵及 Verlinde 公式 \cite[定理 2.1--2.2]{EMS}。
+这里无需假定特化后的普通特征标线性无关。
+对简单对象 $Y$，由 Verlinde 定理有 $S_{Y0}\ne0$，其中 $0$ 表示单位对象。
+由最低权为零的真空唯一可知，该数是 $\ch Y(\ii t)$ 在 $t\downarrow0$ 时作模变换所得的首项系数，故为正。
+比值 $S_{Y0}/S_{00}$ 给出正的融合维数，且 $S^2$ 为对偶置换，从而 $S_{00}=1/|G|$。
+展开 $TSTST=S$，再用 $S_{YU}S_{WU}=\sum_R N^R_{YW}S_{RU}S_{0U}$，得
+\begin{equation}\label{eq:Smatrix}
+ S_{YW}
+ =\theta_Y\theta_W\sum_R N^R_{YW}\theta_R^{-1}S_{R0}
+ =\frac{1}{|G|}\Tr_{Y\otimes W}\bigl((c_{W,Y}c_{Y,W})^{-1}\bigr).
+\end{equation}
+这里对 $U$ 的内和为 $(STS)_{R0}=\theta_R^{-1}S_{R0}$，第二个等号来自扭转的平衡公式。
+在分次模型中，只有相互交换的次数 $(a,b)$ 对迹有贡献。此时逆双编织在两因子上分别按 $b^{-1}$ 和 $a^{-1}$ 作用。
+对与 $g$ 共轭的 $a$ 求和，得到
+\begin{equation*}
+ S_{YW}=\frac{1}{|C_G(g)|}\sum_{b\in C_G(g)}
+            \chi_\pi(b^{-1})\Tr_{W_b}(g^{-1}),
+\end{equation*}
+其中 $W_b$ 是 $W$ 在中心的分次模型中次数为 $b$ 的纤维。
+乘以 $\chi_\pi(h)$ 并对 $\pi$ 求和，利用特征标表的列正交性恰得 $\Tr_{W_h}(g^{-1})$。
+这就是 $F(h,g^{-1})$ 中 $\ch W$ 的系数。
+\end{proof}
+
+\section{在素数 2 和 3 处消去混合阶贡献}\label{sec:local}
+
+固定 $p\in\{2,3\}$。
+阶为 $p$ 的幂的元素称为 $p$ 元，包括单位元。
+阶与 $p$ 互素的元素称为 $p'$ 元。
+记 $\ZZ$ 为分母与 $p$ 互素的有理数所成的环，$C_d$ 为 $d$ 阶循环群。
+对每个 $p$ 子群 $P\leq G$ 定义
+\begin{equation}\label{eq:marks}
+ b_G(P)=1-\sum_{\substack{P<Q\leq G\\Q\ \text{为 }p\text{ 群}}} b_G(Q),
+ \qquad c_G(P)=\frac{b_G(P)}{[N_G(P):P]} .
+\end{equation}
+递推中的和遍历\emph{所有}严格包含 $P$ 的 $p$ 子群。
+完成这一步后才合并共轭类。
+
+\Needspace{16\baselineskip}
+\begin{theorem}\label{thm:local}
+对第~\ref{sec:system} 节给出的函数与扩张，有 $c_G(P)\in\ZZ$。
+固定下表中的一行，令 $A$ 遍历 $G$ 中所有由至多两个元素生成的非平凡阿贝尔 $p'$ 子群。
+若对每个 $A$，$N_G(A)/C_G(A)$ 都不含该行所列的作用，则
+\begin{equation}\label{eq:local}
+ D(X_G)\equiv\sum_{[P]_G}c_G(P)D(X_P)\pmod{\ell\ZZ},
+\end{equation}
+其中 $P$ 遍历 $p$ 子群的 $G$ 共轭类代表，包括平凡子群。
+表中对 $A$ 使用加法记号。
+\begin{center}
+\normalfont
+\begin{tabular}{ccl}
+\toprule
+$p$ & $\ell$ & 在整个 $A$ 上要排除的作用\\
+\midrule
+$3$ & $3$ & 满足 $1+\sigma+\sigma^2=0$ 的 $\sigma$\\
+$2$ & $4$ & 满足 $\sigma^2=-1$ 的 $\sigma$\\
+$2$ & $2$ & $A\simeq C_d^2$（$d>1$ 为奇数）上中心对合为 $-1$ 的 $Q_8$\\
+$2$ & $8$ & 取逆\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{theorem}
+
+定理~\ref{thm:main} 只需前两行。
+式 \eqref{eq:local} 中的 $p$ 子群可以不正规。
+若 $p\nmid |G|$，则右边只有平凡子群，取相应的最强一行便得 $|G|D(X_G)\equiv D(V)\bmod p^{v_p(24)}$。
+
+\subsection{分母控制}
+
+对任意有限群 $B'$ 作同样递推，有
+\begin{equation}\label{eq:brown}
+                   [N_{B'}(P):P]_p\mid b_{B'}(P),\qquad a_p=p^{v_p(a)}.
+\end{equation}
+这就是把 Brown 的子群偏序集整除定理 \cite{Brown} 用于正规化子商群。
+以下按本文所需的归一化给出证明。
+将 \eqref{eq:marks} 沿链展开可知，$b_{B'}(P)$ 等于一减去严格包含 $P$ 的 $p$ 子群所成偏序集的 Euler 示性数。
+其上的映射 $Q\mapsto N_Q(P)$ 保序、幂等，且逐点小于等于恒等映射。
+由有限 $p$ 群的正规化子性质，$N_Q(P)$ 严格包含 $P$。
+该映射收缩到 $N_{B'}(P)/P$ 的非平凡 $p$ 子群偏序集，且保留 Euler 示性数，因为逐点可比的保序映射在序复形上诱导同伦的映射。
+
+取该商群的一个 Sylow $p$ 子群 $S_p$。
+对 $1\ne T'\leq S_p$，共轭作用下的不动偏序集由 $R\leq RT'\geq T'$ 可知是可缩的。
+一条链不动当且仅当每个顶点都不动。
+给各链赋予符号 $(-1)^{\text{顶点数}}$，并计入空链。
+于是被 $T'$ 固定的链的带符号计数为零。
+沿 $S_p$ 的子群从大到小相减，可知稳定子恰为任一这样的 $T'$ 的链的带符号计数也为零。
+余下的链组成自由轨道，故得 \eqref{eq:brown}。
+
+设 $U$ 是 $B'$ 的复表示，$\chi$ 为其特征标，则由递推式有
+\begin{equation}\label{eq:projection}
+ \frac{1}{|B'|}\sum_{\substack{b\in B'\\b\ \text{为 }p\text{ 元}}}\chi(b)
+       =\sum_{[P]_{B'}}c_{B'}(P)\dim U^P\in\ZZ.
+\end{equation}
+事实上，固定一个 $p$ 元，对所有含它的 $P$ 求 $b_{B'}(P)$ 之和，结果为一。
+再按共轭类合并并作不变空间投影即可。
+两个交换的 $p$ 元也生成 $p$ 群，故同样的计数给出
+\begin{equation}\label{eq:pure}
+ \frac{1}{|G|}\sum_{\substack{a,b\in G\ \text{ 均为 }p\text{ 元}\\ab=ba}}F(a,b)
+            =\sum_{[P]_G} c_G(P)Z_{X_P}.
+\end{equation}
+
+\subsection{与 \texorpdfstring{$p$}{p} 互素部分的标号}
+
+对由两个交换的 $p'$ 元组成的有序对 $(u,v)$，置 $C=C_G(u,v)$ 并定义
+\begin{equation}\label{eq:mixed}
+ f_{u,v}=\frac{1}{|C|}
+ \sum_{\substack{a,b\in C\ \text{ 均为 }p\text{ 元}\\ab=ba}} F(ua,vb).
+\end{equation}
+令 $\lambda=[(u,v)]_G$ 表示其同时共轭类，写 $f_\lambda=f_{u,v}$。
+每对交换元都唯一分解为 $p'$ 部分与 $p$ 部分，得到
+\begin{equation}\label{eq:decompose}
+                Z_{X_G}=\sum_\lambda f_\lambda .
+\end{equation}
+其中 $f_{1,1}$ 恰为 \eqref{eq:pure}。
+式 \eqref{eq:mixed} 中的分母来自\emph{元对}的同时共轭类大小。
+
+取 $M\geq3$ 与 $p$ 互素，且为 $G$ 中所有 $p'$ 元的阶的公倍数。
+则 $f_{u,v}$ 的每个系数都属于 $\ZZ[\zeta_M]$，其中 $\zeta_M$ 为本原 $M$ 次单位根。
+先对 $a$ 按 $C$ 共轭类求和，将分母改为 $|C_C(a)|$。
+在 \eqref{eq:F} 中取 $g=ua$。对每个系数对应的表示，元素 $v$ 与群 $C_C(a)$ 交换，且两者都在 $C_G(g)$ 内。
+在 $v$ 的一个特征空间上，$vb$ 的迹就是一个单位根乘以 $b$ 在该空间上的特征标值。
+对 $C_C(a)$ 用 \eqref{eq:projection} 即得所述整性。
+这里保留了所有阶为 $p$ 的幂的元素。
+
+由 \eqref{eq:covariance}，同时对相交换的 $p$ 部分作可逆换基，有
+\begin{equation}\label{eq:matrix}
+ f_{u,v}\big| \begin{pmatrix}a&b\\ c&d\end{pmatrix}
+        = f_{u^a v^c,u^b v^d}.
+\end{equation}
+因而这些函数都是全水平 $M$ 的模函数，在各尖点的展开系数都在 $p$ 处整。
+从 \eqref{eq:average} 过渡到 \eqref{eq:mixed} 时，水平中的 $p$ 部分已被消去，原和中的项却都保留下来。
+
+\subsection{在水平与所考察素数互素时取值}
+
+下文使用的全水平曲线参数化带有一组 $M$ 挠点基且 Weil 配对取指定本原值的椭圆曲线。
+在复数域上取列基 $(\tau/M,1/M)^{\mathsf{t}}$。
+若 $\gamma=\left(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\right)$，乘以 $c\tau+d$ 就将 $\gamma\tau$ 处的曲线与 $\tau$ 处的曲线识别，并把前者的列基送至 $\gamma$ 乘以后者的列基。
+因此 \eqref{eq:matrix} 在标号行向量上按右乘作用。
+后文的 theta 函数也采用这一约定。
+
+令 $R=W(\overline{\F}_p)$，这是剩余域 $k$ 代数闭的非分歧完备离散赋值环。
+固定阶与 $p$ 互素的单位根到 $R$ 中的嵌入。
+当 $M\geq3$ 且在 $R$ 中可逆时，全水平模问题由 $R$ 上一条光滑相对曲线表示 \cite[第 3、4、8 至 10 章]{KM}。
+事实上，选基给出椭圆曲线栈上的有限平展覆盖，水平结构消去了稳定自同构。
+由同构 $[-1]$ 可知，一组基同时取负后代表模曲线上的同一点。
+
+\begin{lemma}\label{lem:integral}
+设一个全水平 $M$、权零的弱全纯模函数在每个尖点的展开都属于 $\ZZ[\zeta_M]((q^{1/M}))$。
+则它在 $R$ 上的光滑全水平曲线的非尖点处正则。
+\end{lemma}
+
+\begin{proof}
+先将该经典模函数下降到 $\Q(\zeta_M)$ 上。
+在特征零的紧化曲线上，给各尖点处的极点阶数取共同上界。
+相应的截面空间有限维且定义在上述数域上。
+在固定配对的连通分支上，指定 Tate 尖点的展开是单射。
+故有限多个系数泛函足以确定一个截面，解线性方程组便得到下降。
+再以 $\SL_2(\Z/M)$ 下的全部变换为根作首一多项式。
+它的系数是一级弱全纯模函数，且展开在 $p$ 处整。
+逐项减去 $j$ 的幂的相应倍数，便知这些系数都属于 $R[j]$。
+所以原有理函数在尖点以外的各局部环上整。
+光滑性蕴含正规性，从而得正则性。
+\end{proof}
+
+在 $R$ 上取下列光滑提升 $E_*$，任取一组提升的全水平基，记所得点为 $x_*$。
+基可提升是因为 $M$ 是单位。
+\begin{equation}\label{eq:lifts}
+ \begin{array}{ccll}
+ p & E_* & j(E_*) & U\subseteq\Aut(E_*\otimes k)\\
+ \hline
+ 3 & y^2=x^3-x & 1728 & C_3\\
+ 2 & y^2+y=x^3 & 0 & Q_8
+ \end{array}
+\end{equation}
+两条曲线的约化都超奇异。
+在 $3$ 处取 $x\mapsto x+1$，保持 $y$ 不变。
+在 $2$ 处取以下八个映射
+\begin{equation}\label{eq:geom}
+  (x,y)\longmapsto (x+a,y+a^2x+b),
+       \quad a\in\F_4,\quad b^2+b=a^3.
+\end{equation}
+当 $a\ne0$ 时，平方为 $(x,y)\mapsto(x,y+1)$，即椭圆曲线群上的取逆。
+故这八个映射组成四元数群。
+这些自同构保持 Weil 配对，在水平结构上忠实作用，其换基矩阵组成 $\SL_2(\Z/M)$ 的子群。
+以下用这个矩阵群作用于标号。
+其中每个元素都把 $x_*$ 送至与之具有相同约化的点。
+
+\begin{lemma}\label{lem:orbit}
+记 $R_\lambda$ 为同时共轭类标号 $\lambda$ 在 $U$ 中的稳定子，则
+\begin{equation}\label{eq:orbit}
+                  \sum_{\mu\in\lambda U} f_\mu(x_*)\in [U:R_\lambda]R .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+若轨道长为 $p$，由引理~\ref{lem:integral} 知其中各项的值模 $pR$ 相同。
+在 $2$ 处还需取得因子四。
+中心 $\{\pm1\}$ 在曲线上作用平凡，故令 $H=Q_8/\{\pm1\}\simeq C_2^2$。
+对公共特殊点附近的任意正则函数 $f$ 都有
+\begin{equation}\label{eq:taylor}
+                       \sum_{\gamma\in H} f(\gamma x_*)\in4R .
+\end{equation}
+选取参数 $t$ 使完备局部环识别为 $R[[t]]$，且 $t(x_*)=0$。
+于是 $t(\gamma x_*)\in 2R$。
+特殊纤维上该点的一维切空间所受的作用平凡，因为 $k^\times$ 没有非平凡的二阶元。
+把作用写成幂级数可知
+\begin{equation*}
+ H\longrightarrow(k,+),\qquad
+       \gamma\longmapsto t(\gamma x_*)/2\bmod 2R
+\end{equation*}
+是群同态。的确，线性项系数模二为一，故复合时常数项模四相加。
+四个群元素的像相加为零。
+将上述参数代入 $f$ 的展开，常数项出现四次，线性项的和模四为零，而二次及更高次项各自属于 $4R$。
+由此得 \eqref{eq:taylor}。
+长度四的轨道的稳定子恰为中心，故其和即为 \eqref{eq:taylor} 中取 $f=f_\lambda$ 时的和。
+长度八的轨道给出上述和的两倍。
+长度一时结论自动成立。
+\end{proof}
+
+\subsection{可能留下的标号}
+
+\begin{proof}[定理~\ref{thm:local} 的证明]
+由 \eqref{eq:ct} 与 \eqref{eq:lifts}，每个 $Z_{X_P}$ 在 $x_*$ 处的值都与它的常数项模 $p^{v_p(24)}$ 同余。
+根据 \eqref{eq:pure} 和 \eqref{eq:decompose}，只需处理 \eqref{eq:mixed} 中的非平凡标号。
+单个 $f_\lambda$ 的值与常数项之间无需有这样的同余。
+
+对 $\lambda=[(u,v)]_G$，置 $A=\langle u,v\rangle\ne1$。
+稳定该标号的矩阵把元对送到共轭的元对，所以在由 $(u,v)$ 给出的商 $(\Z/M)^2\twoheadrightarrow A$ 上诱导作用。
+特别地，核在该矩阵下稳定，所诱导的 $A$ 的自同构属于 $N_G(A)/C_G(A)$。
+
+在 $3$ 处，非单位几何自同构 $\sigma$ 在椭圆曲线上满足 $\sigma^2+\sigma+1=0$。
+这是因为 $(\sigma-1)(\sigma^2+\sigma+1)=0$，且椭圆曲线的非零自同态都是同源。
+此关系下降到 $A$，因三在 $A$ 上可逆，它排除了任何非零不动点。
+故排除表中第一行的作用后，轨道长均为三。
+
+在 $2$ 处，中心在 $A$ 上按取逆作用，而 $|A|$ 为奇数，此作用非平凡。
+一个四阶元必诱导平方为取逆的四阶自同构。
+排除这种作用后，轨道长至少为四。
+若连取逆本身也排除，轨道长即为八。
+
+对表中只要求偶性的那一行，若有单点轨道，则 $Q_8$ 在 $A$ 上忠实作用，因为它的每个非平凡子群都包含中心。
+几何群中的矩阵 $1,i,j,k$ 张成 $\Z/M$ 上整个二阶矩阵代数。
+事实上，后三个矩阵的行列式为一，平方为 $-1$，故由 Cayley--Hamilton 定理知迹为零。
+它们与单位矩阵在配对 $(s,t)\mapsto\tr(st)$ 下的 Gram 矩阵为 $\operatorname{diag}(2,-2,-2,-2)$，因 $M$ 为奇数而可逆。
+前述商映射的核因而在所有矩阵单位下稳定，必为 $\Z/M$ 的某个理想 $I$ 的两份直和 $I\oplus I$。
+于是 $A\simeq C_d^2$，其中 $d>1$ 为奇数，这正是被排除的情形。
+现在逐行用引理~\ref{lem:orbit} 即得所需模数。
+最后，在选定的嵌入下有 $\Q\cap \ell R=\ell\ZZ$。
+\end{proof}
+
+\section{格上的归约}\label{sec:lattice}
+
+回到 $V=V_K$ 与 $X$ 所选出的子群 $G$。
+以下对元素阶的限制施加于 $G$。环境群 $\Gamma$ 的异常无须平凡。
+
+\subsection{循环子群和最低权}
+
+设 $g\in G$ 的阶为 $N>1$，置 $P=\langle g\rangle$。
+采用 van Ekeren--Möller--Scheithauer \cite[定理 5.13、5.16]{EMS} 的循环标号 $W_g(a,b)$。
+第一坐标指定扭模 $V(g^a)$，第二坐标指定规范化的 $g$ 作用的特征值 $\ee(b/N)$。
+设 $\rho_g$ 为 $V(g)$ 的最低权，型为 $t=N^2\rho_g\bmod N$，则相应的权模一为
+\begin{equation}\label{eq:type}
+                 \frac{ab}{N}+\frac{a^2t}{N^2}\pmod{1}
+\end{equation}
+其中代表元取 $0\leq a,t<N$。
+到第一坐标的投影是融合群同态，其核为电模轴。
+引理~\ref{lem:family} 中 $X_P$ 的支撑是一个 $N$ 阶子群，由无扭中心中的可逆对象 $(g^a,\vac)$ 组成。
+由横截性可知，投影限制在此支撑上是同构。
+必有某个标号 $(1,b)$ 的权为整数，由 \eqref{eq:type} 得 $t=0$。
+型零时标号逐坐标相加，所以支撑恰为 $\{(a,0)\}$。
+由此确定支撑，无需在抽象中心中指定生成元。
+
+由 \eqref{eq:free}，$g$ 在 $\mathfrak{h}$ 上的每个本征值都是本原 $N$ 次单位根，否则某个非单位幂将固定一个非零向量。
+该作用定义在有理数域上，所以每个本原根的重数都是 $24n/\varphi(N)$。
+在未扭迹中插入 $g$ 后，只有零动量部分有贡献。
+当 $N=p^e$ 时，振子乘积及其 $S$ 变换给出
+\begin{align}
+ \Tr_V(gq^{L_0-n})
+   &=\left(\frac{\eta(p^{e-1}\tau)}{\eta(p^e\tau)}\right)^{24n/\varphi(N)},
+     \label{eq:eta}\\
+ \rho_g-n&=\frac{np}{N^2},\qquad t\equiv np\pmod{N} .
+     \label{eq:rho}
+\end{align}
+第一式用到 $\Phi_{p^e}(x)=(1-x^{p^e})/(1-x^{p^{e-1}})$。
+根据 \cite[定理 5.13(iv)]{EMS} 的循环 $S$ 矩阵，对电模行作 Fourier 变换所得即为 $V(g)$ 的特征标。
+由 eta 变换律，首项指数为 $(1/p^{e-1}-1/p^e)n/\varphi(N)$。
+作为对照，对本原六次单位根作同一计算，所用乘积为
+$\bigl(\eta(2\tau)\eta(3\tau)/(\eta(\tau)\eta(6\tau))\bigr)^{12n}$。
+变换后的首项指数是 $-n/6$，故得到第~\ref{sec:intro} 节提到的权 $5n/6$。
+
+下面分别用到两个推论。
+其一，$G$ 中每个 $p$ 元的阶都整除 $p^{1+v_p(n)}$。
+其二，对每个循环 $p$ 子群 $P$，所有非单位元的扭模都从临界级以上开始。
+由支撑描述可知
+\begin{equation}\label{eq:critical}
+                    (X_P)_m=(V^P)_m\qquad (0\leq m\leq n).
+\end{equation}
+对 $X_G$ 本身并未假设这样的等式。
+
+\subsection{群作用的限制}
+
+每个阿贝尔子群都是循环的。事实上，由 \eqref{eq:free}，取一个公共本征向量就得到一个忠实的一维特征。
+任何对合在 $\mathfrak{h}$ 上都作用为 $-1$，且此表示忠实。
+所以对合若存在就唯一，并且在中心。
+
+设 $3\nmid n$。
+非平凡 $3$ 子群中，所有非单位元的阶都是三。
+取一个三阶中心元，它与子群中任一元素都生成阶为三的循环群。
+故该 $3$ 子群本身只有三阶。
+若共轭在某个非平凡阿贝尔 $3'$ 子群 $A$ 上诱导三阶自同构，则在正规化子中取代表元的 $3$ 部分，即得实现该自同构的三阶元 $s$。
+对 $A$ 的非零本征向量 $x$，向量 $x,sx,s^2x$ 所属的特征空间两两不同，因为相应的一维特征忠实。
+它们的和是非零的 $s$ 不动向量，与 \eqref{eq:free} 矛盾。
+这就排除了定理~\ref{thm:local} 表中第一行的作用。
+
+设 $4\nmid n$。
+若 $n$ 为奇数，每个 $2$ 元的阶至多为二。若 $n\equiv 2\bmod4$，每个 $2$ 元的阶至多为四。
+这些元素的平方都在中心，所以共轭不能在奇阶子群上诱导四阶自同构。
+否则取代表元的 $2$ 部分就会诱导同一个四阶自同构。
+这就验证了第二行的排除条件。
+
+再说明当 $n\equiv2\bmod4$ 时，非平凡 $2$ 子群 $P$ 只有 $C_2,C_4,Q_8$ 三种可能。
+记 $z$ 为唯一对合。
+商 $P/\langle z\rangle$ 的指数至多为二，故为 $\F_2$ 向量空间。
+交换子居于中心，所以平方定义了一个取值于 $\langle z\rangle\simeq\F_2$ 的二次型，极化为交换子。
+此型在每个非零向量上都取一。
+若有三个独立向量 $u,v,w$，则极化形式将 $u$ 与 $v,w$ 分别配为一，却将 $u$ 与 $v+w$ 配为零，矛盾。
+维数为二时，两个基向量的提升各自的平方及两者的交换子都等于 $z$，所得即为 $Q_8$。
+
+\subsection{循环子群的贡献}
+
+平凡子群给出 $D(V)=\CT(\Theta_K/\Delta^n)$，它被 $24$ 整除 \cite[定理 12.1]{Bor}。
+这里 $\Theta_K=\sum_{x\in K}q^{(x,x)/2}$。
+对二阶、四阶循环群，令
+\begin{equation*}
+ U_\pm(q)=\prod_{l\geq1}(1\pm q^l)^{-1}.
+\end{equation*}
+临界级上，对合与四阶元的迹依次为
+\begin{equation}\label{eq:osc}
+ [q^n]U_+(q)^{24n},\qquad [q^n]U_+(q^2)^{12n}.
+\end{equation}
+两者都被 $24$ 整除。
+这是因为对 $A(q)\in1+q\Z[[q]]$ 和整数 $a>0$，有
+\begin{equation}\label{eq:derivative}
+       [q^n]A^{an}=a[q^n]\frac{\partial A}{A}A^{an}.
+\end{equation}
+在 \eqref{eq:osc} 的第二式中，代入 $q\mapsto q^2$ 使导数多出一个因子二。
+在 \eqref{eq:critical} 中作群平均即得 $24/|P|\mid D(X_P)$。
+四阶情形只在 $n$ 为偶数时出现。
+
+对三阶群 $P=\langle s\rangle$，用一个四维不变空间取得尚缺的因子三，从而避开除以群阶的步骤。
+令 $\pi=1-s$ 作用在 $K$ 上。
+由 $1+s+s^2=0$ 有 $\pi^2=-3s$，故 $\pi K\not\subset 3K$。
+利用幺模性取 $x,y\in K$ 使 $(\pi x,y)$ 在 $3$ 处为单位。
+模三时有 $\pi^*=-\pi$、$\pi^*\pi=0$。
+因此 $x,y,\pi x,\pi y$ 的 Gram 矩阵模三后右下块为零，交叉块是可逆的交替矩阵。
+它们张成的有理子空间 $S_0$ 在 $s$ 下稳定，维数为四，且其正交投影 $R_0$ 在 $\Z_{(3)}$ 上整。
+
+令 $\omega_0$ 为 $S_0$ 的部分 Heisenberg 共形向量。
+因为子空间及其上的型均被保持，$\omega_0$ 不变。
+具体地，若基 $e_i$ 的 Gram 矩阵为 $B_0$，则
+\begin{equation*}
+           \omega_0=\half\sum_{i,j}(B_0^{-1})_{ij}
+                            e_i(-1)e_j(-1)\vac .
+\end{equation*}
+由振子分解，动量 $v$ 上该共形向量的零模本征值属于 $(R_0v,R_0v)/2+\Z_{\geq0}$。
+这些本征值在 $3$ 处整，且零模与 $s$ 交换。
+由 \eqref{eq:critical}，它在 $(X_P)_n$ 上的迹属于 $\Z_{(3)}$。
+另一方面，两个互补的 Heisenberg 应力张量彼此交换，且 $\omega_0$ 的中心荷为四，故 $\omega_0-\frac{4}{24n}\omega$ 是权二初级态。
+由 Zhu 模不变性，它在 $X_P$ 上的一点函数为一级权二模形式。
+相应微分唯一可能的极点是尖点，故留数定理给出常数项为零。
+因此
+\begin{equation*}
+            \Tr_{(X_P)_n} o(\omega_0)=\frac{4}{24}D(X_P).
+\end{equation*}
+这就证明了 $3\mid D(X_P)$。
+只需二次向量 $\omega_0$ 不变，各个电流本身无须不变。
+
+\subsection{最后一个子群}
+
+\begin{lemma}\label{lem:Qtarget}
+设 $Q\simeq Q_8$ 是抽取出的群 $G$ 的一个子群，且 $n\equiv2\bmod4$。
+则 $D(X_Q)$ 为偶数。
+\end{lemma}
+
+\begin{proof}[由引理~\ref{lem:Qtarget} 证明定理~\ref{thm:main}]
+若 $3\nmid n$，则每个 $3$ 子群都给出 $D(X_P)\equiv0\bmod3$，故由 \eqref{eq:local} 得 $3\mid D(X_G)$。
+若 $n$ 为奇数，每个 $2$ 子群都给出四的倍数。
+若 $n\equiv2\bmod4$，由循环子群的贡献和引理~\ref{lem:Qtarget}，每个 $2$ 子群都给出偶数。
+因此只要 $4\nmid n$，用 \eqref{eq:local} 的模四同余便得到 $4\mid nD(X_G)$。
+其余情形所需的相应因子已经整除 $n$。
+代入 $X_G=X$ 即得 \eqref{eq:target}。
+\end{proof}
+
+\section{四元数群的符号}\label{sec:sign}
+
+写 $Q=\{\pm1,\pm i,\pm j,\pm k\}$，其中 $ij=k$、$z=-1$。
+令
+\begin{equation*}
+     4r=24n,\qquad H=Q/\langle z\rangle,\qquad M=K/2K,\qquad s=\dim_{\F_2}M^H .
+\end{equation*}
+对合 $z$ 在 $K$ 上按取负作用，故 $M$ 为 $\F_2[H]$ 模。
+本节设 $n$ 为偶数。
+由 \eqref{eq:rho}，$z$ 扭模的最低权为 $3n/2$，四阶元扭模的最低权为 $9n/8$。
+
+\subsection{由一个公共直和项确定三个符号}
+
+对 $\alpha=i,j,k$ 分别令 $P_\alpha=\langle\alpha\rangle$。
+按 \eqref{eq:type} 的型零情形规范化循环标号 $W_\alpha(a,b)$。
+通过扭模同构识别 $V(z)$ 的各个实现。这种同构只差一个标量。
+记 $\widetilde U_\alpha$ 为循环理论在整个 $V(z)$ 上给出的 $\alpha$ 的规范化作用，记 $U_\alpha$ 为它在整权部分 $V(z)_{\Z}$ 上的限制。
+在 $V(z)_{\Z}$ 的两个直和项 $W_\alpha(2,0)$ 和 $W_\alpha(2,2)$ 上，这个限制的特征值分别为 $+1$ 和 $-1$。
+由此逐个确定了扭模上每个提升的符号。
+
+\begin{lemma}\label{lem:signnecessary}
+若 $Q\leq G$，则在 $V(z)_{\Z}$ 上有 $U_iU_jU_k=1$，且
+\begin{equation}\label{eq:Qcritical}
+                         D(X_Q)=\dim(V^Q)_n .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+由中心的描述可取同一个简单 $V^Q$ 模
+\begin{equation*}
+                              J=M^Q_{z,\vac}.
+\end{equation*}
+当 $P=\langle z\rangle$ 时，$M^P_{z,\vac}$ 是横截扩张支撑中唯一的非真空直和项，即 $V(z)_{\Z}$。
+根据 \eqref{eq:restriction}，$J$ 在其中出现的重数为一。
+当 $P=P_\alpha$ 时，$M^P_{z,\vac}$ 是横截扩张支撑中唯一的二阶对象。
+该支撑在循环标号中为坐标轴 $\{(a,0)\}$，所以这个对象就是 $W_\alpha(2,0)$。
+再用 \eqref{eq:restriction} 可知其中也有一份 $J$。
+由于 $J$ 在 $V(z)_{\Z}$ 中的重数为一，这三份 $J$ 必为同一个子空间。
+三个 $U_\alpha$ 都逐点固定这个子空间。
+
+因 $ijk=z$ 在 $V^z$ 上作用平凡，这三个算子的乘积是简单 $V^z$ 模 $V(z)_{\Z}$ 的模自同态。
+由 Schur 引理及公共的 $J$ 知此乘积为一。
+只逐个检查循环子群的型会漏掉这一相容条件。
+
+最后，由 \eqref{eq:restriction}，$X_Q$ 中每个非电模的直和项 $M^Q_{g,\vac}$ 都在 $M^{\langle g\rangle}_{g,\vac}$ 中出现。
+后者属于相应循环扩张中非单位元的扭模部分，故由 \eqref{eq:rho}，其权均大于 $n$。
+剩下的唯一一项为 $V^Q$，即得 \eqref{eq:Qcritical}。
+\end{proof}
+
+\subsection{基态空间上的迹}
+
+令 $T_0=V(z)_{3n/2}$，它包含在 $V(z)_{\Z}$ 中。
+置 $x(\tau)=(\eta(\tau)/\eta(2\tau))^{24}$。
+按循环规范，记 $F_\alpha(a,b)$ 为在 $V(\alpha^a)$ 中插入 $\alpha^b$ 的迹。
+由 \cite[定理 5.13]{EMS} 中的型零 $S,T$ 公式有
+\begin{equation}\label{eq:F21}
+ F_\alpha(2,1)
+ =F_\alpha(0,1)\big|\begin{pmatrix}1&0\\2&1\end{pmatrix}
+ =\frac{2^{6n}}{x(\tau+1/2)^{n/2}} .
+\end{equation}
+事实上，\eqref{eq:eta} 给出 $F_\alpha(0,1)=x(2\tau)^{n/2}$。
+再用 $2\tau/(2\tau+1)=1-1/(2\tau+1)$、$x$ 的周期一和 $x(-1/w)=2^{12}/x(w/2)$ 即可。
+式 \eqref{eq:F21} 的首项为 $\epsilon 2^r q^{n/2}$，故
+\begin{equation}\label{eq:groundtrace}
+            \Tr_{T_0}U_\alpha=\epsilon 2^r,\qquad
+            \epsilon=(-1)^{n/2}.
+\end{equation}
+
+\begin{lemma}\label{lem:free}
+若 $M$ 为自由 $\F_2[H]$ 模，且 $n\equiv2\bmod4$，则给定的 $Q$ 作用不能作为 $G$ 的子群出现。
+\end{lemma}
+
+\begin{proof}
+用一次环面共轭把 $z$ 化为取负的标准提升，并将其他算子一同共轭。
+在 $M$ 上记 $q_M(v)=(v,v)/2\bmod2$，以 $b_M$ 记其非退化极化形式。
+由反号扭模的标准格构造 \cite{FLM,AD}，作用于 $T_0$ 的有限群给出矩阵 $E_v$，其中 $v\in M$、$E_0=1$，满足
+\begin{equation}\label{eq:finite}
+ E_vE_w=\pm E_{v+w},\qquad E_v^2=(-1)^{q_M(v)},\qquad
+ E_vE_w=(-1)^{b_M(v,w)}E_wE_v .
+\end{equation}
+具体地，在 $K$ 的中心扩张中模去由 $a^{-1}z(a)$ 生成的子群，令中心符号按 $-1$ 作用。
+对位于 $v$ 上方的 $a$，取负的标准提升将其送至 $(-1)^{(v,v)/2}a^{-1}$。
+由此得到 \eqref{eq:finite} 中的平方与交换子关系。
+选取 $b_M$ 的一组辛基，得到 $2r$ 对生成元。同一对内反交换，不同对之间交换，每一对生成一个二阶矩阵代数。
+因此 $\dim T_0=2^{2r}$，且各 $E_v$ 构成 $\End T_0$ 的一组基。
+对 $v\ne0$，由共轭可知 $E_v$ 迹为零。
+
+$V(z)$ 上的算子 $\widetilde U_\alpha$ 将位于 $v$ 上方的格态的扭顶点算子变为该格态在 $\alpha$ 下的像所对应的扭顶点算子。
+根据扭格场公式，作用在 $T_0$ 上的首项矩阵与 $E_v$ 成正比。
+故 $U_\alpha E_v U_\alpha^{-1}=\pm E_{\alpha v}$，其中标量由平方关系可知是符号。
+这一推导允许原来的提升带相位。
+
+置 $\mathcal{W}_\alpha=\ker(1+\alpha)$，核取在 $M$ 上。
+它等于 $\im(1+\alpha)$，维数为 $2r$。
+事实上，在 $K$ 上有 $(1+\alpha)^2=2\alpha$ 和 $|\det(1+\alpha)|=2^{2r}$，且 $2K\subseteq(1+\alpha)K$。
+又因 $(v,\alpha v)=0$ 且 $K$ 为偶格，有 $q_M((1+\alpha)v)=0$。
+故 $\mathcal{W}_\alpha$ 等于自身关于 $b_M$ 的正交补。
+
+对 $v\in\mathcal{W}_\alpha$，上述共轭符号必为正。否则 $E_v$ 将 $U_\alpha$ 共轭至 $-U_\alpha$，与 \eqref{eq:groundtrace} 矛盾。
+$U_\alpha$ 与这些 $E_v$ 都交换，故其矩阵展开的支撑包含于 $\mathcal{W}_\alpha$。
+$E_0$ 的系数为 $U_\alpha$ 的迹除以 $\dim T_0$。
+在 $U_\alpha E_x=\pm E_{\alpha x}U_\alpha$ 中比较系数，可将零处系数传到 $(1+\alpha)x$ 处，至多差一个符号。
+因此
+\begin{equation}\label{eq:expandU}
+ U_\alpha|_{T_0}=\epsilon 2^{-r}\sum_{v\in \mathcal{W}_\alpha} d_\alpha(v)E_v,
+ \qquad d_\alpha(0)=1,\qquad d_\alpha(v)\in\{1,-1\}.
+\end{equation}
+
+若 $Q\leq G$，由引理~\ref{lem:signnecessary} 及对合关系得 $U_iU_k=U_j$。
+由于 $\mathcal{W}_i\cap\mathcal{W}_k=M^H$，且在交空间上有 $E_v^2=1$，取迹得到
+\begin{equation}\label{eq:sign}
+           \sum_{v\in M^H}d_i(v)d_k(v)=\epsilon 2^r .
+\end{equation}
+维数为 $4r$ 的自由 $\F_2[H]$ 模的不动空间维数为 $r$。
+此时上式左边恰有 $2^r$ 项，其中零处的一项为正。
+当 $n\equiv2\bmod4$ 时，它不可能等于 $-2^r$。
+\end{proof}
+
+\subsection{投影后的常数项}
+
+对本节的一般 $Q$ 作用，令 $D_Q=\dim(V^Q)_n$，写 $Z_V=P_K(j)$。
+则有
+\begin{equation}\label{eq:48}
+                         8D_Q\equiv P_K(0)\pmod{48}.
+\end{equation}
+这是因为 $Q$ 在非零动量上自由作用，而零动量处的各迹由振子乘积给出。
+因此
+\begin{align*}
+ 8D_Q
+   &=[q^n]\left(U_-^{24n}+U_+^{24n}+6U_+(q^2)^{12n}\right)\\
+   &\quad+\CT\left((\Theta_K-1)\eta^{-24n}\right).
+\end{align*}
+第一行模 $48$ 为零。
+前两项用 \eqref{eq:derivative} 提出 $24$ 后，再用 $U_-\equiv U_+\bmod2$。
+最后一项用 \eqref{eq:osc}。
+第二行中 $\Theta_K-1$ 的每个系数都被八整除，故乘入 $E_2\equiv1\bmod24$ 只会使结果改变 $192$ 的倍数。
+由 $\partial\eta^{-24n}=-n E_2\eta^{-24n}$ 可知 $E_2\eta^{-24n}$ 的常数项为零。
+于是 \eqref{eq:ct} 的第二个同余式给出 \eqref{eq:48}。
+
+\begin{theorem}\label{thm:theta}
+设八阶四元数群 $Q$ 在秩 $24n$ 的正定偶幺模格 $K$ 上等距作用，且中心对合按 $-1$ 作用。
+若 $K/2K$ 不是自由 $\F_2[Q/\langle z\rangle]$ 模，则 $16\mid P_K(0)$。
+\end{theorem}
+
+这一格论断言无须把群作用提升到 VOA。
+
+\begin{proof}[由定理~\ref{thm:theta} 证明引理~\ref{lem:Qtarget}]
+对 $Q\leq G$，引理~\ref{lem:free} 排除了模二约化为自由模的可能。
+非自由时，由定理~\ref{thm:theta} 和 \eqref{eq:48} 得 $16\mid8D_Q$。
+再用 \eqref{eq:Qcritical} 即证。
+\end{proof}
+
+\section{奇指数的等变格模型}\label{sec:model}
+
+以下三节证明定理~\ref{thm:theta}。
+每份四元数坐标均按 $1,i,j,k$ 排列，群 $Q$ 以左乘作用。
+在八维坐标中置 $D_8=\{a\in\Z^8:\sum a_j\in2\Z\}$、$w=(1+i+j+k)/2$、$w_0=(w,w)$。
+令 $e_1$ 为第一个坐标向量，定义
+\begin{equation}\label{eq:blocks}
+ D_8^+=D_8\cup(w_0+D_8),\qquad
+ D_8^-=D_8\cup(w_0+e_1+D_8).
+\end{equation}
+每个生成元改变偶数个坐标的符号，所以两个格都在 $Q$ 下稳定。
+忘掉群作用后它们都是 $E_8$ 格。
+式 \eqref{eq:blocks} 的正负号相对于指定的坐标而言。
+
+\begin{lemma}\label{lem:model}
+在 $K\otimes\Q$ 中存在 $Q$ 稳定的格 $L$，连同群作用等距于若干块 \eqref{eq:blocks} 的正交和，使 $K\cap L$ 在两个格中的指数都是奇数。
+若 $M=K/2K$ 为非自由模，则至少有一个正号块。
+\end{lemma}
+
+\begin{proof}
+令 $\mathbb{D}=\Q\{1,i,j,k\}$ 为 Hamilton 四元数代数，记共轭为 $x\mapsto\bar{x}$，范数为 $N(x)=x\bar{x}$。
+由 $z$ 按 $-1$ 作用可知 $K\otimes\Q$ 为 $r$ 维左 $\mathbb{D}$ 向量空间。
+对格的双线性型 $B$，置
+\begin{equation*}
+       h(x,y)=\sum_{u=1,i,j,k} B(x,uy)\,u .
+\end{equation*}
+由等距性有 $h(cx,dy)=ch(x,y)\bar{d}$ 和 $h(y,x)=\overline{h(x,y)}$，且 $\re h=B$。
+在有理数域上有一组标准正交的四元数基。
+事实上，正交化后每个对角项均为正有理数，由四平方定理可写作有理四元数的范数，故可逐项缩放为一。
+
+\textbf{二进四元数的两个阶。}
+在 $\mathbb{D}_2=\mathbb{D}\otimes\Q_2$ 中引入以下两个阶及其公共理想
+\begin{equation*}
+ \Lambda=\Z_2\{1,i,j,k\},\quad
+ \OO=\Lambda+\Z_2w,\quad
+ \mathfrak{p}=\{x\in\Lambda:\text{坐标和为偶数}\},\quad \varpi=1+i.
+\end{equation*}
+此代数是除环。
+把非零四元数缩放至整坐标且至少一个坐标为奇，若奇坐标数为一或三，则范数为奇数。若奇坐标数为二，则范数模四余二。若坐标全奇，则范数模八余四。
+由 $w^2=w-1$ 及与基元的乘法可知 $\OO$ 是一个阶。
+有
+\begin{equation}\label{eq:orders}
+ \mathfrak{p}=\varpi\OO=\OO\varpi,\quad \mathfrak{p}^2=2\OO,\quad
+ \OO/\mathfrak{p}=\F_4,\quad\Lambda/\mathfrak{p}=\F_2,\quad
+ \Lambda^\vee=\Lambda,\quad\OO^\vee=\mathfrak{p} .
+\end{equation}
+事实上，$\varpi$ 与 $\OO$ 的左右乘积都包含于 $\mathfrak{p}$，且在 $\OO$ 中的指数均为 $N(\varpi)^2=4$。
+$w$ 的多项式模二不可约，而 $2\OO$ 恰由四个坐标同奇偶的整数四元数组成。
+关于 $\re(x\bar{y})$ 的对偶只需在检验各坐标基向量之外，再检验与 $w$ 的配对。
+$\Lambda$ 中位于 $\mathfrak{p}$ 之外的元素恰为其单位。
+$\OO\setminus\Lambda$ 的元素的四个坐标都可写成奇数除以二，范数为奇，故也有 $\OO^\times=\OO\setminus\mathfrak{p}$。
+
+\textbf{逐对分裂。}
+写 $M_2=K\otimes\Z_2$，则 $M_2$ 为 $\Lambda$ 模且 $h(M_2,M_2)\subseteq\Lambda$。
+若有 $x,y\in M_2$ 使 $c=h(x,y)\in\Lambda^\times$，取 $S=\Lambda$ 和 $c_0=1$。
+否则 $h(M_2,M_2)\subseteq\mathfrak{p}$，故 $B(\OO M_2,M_2)\subseteq\Z_2$，由幺模性得 $\OO M_2=M_2$。
+若 $M_2\ne0$，必有某个 $c=h(x,y)$ 属于 $\mathfrak{p}\setminus 2\OO$。
+否则 $\varpi^{-1}M_2$ 与 $M_2$ 整配对，必包含于 $M_2$，但乘以 $\varpi^{-1}$ 的行列式赋值为负，矛盾。
+此时取 $S=\OO$ 和 $c_0=\varpi$。
+
+写 $h(x,x)=2u$、$h(y,y)=2v$。
+对 $\lambda\in\Lambda$ 解方程
+\begin{equation}\label{eq:hensel}
+                   u+\re(c\bar{\lambda})+vN(\lambda)=0.
+\end{equation}
+模二后，左边作为四个模二坐标的函数是仿射的，线性系数为 $c_l+v$。
+$c$ 的奇坐标有一、二或三个，所以这些系数不全为零。
+先解模二方程，再对某个 $c_l$ 为奇的坐标用 Hensel 引理提升，因为导数 $c_l+2v\lambda_l$ 是单位。
+于是 $x'=x+\lambda y$ 各向同性，且 $c'=h(x',y)=c+2v\lambda$ 仍属原来的情形。
+选取 $\bar{d}=(c')^{-1}c_0\in S^\times$。
+在第二种情形中，这用到了 $c'=\varpi t$，其中 $t\in\OO^\times$。
+因 $\re c_0=1$，可得向量
+\begin{equation*}
+                  y'=dy-\half h(dy,dy)x'
+\end{equation*}
+各向同性，且 $h(x',y')=c_0$。
+由 \eqref{eq:orders}，$S c_0=S^\vee$，所以 $Sx'\oplus Sy'$ 关于 $B$ 幺模。
+它分裂为正交直和项，且因共轭保持 $S$，正交补仍在 $S$ 下稳定。
+归纳得到 $a/2$ 对 $\Lambda$ 型与 $b/2$ 对 $\OO$ 型，其中 $a+b=r$。
+每种类型的配对形式都由上述构造唯一确定。
+
+在 $\Lambda/2\Lambda$ 上，商群 $H$ 对四个坐标作正则置换。
+在 $\OO/2\OO$ 上，由 \eqref{eq:orders}，$1-i$ 与 $1-j$ 的核都等于二维空间 $\mathfrak{p}/2\OO$。
+因此
+\begin{equation}\label{eq:ab}
+       \dim M^H=a+2b=r+b,\qquad [\OO M_2:M_2]=2^a .
+\end{equation}
+特别地，$M$ 自由当且仅当 $b=0$。
+
+为识别这两种局部模型，令 $M_\pm=D_8^\pm\otimes\Z_2$。
+二者在 $\OO^2$ 中指数均为四，且包含 $\mathfrak{p}\oplus\mathfrak{p}$。
+模去后一个子模，整坐标偶和格的像在 $\F_4$ 上张成对角线。
+$w_0$ 的像落在对角线上，$w_0+e_1$ 的像则在其外。
+故 $[\OO^2:\OO M_+]=4$、$[\OO^2:\OO M_-]=1$。
+由 \eqref{eq:ab}，在 $2$ 处 $D_8^+$ 对应一对 $\OO$ 型，$D_8^-$ 对应一对 $\Lambda$ 型。
+因此所需的块直和在 $2$ 处与 $M_2$ 等距。
+
+\textbf{有理逼近。}
+将两个有理空间都识别为带标准型的 $\mathbb{D}^r$，并取四元数线性局部等距 $g_2$ 将块直和在 $2$ 处的格送至 $M_2$。
+若 $z'\in\mathbb{D}_2^r$、$d\ne0$ 且 $d+\bar{d}=h(z',z')$，展开可知映射
+\begin{equation*}
+                 x\longmapsto x-h(x,z')d^{-1}z'
+\end{equation*}
+为等距。
+给定范数为一的向量 $u,v$，取 $z'=u-v$、$d=1-h(u,v)$，在 $d\ne0$ 时即把 $u$ 送到 $v$。
+当 $d=0$ 时，先把 $u$ 送至 $-v$，再将 $-v$ 送至 $v$。
+这些映射都固定共同正交补。
+逐个匹配标准正交基向量，就把 $g_2$ 分解为这样的映射的乘积。
+用有理坐标逼近 $z'$ 和 $d$ 的虚部，逼近后再把实部取成 $h(z',z')/2$。
+由此得到任意接近 $g_2$ 的有理等距。
+由于 $M_2$ 的稳定子是开子群，故可取其中一个有理等距，使块直和的格的像 $L$ 满足 $L\otimes\Z_2=M_2$。
+这样交格在两个格中的指数就都是奇数。
+\end{proof}
+
+\section{\texorpdfstring{$j=0$}{j = 0} 处的两个四元数群作用}\label{sec:torsion}
+
+\subsection{奇指数求和}
+
+按引理~\ref{lem:model} 选取 $L$，记 $F_0=K\cap L$、$B_0=K/F_0$、$m=|B_0|$。
+由幺模性知 $[L:F_0]=m$，其中 $m$ 为奇数。
+忘掉群作用后，$L$ 是 $3n$ 个 $E_8$ 的直和。
+因 $E_8$ 的 theta 级数是归一化权四模形式 $E_4$，所以 $L$ 的特征标是 $j^n$。
+若 $m=1$，定理~\ref{thm:theta} 已经得证。
+以下设 $m\geq3$。
+
+对 $u,v\in B_0$，仍用相同字母表示它们在 $K$ 中的代表，置
+\begin{equation}\label{eq:torus}
+       T_{u,v}(\tau)=\eta(\tau)^{-4r}
+          \sum_{x\in L+u}\ee((x,v))q^{(x,x)/2}.
+\end{equation}
+将某个代表元加上 $F_0$ 中的向量不改变这个函数。
+对 $v$ 作平均就要求 $x$ 与 $K$ 整配对，从而 $x\in K$。
+每个这样的 $x$ 恰对一个 $u$ 出现，故
+\begin{equation}\label{eq:oddindex}
+                 P_K(j)=\frac{1}{m}\sum_{u,v\in B_0}T_{u,v}.
+\end{equation}
+由 $L=L^\vee$ 上的 Poisson 求和公式以及平移一的变换律，得到
+\begin{equation*}
+       T_{u,v}|S=T_{v,-u},\qquad T_{u,v}|T=T_{u,v+u}.
+\end{equation*}
+由于 $(u,v)$ 和 $(u,u)/2$ 都是整数，常数相位消失。
+又因 $4r=24n$，eta 乘子也消失。
+这些函数具有全水平 $m$，由 \eqref{eq:torus} 和上述两个变换律，各尖点的展开在 $2$ 处都整。
+
+令 $\rho=\exp(2\pi\ii/3)$。
+将 $\rho$ 处的椭圆曲线与 $\C$ 上的 $E_*:y^2+y=x^3$ 识别，并对所用代数数值及挠点坐标选定二上方的一处赋值。
+由引理~\ref{lem:integral}，$T_{u,v}(\rho)$ 在该处整，且其约化即为特殊纤维上相应水平结构处的函数值。
+这里的水平结构是代数的，因为所取模型及其 $m$ 挠点都是代数的。
+以下数值上的横线表示约化到 $\overline{\F}_2$。
+
+格上的 $Q$ 对 $(u,v)$ 作对角作用，保持 $T_{u,v}$。
+在 $(0,0)$ 之外这一作用是自由的，因为每个非单位元都有某个幂在奇阶群 $B_0$ 上按取逆作用。
+又 $T_{0,0}(\rho)=j(\rho)^n=0$，故先在特征零中把 \eqref{eq:oddindex} 逐轨道除以八。
+所得商在 $2$ 处整，且
+\begin{equation}\label{eq:mod2}
+ \overline{P_K(0)/8}=
+          \sum_{[(u,v)]_Q\ne[(0,0)]_Q}\overline{T_{u,v}(\rho)} .
+\end{equation}
+其中因子 $1/m$ 约化为一。
+
+\subsection{几何群固定的格轨道}
+
+由 \eqref{eq:geom} 定义的几何四元数群 $\QG$ 通过换基作用在 \eqref{eq:mod2} 的标号上。
+这一作用与格作用交换，又因换基来自特殊曲线的自同构，每个轨道上的约化值都相同。
+因此只有被整个几何群固定的格轨道才能对 \eqref{eq:mod2} 有贡献。
+以下对这类轨道的描述将保留 \eqref{eq:blocks} 的符号约定。
+
+在 $L$ 的坐标中选取代表元，令 $mu,mv\in2\Z^{4r}$。
+事实上，$mu,mv\in L$，在代表上加上 $mL\subseteq F_0$ 中的元素，会使其 $m$ 倍改变 $m^2 L$ 中的元素。
+在有限 $2$ 群 $L/2\Z^{4r}$ 上，乘以 $m^2$ 是双射。
+同一类的两个合乎条件的代表之差属于 $L$，且其 $m$ 倍在 $2\Z^{4r}$ 中，故差本身也在 $2\Z^{4r}$ 中。
+定义
+\begin{equation}\label{eq:points}
+       z_l=(u_l\rho+v_l)/2,\qquad
+       P_l=z_l\text{ 在 }E_*[m]\text{ 中的约化}.
+\end{equation}
+这些挠点定义良好。由好约化，奇阶挠点上的约化映射是单射。
+点组 $(P_l)_l$ 决定标号，因为若所有点均为零，则 $u,v\in 2\Z^{4r}\cap K\subseteq F_0$。
+
+对几何自同构 $\gamma$，在约化后的列基 $\beta$ 上写 $\gamma\beta=A_\gamma\beta$。
+由此 $A_{\gamma\delta}=A_\delta A_\gamma$。
+式 \eqref{eq:points} 中的点对应于行向量 $(mu_l/2,mv_l/2)$，故施以 $\gamma$ 就是将这一行右乘 $A_\gamma$。
+这正是 \eqref{eq:matrix} 的标号作用。
+对于被固定的非零格轨道，因而存在唯一的 $\alpha(\gamma)\in Q$，使得
+\begin{equation}\label{eq:matching}
+                  (\gamma P_l)_l=\alpha(\gamma)(P_l)_l .
+\end{equation}
+两种作用彼此交换，且格作用自由，所以 $\alpha$ 是反同态。
+它也是单射，因为 $\QG$ 中每个非单位元都有某个幂为取逆，故不能固定非零奇阶点。
+所以 $\alpha$ 是反同构。
+
+在每一份四元数的四个坐标上，这些点或者全为零，或者具有形式
+\begin{equation}\label{eq:frame}
+                 (P,\gamma_i P,\gamma_j P,\gamma_k P).
+\end{equation}
+确实，若 $\alpha(\gamma)=i$，则格上的左乘把位置 $1$ 以正号送至位置 $i$，故由 \eqref{eq:matching} 有 $P_i=\gamma^{-1}P_1$。
+取 $\gamma_i=\gamma^{-1}$，对 $j,k$ 同理。
+每份四元数用的三个映射完全相同，它们在 $x$ 坐标上分别平移 $\F_4^\times$ 的三个不同元素。
+各份的点 $P$ 本身可以不同。
+正是这些映射的统一选择，保证了每个八维块内两份四元数之间的相消。
+
+\section{半自旋陪集与多出的因子二}\label{sec:block}
+
+还须在 \eqref{eq:frame} 所述的标号上计算 \eqref{eq:torus}。
+计算在二进数域的代数扩张中进行。
+即使扩张分歧，也采用 $v_2(2)=1$ 的归一化。
+
+\subsection{单个八维块}
+
+对变量 $z$ 采用周期格由 $1,\tau$ 生成的 theta 函数。
+为固定奇 theta 函数的相位以及偶函数的编号，写成
+\begin{align*}
+ \theta_3(z)&=\sum_{l\in\Z}q^{l^2/2}\ee(lz),
+ &\theta_4(z)&=\sum_{l\in\Z}(-1)^l q^{l^2/2}\ee(lz),\\
+ \theta_2(z)&=\sum_{l\in\Z}q^{(l+1/2)^2/2}\ee((l+1/2)z),
+ &\theta_o(z)&=\sum_{l\in\Z}(-1)^l q^{(l+1/2)^2/2}\ee((l+1/2)z).
+\end{align*}
+因此 $\psi(z)=\theta_o(z)/\eta^3$ 在零点的首项为 $2\pi\ii z$。
+常用 theta 恒等式见 \cite[第 20.2、20.4、20.5、20.7、23.6 节]{DLMF}，其中的 theta 函数自变量为这里的 $\pi z$，级数参数为 $q^{1/2}$。
+
+下文除明确讨论 $\tau$ 的变换以外，均取 $\tau=\rho$。
+对式 \eqref{eq:blocks} 中符号为 $\varepsilon\in\{+1,-1\}$ 的一个块，以 $l=1,\ldots,8$ 标记八个坐标，置
+\begin{equation}\label{eq:block}
+ A_{\nu,l}=q^{u_l^2/2}\frac{\theta_\nu(2z_l)}{\eta},\qquad
+ \mathcal{B}_\varepsilon=\half\left(\sum_{\nu=2,3,4}\prod_{l=1}^8 A_{\nu,l}
+                            +\varepsilon\prod_{l=1}^8 A_{o,l}\right).
+\end{equation}
+这就是对整数坐标与半整数坐标的指定半自旋陪集分别作奇偶投影。
+在 \eqref{eq:torus} 中展开 $x=x_0+u$，即得 $T_{u,v}(\rho)$ 是各块的 $\mathcal{B}_\varepsilon$ 之积。
+额外的总相位 $\ee((u,v))$ 为一。各块单独的相位则未必为一。
+
+\subsection{椭圆曲线上的归一化}
+
+对周期 $1,\rho$，令 $X(z)=\wp(z)/(2\pi\ii)^2$、$Y(z)=\wp'(z)/(2\pi\ii)^3$。
+第~\ref{sec:torsion} 节的曲线识别取以下缩放 $c=\delta\eta^2$ 来实现
+\begin{equation}\label{eq:scale}
+ X(z)=c^2x,\qquad Y(z)=c^3(2y+1),\qquad
+ c^6=E_6(\rho)/216,\qquad\delta^{12}=-1/27 .
+\end{equation}
+事实上，因为 $E_4(\rho)=0$，有 $Y^2=4X^3+E_6(\rho)/216$，且 $E_6(\rho)^2=-1728\eta^{24}$。
+坐标 $x,y$ 满足 $y^2+y=x^3$。
+非零奇阶挠点不会约化到原点，故其两个坐标在 $2$ 处都整。
+
+对于 $\nu=2,3,4$，模去周期格后，$\theta_\nu$ 的零点分别是半周期
+\begin{equation*}
+      a_2=\half,\qquad a_3=(1+\rho)/2,\qquad a_4=\rho/2
+\end{equation*}
+记 $e=x(a_\nu)$，则 $e^3=-1/4$。
+式 \eqref{eq:block} 需要以下恒等式
+\begin{align}
+ \frac{\theta_\nu(2z)}{\eta}
+  &=\frac{\theta_\nu(0)}{\eta}\,c^4\psi(z)^4
+             (x^2-2ex-2e^2), \label{eq:even}\\
+ \frac{\theta_o(2z)}{\eta}
+  &=-\eta^2 c^3\psi(z)^4(2y+1). \label{eq:odd}
+\end{align}
+对 \eqref{eq:even}，用 $\psi(z)^4$ 除左端后得到一个在原点有四阶极点的椭圆函数。
+它的零点是倍二映射下 $a_\nu$ 的四个原像。
+对 $P=(x,y)$，倍点公式给出
+\begin{equation*}
+      (2y+1)^2\bigl(x(2P)-e\bigr)=(x^2-2ex-2e^2)^2
+\end{equation*}
+因此 \eqref{eq:even} 右端的多项式有恰好所需的单零点。
+比较零处首项确定常数。
+对 \eqref{eq:odd}，相应的商在原点有三阶极点，零点为三个非零二阶点。
+利用零处的 $Y(z)\sim -2/(2\pi\ii z)^3$ 可定出负号。
+
+若 $e',e''$ 是其余两根，则
+\begin{equation}\label{eq:constant}
+         -3e^2=(e'-e'')^2=\frac{\theta_\nu(0)^8}{16c^4}.
+\end{equation}
+为核对归一化，设 $\{\mu,\kappa,\nu\}=\{2,3,4\}$。
+比较除子与首项得到
+\begin{equation*}
+ X(z)-X(a_\mu)=
+          \frac{\theta_\mu(z)^2}{\theta_\mu(0)^2\psi(z)^2}.
+\end{equation*}
+在 $z=a_\kappa$ 处，对 theta 级数作半周期平移。
+于是商 $\theta_\mu(a_\kappa)/\theta_o(a_\kappa)$ 与 $\theta_\nu(0)/\theta_\kappa(0)$ 至多差一个四次单位根因子。
+将上式平方便有
+\begin{equation*}
+ (X(a_\kappa)-X(a_\mu))^2=
+ \frac{\eta^{12}\theta_\nu(0)^4}{\theta_\mu(0)^4\theta_\kappa(0)^4}
+   =\frac{\theta_\nu(0)^8}{16}
+\end{equation*}
+最后一步使用了 $\theta_2(0)\theta_3(0)\theta_4(0)=2\eta^3$。
+这就证明了 \eqref{eq:constant}。
+
+\subsection{整因子}
+
+当 $P_l\ne0$ 时，提出公共因子
+\begin{equation}\label{eq:factor}
+  B_l=q^{u_l^2/2}\eta^2 c^3\psi(z_l)^4
+     =\delta^3\left.\left(q^{a^2/2}\frac{\theta_o(a\tau+b)}{\eta}\right)^4\right|_{\tau=\rho},
+       \qquad a=u_l/2,\quad b=v_l/2 .
+\end{equation}
+它是在 $2$ 处整的代数数。
+为此，记 $f_{a,b}(\tau)$ 为 \eqref{eq:factor} 中代入 $\rho$ 之前的四次幂。
+由 theta 变换律有
+\begin{align*}
+ f_{a,b}|T&=\ee(2a^2+1/3)f_{a,b+a},&
+ f_{a,b}|S&=\ee(-4ab)f_{b,-a},\\
+ f_{a+r',b+s'}&=\ee(-4r'b)f_{a,b} &&(r',s'\in\Z).
+\end{align*}
+当 $a,b$ 为有理数时，只有有限多个变换所得的函数，且由 $\eta$ 的乘积式和前述级数，它们的 Fourier 系数都是代数整数。
+以轨道中各函数为根所作的首一多项式的系数是一级模函数，逐次消去极部后可知它们是 $j$ 的多项式，系数为代数整数。
+因 $\delta$ 在 $2$ 处为单位，代入 $j(\rho)=0$ 即得所需整性。
+这里不需要断言 $B_l$ 本身为单位。
+
+令 $\lambda=2e$，则 $\lambda^3=-2$，并以 $x_l,y_l$ 表示 $z_l$ 在 $E_*$ 上的坐标。
+由 \eqref{eq:even} 至 \eqref{eq:factor} 有
+\begin{align*}
+ \frac{A_{\nu,l}}{B_l}
+   &=C_\nu(1+\lambda x_l^2-\lambda^2x_l),&
+ C_\nu&=\frac{\theta_\nu(0)}{\eta}\delta(-2e^2),\\
+ \frac{A_{o,l}}{B_l}
+   &=-(1+2y_l),&
+ C_\nu^8&=16\delta^{12}(-3e^2)\,2^8 e^{16}=\frac{1}{9} .
+\end{align*}
+特别地，由 $v_2(e)=-2/3$ 可得 $v_2(\theta_\nu(0)/\eta)=1/3$。
+
+若某个 $P_l$ 为零，所取的 $u_l,v_l$ 就都是偶整数。
+此时由拟周期性有 $q^{u_l^2/2}\theta_\nu(2z_l)=\theta_\nu(0)$，且奇 theta 因子消失。
+在 \eqref{eq:frame} 中，一个零点意味着块内至少有四个零点。
+每个偶 theta 乘积的赋值至少为 $4/3$，所以无论取哪种符号，除以二后整块都约化为零。
+
+\subsection{非零块的约化}
+
+\begin{proof}[定理~\ref{thm:theta} 的证明续]
+若八个点都非零，则 \eqref{eq:block} 中的块等于 $\prod_l B_l$ 乘以
+\begin{equation}\label{eq:poly}
+ \frac{1}{2}\left(
+    \frac{1}{9}\sum_{\lambda^3=-2}\prod_{l=1}^8(1+\lambda x_l^2-\lambda^2x_l)
+             +\varepsilon\prod_{l=1}^8(1+2y_l)\right).
+\end{equation}
+对三根求和时，次数不是三的倍数的项全部消失。
+在赋值环中模四，该三根之和为
+\begin{equation*}
+  3-6\left(e_3(x_1^2,\ldots,x_8^2)-\sum_{a\ne b}x_a^2x_b\right),
+\end{equation*}
+其中 $e_3$ 表示三次初等对称多项式。
+事实上，$\lambda^3$ 的系数来自三个一次项，或一个一次项与一个二次项。对 $t\geq2$，$\lambda^{3t}$ 在赋值环中都被四整除。
+式 \eqref{eq:poly} 括号内的量被二整除。
+除以二后约化到剩余域，省略坐标上的横线，得到
+\begin{equation}\label{eq:reducedblock}
+ \mathbf{1}_{\varepsilon=-1}+\sum_l y_l+
+           \sum_{a\ne b}x_a^2x_b+e_3(x_1,\ldots,x_8)^2 .
+\end{equation}
+其中常数为 $(1/3+\varepsilon)/2$ 的约化。
+所以必须在除以二\emph{之前}进行模四计算。
+
+每个 \eqref{eq:frame} 的四元组的 $x$ 坐标约化后为 $x+a$，其中 $a\in\F_4$。
+由恒等式
+\begin{equation*}
+            \prod_{a\in\F_4}(t+x+a)=t^4+t+x^4+x
+\end{equation*}
+可知第一、第二初等对称函数为零，第三个为一。
+立方和也为一。
+将两个四元组合并后，第一、第三初等对称函数及立方和都为零。
+特别地，$\sum_{a\ne b}x_a^2x_b=(\sum_a x_a^2)(\sum_b x_b)-\sum_a x_a^3=0$。
+由 \eqref{eq:geom}，每个四元组的四个 $y$ 坐标之和为 $b_i+b_j+b_k$，这里 $b_i,b_j,b_k$ 是 \eqref{eq:frame} 中三个映射的平移常数。
+同一个匹配 \eqref{eq:matching} 使两组中的常数相同，故这两个和彼此抵消。
+
+于是 \eqref{eq:reducedblock} 等于 $\mathbf{1}_{\varepsilon=-1}$。
+所有块在 $2$ 处都整，每个正号块都约化为零，含零坐标时也如此。
+当 $K/2K$ 为非自由模时，引理~\ref{lem:model} 保证有这样一个正号块。
+所以 \eqref{eq:mod2} 中剩余的每个轨道的贡献都是零。
+有理数 $P_K(0)/8$ 在 $2$ 处整，且约化为零。因此 $16\mid P_K(0)$，定理得证。
+\end{proof}
+
+至此引理~\ref{lem:Qtarget} 及定理~\ref{thm:main} 的证明全部完成。
+四元数群的两条论证使用不同的信息。
+在自由情形中，三个循环子群所需的符号与横截扩张的存在性矛盾。
+在非自由情形中，不动空间本身的临界维数已为偶数，与如何选取提升无关。
+
+\Needspace{15\baselineskip}
+\appendix
+\section{保留例外轨道的子群归约}\label{sec:induction}
+
+即使定理~\ref{thm:local} 表中所列的作用确实出现，仍可以得到一个子群归约。此归约独立于格上的计算。
+
+\begin{theorem}\label{thm:induction}
+在定理~\ref{thm:local} 中固定一行 $(p,\ell)$，取第~\ref{sec:system} 节中的相容族。
+模 $\ell\ZZ$，$D(X_G)$ 是下列子群 $J\leq G$ 对应的 $D(X_J)$ 的 $\ZZ$ 线性组合。
+\begin{itemize}
+ \item 所有 $p$ 子群，包括平凡群。
+ \item 含有非平凡正规阿贝尔 $p'$ 子群 $A$ 的子群 $J$，其中 $A$ 由至多两个元素生成，$J/A$ 为 $p$ 群，且 $J/C_J(A)$ 本身就含有该行所列的在整个 $A$ 上的作用。
+\end{itemize}
+组合的系数可以仅由群及所列的作用确定。
+\end{theorem}
+
+\begin{proof}
+令 $A$ 遍历两个交换的 $p'$ 元可能生成的子群，包括平凡群。定义
+\begin{equation*}
+ T_G(A)=\frac{1}{|N_G(A)|}
+     \sum_{\langle u,v\rangle=A}
+     \sum_{\substack{a,b\in C_G(A)\ \text{ 均为 }p\text{ 元}\\ab=ba}} F(ua,vb).
+\end{equation*}
+在 \eqref{eq:mixed} 中，取所生成的子群与 $A$ 共轭的全部标号求和，就得到上式。
+故 $Z_{X_G}=\sum_{[A]_G}T_G(A)$。
+换基保持像子群，所以每项都是一级模函数且在 $p$ 处整。
+
+置 $N=N_G(A)$，令 $J_R$ 为 $N/A$ 的 $p$ 子群 $R$ 在 $N$ 中的原像。
+有精确等式
+\begin{equation}\label{eq:induction}
+             T_G(A)=\sum_{[R]_{N/A}} c_{N/A}(R) T_{J_R}(A).
+\end{equation}
+事实上，相交换的 $p$ 元 $a,b$ 的像在 $N/A$ 中生成一个 $p$ 子群。
+对所有包含这个子群的 $R$（包括它本身）求 $b_{N/A}(R)$ 之和，结果为一。
+对每个 $R$，内和现已限制到 $C_{J_R}(A)$。因 $A$ 在 $J_R$ 中正规，所得为 $|J_R|T_{J_R}(A)$。
+按共轭类合并再除以 $|N|$，即得 \eqref{eq:induction}。
+
+当 $A=1$ 时，这就是 \eqref{eq:pure}。
+否则将 \eqref{eq:induction} 在 $x_*$ 处取值。
+若 $J_R/C_{J_R}(A)$ 在 $A$ 上不含指定作用，依引理~\ref{lem:orbit} 和稳定子计算，相应项模 $\ell$ 消失。
+对余下的每个 $J=J_R$，$J$ 的所有 $p'$ 元都在 $A$ 内，故
+\begin{equation*}
+               T_J(A)=Z_{X_J}-\sum_{\substack{[A']_J\\A'<A}}T_J(A').
+\end{equation*}
+对像子群严格变小的各项，以 $J$ 为环境群再次应用 \eqref{eq:induction}。
+按 $|A|$ 归纳，过程必终止。最后用 \eqref{eq:ct} 按模 $\ell$ 的同余把特征标的取值换成常数项。
+\end{proof}
+
+这一计算保留了所有 $p$ 群。它并未给出把任意全纯 VOA 表为格不动代数共形扩张的方法。
+
+\clearpage
+\markright{参考文献}
+\begin{thebibliography}{DMNO}
+\small\raggedright\linespread{1.00}\selectfont
+\setlength{\itemsep}{0.30em}
+\setlength{\parskip}{0pt}
+
+\bibitem[ABD]{ABD}
+T.~Abe, G.~Buhl and C.~Dong.
+\emph{Rationality, regularity, and $C_2$-cofiniteness}.
+\arx{math/0204021v1}.
+
+\bibitem[AD]{AD}
+T.~Abe and C.~Dong.
+\emph{Classification of irreducible modules for the vertex operator algebra $V_L^+$: General case}.
+\arx{math/0210274v1}.
+
+\bibitem[Bor]{Bor}
+R.~E.~Borcherds.
+\href{https://math.berkeley.edu/~reb/papers/on2/on2.pdf}{\emph{Automorphic forms on $O_{s+2,2}(\mathbb{R})$ and infinite products}}.
+Invent. Math. \textbf{120} (1995), 161--213.
+
+\bibitem[Br]{Brown}
+K.~S.~Brown.
+\href{https://pi.math.cornell.edu/~kbrown/scan/1975.0029.pdf}{\emph{Euler characteristics of groups: The $p$-fractional part}}.
+Invent. Math. \textbf{29} (1975), 1--5.
+
+\bibitem[CM]{CM}
+S.~Carnahan and M.~Miyamoto.
+\emph{Regularity of fixed-point vertex operator subalgebras}.
+\arx{1603.05645v4}.
+
+\bibitem[CKM]{CKM}
+T.~Creutzig, S.~Kanade and R.~McRae.
+\emph{Tensor categories for vertex operator superalgebra extensions}.
+\arx{1705.05017v2}.
+
+\bibitem[DMNO]{DMNO}
+A.~Davydov, M.~Müger, D.~Nikshych and V.~Ostrik.
+\emph{The Witt group of non-degenerate braided fusion categories}.
+\arx{1009.2117v2}.
+
+\bibitem[DS]{DS}
+A.~Davydov and D.~Simmons.
+\emph{On Lagrangian algebras in group-theoretical braided fusion categories}.
+\arx{1603.04650v1}.
+
+\bibitem[DNR]{DNR}
+C.~Dong, S.-H.~Ng and L.~Ren.
+\emph{Orbifolds and minimal modular extensions}.
+\arx{2108.05225v2}.
+
+\bibitem[DRX]{DRX}
+C.~Dong, L.~Ren and F.~Xu.
+\emph{On orbifold theory}.
+\arx{1507.03306v2}.
+
+\bibitem[EMS]{EMS}
+J.~van Ekeren, S.~Möller and N.~R.~Scheithauer.
+\emph{Construction and classification of holomorphic vertex operator algebras}.
+\arx{1507.08142v3}.
+
+\bibitem[FLM]{FLM}
+I.~Frenkel, J.~Lepowsky and A.~Meurman.
+\emph{Vertex Operator Algebras and the Monster}.
+Pure and Applied Mathematics \textbf{134}, Academic Press, 1988.
+
+\bibitem[GK]{GK}
+T.~Gemünden and C.~A.~Keller.
+\emph{Non-abelian orbifolds of lattice vertex operator algebras}.
+\arx{1909.09626v1}.
+
+\bibitem[HKL]{HKL}
+Y.-Z.~Huang, A.~Kirillov Jr.\ and J.~Lepowsky.
+\emph{Braided tensor categories and extensions of vertex operator algebras}.
+\arx{1406.3420v1}.
+
+\bibitem[KM]{KM}
+N.~M.~Katz and B.~Mazur.
+\href{https://doi.org/10.1515/9781400881710}{\emph{Arithmetic Moduli of Elliptic Curves}}.
+Annals of Mathematics Studies \textbf{108}, Princeton University Press, 1985.
+
+\bibitem[Lin]{Lin}
+Y.-H.~Lin.
+\emph{Topological modularity of Monstrous Moonshine}.
+\arx{2207.14076v3}.
+
+\bibitem[LP]{LP}
+Y.-H.~Lin and D.~Pei.
+\emph{Holomorphic CFTs and topological modular forms}.
+\arx{2112.10724v2}.
+
+\bibitem[McR]{McR}
+R.~McRae.
+\emph{On semisimplicity of module categories for finite non-zero index vertex operator subalgebras}.
+\arx{2103.07657v2}.
+
+\bibitem[Mö]{Mo}
+S.~Möller.
+\emph{Orbifold vertex operator algebras and the positivity condition}.
+\arx{1803.03702v1}.
+
+\bibitem[DLMF]{DLMF}
+National Institute of Standards and Technology.
+\href{https://dlmf.nist.gov/}{\emph{Digital Library of Mathematical Functions}}.
+Chapters \href{https://dlmf.nist.gov/20}{20} and \href{https://dlmf.nist.gov/23}{23}.
+
+\bibitem[Rie]{Rie}
+A.~Riesen.
+\emph{Associated varieties of finite-group orbifolds}.
+Preprint, 2 November 2026. \arx{2611.03611v1}.
+
+\bibitem[Zhu]{Zhu}
+Y.~Zhu.
+\href{https://doi.org/10.1090/S0894-0347-96-00182-8}{\emph{Modular invariance of characters of vertex operator algebras}}.
+J. Amer. Math. Soc. \textbf{9} (1996), 237--302.
+
+\end{thebibliography}
+\end{document}

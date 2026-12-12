@@ -1,6 +1,6 @@
 # Editorial record
 
-This file is the working entry for the paper on Atlas problem 1. It is outside the anonymous review set. The English manuscript controls. The Chinese manuscript will carry the full argument and its own bibliography.
+This file is the working entry for the paper on Atlas problem 1. It is outside the anonymous review set. The English manuscript controls. The Chinese manuscript carries the full argument and its own bibliography.
 
 ## Scope
 
@@ -18,8 +18,10 @@ Fix a positive definite even unimodular lattice of rank $24n$ with $n$ a positiv
 * 2026-12-12 UTC. Baseline and prior work compared. The modular orbit argument must retain the normalization by the simultaneous centralizer and the linear term at two. The quaternion branch needs both the sign obstruction and the vanishing for a nonfree reduction. Separate read-only checks cover the categorical identifications and the quaternion theta calculation. No numerical or Lean run is part of this work.
 
 * 2026-12-12 UTC. The two targeted mathematical readings found no blocking gap in the specified notes. The category check distinguished the left and right centers and the relative tensor product in an extension tower. The theta check fixed the order of matrix actions on a column of torsion points and checked the half-period constants before division by two. These checks were confined to those arguments. Neither was a formal verification or a referee report.
-* The scope review, DRX Theorem 3.3 and Remark 3.4, Möller Propositions 1.3 and 4.2, and the two descent statements were checked directly. The reviewed public library index blobs still match the source survey. The manuscript will use the common degree-$z$ summand supplied by subgroup restriction to give the needed direction of the quaternion sign test.
+* The scope review, DRX Theorem 3.3 and Remark 3.4, Möller Propositions 1.3 and 4.2, and the two descent statements were checked directly. The reviewed public library index blobs still match the source survey. The manuscript uses the common degree-$z$ summand supplied by subgroup restriction to give the needed direction of the quaternion sign test.
 
-* The single significance note is to be in Chinese, with source and PDF at `zh/significance-zh.tex` and `zh/significance-zh.pdf`. The two papers keep separate bibliographies and the other documentation remains in English.
+* The current division of work assigns the Chinese Markdown significance note to the coordinating editor. No separate note or typeset explanation is included here. The two articles carry independent bibliographies. Review documentation is in English.
 
 * English article prepared with a self-contained bibliography (22 pages). The theorem environments use the project convention with standalone amsthm declarations for anonymous distribution. All displayed theorem and equation references resolved. A third focused reading checked the mixed-order argument, induction, the lattice group restrictions, and the shorter proof from the common summand in the inversion-twisted module. The normalized operator on the entire module is now distinguished from its integral-weight restriction. No blocking issue was identified within those checks. The later notes through `e466d59172eef243b1fde3e17d0d16ff218d25b7` did not change the operative proof files.
+
+* The Chinese article is complete (20 pages). Its 81 display environments agree with the English article after translating text in formulas. Both have the same 75 label keys, 134 internal reference uses, 38 citation commands and 22 bibliography entries. The order of three pairs of internal references is reversed for Chinese syntax. The final logs show no unresolved reference, missing character, font substitution or box warning. The common input files through `873b2ec5d64e6086237408b3aba89508eea013c4` are unchanged from the corrected version.
