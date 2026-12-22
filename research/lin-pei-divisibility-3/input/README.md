@@ -2,7 +2,7 @@
 
 | 输入 | 来源 | 权威性 |
 | --- | --- | --- |
-| [Physics Atlas #1](01-lin-pei-divisibility.md) | [theoretical-physics-research-atlas](https://github.com/yuriever/theoretical-physics-research-atlas/blob/a5bb99673778f7c67bf9b8126ac7dc0559afe355/research/problems/01-lin-pei-divisibility.md)，提交 `a5bb996` | 最高权威 |
+| [Physics Atlas #1](01-lin-pei-divisibility.md) | [theoretical-physics--problem-atlas--chimingchang](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/blob/a5bb99673778f7c67bf9b8126ac7dc0559afe355/research/problems/01-lin-pei-divisibility.md)，提交 `a5bb996` | 最高权威 |
 | research-atlas-cache 中本题在 Atlas Batch 8.4 之后的尝试的入口：[20261028-original-bockstein](https://github.com/ACACIA0047/research-atlas-cache/blob/f6d78d1b50b038870c717a2a617c6b940d15be7b/problem/0001-lin-pei-divisibility/attempt/20261028-original-bockstein/ATTEMPT.md) | [ACACIA0047/research-atlas-cache](https://github.com/ACACIA0047/research-atlas-cache/tree/f6d78d1b50b038870c717a2a617c6b940d15be7b/problem/0001-lin-pei-divisibility/attempt/20261028-original-bockstein)，提交 `f6d78d1` | 前序成果；直接作为出发点，不必花大量资源复核 |
 | [Strongly rational unitary vertex operator algebras and conformal nets](openai/unitary-voa-conformal-nets/main.tex)，2026-09-25 | [openai/math](https://github.com/openai/math/tree/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/Strongly-rational-unitary-vertex-operator-algebras-and-conformal-nets-September-25-2026/build)，提交 `1581d4c` | 次级权威，可直接采用 |
 | 本仓库旧单元的成果入口：[lin-pei-divisibility-2](../../lin-pei-divisibility-2/output/result.md) | 本仓库，提交 `adaae4f` | 研究记录，按其标注的证据状态采用 |
