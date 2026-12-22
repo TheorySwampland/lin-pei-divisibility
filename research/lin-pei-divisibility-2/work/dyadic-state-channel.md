@@ -201,7 +201,7 @@ W_4\omega=L_{-6}\mathbf1=T^{(4)}\omega.
 \tag{18}
 \]
 
-Equation (18) is a state-specific identity. It does not identify \((v_4)_3\) with \(T^{(4)}\) on the entire module or settle the remaining general-mode coefficient lemma in [the quartic vacuum note](quartic-vacuum-model.md#the-remaining-fourth-coefficient-calculation).
+Equation (18) is a state-specific identity. It does not identify \((v_4)_3\) with \(T^{(4)}\) on the entire module or settle the remaining general-mode coefficient lemma in [the quartic vacuum note](quartic-vacuum-model.md#the-earlier-fourth-coefficient-calculation).
 
 ## The first eight translation words
 
