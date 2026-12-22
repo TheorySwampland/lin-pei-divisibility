@@ -1,6 +1,6 @@
 # Coherence of the corrected return square
 
-Author derivation, bounded batch 46 from local commit \(\mathtt{ccba9f2}\), 2026-10-27. The [entry](../ENTRY.md) and new next step were reread in full. This is one finite product comparison using the accepted [primary product coherence](layer-primary-product-coherence.md) and the actual [finite Möbius correction](global-finite-mobius-correction.md). No unchanged derivation was reaudited.
+Author derivation, bounded batch 46 from local commit \(\mathtt{ccba9f2}\), 2026-10-27. The [entry](../ENTRY.md) and new next step were reread in full. This is one finite product comparison using the accepted [primary product coherence](layer-primary-product-coherence.md) and the actual finite Möbius correction, recalled below. No unchanged derivation was reaudited.
 
 The first-root correction has a coherent quadratic correction. Its square and cross terms cancel together from the complete outgoing comparison, leaving the original full-source collision return. The correction's Jacobi Gram is also related to a specified finite lower contact. These are correlated cancellations and identities; no individual return is set to zero and no improvement of the original inverse-Gram valuation is inferred.
 
