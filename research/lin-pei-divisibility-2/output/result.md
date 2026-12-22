@@ -12,7 +12,7 @@ For every strongly rational holomorphic complex VOA \(V\) of central charge \(24
 \boxed{12\mid n\dim V_n.}
 \]
 
-The class includes VOAs for which no unitary structure is supplied. The September 25, 2026 [unitary VOA–net paper](../input/openai/unitary-voa-conformal-nets/main.tex), pinned at commit `1581d4c`, is used directly under its stated hypotheses. It does not remove that distinction.
+The class includes VOAs for which no unitary structure is supplied. The September 25, 2026 [unitary VOA–net paper](../input/openai/unitary-voa-conformal-nets/README.md), pinned at commit `1581d4c`, is used directly under its stated hypotheses. It does not remove that distinction.
 
 The [previous unit](../../lin-pei-divisibility/output/result.md) already records the full central-charge-24 case, substantial proper subclasses, and the exact character reduction
 

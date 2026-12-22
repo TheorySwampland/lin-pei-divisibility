@@ -42,7 +42,7 @@ There is a further arithmetic observation about the unimodular lattice construct
 =\frac{\theta_L}{\eta^{\operatorname{rank}L}}.
 \]
 
-If \(c_h\in24\mathbb Z\), then \(\operatorname{rank}L=c_h+12(h,h)\in24\mathbb Z\). The lattice constant-term divisibility cited by Lin–Pei therefore still gives divisibility by 24. Even after discarding the CFT-type requirement, these particular shifts do not supply the desired arithmetic failure. The lattice divisibility input here is the theorem quoted in the supplied [Lin–Pei source, lattice subsection](../input/arxiv/2112.10724v2/source/tmf.tex); this note does not supply an independent proof of that theorem.
+If \(c_h\in24\mathbb Z\), then \(\operatorname{rank}L=c_h+12(h,h)\in24\mathbb Z\). The lattice constant-term divisibility cited by Lin–Pei therefore still gives divisibility by 24. Even after discarding the CFT-type requirement, these particular shifts do not supply the desired arithmetic failure. The lattice divisibility input here is the theorem quoted in the supplied [Lin–Pei source, lattice subsection](../input/arxiv/2112.10724v2/README.md); this note does not supply an independent proof of that theorem.
 
 ## Scope of the negative result
 

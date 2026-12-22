@@ -2,11 +2,11 @@
 
 Research date: 2026-10-22. Status: exact reductions and obstructions; no general unitarizability theorem and no counterexample to Lin–Pei divisibility are obtained here.
 
-The target remains the full class in [the problem statement](../input/01-lin-pei-divisibility.md): strongly rational holomorphic complex VOAs of central charge \(24n\), with no unitarity assumption. The supplied September 25, 2026 paper is adopted under its stated hypotheses. Its [main theorem](../input/openai/unitary-voa-conformal-nets/main.tex) starts with a unitary VOA; it does not construct a unitary structure on an arbitrary holomorphic complex VOA. The present note does not assume that a holomorphic conformal net already supplies the required TMF class or arithmetic theorem.
+The target remains the full class in [the problem statement](../input/01-lin-pei-divisibility.md): strongly rational holomorphic complex VOAs of central charge \(24n\), with no unitarity assumption. The supplied September 25, 2026 paper is adopted under its stated hypotheses. Its [main theorem](../input/openai/unitary-voa-conformal-nets/README.md) starts with a unitary VOA; it does not construct a unitary structure on an arbitrary holomorphic complex VOA. The present note does not assume that a holomorphic conformal net already supplies the required TMF class or arithmetic theorem.
 
 ## Finite conformal extension
 
-The supplied paper's [finite-index extension correspondence](../input/openai/unitary-voa-conformal-nets/08-exhaustion.tex), labelled `cor:finite-index-extensions`, has a useful algebraic consequence:
+The supplied paper's [finite-index extension correspondence](../input/openai/unitary-voa-conformal-nets/README.md), labelled `cor:finite-index-extensions`, has a useful algebraic consequence:
 
 > If \(A\) is a simple unitary strongly rational VOA and \(A\hookrightarrow V\) is a simple CFT-type conformal extension whose underlying \(A\)-module has finite length, then \(V\) has a unitary structure extending that of \(A\).
 

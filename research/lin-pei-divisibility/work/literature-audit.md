@@ -17,7 +17,7 @@ The case \(n=1\) is an unconditional theorem for the specified class. [Van Ekere
 
 Every entry is divisible by 12. The unknown uniqueness of a VOA with \(V_1=0\) is irrelevant: its required dimension is already zero. The theorem uses strong rationality and holomorphicity, not an extra unitarity assumption. All 70 table rows were independently extracted from the primary arXiv HTML and checked modulo 12; this checks the table reading, while the classification theorem supplies exhaustiveness.
 
-There is a minor discrepancy in the supplied papers: [Lin–Pei](../input/arxiv/2112.10724v2/source/tmf.tex), lines 159–163, correctly includes dimension 132, whereas the \(\ell\)-list in [Lin](../input/arxiv/2207.14076v3/source/monster.tex), lines 115–120, omits \(\ell=11\). The primary table has \(A_{8,2}F_{4,2}\), whose dimension is \(80+52=132\). This omission has no effect on the divisibility argument; do not use that \(\ell\)-list as an exhaustive list without correction.
+There is a minor discrepancy in the supplied papers: [Lin–Pei](../input/arxiv/2112.10724v2/README.md), lines 159–163, correctly includes dimension 132, whereas the \(\ell\)-list in [Lin](../input/arxiv/2207.14076v3/README.md), lines 115–120, omits \(\ell=11\). The primary table has \(A_{8,2}F_{4,2}\), whose dimension is \(80+52=132\). This omission has no effect on the divisibility argument; do not use that \(\ell\)-list as an exhaustive list without correction.
 
 ### Lattice VOA
 
@@ -29,7 +29,7 @@ For an even positive definite unimodular lattice \(L\) of rank \(24n>0\),
 
 [Borcherds, *Automorphic forms on \(O_{s+2,2}(\mathbb R)\) and infinite products*, Theorem 12.1](https://math.berkeley.edu/~reb/papers/on2/on2.pdf#page=37), states that this constant coefficient is divisible by 24. The proof identifies it with 24 times an integral Weyl-vector pairing. Thus the lattice case satisfies a stronger conclusion than the target for every positive \(n\). It is not restricted to a finite list of lattices or to low central charge. The hypotheses are supplied by \(L\); no corresponding lattice or Weyl-vector construction for an arbitrary target VOA has been established here.
 
-The same result and its consequence for constant terms of powers of \(j\) are recorded in the supplied [Lin–Pei source](../input/arxiv/2112.10724v2/source/tmf.tex), lines 146–153.
+The same result and its consequence for constant terms of powers of \(j\) are recorded in the supplied [Lin–Pei source](../input/arxiv/2112.10724v2/README.md), lines 146–153.
 
 ### Trivial residue class
 
@@ -39,7 +39,7 @@ For \(12\mid n\), the target divisor is \(24/\gcd(24,2n)=1\). This is unconditio
 
 ### Lin–Pei
 
-The supplied [v2 source](../input/arxiv/2112.10724v2/source/tmf.tex), read in full, distinguishes two assertions that must stay separate:
+The supplied [v2 source](../input/arxiv/2112.10724v2/README.md), read in full, distinguishes two assertions that must stay separate:
 
 * Lines 77–94 specify the established arithmetic description of the image of the TMF Witten-genus homomorphism.
 * Lines 99–138 apply that description to a bosonic theory **using the conjectural field-theory/TMF association**. With \(Z=P(j)\), the relevant weak modular form is \(\Delta^{-2n}P(j)\), of weight \(-24n\). Its \(j\)-polynomial constant coefficient must be divisible by \(24/\gcd(24,2n)\) if it lies in that image.
@@ -52,7 +52,7 @@ The extremal-character calculation in lines 177–197 gives \(\dim V_n=p(n)-p(n-
 
 ### Lin
 
-The supplied [v3 source](../input/arxiv/2207.14076v3/source/monster.tex) was inspected throughout. Its evidence has different levels of strength:
+The supplied [v3 source](../input/arxiv/2207.14076v3/README.md) was inspected throughout. Its evidence has different levels of strength:
 
 | Statement | Exact source location | What is established |
 | --- | --- | --- |
@@ -75,7 +75,7 @@ The abstract's broad phrase about further Monster orbifolds must not be promoted
 
 ### Yoshida
 
-The supplied [2026 paper](../input/arxiv/2609.17359v1/source/draft_arxiv1.tex) concerns a supersymmetric Ramond Witten index and assumes the expected TMF divisibility. Its [abstract](https://arxiv.org/abs/2609.17359v1) explicitly states that assumption. It supplies recent context, not a proof or disproof of this unit's bosonic statement, and not proof that the latter remains open.
+The supplied [2026 paper](../input/arxiv/2609.17359v1/README.md) concerns a supersymmetric Ramond Witten index and assumes the expected TMF divisibility. Its [abstract](https://arxiv.org/abs/2609.17359v1) explicitly states that assumption. It supplies recent context, not a proof or disproof of this unit's bosonic statement, and not proof that the latter remains open.
 
 ## New geometric lead
 

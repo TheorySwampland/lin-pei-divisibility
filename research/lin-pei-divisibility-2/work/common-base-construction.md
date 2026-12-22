@@ -54,7 +54,7 @@ In the unitary net setting the same conclusion is immediate at the Q-system leve
 \Theta=1_A\boxtimes\Theta_E,
 \]
 
-and the unit and multiplication Hom spaces are exactly those for \(\Theta_E\) in \(\operatorname{Rep}(B)\). All Q-system identities descend to that category; uniqueness of the actual extension supplies the embedded-net isomorphism. The supplied [finite-index extension correspondence](../input/openai/unitary-voa-conformal-nets/08-exhaustion.tex) transports this statement to the VOAs in its scope.
+and the unit and multiplication Hom spaces are exactly those for \(\Theta_E\) in \(\operatorname{Rep}(B)\). All Q-system identities descend to that category; uniqueness of the actual extension supplies the embedded-net isomorphism. The supplied [finite-index extension correspondence](../input/openai/unitary-voa-conformal-nets/README.md) transports this statement to the VOAs in its scope.
 
 Consequently every chain of seed tensoring, fixed-point steps acting only on the seed, and local extensions over bases that retain \(V\) leaves the unknown target as a tensor factor. The seed and its operations may depend on \(V\); the factorization still holds at every step. At central charges \(c(V)=24n\), \(c(D)=24s\),
 

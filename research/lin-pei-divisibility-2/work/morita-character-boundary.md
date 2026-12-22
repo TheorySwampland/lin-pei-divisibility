@@ -4,7 +4,7 @@ Research date: 2026-10-22. This note rules out a direct multiplicative assignmen
 
 ## Precise proposed assignment
 
-The [supplied correspondence](../input/openai/unitary-voa-conformal-nets/main.tex) associates a holomorphic completely rational net \(A_V\) to every unitary target VOA. In the conformal-net 3-category \(\mathrm{CN}\), a net of \(\mu\)-index one is an invertible object: some net \(B\) makes \(A_V\otimes B\) equivalent to the tensor unit. This is the invertibility statement in [Douglas–Henriques, arXiv:1103.4187v1, §6](https://arxiv.org/html/1103.4187v1#S6). Equivalence here uses defects and their higher morphisms; it is a different relation from isomorphism of conformal nets with specified vacuum Hamiltonians.
+The [supplied correspondence](../input/openai/unitary-voa-conformal-nets/README.md) associates a holomorphic completely rational net \(A_V\) to every unitary target VOA. In the conformal-net 3-category \(\mathrm{CN}\), a net of \(\mu\)-index one is an invertible object: some net \(B\) makes \(A_V\otimes B\) equivalent to the tensor unit. This is the invertibility statement in [Douglas–Henriques, arXiv:1103.4187v1, §6](https://arxiv.org/html/1103.4187v1#S6). Equivalence here uses defects and their higher morphisms; it is a different relation from isomorphism of conformal nets with specified vacuum Hamiltonians.
 
 Consider a proposed unital multiplicative assignment from these invertible \(\mathrm{CN}\)-equivalence classes to homogeneous elements of a graded commutative ring \(R\). Suppose \(R\) has a unital character homomorphism
 

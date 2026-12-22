@@ -25,7 +25,7 @@ B_V(\tau_n,a)=\operatorname{Tr}_{V_n}o(a)\quad(a\in V_2),
 \tag{2}
 \]
 
-The underlying inherited result is [the complete trace-Casimir formula](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility/work/full-grade-trace-casimir.md). Define the actual state
+The underlying inherited result is [the complete trace-Casimir formula](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility/work/full-grade-trace-casimir.md). Define the actual state
 
 \[
 \boxed{\widehat\tau_n=\tau_n-2S\omega=\frac{\beta}{12}\omega.}

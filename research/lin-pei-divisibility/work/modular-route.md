@@ -14,7 +14,7 @@ For a VOA in the question, genus-one modularity makes its character a monic poly
 
 The relevant modularity input is that the holomorphic VOA has a one-dimensional character representation, and \(c=24n\) makes its \(T\)-action trivial. The relation \(S^2=(ST)^3\) then makes its \(S\)-action trivial as well. A modular function holomorphic in the upper half-plane and with its only pole at the cusp is a polynomial in \(j\). These facts alone impose no divisibility on the constant coefficient of that polynomial.
 
-The same polynomial formulation and its equivalence to the constant Fourier coefficient are stated in [Lin–Pei, Section 3.1](https://arxiv.org/abs/2112.10724v2), available in the [local source](../input/arxiv/2112.10724v2/source/tmf.tex). Their proof of the congruence uses Borcherds's lattice theorem. The following elementary proof does not need that theorem.
+The same polynomial formulation and its equivalence to the constant Fourier coefficient are stated in [Lin–Pei, Section 3.1](https://arxiv.org/abs/2112.10724v2), available in the [local source](../input/arxiv/2112.10724v2/README.md). Their proof of the congruence uses Borcherds's lattice theorem. The following elementary proof does not need that theorem.
 
 ## Constant-term lemma
 

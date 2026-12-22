@@ -87,7 +87,7 @@ For such an actual algebra object, the counterexample test is exactly
 
 The algebra object, not just a vector of multiplicities commuting with modular matrices, is essential: associativity and commutativity must hold for the actual fusion associator and braiding. No positive strongly rational seed and such algebra object violating this test were found. This is a precise construction criterion, not a realization theorem for arbitrary positive integral characters.
 
-If the seed is unitary, the supplied September 25, 2026 paper gives complete unitarity, and its [finite-index extension corollary](../input/openai/unitary-voa-conformal-nets/08-exhaustion.tex) makes every simple CFT-type finite conformal extension unitary. The corollary is used in its stated scope. It rules out obtaining a nonunitary extension by choosing an unusual algebra structure over a unitary seed; it does not by itself prove Lin–Pei divisibility for the resulting unitary VOA.
+If the seed is unitary, the supplied September 25, 2026 paper gives complete unitarity, and its [finite-index extension corollary](../input/openai/unitary-voa-conformal-nets/README.md) makes every simple CFT-type finite conformal extension unitary. The corollary is used in its stated scope. It rules out obtaining a nonunitary extension by choosing an unusual algebra structure over a unitary seed; it does not by itself prove Lin–Pei divisibility for the resulting unitary VOA.
 
 ## Remaining scope
 

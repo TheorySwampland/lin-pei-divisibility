@@ -13,7 +13,7 @@ T^{[a]}=L_{-1}^{a}/a!,\qquad L_1^{[a]}=L_1^a/a!.
 \tag{1}
 \]
 
-The divided positive operators in (1) are an explicit premise. Ordinary mode closure alone is not substituted for it. This is the same coordinate-stability premise as the [pinned seed comparison](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0001-lin-pei-divisibility/attempt/20261027-selected-source/work/seed-critical-gram-transfer.md), reached from the supplied [continuation result](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0001-lin-pei-divisibility/attempt/20261027-selected-source/output/result.md).
+The divided positive operators in (1) are an explicit premise. Ordinary mode closure alone is not substituted for it. This is the same coordinate-stability premise as the [pinned seed comparison](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0001-lin-pei-divisibility/attempt/20261027-selected-source/work/seed-critical-gram-transfer.md), reached from the supplied [continuation result](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0001-lin-pei-divisibility/attempt/20261027-selected-source/output/result.md).
 
 For \(P=S_n\), write
 
@@ -186,7 +186,7 @@ The inherited complete trace-Casimir identity is
 \tag{17}
 \]
 
-Its proof and full descendant formula are supplied in [the original trace-state note](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility/work/full-grade-trace-casimir.md), and used in the pinned continuation. Define the actual operator \(A_n=o(\tau_n)|_{V_n}\). Equation (17) immediately gives
+Its proof and full descendant formula are supplied in [the original trace-state note](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility/work/full-grade-trace-casimir.md), and used in the pinned continuation. Define the actual operator \(A_n=o(\tau_n)|_{V_n}\). Equation (17) immediately gives
 
 \[
 A_n=\frac{nD}{12}I,\qquad

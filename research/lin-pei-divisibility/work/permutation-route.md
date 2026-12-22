@@ -6,7 +6,7 @@ Status: exact formal derivation, passed [independent arithmetic review](arithmet
 
 Could integrality, positivity, and modularity of every symmetric-product character force Lin–Pei divisibility of an arbitrary seed character? At the level of the unrefined genus-one formula, the answer is no.
 
-The starting identity is the untwisted specialization of Lin's [Hecke and DMVV formula](https://arxiv.org/abs/2207.14076v3), in the supplied [source](../input/arxiv/2207.14076v3/source/monster.tex), labels `Hecke` and `DMVV`. We use it here purely as an operation on modular functions, without inferring a VOA from its output.
+The starting identity is the untwisted specialization of Lin's [Hecke and DMVV formula](https://arxiv.org/abs/2207.14076v3), in the supplied [source](../input/arxiv/2207.14076v3/README.md), labels `Hecke` and `DMVV`. We use it here purely as an operation on modular functions, without inferring a VOA from its output.
 
 ## Formal construction
 

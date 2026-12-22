@@ -38,7 +38,7 @@ If \(W\) is an actual unitary strongly rational holomorphic VOA and its associat
 
 ## Net datum and subgroup compatibility
 
-The supplied [main theorem](../input/openai/unitary-voa-conformal-nets/main.tex) makes \(A\) completely rational and holomorphic. Finite-group net orbifold theory makes \(A^G\) completely rational. The twisted sectors can be represented by localized transportable endomorphisms \(\rho_g\) of the same quasi-local algebra, one simple sector in each degree \(g\), and product intertwiners
+The supplied [main theorem](../input/openai/unitary-voa-conformal-nets/README.md) makes \(A\) completely rational and holomorphic. Finite-group net orbifold theory makes \(A^G\) completely rational. The twisted sectors can be represented by localized transportable endomorphisms \(\rho_g\) of the same quasi-local algebra, one simple sector in each degree \(g\), and product intertwiners
 
 \[
 u_{g,h}:\rho_g\rho_h\longrightarrow\rho_{gh}.
@@ -109,7 +109,7 @@ Fix a commuting pair \((g,h)\), and put \(H=\langle g,h\rangle\). This finite su
 
 The global trivialization restricts to \(H\), so its sector category is identified with \(\mathcal Z(\mathrm{Vec}_H)\). In this identification the original extension \(A^H\subset A\) is the electric extension. The local magnetic Q-system \(\bigoplus_{a\in H}[a,1]\), constructed from the restricted data, gives a holomorphic net extension \(B_H\supset A^H\).
 
-Apply the supplied [finite-index extension correspondence](../input/openai/unitary-voa-conformal-nets/08-exhaustion.tex) to this actual Q-system over the already strongly rational VOA \(U\). It produces a CFT-type VOA extension \(W_H\supset U\) with
+Apply the supplied [finite-index extension correspondence](../input/openai/unitary-voa-conformal-nets/README.md) to this actual Q-system over the already strongly rational VOA \(U\). It produces a CFT-type VOA extension \(W_H\supset U\) with
 
 \[
 A_{W_H}=B_H

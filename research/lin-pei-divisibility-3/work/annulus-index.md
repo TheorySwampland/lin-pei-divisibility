@@ -4,7 +4,7 @@ For a unitary target VOA, the actual vacuum representation produces a character-
 
 These constructions keep the original conformal grading and require no integral VOA order. They identify the extra descent or root operation that an index proof must supply. They do not establish that operation. The nonunitary part of the target remains outside the analytic net construction.
 
-Research date: 2026-10-28. [ENTRY.md](../ENTRY.md) was reread in full. The supplied September 25, 2026 [VOA–net theorem](../input/openai/unitary-voa-conformal-nets/main.tex), pinned at commit 1581d4c, is adopted under its stated unitary hypotheses without a new audit. The calculations below are author derivations, not independently reviewed.
+Research date: 2026-10-28. [ENTRY.md](../ENTRY.md) was reread in full. The supplied September 25, 2026 [VOA–net theorem](../input/openai/unitary-voa-conformal-nets/README.md), pinned at commit 1581d4c, is adopted under its stated unitary hypotheses without a new audit. The calculations below are author derivations, not independently reviewed.
 
 ## Actual analytic input
 

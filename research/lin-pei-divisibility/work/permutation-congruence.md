@@ -41,7 +41,7 @@ Write \(\phi(p)=\prod_{r\geq1}(1-p^r)\), \(J=j-744\), and \(S_N(f)=F_{S_N}(f)\).
 =\frac1{p\bigl(j(p)-j(q)\bigr)}.
 \]
 
-The denominator identity is explicitly stated in the supplied primary source, [Lin, arXiv:2207.14076v3](https://arxiv.org/abs/2207.14076v3), source equation `Denom0` in [monster.tex](../input/arxiv/2207.14076v3/source/monster.tex). Adding a constant \(744+a\) to \(J\) changes only the zero-energy factors in the DMVV product. Consequently, for every integer \(a\),
+The denominator identity is explicitly stated in the supplied primary source, [Lin, arXiv:2207.14076v3](https://arxiv.org/abs/2207.14076v3), source equation `Denom0` in [monster.tex](../input/arxiv/2207.14076v3/README.md). Adding a constant \(744+a\) to \(J\) changes only the zero-energy factors in the DMVV product. Consequently, for every integer \(a\),
 
 \[
 \sum_{N\geq0}S_N(j+a)(q)p^N

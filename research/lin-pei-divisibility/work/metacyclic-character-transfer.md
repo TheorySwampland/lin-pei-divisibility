@@ -94,7 +94,7 @@ Their term “tame” has exactly the five strong-rationality properties in the 
 
 and proves the required four-divisibility independently of reading the number 200. More generally, (6) covers every actual anomaly-free lattice action of this same group at charge \(72k\), for every \(k\ge1\).
 
-The original [Lin–Pei source, §3.3](../input/arxiv/2112.10724v2/source/tmf.tex) already reports twelve-divisibility for the published charge-48 list and eight-divisibility for the charge-72 list. Thus \(4\mid200\) is established literature evidence, not a newly discovered arithmetic theorem.
+The original [Lin–Pei source, §3.3](../input/arxiv/2112.10724v2/README.md) already reports twelve-divisibility for the published charge-48 list and eight-divisibility for the charge-72 list. Thus \(4\mid200\) is established literature evidence, not a newly discovered arithmetic theorem.
 
 ## Tensor family
 

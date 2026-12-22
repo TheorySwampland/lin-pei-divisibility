@@ -8,7 +8,7 @@ Let \(V\) be strongly rational, holomorphic and unitary, with \(c=24n\), and put
 
 | Step | Established conclusion | Boundary |
 | --- | --- | --- |
-| Supplied [Theorem 1.1](../input/openai/unitary-voa-conformal-nets/main.tex) | \(V\) has polynomial energy bounds and a completely rational net \(A_V\); its module category is braided unitarily equivalent to the finite-index net sectors. | A positive invariant form on \(V\) is a premise. |
+| Supplied [Theorem 1.1](../input/openai/unitary-voa-conformal-nets/README.md) | \(V\) has polynomial energy bounds and a completely rational net \(A_V\); its module category is braided unitarily equivalent to the finite-index net sectors. | A positive invariant form on \(V\) is a premise. |
 | Holomorphicity | \(\operatorname{Rep}^{f}(A_V)\simeq\mathrm{Hilb}_{\mathrm{fd}}\), hence \(\mu(A_V)=1\). | This alone does not constrain \(D_n\). |
 | Vacuum completion | \(\mathcal H_V=\widehat{\bigoplus}_{m\ge0}V_m\), with the original \(L_0\). Thus \(\operatorname{Tr}_{\mathcal H_V}q^{L_0-n}=Z_V\). | The full grading and character survive. |
 | [Henriques–Tener, arXiv:2608.24437v1](https://arxiv.org/html/2608.24437v1), main result and §4 | Bounded operations for conformal multidisc embeddings and trace-class annulus operators. | The stated construction is genus zero. |
