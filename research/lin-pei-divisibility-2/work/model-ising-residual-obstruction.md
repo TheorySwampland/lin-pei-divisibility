@@ -239,7 +239,7 @@ Thus this note disproves the finite-seed implication for the original positive o
 
 ## Finite diagnostic
 
-The proof of (23) is independent of a numerical cutoff. As a new diagnostic, [the fermion lattice script](../tmp/model-ising-index.py) builds the actual columns (10), uses the unit multiples \(4L_{-n}\), and computes the ordinary lattice inside the fermion basis over \(\mathbb Z/7^8\mathbb Z\). It found the first relative Smith exponent one at weight four, exponent two at weight fourteen, and exponent three at weight thirty-two. The calculation stopped at weight forty; it is not an unbounded-index proof.
+The proof of (23) is independent of a numerical cutoff. As a new diagnostic, the fermion lattice script (`tmp/model-ising-index.py`, not kept in this repository) builds the actual columns (10), uses the unit multiples \(4L_{-n}\), and computes the ordinary lattice inside the fermion basis over \(\mathbb Z/7^8\mathbb Z\). It found the first relative Smith exponent one at weight four, exponent two at weight fourteen, and exponent three at weight thirty-two. The calculation stopped at weight forty; it is not an unbounded-index proof.
 
 At weight four the matrices are particularly transparent. In the ordered basis
 \[
